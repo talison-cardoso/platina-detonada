@@ -9,7 +9,7 @@ interface PokemonSpriteProps {
   name: string;
   enabled: boolean;
   styleMode: SpriteStyle;
-  size?: 'sm' | 'md' | 'lg';
+  size?: 'xs' | 'sm' | 'md' | 'lg';
   frameClassName?: string;
 }
 
@@ -33,14 +33,25 @@ export default function PokemonSprite({
   const failed = failedKey === spriteKey;
 
   const dimClass =
-    size === 'lg' ? 'h-16 w-16' : size === 'md' ? 'h-12 w-12' : 'h-10 w-10';
-  const px = size === 'lg' ? 64 : size === 'md' ? 48 : 40;
+    size === 'lg'
+      ? 'h-16 w-16'
+      : size === 'md'
+      ? 'h-12 w-12'
+      : size === 'xs'
+      ? 'h-7 w-7'
+      : 'h-10 w-10';
+  const radiusPadClass =
+    size === 'xs' ? 'rounded-lg p-0.5' : 'rounded-xl p-1';
+  const fallbackTextClass = size === 'xs' ? 'text-[9px]' : 'text-[11px]';
+  const px = size === 'lg' ? 64 : size === 'md' ? 48 : size === 'xs' ? 28 : 40;
 
   if (!enabled || failed) {
     return (
       <div
         aria-hidden="true"
-        className={`${dimClass} shrink-0 rounded-xl border ${frameClassName} flex items-center justify-center font-mono text-[11px] font-semibold text-slate-500`}
+        className={`${dimClass} shrink-0 ${
+          size === 'xs' ? 'rounded-lg' : 'rounded-xl'
+        } border ${frameClassName} flex items-center justify-center font-mono ${fallbackTextClass} font-semibold text-slate-500`}
       >
         #{String(pokemonId).padStart(3, '0')}
       </div>
@@ -49,7 +60,7 @@ export default function PokemonSprite({
 
   return (
     <div
-      className={`${dimClass} shrink-0 rounded-xl border ${frameClassName} p-1 flex items-center justify-center overflow-hidden`}
+      className={`${dimClass} shrink-0 ${radiusPadClass} border ${frameClassName} flex items-center justify-center overflow-hidden`}
     >
       <Image
         src={getSpriteUrl(pokemonId, styleMode)}

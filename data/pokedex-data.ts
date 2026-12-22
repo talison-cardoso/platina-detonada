@@ -734,13 +734,41 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-144',
-    title: 'Aves Lendárias & Mew',
+    title: 'Articuno',
     primaryEra: 'kanto',
     nodes: [
       { pokemonId: 144, name: 'Articuno', types: ['Ice', 'Flying'], era: 'kanto' },
+    ],
+  },
+  {
+    familyId: 'fam-145',
+    title: 'Zapdos',
+    primaryEra: 'kanto',
+    nodes: [
       { pokemonId: 145, name: 'Zapdos', types: ['Electric', 'Flying'], era: 'kanto' },
+    ],
+  },
+  {
+    familyId: 'fam-146',
+    title: 'Moltres',
+    primaryEra: 'kanto',
+    nodes: [
       { pokemonId: 146, name: 'Moltres', types: ['Fire', 'Flying'], era: 'kanto' },
+    ],
+  },
+  {
+    familyId: 'fam-150',
+    title: 'Mewtwo',
+    primaryEra: 'kanto',
+    nodes: [
       { pokemonId: 150, name: 'Mewtwo', types: ['Psychic'], era: 'kanto' },
+    ],
+  },
+  {
+    familyId: 'fam-151',
+    title: 'Mew',
+    primaryEra: 'kanto',
+    nodes: [
       { pokemonId: 151, name: 'Mew', types: ['Psychic'], era: 'kanto' },
     ],
   },
@@ -1149,11 +1177,25 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-243',
-    title: 'Feras Lendárias de Johto',
+    title: 'Raikou',
     primaryEra: 'sevii',
     nodes: [
       { pokemonId: 243, name: 'Raikou', types: ['Electric'], era: 'sevii' },
+    ],
+  },
+  {
+    familyId: 'fam-244',
+    title: 'Entei',
+    primaryEra: 'sevii',
+    nodes: [
       { pokemonId: 244, name: 'Entei', types: ['Fire'], era: 'sevii' },
+    ],
+  },
+  {
+    familyId: 'fam-245',
+    title: 'Suicune',
+    primaryEra: 'sevii',
+    nodes: [
       { pokemonId: 245, name: 'Suicune', types: ['Water'], era: 'sevii' },
     ],
   },
@@ -1169,55 +1211,118 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-249',
-    title: 'Lendários da Torre & Celebi',
+    title: 'Lugia',
     primaryEra: 'johto',
     nodes: [
       { pokemonId: 249, name: 'Lugia', types: ['Psychic', 'Flying'], era: 'johto', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-250',
+    title: 'Ho-Oh',
+    primaryEra: 'johto',
+    nodes: [
       { pokemonId: 250, name: 'Ho-Oh', types: ['Fire', 'Flying'], era: 'johto', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-251',
+    title: 'Celebi',
+    primaryEra: 'johto',
+    nodes: [
       { pokemonId: 251, name: 'Celebi', types: ['Psychic', 'Grass'], era: 'johto', onlyGen: 4 },
     ],
   },
   // HGSS Hoenn Swarm / Fossil / Post-game Extras
   {
     familyId: 'fam-302',
-    title: 'Exclusivos Hoenn (Swarm HGSS)',
+    title: 'Sableye',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 302, name: 'Sableye', types: ['Dark', 'Ghost'], era: 'hoenn', onlyGen: 4, exclusiveNote: { soulsilver: 'Exclusivo HeartGold', ruby: 'Exclusivo Sapphire (troca)' } },
+    ],
+  },
+  {
+    familyId: 'fam-303',
+    title: 'Mawile',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 303, name: 'Mawile', types: ['Steel'], era: 'hoenn', onlyGen: 4, exclusiveNote: { heartgold: 'Exclusivo SoulSilver', sapphire: 'Exclusivo Ruby (troca)' } },
     ],
   },
   {
     familyId: 'fam-316',
-    title: 'Gulpin & Baltoy (Swarm HGSS)',
+    title: 'Gulpin',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 316, name: 'Gulpin', types: ['Poison'], era: 'hoenn', onlyGen: 4, exclusiveNote: { heartgold: 'Exclusivo SoulSilver' } },
       { pokemonId: 317, name: 'Swalot', types: ['Poison'], era: 'hoenn', evolvesFrom: 316, evolutionMethod: 'Nv. 26', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-343',
+    title: 'Baltoy',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 343, name: 'Baltoy', types: ['Ground', 'Psychic'], era: 'hoenn', onlyGen: 4, exclusiveNote: { soulsilver: 'Exclusivo HeartGold' } },
       { pokemonId: 344, name: 'Claydol', types: ['Ground', 'Psychic'], era: 'hoenn', evolvesFrom: 343, evolutionMethod: 'Nv. 36', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-345',
-    title: 'Fósseis de Hoenn (HGSS)',
+    title: 'Lileep',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 345, name: 'Lileep', types: ['Rock', 'Grass'], era: 'hoenn', onlyGen: 4, exclusiveNote: { heartgold: 'Exclusivo SoulSilver' } },
       { pokemonId: 346, name: 'Cradily', types: ['Rock', 'Grass'], era: 'hoenn', evolvesFrom: 345, evolutionMethod: 'Nv. 40', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-347',
+    title: 'Anorith',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 347, name: 'Anorith', types: ['Rock', 'Bug'], era: 'hoenn', onlyGen: 4, exclusiveNote: { soulsilver: 'Exclusivo HeartGold' } },
       { pokemonId: 348, name: 'Armaldo', types: ['Rock', 'Bug'], era: 'hoenn', evolvesFrom: 347, evolutionMethod: 'Nv. 40', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-380',
-    title: 'Lendários de Hoenn (HGSS)',
+    title: 'Latias',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 380, name: 'Latias', types: ['Dragon', 'Psychic'], era: 'hoenn', onlyGen: 4, exclusiveNote: { heartgold: 'Exclusivo SoulSilver', ruby: 'Exclusivo Sapphire (sem Eon Ticket)' } },
+    ],
+  },
+  {
+    familyId: 'fam-381',
+    title: 'Latios',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 381, name: 'Latios', types: ['Dragon', 'Psychic'], era: 'hoenn', onlyGen: 4, exclusiveNote: { soulsilver: 'Exclusivo HeartGold', sapphire: 'Exclusivo Ruby (sem Eon Ticket)' } },
+    ],
+  },
+  {
+    familyId: 'fam-382',
+    title: 'Kyogre',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 382, name: 'Kyogre', types: ['Water'], era: 'hoenn', onlyGen: 4, exclusiveNote: { heartgold: 'Exclusivo SoulSilver', ruby: 'Exclusivo Sapphire (troca)' } },
+    ],
+  },
+  {
+    familyId: 'fam-383',
+    title: 'Groudon',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 383, name: 'Groudon', types: ['Ground'], era: 'hoenn', onlyGen: 4, exclusiveNote: { soulsilver: 'Exclusivo HeartGold', sapphire: 'Exclusivo Ruby (troca)' } },
+    ],
+  },
+  {
+    familyId: 'fam-384',
+    title: 'Rayquaza',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 384, name: 'Rayquaza', types: ['Dragon', 'Flying'], era: 'hoenn', onlyGen: 4 },
     ],
   },
@@ -1254,11 +1359,18 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-261',
-    title: 'Poochyena & Zigzagoon',
+    title: 'Poochyena',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 261, name: 'Poochyena', types: ['Dark'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 262, name: 'Mightyena', types: ['Dark'], era: 'hoenn', evolvesFrom: 261, evolutionMethod: 'Nv. 18', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-263',
+    title: 'Zigzagoon',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 263, name: 'Zigzagoon', types: ['Normal'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 264, name: 'Linoone', types: ['Normal'], era: 'hoenn', evolvesFrom: 263, evolutionMethod: 'Nv. 20', onlyGen: 4 },
     ],
@@ -1297,11 +1409,18 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-276',
-    title: 'Taillow & Wingull',
+    title: 'Taillow',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 276, name: 'Taillow', types: ['Normal', 'Flying'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 277, name: 'Swellow', types: ['Normal', 'Flying'], era: 'hoenn', evolvesFrom: 276, evolutionMethod: 'Nv. 22', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-278',
+    title: 'Wingull',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 278, name: 'Wingull', types: ['Water', 'Flying'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 279, name: 'Pelipper', types: ['Water', 'Flying'], era: 'hoenn', evolvesFrom: 278, evolutionMethod: 'Nv. 25', onlyGen: 4 },
     ],
@@ -1319,11 +1438,18 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-283',
-    title: 'Surskit & Shroomish',
+    title: 'Surskit',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 283, name: 'Surskit', types: ['Bug', 'Water'], era: 'hoenn', onlyGen: 4, exclusiveNote: { emerald: 'Troca (Ruby/Sapphire)' } },
       { pokemonId: 284, name: 'Masquerain', types: ['Bug', 'Flying'], era: 'hoenn', evolvesFrom: 283, evolutionMethod: 'Nv. 22', onlyGen: 4, exclusiveNote: { emerald: 'Troca (Ruby/Sapphire)' } },
+    ],
+  },
+  {
+    familyId: 'fam-285',
+    title: 'Shroomish',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 285, name: 'Shroomish', types: ['Grass'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 286, name: 'Breloom', types: ['Grass', 'Fighting'], era: 'hoenn', evolvesFrom: 285, evolutionMethod: 'Nv. 23', onlyGen: 4 },
     ],
@@ -1360,24 +1486,45 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-296',
-    title: 'Makuhita, Meditite & Nosepass',
+    title: 'Makuhita',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 296, name: 'Makuhita', types: ['Fighting'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 297, name: 'Hariyama', types: ['Fighting'], era: 'hoenn', evolvesFrom: 296, evolutionMethod: 'Nv. 24', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-307',
+    title: 'Meditite',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 307, name: 'Meditite', types: ['Fighting', 'Psychic'], era: 'hoenn', onlyGen: 4, exclusiveNote: { emerald: 'Troca (Ruby/Sapphire)' } },
       { pokemonId: 308, name: 'Medicham', types: ['Fighting', 'Psychic'], era: 'hoenn', evolvesFrom: 307, evolutionMethod: 'Nv. 37', onlyGen: 4, exclusiveNote: { emerald: 'Troca (Ruby/Sapphire)' } },
+    ],
+  },
+  {
+    familyId: 'fam-299',
+    title: 'Nosepass',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 299, name: 'Nosepass', types: ['Rock'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 476, name: 'Probopass', types: ['Rock', 'Steel'], era: 'hoenn', evolvesFrom: 299, evolutionMethod: 'Mt. Coronet (DPPt)', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-300',
-    title: 'Skitty & Aron',
+    title: 'Skitty',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 300, name: 'Skitty', types: ['Normal'], era: 'hoenn', onlyGen: 3 },
       { pokemonId: 301, name: 'Delcatty', types: ['Normal'], era: 'hoenn', evolvesFrom: 300, evolutionMethod: 'Moon Stone', onlyGen: 3 },
+    ],
+  },
+  {
+    familyId: 'fam-304',
+    title: 'Aron',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 304, name: 'Aron', types: ['Steel', 'Rock'], era: 'hoenn', onlyGen: 3 },
       { pokemonId: 305, name: 'Lairon', types: ['Steel', 'Rock'], era: 'hoenn', evolvesFrom: 304, evolutionMethod: 'Nv. 32', onlyGen: 3 },
       { pokemonId: 306, name: 'Aggron', types: ['Steel', 'Rock'], era: 'hoenn', evolvesFrom: 305, evolutionMethod: 'Nv. 42', onlyGen: 3 },
@@ -1385,14 +1532,42 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-309',
-    title: 'Electrike, Plusle, Minun & Insetos',
+    title: 'Electrike',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 309, name: 'Electrike', types: ['Electric'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 310, name: 'Manectric', types: ['Electric'], era: 'hoenn', evolvesFrom: 309, evolutionMethod: 'Nv. 26', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-311',
+    title: 'Plusle',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 311, name: 'Plusle', types: ['Electric'], era: 'hoenn', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-312',
+    title: 'Minun',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 312, name: 'Minun', types: ['Electric'], era: 'hoenn', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-313',
+    title: 'Volbeat',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 313, name: 'Volbeat', types: ['Bug'], era: 'hoenn', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-314',
+    title: 'Illumise',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 314, name: 'Illumise', types: ['Bug'], era: 'hoenn', onlyGen: 4 },
     ],
   },
@@ -1408,25 +1583,53 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-318',
-    title: 'Carvanha & Wailmer',
+    title: 'Carvanha',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 318, name: 'Carvanha', types: ['Water', 'Dark'], era: 'hoenn', onlyGen: 3 },
       { pokemonId: 319, name: 'Sharpedo', types: ['Water', 'Dark'], era: 'hoenn', evolvesFrom: 318, evolutionMethod: 'Nv. 30', onlyGen: 3 },
+    ],
+  },
+  {
+    familyId: 'fam-320',
+    title: 'Wailmer',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 320, name: 'Wailmer', types: ['Water'], era: 'hoenn', onlyGen: 3 },
       { pokemonId: 321, name: 'Wailord', types: ['Water'], era: 'hoenn', evolvesFrom: 320, evolutionMethod: 'Nv. 40', onlyGen: 3 },
     ],
   },
   {
     familyId: 'fam-322',
-    title: 'Numel, Torkoal, Spoink & Spinda',
+    title: 'Numel',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 322, name: 'Numel', types: ['Fire', 'Ground'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 323, name: 'Camerupt', types: ['Fire', 'Ground'], era: 'hoenn', evolvesFrom: 322, evolutionMethod: 'Nv. 33', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-324',
+    title: 'Torkoal',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 324, name: 'Torkoal', types: ['Fire'], era: 'hoenn', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-325',
+    title: 'Spoink',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 325, name: 'Spoink', types: ['Psychic'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 326, name: 'Grumpig', types: ['Psychic'], era: 'hoenn', evolvesFrom: 325, evolutionMethod: 'Nv. 32', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-327',
+    title: 'Spinda',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 327, name: 'Spinda', types: ['Normal'], era: 'hoenn', onlyGen: 4 },
     ],
   },
@@ -1442,55 +1645,111 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-331',
-    title: 'Cacnea & Swablu',
+    title: 'Cacnea',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 331, name: 'Cacnea', types: ['Grass'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 332, name: 'Cacturne', types: ['Grass', 'Dark'], era: 'hoenn', evolvesFrom: 331, evolutionMethod: 'Nv. 32', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-333',
+    title: 'Swablu',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 333, name: 'Swablu', types: ['Normal', 'Flying'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 334, name: 'Altaria', types: ['Dragon', 'Flying'], era: 'hoenn', evolvesFrom: 333, evolutionMethod: 'Nv. 35', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-335',
-    title: 'Zangoose, Seviper, Lunatone & Solrock',
+    title: 'Zangoose',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 335, name: 'Zangoose', types: ['Normal'], era: 'hoenn', onlyGen: 4, exclusiveNote: { emerald: 'Troca (Pokémon Ruby)', sapphire: 'Exclusivo Ruby (troca)' } },
+    ],
+  },
+  {
+    familyId: 'fam-336',
+    title: 'Seviper',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 336, name: 'Seviper', types: ['Poison'], era: 'hoenn', onlyGen: 4, exclusiveNote: { ruby: 'Exclusivo Sapphire (troca)' } },
+    ],
+  },
+  {
+    familyId: 'fam-337',
+    title: 'Lunatone',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 337, name: 'Lunatone', types: ['Rock', 'Psychic'], era: 'hoenn', onlyGen: 4, exclusiveNote: { emerald: 'Troca (Pokémon Sapphire)', ruby: 'Exclusivo Sapphire (troca)' } },
+    ],
+  },
+  {
+    familyId: 'fam-338',
+    title: 'Solrock',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 338, name: 'Solrock', types: ['Rock', 'Psychic'], era: 'hoenn', onlyGen: 4, exclusiveNote: { sapphire: 'Exclusivo Ruby (troca)' } },
     ],
   },
   {
     familyId: 'fam-339',
-    title: 'Barboach & Corphish',
+    title: 'Barboach',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 339, name: 'Barboach', types: ['Water', 'Ground'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 340, name: 'Whiscash', types: ['Water', 'Ground'], era: 'hoenn', evolvesFrom: 339, evolutionMethod: 'Nv. 30', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-341',
+    title: 'Corphish',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 341, name: 'Corphish', types: ['Water'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 342, name: 'Crawdaunt', types: ['Water', 'Dark'], era: 'hoenn', evolvesFrom: 341, evolutionMethod: 'Nv. 30', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-349',
-    title: 'Feebas, Castform & Kecleon',
+    title: 'Feebas',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 349, name: 'Feebas', types: ['Water'], era: 'hoenn', onlyGen: 3 },
       { pokemonId: 350, name: 'Milotic', types: ['Water'], era: 'hoenn', evolvesFrom: 349, evolutionMethod: 'Beleza máx. (Pokéblock)', onlyGen: 3 },
+    ],
+  },
+  {
+    familyId: 'fam-351',
+    title: 'Castform',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 351, name: 'Castform', types: ['Normal'], era: 'hoenn', onlyGen: 3 },
+    ],
+  },
+  {
+    familyId: 'fam-352',
+    title: 'Kecleon',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 352, name: 'Kecleon', types: ['Normal'], era: 'hoenn', onlyGen: 3 },
     ],
   },
   {
     familyId: 'fam-353',
-    title: 'Shuppet & Duskull',
+    title: 'Shuppet',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 353, name: 'Shuppet', types: ['Ghost'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 354, name: 'Banette', types: ['Ghost'], era: 'hoenn', evolvesFrom: 353, evolutionMethod: 'Nv. 37', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-355',
+    title: 'Duskull',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 355, name: 'Duskull', types: ['Ghost'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 356, name: 'Dusclops', types: ['Ghost'], era: 'hoenn', evolvesFrom: 355, evolutionMethod: 'Nv. 37', onlyGen: 4 },
       { pokemonId: 477, name: 'Dusknoir', types: ['Ghost'], era: 'hoenn', evolvesFrom: 356, evolutionMethod: 'Troca (Reaper Cloth)', onlyGen: 4 },
@@ -1498,12 +1757,26 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-357',
-    title: 'Tropius, Chimecho & Absol',
+    title: 'Tropius',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 357, name: 'Tropius', types: ['Grass', 'Flying'], era: 'hoenn', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-433',
+    title: 'Chingling & Chimecho',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 433, name: 'Chingling', types: ['Psychic'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 358, name: 'Chimecho', types: ['Psychic'], era: 'hoenn', evolvesFrom: 433, evolutionMethod: 'Felicidade (Noite)', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-359',
+    title: 'Absol',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 359, name: 'Absol', types: ['Dark'], era: 'hoenn', onlyGen: 4 },
     ],
   },
@@ -1528,13 +1801,27 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-366',
-    title: 'Clamperl, Relicanth & Luvdisc',
+    title: 'Clamperl',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 366, name: 'Clamperl', types: ['Water'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 367, name: 'Huntail', types: ['Water'], era: 'hoenn', evolvesFrom: 366, evolutionMethod: 'Troca (DeepSeaTooth)', onlyGen: 4 },
       { pokemonId: 368, name: 'Gorebyss', types: ['Water'], era: 'hoenn', evolvesFrom: 366, evolutionMethod: 'Troca (DeepSeaScale)', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-369',
+    title: 'Relicanth',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 369, name: 'Relicanth', types: ['Water', 'Rock'], era: 'hoenn', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-370',
+    title: 'Luvdisc',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 370, name: 'Luvdisc', types: ['Water'], era: 'hoenn', onlyGen: 4 },
     ],
   },
@@ -1560,35 +1847,77 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-377',
-    title: 'Titãs Lendários (Regis) & Míticos',
+    title: 'Regirock',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 377, name: 'Regirock', types: ['Rock'], era: 'hoenn', onlyGen: 3 },
+    ],
+  },
+  {
+    familyId: 'fam-378',
+    title: 'Regice',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 378, name: 'Regice', types: ['Ice'], era: 'hoenn', onlyGen: 3 },
+    ],
+  },
+  {
+    familyId: 'fam-379',
+    title: 'Registeel',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 379, name: 'Registeel', types: ['Steel'], era: 'hoenn', onlyGen: 3 },
+    ],
+  },
+  {
+    familyId: 'fam-385',
+    title: 'Jirachi',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 385, name: 'Jirachi', types: ['Steel', 'Psychic'], era: 'hoenn', onlyGen: 3, exclusiveNote: { emerald: 'Evento / Mítico', ruby: 'Evento / Mítico', sapphire: 'Evento / Mítico' } },
+    ],
+  },
+  {
+    familyId: 'fam-386',
+    title: 'Deoxys',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 386, name: 'Deoxys', types: ['Psychic'], era: 'hoenn', onlyGen: 3, exclusiveNote: { emerald: 'Evento (Birth Island)', ruby: 'Evento / Troca FRLG·E', sapphire: 'Evento / Troca FRLG·E' } },
     ],
   },
   {
     familyId: 'fam-396',
-    title: 'Starly & Bidoof (Sinnoh)',
+    title: 'Starly',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 396, name: 'Starly', types: ['Normal', 'Flying'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 397, name: 'Staravia', types: ['Normal', 'Flying'], era: 'hoenn', evolvesFrom: 396, evolutionMethod: 'Nv. 14', onlyGen: 4 },
       { pokemonId: 398, name: 'Staraptor', types: ['Normal', 'Flying'], era: 'hoenn', evolvesFrom: 397, evolutionMethod: 'Nv. 34', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-399',
+    title: 'Bidoof',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 399, name: 'Bidoof', types: ['Normal'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 400, name: 'Bibarel', types: ['Normal', 'Water'], era: 'hoenn', evolvesFrom: 399, evolutionMethod: 'Nv. 15', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-401',
-    title: 'Kricketot & Shinx (Sinnoh)',
+    title: 'Kricketot',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 401, name: 'Kricketot', types: ['Bug'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 402, name: 'Kricketune', types: ['Bug'], era: 'hoenn', evolvesFrom: 401, evolutionMethod: 'Nv. 10', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-403',
+    title: 'Shinx',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 403, name: 'Shinx', types: ['Electric'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 404, name: 'Luxio', types: ['Electric'], era: 'hoenn', evolvesFrom: 403, evolutionMethod: 'Nv. 15', onlyGen: 4 },
       { pokemonId: 405, name: 'Luxray', types: ['Electric'], era: 'hoenn', evolvesFrom: 404, evolutionMethod: 'Nv. 30', onlyGen: 4 },
@@ -1596,43 +1925,78 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-412',
-    title: 'Burmy & Combee (Sinnoh)',
+    title: 'Burmy',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 412, name: 'Burmy', types: ['Bug'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 413, name: 'Wormadam', types: ['Bug', 'Grass'], era: 'hoenn', evolvesFrom: 412, evolutionMethod: 'Nv. 20 (Fêmea)', onlyGen: 4 },
       { pokemonId: 414, name: 'Mothim', types: ['Bug', 'Flying'], era: 'hoenn', evolvesFrom: 412, evolutionMethod: 'Nv. 20 (Macho)', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-415',
+    title: 'Combee',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 415, name: 'Combee', types: ['Bug', 'Flying'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 416, name: 'Vespiquen', types: ['Bug', 'Flying'], era: 'hoenn', evolvesFrom: 415, evolutionMethod: 'Nv. 21 (Fêmea)', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-417',
-    title: 'Pachirisu, Buizel, Cherubi & Buneary (Sinnoh)',
+    title: 'Pachirisu',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 417, name: 'Pachirisu', types: ['Electric'], era: 'hoenn', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-418',
+    title: 'Buizel',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 418, name: 'Buizel', types: ['Water'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 419, name: 'Floatzel', types: ['Water'], era: 'hoenn', evolvesFrom: 418, evolutionMethod: 'Nv. 26', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-420',
+    title: 'Cherubi',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 420, name: 'Cherubi', types: ['Grass'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 421, name: 'Cherrim', types: ['Grass'], era: 'hoenn', evolvesFrom: 420, evolutionMethod: 'Nv. 25', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-427',
+    title: 'Buneary',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 427, name: 'Buneary', types: ['Normal'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 428, name: 'Lopunny', types: ['Normal'], era: 'hoenn', evolvesFrom: 427, evolutionMethod: 'Felicidade', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-436',
-    title: 'Bronzor & Chatot (Sinnoh)',
+    title: 'Bronzor',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 436, name: 'Bronzor', types: ['Steel', 'Psychic'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 437, name: 'Bronzong', types: ['Steel', 'Psychic'], era: 'hoenn', evolvesFrom: 436, evolutionMethod: 'Nv. 33', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-441',
+    title: 'Chatot',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 441, name: 'Chatot', types: ['Normal', 'Flying'], era: 'hoenn', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-443',
-    title: 'Gible (Safari Zone)',
+    title: 'Gible',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 443, name: 'Gible', types: ['Dragon', 'Ground'], era: 'hoenn', onlyGen: 4 },
@@ -1642,25 +2006,53 @@ export const ALL_POKEDEX_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-447',
-    title: 'Riolu & Hippopotas (Safari Zone)',
+    title: 'Riolu',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 447, name: 'Riolu', types: ['Fighting'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 448, name: 'Lucario', types: ['Fighting', 'Steel'], era: 'hoenn', evolvesFrom: 447, evolutionMethod: 'Felicidade (Dia)', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-449',
+    title: 'Hippopotas',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 449, name: 'Hippopotas', types: ['Ground'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 450, name: 'Hippowdon', types: ['Ground'], era: 'hoenn', evolvesFrom: 449, evolutionMethod: 'Nv. 34', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-451',
-    title: 'Skorupi, Croagunk, Carnivine & Snover',
+    title: 'Skorupi',
     primaryEra: 'hoenn',
     nodes: [
       { pokemonId: 451, name: 'Skorupi', types: ['Poison', 'Bug'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 452, name: 'Drapion', types: ['Poison', 'Dark'], era: 'hoenn', evolvesFrom: 451, evolutionMethod: 'Nv. 40', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-453',
+    title: 'Croagunk',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 453, name: 'Croagunk', types: ['Poison', 'Fighting'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 454, name: 'Toxicroak', types: ['Poison', 'Fighting'], era: 'hoenn', evolvesFrom: 453, evolutionMethod: 'Nv. 37', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-455',
+    title: 'Carnivine',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 455, name: 'Carnivine', types: ['Grass'], era: 'hoenn', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-459',
+    title: 'Snover',
+    primaryEra: 'hoenn',
+    nodes: [
       { pokemonId: 459, name: 'Snover', types: ['Grass', 'Ice'], era: 'hoenn', onlyGen: 4 },
       { pokemonId: 460, name: 'Abomasnow', types: ['Grass', 'Ice'], era: 'hoenn', evolvesFrom: 459, evolutionMethod: 'Nv. 40', onlyGen: 4 },
     ],
@@ -1783,59 +2175,136 @@ const SINNOH_EXCLUSIVE_FAMILIES: PokedexFamily[] = [
   },
   {
     familyId: 'fam-408',
-    title: 'Fósseis de Sinnoh (Cranidos & Shieldon)',
+    title: 'Cranidos (Fóssil)',
     primaryEra: 'sinnoh',
     nodes: [
       { pokemonId: 408, name: 'Cranidos', types: ['Rock'], era: 'sinnoh', onlyGen: 4, exclusiveNote: { platinum: 'ID ímpar (Underground)' } },
       { pokemonId: 409, name: 'Rampardos', types: ['Rock'], era: 'sinnoh', evolvesFrom: 408, evolutionMethod: 'Nv. 30', onlyGen: 4, exclusiveNote: { platinum: 'ID ímpar' } },
+    ],
+  },
+  {
+    familyId: 'fam-410',
+    title: 'Shieldon (Fóssil)',
+    primaryEra: 'sinnoh',
+    nodes: [
       { pokemonId: 410, name: 'Shieldon', types: ['Rock', 'Steel'], era: 'sinnoh', onlyGen: 4, exclusiveNote: { platinum: 'ID par (Underground)' } },
       { pokemonId: 411, name: 'Bastiodon', types: ['Rock', 'Steel'], era: 'sinnoh', evolvesFrom: 410, evolutionMethod: 'Nv. 30', onlyGen: 4, exclusiveNote: { platinum: 'ID par' } },
     ],
   },
   {
     familyId: 'fam-422',
-    title: 'Shellos & Drifloon',
+    title: 'Shellos',
     primaryEra: 'sinnoh',
     nodes: [
       { pokemonId: 422, name: 'Shellos', types: ['Water'], era: 'sinnoh', onlyGen: 4 },
       { pokemonId: 423, name: 'Gastrodon', types: ['Water', 'Ground'], era: 'sinnoh', evolvesFrom: 422, evolutionMethod: 'Nv. 30', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-425',
+    title: 'Drifloon',
+    primaryEra: 'sinnoh',
+    nodes: [
       { pokemonId: 425, name: 'Drifloon', types: ['Ghost', 'Flying'], era: 'sinnoh', onlyGen: 4 },
       { pokemonId: 426, name: 'Drifblim', types: ['Ghost', 'Flying'], era: 'sinnoh', evolvesFrom: 425, evolutionMethod: 'Nv. 28', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-431',
-    title: 'Glameow & Stunky (Só Troca D/P)',
+    title: 'Glameow',
     primaryEra: 'sinnoh',
     nodes: [
       { pokemonId: 431, name: 'Glameow', types: ['Normal'], era: 'sinnoh', onlyGen: 4, exclusiveNote: { platinum: 'Só troca (Pearl)' } },
       { pokemonId: 432, name: 'Purugly', types: ['Normal'], era: 'sinnoh', evolvesFrom: 431, evolutionMethod: 'Nv. 38', onlyGen: 4, exclusiveNote: { platinum: 'Só troca (Pearl)' } },
+    ],
+  },
+  {
+    familyId: 'fam-434',
+    title: 'Stunky',
+    primaryEra: 'sinnoh',
+    nodes: [
       { pokemonId: 434, name: 'Stunky', types: ['Poison', 'Dark'], era: 'sinnoh', onlyGen: 4, exclusiveNote: { platinum: 'Só troca (Diamond)' } },
       { pokemonId: 435, name: 'Skuntank', types: ['Poison', 'Dark'], era: 'sinnoh', evolvesFrom: 434, evolutionMethod: 'Nv. 34', onlyGen: 4, exclusiveNote: { platinum: 'Só troca (Diamond)' } },
     ],
   },
   {
     familyId: 'fam-442',
-    title: 'Spiritomb, Finneon & Rotom',
+    title: 'Spiritomb',
     primaryEra: 'sinnoh',
     nodes: [
       { pokemonId: 442, name: 'Spiritomb', types: ['Ghost', 'Dark'], era: 'sinnoh', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-456',
+    title: 'Finneon',
+    primaryEra: 'sinnoh',
+    nodes: [
       { pokemonId: 456, name: 'Finneon', types: ['Water'], era: 'sinnoh', onlyGen: 4 },
       { pokemonId: 457, name: 'Lumineon', types: ['Water'], era: 'sinnoh', evolvesFrom: 456, evolutionMethod: 'Nv. 31', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-479',
+    title: 'Rotom',
+    primaryEra: 'sinnoh',
+    nodes: [
       { pokemonId: 479, name: 'Rotom', types: ['Electric', 'Ghost'], era: 'sinnoh', onlyGen: 4 },
     ],
   },
   {
     familyId: 'fam-480',
-    title: 'Trio dos Lagos & Lendários de Sinnoh',
+    title: 'Uxie',
     primaryEra: 'sinnoh',
     nodes: [
       { pokemonId: 480, name: 'Uxie', types: ['Psychic'], era: 'sinnoh', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-481',
+    title: 'Mesprit',
+    primaryEra: 'sinnoh',
+    nodes: [
       { pokemonId: 481, name: 'Mesprit', types: ['Psychic'], era: 'sinnoh', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-482',
+    title: 'Azelf',
+    primaryEra: 'sinnoh',
+    nodes: [
       { pokemonId: 482, name: 'Azelf', types: ['Psychic'], era: 'sinnoh', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-483',
+    title: 'Dialga',
+    primaryEra: 'sinnoh',
+    nodes: [
       { pokemonId: 483, name: 'Dialga', types: ['Steel', 'Dragon'], era: 'sinnoh', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-484',
+    title: 'Palkia',
+    primaryEra: 'sinnoh',
+    nodes: [
       { pokemonId: 484, name: 'Palkia', types: ['Water', 'Dragon'], era: 'sinnoh', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-487',
+    title: 'Giratina',
+    primaryEra: 'sinnoh',
+    nodes: [
       { pokemonId: 487, name: 'Giratina', types: ['Ghost', 'Dragon'], era: 'sinnoh', onlyGen: 4 },
+    ],
+  },
+  {
+    familyId: 'fam-490',
+    title: 'Manaphy',
+    primaryEra: 'sinnoh',
+    nodes: [
       { pokemonId: 490, name: 'Manaphy', types: ['Water'], era: 'sinnoh', onlyGen: 4, exclusiveNote: { platinum: 'Evento / Livro Celestic' } },
     ],
   },

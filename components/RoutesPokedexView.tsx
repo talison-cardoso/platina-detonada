@@ -767,6 +767,10 @@ export default function RoutesPokedexView({
     isOpen(`area-${area.id}`)
   ).length;
 
+  const openDexFamiliesCount = filteredPokedexFamilies.filter((fam) =>
+    isOpen(`dex-${fam.familyId}`)
+  ).length;
+
   const versionPairTitle = isRby
     ? 'Red × Blue × Yellow'
     : isCrystal
@@ -1972,13 +1976,39 @@ export default function RoutesPokedexView({
                 {filteredPokedexFamilies.length}{' '}
                 {filteredPokedexFamilies.length === 1
                   ? 'família evolutiva exibida'
-                  : 'famílias evolutivas exibidas'}
+                  : 'famílias evolutivas exibidas'}{' '}
+                · {openDexFamiliesCount}{' '}
+                {openDexFamiliesCount === 1 ? 'expandida' : 'expandidas'}
               </span>
-              <span>
-                Toque em <strong className="text-slate-700">Capturar</strong> ou{' '}
-                <strong className="text-slate-700">Marcar evolução</strong> para
-                registrar na Pokédex.
-              </span>
+              <div className="inline-flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setAll(
+                      filteredPokedexFamilies.map((f) => `dex-${f.familyId}`),
+                      true
+                    )
+                  }
+                  className="font-bold text-slate-700 hover:text-slate-950 transition-colors select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1 rounded"
+                >
+                  Expandir todas
+                </button>
+                <span aria-hidden="true" className="text-slate-300">
+                  ·
+                </span>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setAll(
+                      filteredPokedexFamilies.map((f) => `dex-${f.familyId}`),
+                      false
+                    )
+                  }
+                  className="font-semibold text-slate-500 hover:text-slate-950 transition-colors select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1 rounded"
+                >
+                  Minimizar todas
+                </button>
+              </div>
             </div>
 
             <div
@@ -2005,6 +2035,8 @@ export default function RoutesPokedexView({
                   caughtInFam > 0 &&
                   evolvedIds.some((id) => !caughtPokemonIds.includes(id));
 
+                const famSectionId = `dex-${fam.familyId}`;
+                const open = isOpen(famSectionId);
                 const isWideFamily = fam.nodes.length > 3;
                 const stageGridCols =
                   fam.nodes.length === 1
@@ -2015,22 +2047,67 @@ export default function RoutesPokedexView({
                     ? 'grid-cols-1 sm:grid-cols-3 lg:grid-cols-4'
                     : 'grid-cols-1 sm:grid-cols-3';
 
+                const leadNode = fam.nodes[0];
+
                 return (
                   <section
                     key={fam.familyId}
                     className={`${tokens.surfaces.card} ${
-                      isWideFamily ? 'xl:col-span-2' : ''
+                      open && isWideFamily ? 'xl:col-span-2' : ''
                     } ${compactMode ? 'p-3.5' : 'p-4'}`}
                   >
-                    <div className="flex flex-col items-stretch gap-2 sm:flex-row sm:items-center sm:justify-between mb-3">
-                      <div className="flex items-center justify-between sm:justify-start gap-2 min-w-0">
-                        <h2 className="font-display text-base font-bold text-slate-900 truncate">
-                          {fam.title}
-                        </h2>
-                        <span className="rounded-md border border-slate-200 bg-slate-100 px-2 py-0.5 font-mono tabular-nums text-[11px] font-semibold text-slate-600 whitespace-nowrap shrink-0">
-                          {caughtInFam}/{fam.nodes.length} na família
-                        </span>
-                      </div>
+                    <div
+                      className={`flex flex-col items-stretch gap-2 sm:flex-row sm:items-center sm:justify-between ${
+                        open ? 'mb-3' : ''
+                      }`}
+                    >
+                      <button
+                        type="button"
+                        onClick={() => toggle(famSectionId)}
+                        aria-expanded={open}
+                        className="flex flex-1 items-center justify-between sm:justify-start gap-2 min-w-0 text-left rounded-lg -m-1 p-1 hover:bg-slate-50/80 transition-colors select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1"
+                      >
+                        <div className="flex items-center gap-2 min-w-0">
+                          {!open && showPokemonSprites && leadNode && (
+                            <PokemonSprite
+                              pokemonId={leadNode.pokemonId}
+                              name={leadNode.name}
+                              enabled={showPokemonSprites}
+                              styleMode={spriteStyle}
+                              size="xs"
+                              frameClassName={
+                                isFamComplete
+                                  ? 'border-emerald-200 bg-emerald-50'
+                                  : caughtInFam > 0
+                                  ? 'border-red-200 bg-red-50/50'
+                                  : 'border-slate-200/90 bg-slate-50'
+                              }
+                            />
+                          )}
+                          <h2 className="font-display text-base font-bold text-slate-900 truncate">
+                            {fam.title}
+                          </h2>
+                          <span
+                            className={`rounded-md border px-2 py-0.5 font-mono tabular-nums text-[11px] font-semibold whitespace-nowrap shrink-0 ${
+                              isFamComplete
+                                ? 'border-emerald-200 bg-emerald-50 text-emerald-700'
+                                : caughtInFam > 0
+                                ? 'border-red-200 bg-red-50 text-red-700'
+                                : 'border-slate-200 bg-slate-100 text-slate-600'
+                            }`}
+                          >
+                            {open
+                              ? `${caughtInFam}/${fam.nodes.length} na família`
+                              : `${caughtInFam}/${fam.nodes.length}`}
+                          </span>
+                        </div>
+                        <ChevronDown
+                          className={`h-4 w-4 shrink-0 text-slate-400 transition-transform duration-200 ${
+                            open ? 'rotate-180' : ''
+                          }`}
+                          aria-hidden="true"
+                        />
+                      </button>
 
                       {fam.nodes.length > 1 && (
                         <button
@@ -2066,6 +2143,7 @@ export default function RoutesPokedexView({
                       )}
                     </div>
 
+                    {open && (
                     <div
                       className={`grid ${stageGridCols} ${
                         compactMode ? 'gap-2' : 'gap-2.5'
@@ -2391,6 +2469,7 @@ export default function RoutesPokedexView({
                         );
                       })}
                     </div>
+                    )}
                   </section>
                 );
               })}
@@ -2403,13 +2482,39 @@ export default function RoutesPokedexView({
                 {filteredPokedexFamilies.length}{' '}
                 {filteredPokedexFamilies.length === 1
                   ? 'família evolutiva exibida'
-                  : 'famílias evolutivas exibidas'}
+                  : 'famílias evolutivas exibidas'}{' '}
+                · {openDexFamiliesCount}{' '}
+                {openDexFamiliesCount === 1 ? 'expandida' : 'expandidas'}
               </span>
-              <span>
-                Use <strong className="text-slate-700">Marcar evolução</strong>{' '}
-                para registrar estágios evoluídos que não aparecem soltos nas
-                rotas.
-              </span>
+              <div className="inline-flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setAll(
+                      filteredPokedexFamilies.map((f) => `dex-${f.familyId}`),
+                      true
+                    )
+                  }
+                  className="font-semibold text-slate-700 hover:text-slate-900 transition-colors select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1 rounded"
+                >
+                  Expandir todas
+                </button>
+                <span aria-hidden="true" className="text-slate-300">
+                  ·
+                </span>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setAll(
+                      filteredPokedexFamilies.map((f) => `dex-${f.familyId}`),
+                      false
+                    )
+                  }
+                  className="font-medium text-slate-500 hover:text-slate-900 transition-colors select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1 rounded"
+                >
+                  Minimizar todas
+                </button>
+              </div>
             </div>
 
             {filteredPokedexFamilies.map((fam) => {
@@ -2431,24 +2536,67 @@ export default function RoutesPokedexView({
                 caughtInFam > 0 &&
                 evolvedIds.some((id) => !caughtPokemonIds.includes(id));
 
+              const famSectionId = `dex-${fam.familyId}`;
+              const open = isOpen(famSectionId);
+              const leadNode = fam.nodes[0];
+
               return (
                 <section
                   key={fam.familyId}
                   className={`${tokens.surfaces.card} overflow-hidden`}
                 >
                   <div
-                    className={`flex flex-col items-stretch gap-2.5 sm:flex-row sm:items-center sm:justify-between ${tokens.surfaces.headerBand} ${
-                      compactMode ? 'px-4 py-3' : 'px-5 py-3.5 sm:px-6'
-                    }`}
+                    className={`flex flex-col items-stretch gap-2.5 sm:flex-row sm:items-center sm:justify-between ${
+                      open ? tokens.surfaces.headerBand : ''
+                    } ${compactMode ? 'px-4 py-3' : 'px-5 py-3.5 sm:px-6'}`}
                   >
-                    <div className="flex items-baseline justify-between sm:justify-start gap-x-2.5 gap-y-0.5">
-                      <h2 className="font-display text-sm sm:text-base font-bold text-slate-900">
-                        {fam.title}
-                      </h2>
-                      <span className="font-mono tabular-nums text-xs text-slate-500 shrink-0">
-                        {caughtInFam}/{fam.nodes.length} na família
-                      </span>
-                    </div>
+                    <button
+                      type="button"
+                      onClick={() => toggle(famSectionId)}
+                      aria-expanded={open}
+                      className="flex flex-1 items-center justify-between sm:justify-start gap-2.5 min-w-0 text-left rounded-lg -m-1 p-1 hover:bg-slate-50/80 transition-colors select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1"
+                    >
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        {!open && showPokemonSprites && leadNode && (
+                          <PokemonSprite
+                            pokemonId={leadNode.pokemonId}
+                            name={leadNode.name}
+                            enabled={showPokemonSprites}
+                            styleMode={spriteStyle}
+                            size="xs"
+                            frameClassName={
+                              isFamComplete
+                                ? 'border-emerald-200 bg-emerald-50'
+                                : caughtInFam > 0
+                                ? 'border-red-200 bg-red-50/50'
+                                : 'border-slate-200/90 bg-slate-50'
+                            }
+                          />
+                        )}
+                        <h2 className="font-display text-sm sm:text-base font-bold text-slate-900 truncate">
+                          {fam.title}
+                        </h2>
+                        <span
+                          className={`font-mono tabular-nums text-xs shrink-0 ${
+                            isFamComplete
+                              ? 'font-semibold text-emerald-700'
+                              : caughtInFam > 0
+                              ? 'font-medium text-red-700'
+                              : 'text-slate-500'
+                          }`}
+                        >
+                          {open
+                            ? `${caughtInFam}/${fam.nodes.length} na família`
+                            : `${caughtInFam}/${fam.nodes.length}`}
+                        </span>
+                      </div>
+                      <ChevronDown
+                        className={`h-4 w-4 shrink-0 text-slate-400 transition-transform duration-200 ${
+                          open ? 'rotate-180' : ''
+                        }`}
+                        aria-hidden="true"
+                      />
+                    </button>
 
                     {fam.nodes.length > 1 && (
                       <button
@@ -2482,6 +2630,7 @@ export default function RoutesPokedexView({
                     )}
                   </div>
 
+                  {open && (
                   <div
                     className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 ${
                       compactMode ? 'gap-2.5 p-3.5' : 'gap-3.5 p-5 sm:px-6'
@@ -2695,6 +2844,7 @@ export default function RoutesPokedexView({
                       );
                     })}
                   </div>
+                  )}
                 </section>
               );
             })}
