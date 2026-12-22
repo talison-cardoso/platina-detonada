@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="boltFill" x1="16" y1="6" x2="48" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="45%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#CA8A04"/>
+    </linearGradient>
+    <linearGradient id="boltEdge" x1="14" y1="6" x2="50" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+  </defs>
+  <path d="M35 5L14 34H30L25 59L50 28H34L35 5Z" fill="url(#boltEdge)" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M33.5 11L19 31.5H32.5L28.5 52L45 30.5H31.5L33.5 11Z" fill="url(#boltFill)" stroke="#713F12" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M31.5 16L24 27.5" stroke="#FEFCE8" stroke-width="2.5" stroke-linecap="round" opacity="0.9"/>
+</svg>

@@ -1,0 +1,163 @@
+import { RouteGuideArea } from '@/lib/types';
+
+export function getB2w2RouteAreas(gameId: string): RouteGuideArea[] {
+  const isWhite2 = gameId === 'white2';
+
+  const virbankExclusive = isWhite2
+    ? { id: 239, name: 'Elekid', types: ['Electric'], tip: 'Exclusivo selvagem de White 2 no Virbank Complex. Ótima opção Elétrica desde o início!' }
+    : { id: 240, name: 'Magby', types: ['Fire'], tip: 'Exclusivo selvagem de Black 2 no Virbank Complex. Ótima opção de Fogo desde o início!' };
+
+  const casteliaExclusive = isWhite2
+    ? { id: 300, name: 'Skitty', types: ['Normal'], tip: 'Exclusivo de White 2 no Castelia Park (evolui com Moon Stone).' }
+    : { id: 427, name: 'Buneary', types: ['Normal'], tip: 'Exclusivo de Black 2 no Castelia Park (evolui por amizade).' };
+
+  const reversalExclusive = isWhite2
+    ? { id: 322, name: 'Numel', types: ['Fire', 'Ground'], tip: 'Exclusivo de White 2 na Reversal Mountain.' }
+    : { id: 325, name: 'Spoink', types: ['Psychic'], tip: 'Exclusivo de Black 2 na Reversal Mountain.' };
+
+  const route12Exclusive = isWhite2
+    ? { id: 127, name: 'Pinsir', types: ['Bug'], tip: 'Exclusivo de White 2 na Rota 12 / Lostlorn Forest.' }
+    : { id: 214, name: 'Heracross', types: ['Bug', 'Fighting'], tip: 'Exclusivo de Black 2 na Rota 12 / Lostlorn Forest.' };
+
+  const psyExclusive = isWhite2
+    ? { id: 577, name: 'Solosis', types: ['Psychic'], tip: 'Exclusivo de White 2 na Strange House / Rota 9.' }
+    : { id: 574, name: 'Gothita', types: ['Psychic'], tip: 'Exclusivo de Black 2 na Strange House / Rota 9.' };
+
+  const birdExclusive = isWhite2
+    ? { id: 627, name: 'Rufflet', types: ['Normal', 'Flying'], tip: 'Exclusivo de White 2 (Rota 23; Braviary aparece na Rota 4 às segundas).' }
+    : { id: 629, name: 'Vullaby', types: ['Dark', 'Flying'], tip: 'Exclusivo de Black 2 (Rota 23; Mandibuzz aparece na Rota 4 às quintas).' };
+
+  const mascot = isWhite2
+    ? { id: 643, name: 'Reshiram', types: ['Dragon', 'Fire'], tip: 'Capturável em Dragonspiral Tower (Nv. 70) no pós-game de White 2.' }
+    : { id: 644, name: 'Zekrom', types: ['Dragon', 'Electric'], tip: 'Capturável em Dragonspiral Tower (Nv. 70) no pós-game de Black 2.' };
+
+  const eon = isWhite2
+    ? { id: 380, name: 'Latias', types: ['Dragon', 'Psychic'], tip: 'Exclusivo de White 2 no Dreamyard (Nv. 68 pós-game).' }
+    : { id: 381, name: 'Latios', types: ['Dragon', 'Psychic'], tip: 'Exclusivo de Black 2 no Dreamyard (Nv. 68 pós-game).' };
+
+  const regi = isWhite2
+    ? { id: 378, name: 'Regice', types: ['Ice'], tip: 'Underground Ruins (Nv. 65) usando a Iceberg Key de White 2.' }
+    : { id: 379, name: 'Registeel', types: ['Steel'], tip: 'Underground Ruins (Nv. 65) usando a Iron Key de Black 2.' };
+
+  const shinyDragon = isWhite2
+    ? { id: 147, name: 'Dratini', types: ['Dragon'], tip: 'Presente Shiny Nv. 1 de Benga/Alder em Floccesy Town após vencer a White Treehollow!' }
+    : { id: 443, name: 'Gible', types: ['Dragon', 'Ground'], tip: 'Presente Shiny Nv. 1 de Benga/Alder em Floccesy Town após vencer a Black Tower!' };
+
+  return [
+    {
+      id: 'b2w2-area-start',
+      name: 'Rota 19, Rota 20 & Floccesy Ranch',
+      regionGroup: 'Início de Unova (B2W2)',
+      unlockedAfter: 'Início em Aspertia City',
+      description: 'O sudoeste inédito de Unova traz Pokémon clássicos desde o primeiro minuto — incluindo Riolu, Mareep e Azurill!',
+      catchAdvice: 'Capture Riolu (Floccesy Ranch) e Mareep logo cedo: Lucario e Ampharos carregam grande parte da campanha.',
+      encounters: [
+        { pokemonId: 447, name: 'Riolu', types: ['Fighting'], location: 'Floccesy Ranch', method: 'Grama Alta', levelRange: 'Nv. 5–7', rate: '5%', beginnerTip: 'Raro, mas evolui para Lucario e facilita demais o 1º Ginásio.', priority: 'essencial' },
+        { pokemonId: 179, name: 'Mareep', types: ['Electric'], location: 'Floccesy Ranch', method: 'Grama Alta', levelRange: 'Nv. 5–7', rate: '25%', beginnerTip: 'Excelente Elétrico (Ampharos) para a jornada inteira.', priority: 'essencial' },
+        { pokemonId: 298, name: 'Azurill', types: ['Normal'], location: 'Floccesy Ranch', method: 'Grama Alta', levelRange: 'Nv. 5–7', rate: '20%', beginnerTip: 'Com Huge Power, Azumarill vira um monstro físico de Água!', priority: 'recomendado' },
+        { pokemonId: 506, name: 'Lillipup', types: ['Normal'], location: 'Floccesy Ranch', method: 'Grama Alta', levelRange: 'Nv. 5–7', rate: '25%', beginnerTip: 'Evolui para Stoutland, ótimo atacante Normal.', priority: 'recomendado' },
+        { pokemonId: 540, name: 'Sewaddle', types: ['Bug', 'Grass'], location: 'Rota 20', method: 'Grama Alta', levelRange: 'Nv. 2–4', rate: '30%', beginnerTip: 'Evolui para Leavanny por amizade.', priority: 'recomendado' },
+        { pokemonId: 504, name: 'Patrat', types: ['Normal'], location: 'Rota 19 / 20', method: 'Grama Alta', levelRange: 'Nv. 2–4', rate: '50%', beginnerTip: 'Útil no começo como suporte/HM.', priority: 'recomendado' },
+        { pokemonId: 509, name: 'Purrloin', types: ['Dark'], location: 'Rota 19', method: 'Grama Alta', levelRange: 'Nv. 2–4', rate: '50%', beginnerTip: 'Rápido Noturno do início.', priority: 'recomendado' },
+        { pokemonId: 531, name: 'Audino', types: ['Normal'], location: 'Rota 19 / 20 (Shaking)', method: 'Grama Alta', levelRange: 'Nv. 5–10', rate: '100% (Shaking)', beginnerTip: 'Melhor fonte de XP do jogo.', priority: 'essencial' },
+      ],
+    },
+    {
+      id: 'b2w2-area-virbank-castelia',
+      name: 'Virbank Complex, Castelia Sewers & Castelia Park',
+      regionGroup: 'Início de Unova (B2W2)',
+      unlockedAfter: 'Basic Badge (Cheren)',
+      description: 'Um dos melhores trechos iniciais de qualquer jogo Pokémon: Magnemite, Growlithe, Koffing, Magby/Elekid e Eevee!',
+      catchAdvice: 'Capture Magnemite (resiste a Venenoso da Roxie!) e visite o jardim oculto do Castelia Sewers para Eevee.',
+      encounters: [
+        { pokemonId: 81, name: 'Magnemite', types: ['Electric', 'Steel'], location: 'Virbank Complex', method: 'Grama Alta', levelRange: 'Nv. 10–13', rate: '20%', beginnerTip: 'Imune a Veneno! Anula o 2º Ginásio inteiro.', priority: 'essencial' },
+        { pokemonId: 58, name: 'Growlithe', types: ['Fire'], location: 'Virbank Complex', method: 'Grama Alta', levelRange: 'Nv. 10–13', rate: '20%', beginnerTip: 'Arcanine é um dos melhores Pokémon de Fogo de Unova.', priority: 'essencial' },
+        { pokemonId: virbankExclusive.id, name: virbankExclusive.name, types: virbankExclusive.types, location: 'Virbank Complex', method: 'Grama Alta', levelRange: 'Nv. 10–13', rate: '15%', beginnerTip: virbankExclusive.tip, priority: 'raro' },
+        { pokemonId: 109, name: 'Koffing', types: ['Poison'], location: 'Virbank Complex', method: 'Grama Alta', levelRange: 'Nv. 10–13', rate: '15%', beginnerTip: 'Defesa física sólida com Levitate.', priority: 'recomendado' },
+        { pokemonId: 41, name: 'Zubat', types: ['Poison', 'Flying'], location: 'Castelia Sewers', method: 'Grama Alta', levelRange: 'Nv. 14–17', rate: '40%', beginnerTip: 'Crobat é velocíssimo e ótimo contra Burgh.', priority: 'recomendado' },
+        { pokemonId: 133, name: 'Eevee', types: ['Normal'], location: 'Castelia Park (grama escura)', method: 'Grama Alta', levelRange: 'Nv. 18–19', rate: '5% (raro)', beginnerTip: 'Acesse pelo esgoto central de Castelia!', priority: 'essencial' },
+        { pokemonId: casteliaExclusive.id, name: casteliaExclusive.name, types: casteliaExclusive.types, location: 'Castelia Park', method: 'Grama Alta', levelRange: 'Nv. 16–19', rate: '15%', beginnerTip: casteliaExclusive.tip, priority: 'raro' },
+        { pokemonId: 529, name: 'Drilbur', types: ['Ground'], location: 'Relic Passage (poeira)', method: 'Grama Alta', levelRange: 'Nv. 17–19', rate: '50% (poeira)', beginnerTip: 'Excadrill é facilmente S-tier na campanha.', priority: 'essencial' },
+      ],
+    },
+    {
+      id: 'b2w2-area-desert',
+      name: 'Rota 4, Desert Resort & Relic Castle',
+      regionGroup: 'Centro de Unova (B2W2)',
+      unlockedAfter: 'Insect Badge (Burgh)',
+      description: 'Deserto arenoso com Sandile, Darumaka, Scraggy, Trapinch, Sigilyph e Volcarona estático no fundo do Relic Castle!',
+      catchAdvice: 'Sandile, Darumaka, Trapinch e o Volcarona (Nv. 35!) no Relic Castle são capturas incríveis.',
+      encounters: [
+        { pokemonId: 551, name: 'Sandile', types: ['Ground', 'Dark'], location: 'Rota 4 / Desert Resort', method: 'Grama Alta', levelRange: 'Nv. 16–22', rate: '30%', beginnerTip: 'Evolui para Krookodile (Moxie/Intimidate).', priority: 'essencial' },
+        { pokemonId: 554, name: 'Darumaka', types: ['Fire'], location: 'Rota 4 / Desert Resort', method: 'Grama Alta', levelRange: 'Nv. 16–22', rate: '25%', beginnerTip: 'Darmanitan tem ataque físico absurdo.', priority: 'essencial' },
+        { pokemonId: 559, name: 'Scraggy', types: ['Dark', 'Fighting'], location: 'Rota 4 / Desert Resort', method: 'Grama Alta', levelRange: 'Nv. 16–21', rate: '20%', beginnerTip: 'Cobertura excelente contra a Elite Four.', priority: 'recomendado' },
+        { pokemonId: 328, name: 'Trapinch', types: ['Ground'], location: 'Desert Resort', method: 'Grama Alta', levelRange: 'Nv. 19–22', rate: '15%', beginnerTip: 'Evolui para Flygon (Terra/Dragão).', priority: 'essencial' },
+        { pokemonId: 561, name: 'Sigilyph', types: ['Psychic', 'Flying'], location: 'Desert Resort', method: 'Grama Alta', levelRange: 'Nv. 19–21', rate: '10%', beginnerTip: 'Especialista especial muito veloz.', priority: 'raro' },
+        { pokemonId: 637, name: 'Volcarona', types: ['Bug', 'Fire'], location: 'Relic Castle (via Relic Passage)', method: 'Estático / Lendário', levelRange: 'Nv. 35', rate: '1x', beginnerTip: 'Disponível muito antes do pós-game em B2W2!', priority: 'essencial' },
+        { pokemonId: 562, name: 'Yamask', types: ['Ghost'], location: 'Relic Castle', method: 'Grama Alta', levelRange: 'Nv. 19–22', rate: '50%', beginnerTip: 'Evolui para Cofagrigus (tanque físico).', priority: 'recomendado' },
+      ],
+    },
+    {
+      id: 'b2w2-area-mid',
+      name: 'Rotas 5–6, Driftveil, Chargestone & Mistralton',
+      regionGroup: 'Centro de Unova (B2W2)',
+      unlockedAfter: 'Bolt Badge (Elesa)',
+      description: 'Trecho central cheio de opções competitivas: Zorua de presente, Joltik, Ferroseed, Litwick e Axew!',
+      catchAdvice: 'Pegue o Zorua gratuito com Rood em Driftveil City e capture Litwick no 1º andar da Celestial Tower.',
+      encounters: [
+        { pokemonId: 570, name: 'Zorua', types: ['Dark'], location: 'Driftveil City (Rood)', method: 'Presente / Fóssil', levelRange: 'Nv. 25', rate: 'Presente', beginnerTip: 'Zorua do N com habilidade Illusion e bons IVs!', priority: 'essencial' },
+        { pokemonId: 595, name: 'Joltik', types: ['Bug', 'Electric'], location: 'Chargestone Cave', method: 'Grama Alta', levelRange: 'Nv. 24–28', rate: '29%', beginnerTip: 'Galvantula brilha contra Skyla e Marlon.', priority: 'essencial' },
+        { pokemonId: 597, name: 'Ferroseed', types: ['Grass', 'Steel'], location: 'Chargestone Cave', method: 'Grama Alta', levelRange: 'Nv. 24–28', rate: '20%', beginnerTip: 'Tanque físico/especial de elite.', priority: 'essencial' },
+        { pokemonId: 602, name: 'Tynamo', types: ['Electric'], location: 'Chargestone Cave', method: 'Grama Alta', levelRange: 'Nv. 25–28', rate: '2%–8%', beginnerTip: 'Raro, mas Eelektross não tem fraquezas.', priority: 'raro' },
+        { pokemonId: 607, name: 'Litwick', types: ['Ghost', 'Fire'], location: 'Celestial Tower', method: 'Grama Alta', levelRange: 'Nv. 26–29', rate: '100% (1º andar)', beginnerTip: 'Evolui para Chandelure com Dusk Stone.', priority: 'essencial' },
+        { pokemonId: 610, name: 'Axew', types: ['Dragon'], location: 'Mistralton Cave', method: 'Grama Alta', levelRange: 'Nv. 30–31', rate: '20%', beginnerTip: 'Haxorus varre a reta final com Dragon Dance.', priority: 'essencial' },
+        { pokemonId: 227, name: 'Skarmory', types: ['Steel', 'Flying'], location: 'Reversal Mountain (externo)', method: 'Grama Alta', levelRange: 'Nv. 34–37', rate: '10%', beginnerTip: 'Muralha defensiva Aço/Voador.', priority: 'raro' },
+        { pokemonId: reversalExclusive.id, name: reversalExclusive.name, types: reversalExclusive.types, location: 'Reversal Mountain', method: 'Grama Alta', levelRange: 'Nv. 32–36', rate: '20%', beginnerTip: reversalExclusive.tip, priority: 'raro' },
+      ],
+    },
+    {
+      id: 'b2w2-area-late',
+      name: 'Strange House, Rotas 12–13, Rota 23 & Victory Road',
+      regionGroup: 'Reta Final da Liga (B2W2)',
+      unlockedAfter: 'Jet Badge (Skyla)',
+      description: 'Reta final repleta de exclusivos, Dragões, Lutadores, Noturnos e espécies clássicas.',
+      catchAdvice: 'Capture Lapras (Village Bridge, Surf) ou Spheal/Mamoswine no Giant Chasm para vencer Drayden e Iris!',
+      encounters: [
+        { pokemonId: psyExclusive.id, name: psyExclusive.name, types: psyExclusive.types, location: 'Strange House / Rota 9', method: 'Grama Alta', levelRange: 'Nv. 31–38', rate: '20%', beginnerTip: psyExclusive.tip, priority: 'raro' },
+        { pokemonId: route12Exclusive.id, name: route12Exclusive.name, types: route12Exclusive.types, location: 'Rota 12 / Lostlorn Forest', method: 'Grama Alta', levelRange: 'Nv. 38–41', rate: '20%', beginnerTip: route12Exclusive.tip, priority: 'raro' },
+        { pokemonId: 131, name: 'Lapras', types: ['Water', 'Ice'], location: 'Village Bridge (Surf sombra)', method: 'Surf', levelRange: 'Nv. 40–50', rate: '5%', beginnerTip: 'Counter excelente contra Drayden e Iris.', priority: 'raro' },
+        { pokemonId: 220, name: 'Swinub', types: ['Ice', 'Ground'], location: 'Giant Chasm', method: 'Grama Alta', levelRange: 'Nv. 45–48', rate: '20%', beginnerTip: 'Mamoswine destrói Dragões com Ice Shard.', priority: 'essencial' },
+        { pokemonId: 374, name: 'Beldum', types: ['Steel', 'Psychic'], location: 'Giant Chasm (externo)', method: 'Grama Alta', levelRange: 'Nv. 45–48', rate: '5% (raro)', beginnerTip: 'Evolui para Metagross (taxa de captura difícil!).', priority: 'raro' },
+        { pokemonId: birdExclusive.id, name: birdExclusive.name, types: birdExclusive.types, location: 'Rota 23', method: 'Grama Alta', levelRange: 'Nv. 48–52', rate: '20%', beginnerTip: birdExclusive.tip, priority: 'raro' },
+        { pokemonId: 633, name: 'Deino', types: ['Dark', 'Dragon'], location: 'Victory Road', method: 'Grama Alta', levelRange: 'Nv. 42–46', rate: '15%', beginnerTip: 'Evolui para Hydreigon (Nv. 64).', priority: 'raro' },
+        { pokemonId: 619, name: 'Mienfoo', types: ['Fighting'], location: 'Rota 14 / 23', method: 'Grama Alta', levelRange: 'Nv. 38–52', rate: '20%', beginnerTip: 'Mienshao é rápido e forte com U-turn.', priority: 'recomendado' },
+      ],
+    },
+    {
+      id: 'b2w2-area-legend',
+      name: 'Lendários & Recompensas do Pós-Game (B2W2)',
+      regionGroup: 'Lendários & Pós-Game',
+      unlockedAfter: 'Pós-Liga / Surf / Dive',
+      description: 'Black 2 & White 2 têm uma das maiores coleções de lendários capturáveis de toda a série Pokémon!',
+      catchAdvice: 'Leve Dusk Balls, Timer Balls e alguém com False Swipe / Thunder Wave. Salve antes de cada batalha estática!',
+      encounters: [
+        { pokemonId: 638, name: 'Cobalion', types: ['Steel', 'Fighting'], location: 'Rota 13 (campanha)', method: 'Estático / Lendário', levelRange: 'Nv. 45', rate: '1x', beginnerTip: 'Aparece na campanha a caminho de Undella/Lacunosa.', priority: 'lendario' },
+        { pokemonId: 640, name: 'Virizion', types: ['Grass', 'Fighting'], location: 'Rota 11 (campanha)', method: 'Estático / Lendário', levelRange: 'Nv. 45', rate: '1x', beginnerTip: 'Ao leste da Village Bridge.', priority: 'lendario' },
+        { pokemonId: 639, name: 'Terrakion', types: ['Rock', 'Fighting'], location: 'Rota 22 (campanha)', method: 'Estático / Lendário', levelRange: 'Nv. 45', rate: '1x', beginnerTip: 'Logo após Marlon, antes da Giant Chasm.', priority: 'lendario' },
+        { pokemonId: mascot.id, name: mascot.name, types: mascot.types, location: 'Dragonspiral Tower', method: 'Estático / Lendário', levelRange: 'Nv. 70', rate: '1x', beginnerTip: mascot.tip, priority: 'lendario' },
+        { pokemonId: 646, name: 'Kyurem', types: ['Dragon', 'Ice'], location: 'Giant Chasm', method: 'Estático / Lendário', levelRange: 'Nv. 70', rate: '1x', beginnerTip: 'Funde com seu dragão usando o DNA Splicers!', priority: 'lendario' },
+        { pokemonId: eon.id, name: eon.name, types: eon.types, location: 'Dreamyard', method: 'Estático / Lendário', levelRange: 'Nv. 68', rate: '1x', beginnerTip: eon.tip, priority: 'lendario' },
+        { pokemonId: 488, name: 'Cresselia', types: ['Psychic'], location: 'Marvelous Bridge (Lunar Wing)', method: 'Estático / Lendário', levelRange: 'Nv. 68', rate: '1x', beginnerTip: 'Pegue a Lunar Wing na Strange House primeiro.', priority: 'lendario' },
+        { pokemonId: 485, name: 'Heatran', types: ['Fire', 'Steel'], location: 'Reversal Mountain (Magma Stone)', method: 'Estático / Lendário', levelRange: 'Nv. 68', rate: '1x', beginnerTip: 'Pegue a Magma Stone na Rota 18 antes.', priority: 'lendario' },
+        { pokemonId: 480, name: 'Uxie', types: ['Psychic'], location: 'Nacrene City (pós-Cave of Being)', method: 'Estático / Lendário', levelRange: 'Nv. 65', rate: '1x', beginnerTip: 'Entre em Cave of Being (Rota 20) com Surf.', priority: 'lendario' },
+        { pokemonId: 481, name: 'Mesprit', types: ['Psychic'], location: 'Celestial Tower (pós-Cave of Being)', method: 'Estático / Lendário', levelRange: 'Nv. 65', rate: '1x', beginnerTip: 'No topo da Celestial Tower.', priority: 'lendario' },
+        { pokemonId: 482, name: 'Azelf', types: ['Psychic'], location: 'Rota 23 (pós-Cave of Being)', method: 'Estático / Lendário', levelRange: 'Nv. 65', rate: '1x', beginnerTip: 'Acesso com Surf e Cut na Rota 23.', priority: 'lendario' },
+        { pokemonId: 377, name: 'Regirock', types: ['Rock'], location: 'Underground Ruins (Clay Tunnel)', method: 'Estático / Lendário', levelRange: 'Nv. 65', rate: '1x', beginnerTip: 'Resolva o enigma dos passos nas ruínas.', priority: 'lendario' },
+        { pokemonId: regi.id, name: regi.name, types: regi.types, location: 'Underground Ruins', method: 'Estático / Lendário', levelRange: 'Nv. 65', rate: '1x', beginnerTip: regi.tip, priority: 'lendario' },
+        { pokemonId: 486, name: 'Regigigas', types: ['Normal'], location: 'Twist Mountain (subsolo)', method: 'Estático / Lendário', levelRange: 'Nv. 68', rate: '1x', beginnerTip: 'Exige Regirock, Regice e Registeel juntos na equipe.', priority: 'lendario' },
+        { pokemonId: 612, name: 'Haxorus', types: ['Dragon'], location: 'Nature Preserve (Shiny!)', method: 'Estático / Lendário', levelRange: 'Nv. 60', rate: '1x (Shiny)', beginnerTip: 'Exige ver todos os 297 Pokémon da Unova Dex e pegar o Permit com Juniper.', priority: 'lendario' },
+        { pokemonId: shinyDragon.id, name: shinyDragon.name, types: shinyDragon.types, location: 'Floccesy Town (pós-Área 10)', method: 'Presente / Fóssil', levelRange: 'Nv. 1', rate: '1x (Shiny)', beginnerTip: shinyDragon.tip, priority: 'lendario' },
+      ],
+    },
+  ];
+}

@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@layer base {
+  :root,
+  [data-theme='minimalist'] {
+    --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --theme-bg: #f7f7f8;
+    --theme-surface: #ffffff;
+    --theme-surface-muted: #f8fafc;
+    --theme-border: rgba(226, 232, 240, 0.9);
+    --theme-ink: #0f172a;
+    --theme-accent: #dc2626;
+    --theme-accent-secondary: #2563eb;
+    --theme-shadow-card: none;
+  }
+
+  [data-theme='vibrant'] {
+    --theme-bg: #edf3fa;
+    --theme-surface: #ffffff;
+    --theme-surface-muted: #f1f5f9;
+    --theme-border: #0f172a;
+    --theme-ink: #0f172a;
+    --theme-accent: #b91c1c;
+    --theme-accent-secondary: #1d4ed8;
+    --theme-shadow-card: 0 4px 0 0 #0f172a;
+  }
+
+  [data-display-font='retro'] {
+    --font-display: 'Pixelify Sans', 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Pixelify Sans', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    font-family: var(--font-sans);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--theme-bg);
+    color: var(--theme-ink);
+  }
+
+  body {
+    position: relative;
+    background-color: var(--theme-bg);
+    transition: background-color 180ms ease;
+  }
+
+  [data-theme='vibrant'] body,
+  body:has([data-theme='vibrant']) {
+    background-image: radial-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  /* Plano de fundo com imagem temporariamente desativado
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-color: #f7f7f8;
+    background-image: url('/fundo_branco.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+  }
+  */
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  [data-display-font='retro'] h1,
+  [data-display-font='retro'] h2,
+  [data-display-font='retro'] h3,
+  [data-display-font='retro'] .font-display,
+  [data-display-font='retro'] .font-subtitle-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+    border-color: transparent;
+  }
+
+  button:focus:not(:focus-visible),
+  a:focus:not(:focus-visible) {
+    outline: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Kanto Platinum",
+  "description": "Guia completo para platinar Pokémon FireRed com detonado passo a passo para iniciantes, dicas de captura, rotas e acompanhamento em tempo real do RetroAchievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

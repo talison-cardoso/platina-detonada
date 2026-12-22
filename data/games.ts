@@ -1,0 +1,264 @@
+import { PokemonGameModule } from '@/lib/types';
+
+export const POKEMON_GAMES: PokemonGameModule[] = [
+  {
+    id: 'firered',
+    title: 'Pokémon FireRed',
+    subtitle: 'Game Boy Advance · Guia Completo Kanto + Sevii',
+    platform: 'GBA',
+    retroAchievementsId: 515,
+    status: 'available',
+    totalAchievements: 61,
+    targetPokedexCount: 151,
+  },
+  {
+    id: 'leafgreen',
+    title: 'Pokémon LeafGreen',
+    subtitle: 'Game Boy Advance · Mesma jornada com exclusivos próprios',
+    platform: 'GBA',
+    retroAchievementsId: 788,
+    status: 'available',
+    totalAchievements: 128,
+    targetPokedexCount: 151,
+  },
+  {
+    id: 'heartgold',
+    title: 'Pokémon HeartGold',
+    subtitle: 'Nintendo DS · Guia Completo Johto + Kanto (16 Insígnias)',
+    platform: 'NDS',
+    retroAchievementsId: 7212,
+    status: 'available',
+    totalAchievements: 125,
+    targetPokedexCount: 221,
+  },
+  {
+    id: 'soulsilver',
+    title: 'Pokémon SoulSilver',
+    subtitle: 'Nintendo DS · Jornada Johto + Kanto com exclusivos próprios',
+    platform: 'NDS',
+    retroAchievementsId: 39076,
+    status: 'available',
+    totalAchievements: 236,
+    targetPokedexCount: 221,
+  },
+  {
+    id: 'ruby',
+    title: 'Pokémon Ruby',
+    subtitle: 'Game Boy Advance · Hoenn original com Team Magma e Groudon',
+    platform: 'GBA',
+    retroAchievementsId: 790,
+    status: 'available',
+    totalAchievements: 49,
+    targetPokedexCount: 202,
+  },
+  {
+    id: 'sapphire',
+    title: 'Pokémon Sapphire',
+    subtitle: 'Game Boy Advance · Hoenn original com Team Aqua e Kyogre',
+    platform: 'GBA',
+    retroAchievementsId: 791,
+    status: 'available',
+    totalAchievements: 49,
+    targetPokedexCount: 202,
+  },
+  {
+    id: 'emerald',
+    title: 'Pokémon Emerald',
+    subtitle: 'Game Boy Advance · Guia Completo Hoenn + Battle Frontier',
+    platform: 'GBA',
+    retroAchievementsId: 668,
+    status: 'available',
+    totalAchievements: 197,
+    targetPokedexCount: 202,
+  },
+  {
+    id: 'red',
+    title: 'Pokémon Red',
+    subtitle: 'Game Boy · Clássico original de Kanto com exclusivos próprios',
+    platform: 'GB',
+    retroAchievementsId: 724,
+    status: 'available',
+    totalAchievements: 93,
+    targetPokedexCount: 151,
+  },
+  {
+    id: 'blue',
+    title: 'Pokémon Blue',
+    subtitle: 'Game Boy · Clássico original de Kanto com desafios mono-tipo',
+    platform: 'GB',
+    retroAchievementsId: 586,
+    status: 'available',
+    totalAchievements: 90,
+    targetPokedexCount: 151,
+  },
+  {
+    id: 'yellow',
+    title: 'Pokémon Yellow',
+    subtitle: 'Game Boy · Edição Especial do Pikachu com os 3 iniciais de Kanto',
+    platform: 'GB',
+    retroAchievementsId: 723,
+    status: 'available',
+    totalAchievements: 76,
+    targetPokedexCount: 151,
+  },
+  {
+    id: 'gold',
+    title: 'Pokémon Gold',
+    subtitle: 'Game Boy Color · Johto + Kanto clássicos (16 Insígnias) e Ho-Oh',
+    platform: 'GBC',
+    retroAchievementsId: 576,
+    status: 'available',
+    totalAchievements: 72,
+    targetPokedexCount: 251,
+  },
+  {
+    id: 'silver',
+    title: 'Pokémon Silver',
+    subtitle: 'Game Boy Color · Johto + Kanto clássicos (16 Insígnias) e Lugia',
+    platform: 'GBC',
+    retroAchievementsId: 722,
+    status: 'available',
+    totalAchievements: 75,
+    targetPokedexCount: 251,
+  },
+  {
+    id: 'crystal',
+    title: 'Pokémon Crystal',
+    subtitle: 'Game Boy Color · Edição definitiva de Johto + Kanto, Suicune e Battle Tower',
+    platform: 'GBC',
+    retroAchievementsId: 810,
+    status: 'available',
+    totalAchievements: 113,
+    targetPokedexCount: 251,
+  },
+  {
+    id: 'diamond',
+    title: 'Pokémon Diamond',
+    subtitle: 'Nintendo DS · Sinnoh original com Team Galactic e Dialga',
+    platform: 'NDS',
+    retroAchievementsId: 9852,
+    status: 'available',
+    totalAchievements: 121,
+    targetPokedexCount: 151,
+  },
+  {
+    id: 'pearl',
+    title: 'Pokémon Pearl',
+    subtitle: 'Nintendo DS · Sinnoh original com Team Galactic e Palkia',
+    platform: 'NDS',
+    retroAchievementsId: 25369,
+    status: 'available',
+    totalAchievements: 210,
+    targetPokedexCount: 151,
+  },
+  {
+    id: 'platinum',
+    title: 'Pokémon Platinum',
+    subtitle: 'Nintendo DS · Guia Completo Sinnoh + Distortion World',
+    platform: 'NDS',
+    retroAchievementsId: 11732,
+    status: 'available',
+    totalAchievements: 101,
+    targetPokedexCount: 210,
+  },
+  {
+    id: 'black',
+    title: 'Pokémon Black',
+    subtitle: 'Nintendo DS · Unova com Reshiram, Black City e Drayden',
+    platform: 'NDS',
+    retroAchievementsId: 3887,
+    status: 'available',
+    totalAchievements: 118,
+    targetPokedexCount: 156,
+  },
+  {
+    id: 'white',
+    title: 'Pokémon White',
+    subtitle: 'Nintendo DS · Unova com Zekrom, White Forest e Iris',
+    platform: 'NDS',
+    retroAchievementsId: 16211,
+    status: 'available',
+    totalAchievements: 73,
+    targetPokedexCount: 156,
+  },
+  {
+    id: 'black2',
+    title: 'Pokémon Black 2',
+    subtitle: 'Nintendo DS · Sequência de Unova com Black Kyurem, Challenge Mode e Black Tower',
+    platform: 'NDS',
+    retroAchievementsId: 5853,
+    status: 'available',
+    totalAchievements: 45,
+    targetPokedexCount: 301,
+  },
+  {
+    id: 'white2',
+    title: 'Pokémon White 2',
+    subtitle: 'Nintendo DS · Sequência de Unova com White Kyurem, Easy Mode e White Treehollow',
+    platform: 'NDS',
+    retroAchievementsId: 16197,
+    status: 'available',
+    totalAchievements: 45,
+    targetPokedexCount: 301,
+  },
+];
+
+export function isHgssGame(gameId: string): boolean {
+  return gameId === 'heartgold' || gameId === 'soulsilver';
+}
+
+export function isFrlgGame(gameId: string): boolean {
+  return gameId === 'firered' || gameId === 'leafgreen';
+}
+
+export function isRedBlueGame(gameId: string): boolean {
+  return gameId === 'red' || gameId === 'blue';
+}
+
+export function isYellowGame(gameId: string): boolean {
+  return gameId === 'yellow';
+}
+
+export function isRbyGame(gameId: string): boolean {
+  return isRedBlueGame(gameId) || isYellowGame(gameId);
+}
+
+export function isEmeraldGame(gameId: string): boolean {
+  return gameId === 'emerald';
+}
+
+export function isRubySapphireGame(gameId: string): boolean {
+  return gameId === 'ruby' || gameId === 'sapphire';
+}
+
+export function isHoennGame(gameId: string): boolean {
+  return isEmeraldGame(gameId) || isRubySapphireGame(gameId);
+}
+
+export function isDiamondPearlGame(gameId: string): boolean {
+  return gameId === 'diamond' || gameId === 'pearl';
+}
+
+export function isPlatinumGame(gameId: string): boolean {
+  return gameId === 'platinum';
+}
+
+export function isGoldSilverGame(gameId: string): boolean {
+  return gameId === 'gold' || gameId === 'silver';
+}
+
+export function isCrystalGame(gameId: string): boolean {
+  return gameId === 'crystal';
+}
+
+export function isSinnohGame(gameId: string): boolean {
+  return isDiamondPearlGame(gameId) || isPlatinumGame(gameId);
+}
+
+export function isBlackWhiteGame(gameId: string): boolean {
+  return gameId === 'black' || gameId === 'white';
+}
+
+export function isBlackWhite2Game(gameId: string): boolean {
+  return gameId === 'black2' || gameId === 'white2';
+}

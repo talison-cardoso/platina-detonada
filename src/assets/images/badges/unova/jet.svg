@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="jetBlue" x1="8" y1="14" x2="56" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#075985"/>
+    </linearGradient>
+    <linearGradient id="jetSilver" x1="8" y1="20" x2="56" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <path d="M6 34L26 26L46 10L56 14L40 31L58 35L52 44L33 38L20 53L12 50L19 37L6 34Z" fill="url(#jetSilver)" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M13 33.5L28 28.5L46 14.5L51 16.5L36.5 31.5L53 36L49.5 40.5L31.5 35L19.5 48.5L16.5 47L23 35L13 33.5Z" fill="url(#jetBlue)"/>
+  <path d="M24 28L44 16" stroke="#E0F2FE" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+</svg>
