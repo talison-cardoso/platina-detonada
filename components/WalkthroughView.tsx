@@ -332,6 +332,18 @@ const STARTER_EXTRA_ADVICE: Record<StarterId, Record<string, string>> = {
     'xy-cap-08': 'Greninja (Água/Noturno) é perfeito contra o ginásio Psíquico de Olympia!',
     'xy-cap-14': 'Por escolher Froakie, sua ave lendária errante será Moltres (Fogo/Voador)!',
   },
+  rowlet: {
+    'sm-cap-02': 'Rowlet/Dartrix facilita muito as provas de Lana (Água) e Olivia (Pedra)!',
+    'sm-cap-07': 'Decidueye (Planta/Fantasma) ganha ótimo alcance com Spirit Shackle.',
+  },
+  litten: {
+    'sm-cap-02': 'Torracat atropela a prova de Planta de Mallow (Totem Lurantis).',
+    'sm-cap-04': 'Incineroar (Fogo/Noturno) ajuda bastante contra Mimikyu e Acerola!',
+  },
+  popplio: {
+    'sm-cap-01': 'Popplio/Brionne facilita bastante contra Hala e a prova de Kiawe!',
+    'sm-cap-07': 'Primarina (Água/Fada) é excelente contra o Totem Kommo-o no Vast Poni Canyon!',
+  },
 };
 
 const STARTER_POKEMON_IDS: Record<StarterId, number> = {
@@ -354,6 +366,9 @@ const STARTER_POKEMON_IDS: Record<StarterId, number> = {
   chespin: 650,
   fennekin: 653,
   froakie: 656,
+  rowlet: 722,
+  litten: 725,
+  popplio: 728,
 };
 
 const GYM_BADGE_ART: Record<string, { src: StaticImageData; alt: string }> = {

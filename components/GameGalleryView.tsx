@@ -57,6 +57,9 @@ import {
   isRedBlueGame,
   isRubySapphireGame,
   isXyGame,
+  isOrasGame,
+  isSunMoonGame,
+  isUltraSunMoonGame,
   isYellowGame,
 } from '@/data/games';
 import { useAppTheme } from '@/hooks/useAppTheme';
@@ -189,6 +192,60 @@ function getPendingCoverMeta(gameId: string, platform: string) {
       gradient: 'bg-gradient-to-br from-slate-950 via-red-900 to-rose-600',
       textColor: 'text-rose-950',
       badgeLabel: 'Kalos · Yveltal',
+    };
+  }
+  if (gameId === 'omegaruby') {
+    return {
+      pokemonId: 383,
+      shortCode: 'OR',
+      gradient: 'bg-gradient-to-br from-red-950 via-rose-800 to-amber-600',
+      textColor: 'text-red-950',
+      badgeLabel: 'Hoenn · Primal Groudon',
+    };
+  }
+  if (gameId === 'alphasapphire') {
+    return {
+      pokemonId: 382,
+      shortCode: 'AS',
+      gradient: 'bg-gradient-to-br from-slate-950 via-blue-900 to-cyan-500',
+      textColor: 'text-blue-950',
+      badgeLabel: 'Hoenn · Primal Kyogre',
+    };
+  }
+  if (gameId === 'sun') {
+    return {
+      pokemonId: 791,
+      shortCode: 'SUN',
+      gradient: 'bg-gradient-to-br from-amber-950 via-orange-600 to-yellow-400',
+      textColor: 'text-amber-950',
+      badgeLabel: 'Alola · Solgaleo',
+    };
+  }
+  if (gameId === 'moon') {
+    return {
+      pokemonId: 792,
+      shortCode: 'MOON',
+      gradient: 'bg-gradient-to-br from-slate-950 via-indigo-900 to-violet-500',
+      textColor: 'text-indigo-950',
+      badgeLabel: 'Alola · Lunala (12h inv.)',
+    };
+  }
+  if (gameId === 'ultrasun') {
+    return {
+      pokemonId: 800,
+      shortCode: 'US',
+      gradient: 'bg-gradient-to-br from-orange-950 via-amber-600 to-rose-500',
+      textColor: 'text-orange-950',
+      badgeLabel: 'Alola · Dusk Mane Necrozma',
+    };
+  }
+  if (gameId === 'ultramoon') {
+    return {
+      pokemonId: 800,
+      shortCode: 'UM',
+      gradient: 'bg-gradient-to-br from-indigo-950 via-purple-900 to-cyan-600',
+      textColor: 'text-indigo-950',
+      badgeLabel: 'Alola · Dawn Wings Necrozma',
     };
   }
   return {
@@ -472,6 +529,101 @@ const XY_STARTER_OPTIONS: StarterOption[] = [
     },
   },
 ];
+
+function getOrasStarterOptions(gameId: string): StarterOption[] {
+  const isAs = gameId === 'alphasapphire';
+  const mascot = isAs
+    ? { id: 382, name: 'Primal Kyogre', subtitle: 'Tipo: Água · Forma Primal com Blue Orb' }
+    : { id: 383, name: 'Primal Groudon', subtitle: 'Tipo: Terra / Fogo · Forma Primal com Red Orb' };
+  const tip = isAs
+    ? 'Em Alpha Sapphire você enfrenta Team Aqua, captura Latias na história e acompanha seu progresso em Objetivos & Marcos.'
+    : 'Em Omega Ruby você enfrenta Team Magma, captura Latios na história e acompanha seu progresso em Objetivos & Marcos.';
+  return [
+    {
+      id: 'mudkip',
+      pokemonId: 258,
+      name: 'Mudkip',
+      type: 'Água',
+      hintLead: 'Excelente contra Roxanne, Wattson e Flannery; ganha Mega Swampert (Água/Terra)!',
+      previewPrefix: 'Mascote da versão: ',
+      previewSuffix: ' na Cave of Origin.',
+      spriteFrameClass: 'border-sky-200/80 bg-sky-50/75',
+      preview: { id: mascot.id, name: mascot.name, subtitle: mascot.subtitle, tip },
+    },
+    {
+      id: 'torchic',
+      pokemonId: 255,
+      name: 'Torchic',
+      type: 'Fogo',
+      hintLead: 'Muito rápido e forte; Mega Blaziken (Fogo/Lutador) varre Norman, Sidney e Glacia.',
+      previewPrefix: 'Mascote da versão: ',
+      previewSuffix: ' na Cave of Origin.',
+      spriteFrameClass: 'border-amber-200/80 bg-amber-50/75',
+      preview: { id: mascot.id, name: mascot.name, subtitle: mascot.subtitle, tip },
+    },
+    {
+      id: 'treecko',
+      pokemonId: 252,
+      name: 'Treecko',
+      type: 'Planta',
+      hintLead: 'Brilha contra Roxanne e Wallace; Mega Sceptile ganha o tipo Planta/Dragão!',
+      previewPrefix: 'Mascote da versão: ',
+      previewSuffix: ' na Cave of Origin.',
+      spriteFrameClass: 'border-emerald-200/80 bg-emerald-50/75',
+      preview: { id: mascot.id, name: mascot.name, subtitle: mascot.subtitle, tip },
+    },
+  ];
+}
+
+function getAlolaStarterOptions(gameId: string): StarterOption[] {
+  const isMoon = gameId === 'moon' || gameId === 'ultramoon';
+  const isUltra = gameId === 'ultrasun' || gameId === 'ultramoon';
+  const mascot = isUltra
+    ? isMoon
+      ? { id: 800, name: 'Dawn Wings Necrozma', subtitle: 'Tipo: Psíquico / Fantasma · Ultra Moon' }
+      : { id: 800, name: 'Dusk Mane Necrozma', subtitle: 'Tipo: Psíquico / Aço · Ultra Sun' }
+    : isMoon
+    ? { id: 792, name: 'Lunala', subtitle: 'Tipo: Psíquico / Fantasma · Horário invertido' }
+    : { id: 791, name: 'Solgaleo', subtitle: 'Tipo: Psíquico / Aço · Alola' };
+  const tip = isMoon
+    ? 'Lembre-se: nesta versão o relógio do jogo é invertido em 12 horas em relação ao console!'
+    : 'Horário normal alinhado ao relógio do console.';
+  return [
+    {
+      id: 'rowlet',
+      pokemonId: 722,
+      name: 'Rowlet',
+      type: 'Planta',
+      hintLead: 'Ótimo contra Lana e Olivia; evolui para Decidueye (Planta/Fantasma).',
+      previewPrefix: 'Mascote da versão: ',
+      previewSuffix: ' em Alola.',
+      spriteFrameClass: 'border-emerald-200/80 bg-emerald-50/75',
+      preview: { id: mascot.id, name: mascot.name, subtitle: mascot.subtitle, tip },
+    },
+    {
+      id: 'litten',
+      pokemonId: 725,
+      name: 'Litten',
+      type: 'Fogo',
+      hintLead: 'Atropela Mallow e vira Incineroar (Fogo/Noturno), excelente suporte.',
+      previewPrefix: 'Mascote da versão: ',
+      previewSuffix: ' em Alola.',
+      spriteFrameClass: 'border-amber-200/80 bg-amber-50/75',
+      preview: { id: mascot.id, name: mascot.name, subtitle: mascot.subtitle, tip },
+    },
+    {
+      id: 'popplio',
+      pokemonId: 728,
+      name: 'Popplio',
+      type: 'Água',
+      hintLead: 'Primarina (Água/Fada) domina Hala, Kiawe e os Dragões de Poni!',
+      previewPrefix: 'Mascote da versão: ',
+      previewSuffix: ' em Alola.',
+      spriteFrameClass: 'border-sky-200/80 bg-sky-50/75',
+      preview: { id: mascot.id, name: mascot.name, subtitle: mascot.subtitle, tip },
+    },
+  ];
+}
 
 const PLATINUM_STARTER_OPTIONS: StarterOption[] = [
   {
@@ -777,6 +929,10 @@ export default function GameGalleryView({
       ? BW_STARTER_OPTIONS
       : configuringGame && isXyGame(configuringGame.id)
       ? XY_STARTER_OPTIONS
+      : configuringGame && isOrasGame(configuringGame.id)
+      ? getOrasStarterOptions(configuringGame.id)
+      : configuringGame && (isSunMoonGame(configuringGame.id) || isUltraSunMoonGame(configuringGame.id))
+      ? getAlolaStarterOptions(configuringGame.id)
       : configuringGame && isYellowGame(configuringGame.id)
       ? YELLOW_STARTER_OPTIONS
       : configuringGame && isRedBlueGame(configuringGame.id)
@@ -838,6 +994,10 @@ export default function GameGalleryView({
         ? BW_STARTER_OPTIONS
         : isXyGame(game.id)
         ? XY_STARTER_OPTIONS
+        : isOrasGame(game.id)
+        ? getOrasStarterOptions(game.id)
+        : isSunMoonGame(game.id) || isUltraSunMoonGame(game.id)
+        ? getAlolaStarterOptions(game.id)
         : isYellowGame(game.id)
         ? YELLOW_STARTER_OPTIONS
         : isRedBlueGame(game.id)
@@ -1645,6 +1805,18 @@ export default function GameGalleryView({
                       ? configuringGame.id === 'y'
                         ? 'Em Kalos o inicial define qual pássaro lendário errante de Kanto aparece no pós-game (Chespin → Articuno, Fennekin → Zapdos, Froakie → Moltres). Em Pokémon Y você captura Yveltal e acompanha seu progresso em Objetivos & Marcos.'
                         : 'Em Kalos o inicial define qual pássaro lendário errante de Kanto aparece no pós-game (Chespin → Articuno, Fennekin → Zapdos, Froakie → Moltres). Em Pokémon X você captura Xerneas e acompanha seu progresso em Objetivos & Marcos.'
+                      : isOrasGame(configuringGame.id)
+                      ? configuringGame.id === 'alphasapphire'
+                        ? 'Todos os três iniciais de Hoenn recebem Mega Evolução! Em Alpha Sapphire você enfrenta a Team Aqua, captura Primal Kyogre e Latias, vive o Delta Episode e acompanha seu progresso em Objetivos & Marcos.'
+                        : 'Todos os três iniciais de Hoenn recebem Mega Evolução! Em Omega Ruby você enfrenta a Team Magma, captura Primal Groudon e Latios, vive o Delta Episode e acompanha seu progresso em Objetivos & Marcos.'
+                      : isSunMoonGame(configuringGame.id)
+                      ? configuringGame.id === 'moon'
+                        ? 'Em Pokémon Moon o relógio do jogo é invertido em 12 horas em relação ao console! Capture Lunala, enfrente as provas das 4 ilhas e acompanhe seu progresso em Objetivos & Marcos.'
+                        : 'Em Pokémon Sun você explora as 4 ilhas de Alola no horário normal, captura Solgaleo, enfrenta as provas e Kahunas e acompanha seu progresso em Objetivos & Marcos.'
+                      : isUltraSunMoonGame(configuringGame.id)
+                      ? configuringGame.id === 'ultramoon'
+                        ? 'Em Pokémon Ultra Moon o relógio é invertido em 12 horas! Enfrente Dawn Wings/Ultra Necrozma, o episódio Team Rainbow Rocket e acompanhe os 23 marcos em Objetivos & Marcos.'
+                        : 'Em Pokémon Ultra Sun você vive a Alola expandida com Dusk Mane/Ultra Necrozma, o episódio Team Rainbow Rocket, Ultra Wormholes e 23 marcos em Objetivos & Marcos.'
                       : isYellowGame(configuringGame.id)
                       ? 'Em Pokémon Yellow você começa sempre com Pikachu (que segue você fora da Pokébola e recusa Thunderstone), mas pode pegar Bulbasaur, Charmander e Squirtle ao longo de Kanto!'
                       : isRedBlueGame(configuringGame.id)

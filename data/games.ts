@@ -243,6 +243,72 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     totalAchievements: 22,
     targetPokedexCount: 457,
   },
+  {
+    id: 'omegaruby',
+    title: 'Pokémon Omega Ruby',
+    subtitle: 'Nintendo 3DS · Hoenn com Primal Groudon, Delta Episode e Objetivos & Marcos',
+    platform: '3DS',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 18,
+    targetPokedexCount: 211,
+  },
+  {
+    id: 'alphasapphire',
+    title: 'Pokémon Alpha Sapphire',
+    subtitle: 'Nintendo 3DS · Hoenn com Primal Kyogre, Delta Episode e Objetivos & Marcos',
+    platform: '3DS',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 18,
+    targetPokedexCount: 211,
+  },
+  {
+    id: 'sun',
+    title: 'Pokémon Sun',
+    subtitle: 'Nintendo 3DS · Alola com Solgaleo, Z-Moves, Ultra Beasts e Objetivos & Marcos',
+    platform: '3DS',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 19,
+    targetPokedexCount: 302,
+  },
+  {
+    id: 'moon',
+    title: 'Pokémon Moon',
+    subtitle: 'Nintendo 3DS · Alola (horário invertido) com Lunala, Ultra Beasts e Objetivos & Marcos',
+    platform: '3DS',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 19,
+    targetPokedexCount: 302,
+  },
+  {
+    id: 'ultrasun',
+    title: 'Pokémon Ultra Sun',
+    subtitle: 'Nintendo 3DS · Alola expandida com Dusk Mane Necrozma, Rainbow Rocket e Objetivos & Marcos',
+    platform: '3DS',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 23,
+    targetPokedexCount: 403,
+  },
+  {
+    id: 'ultramoon',
+    title: 'Pokémon Ultra Moon',
+    subtitle: 'Nintendo 3DS · Alola expandida (horário invertido) com Dawn Wings Necrozma e Objetivos & Marcos',
+    platform: '3DS',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 23,
+    targetPokedexCount: 403,
+  },
 ];
 
 export function isHgssGame(gameId: string): boolean {
@@ -307,6 +373,18 @@ export function isBlackWhite2Game(gameId: string): boolean {
 
 export function isXyGame(gameId: string): boolean {
   return gameId === 'x' || gameId === 'y';
+}
+
+export function isOrasGame(gameId: string): boolean {
+  return gameId === 'omegaruby' || gameId === 'alphasapphire';
+}
+
+export function isSunMoonGame(gameId: string): boolean {
+  return gameId === 'sun' || gameId === 'moon';
+}
+
+export function isUltraSunMoonGame(gameId: string): boolean {
+  return gameId === 'ultrasun' || gameId === 'ultramoon';
 }
 
 export function isObjectivesGame(

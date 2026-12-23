@@ -584,4 +584,154 @@ export const GAME_INFO_BY_ID: Record<string, GameInfoDetails> = {
       'No Battle Chateau de Kalos, é possível alcançar o título máximo de Grand Duke ou Grand Duchess e enfrentar os próprios Líderes de Ginásio, a Elite Four e a Campeã Diantha.',
     ],
   },
+  omegaruby: {
+    generation: '6ª Geração (Remake de Gen 3)',
+    releaseJapan: '21 nov 2014',
+    releaseWest: '21 nov 2014 (NA/AU) · 28 nov 2014 (EU)',
+    region: 'Hoenn',
+    badges: '8 Insígnias + Objetivos & Marcos',
+    pokedex: '211 (Hoenn atualizada)',
+    developer: 'Game Freak',
+    director: 'Shigeru Ohmori',
+    playtime: '30–40h (Pós-game 70h+)',
+    overview:
+      'Reimaginação em 3D de Pokémon Ruby no Nintendo 3DS: explore uma Hoenn renovada com Mega Evoluções, DexNav, Soaring sobre Mega Latios, Contest Spectacular, Secret Bases, o inédito Delta Episode (Rayquaza e Deoxys) e o lendário Primal Groudon.',
+    highlights: [
+      'Pokédex de Hoenn atualizada com 211 registros e novas Mega Evoluções (Mega Sceptile, Mega Swampert e Mega Metagross).',
+      'Team Magma lidera a trama em torno de Primal Groudon (Terra/Fogo).',
+      'Delta Episode no pós-game envolvendo Zinnia, Mega Rayquaza e Deoxys no espaço.',
+      'DexNav, Soaring pelos céus, Mirage Spots com lendários de várias gerações e checklist de Objetivos & Marcos.',
+    ],
+    versionNotes:
+      'Exclusivos de Pokémon Omega Ruby: Primal Groudon, Seedot/Nuzleaf/Shiftry, Mawile, Zangoose, Solrock, Latios (história), Ho-Oh, Palkia, Tornadus e Reshiram. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Ao usar a Eon Flute no pós-game, você voa livremente pelo céu de Hoenn nas costas de Mega Latios para encontrar Mirage Spots diários.',
+      'O Delta Episode é o primeiro arco pós-game principal a permitir a captura de um Pokémon mítico (Deoxys) diretamente na campanha sem depender de evento.',
+    ],
+  },
+  alphasapphire: {
+    generation: '6ª Geração (Remake de Gen 3)',
+    releaseJapan: '21 nov 2014',
+    releaseWest: '21 nov 2014 (NA/AU) · 28 nov 2014 (EU)',
+    region: 'Hoenn',
+    badges: '8 Insígnias + Objetivos & Marcos',
+    pokedex: '211 (Hoenn atualizada)',
+    developer: 'Game Freak',
+    director: 'Shigeru Ohmori',
+    playtime: '30–40h (Pós-game 70h+)',
+    overview:
+      'Reimaginação em 3D de Pokémon Sapphire no Nintendo 3DS: viva Hoenn com Mega Evoluções, DexNav, Soaring sobre Mega Latias, Contest Spectacular, Secret Bases, o inédito Delta Episode (Rayquaza e Deoxys) e o lendário Primal Kyogre.',
+    highlights: [
+      'Pokédex de Hoenn atualizada com 211 registros e novas Mega Evoluções (Mega Sceptile, Mega Swampert e Mega Metagross).',
+      'Team Aqua lidera a trama em torno de Primal Kyogre (Água).',
+      'Delta Episode no pós-game envolvendo Zinnia, Mega Rayquaza e Deoxys no espaço.',
+      'DexNav, Soaring pelos céus, Mirage Spots com lendários de várias gerações e checklist de Objetivos & Marcos.',
+    ],
+    versionNotes:
+      'Exclusivos de Pokémon Alpha Sapphire: Primal Kyogre, Lotad/Lombre/Ludicolo, Sableye, Seviper, Lunatone, Latias (história), Lugia, Dialga, Thundurus e Zekrom. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Ao usar a Eon Flute no pós-game, você voa livremente pelo céu de Hoenn nas costas de Mega Latias para explorar Mirage Spots e portais lendários.',
+      'O Delta Episode é o primeiro arco pós-game principal a permitir a captura de um Pokémon mítico (Deoxys) diretamente na campanha sem depender de evento.',
+    ],
+  },
+  sun: {
+    generation: '7ª Geração',
+    releaseJapan: '18 nov 2016',
+    releaseWest: '18 nov 2016 (NA/JP) · 23 nov 2016 (EU)',
+    region: 'Alola',
+    badges: '4 Ilhas / Provas & Kahunas + Objetivos & Marcos',
+    pokedex: '302 (Alola)',
+    developer: 'Game Freak',
+    director: 'Shigeru Ohmori',
+    playtime: '35–45h (Pós-game 70h+)',
+    overview:
+      'Aventura tropical no arquipélago de Alola no Nintendo 3DS. Substitui ginásios pelas Provas da Ilha e Kahunas, introduz formas regionais de Alola, Z-Moves, Ultra Beasts, Poké Ride (sem HMs!), Solgaleo e acompanhamento por Objetivos & Marcos.',
+    highlights: [
+      'Pokédex de Alola com 302 registros e as estreantes formas regionais de Alola.',
+      'Horário normal alinhado ao relógio do console (12h à frente de Pokémon Moon).',
+      'Trama envolvendo a Aether Foundation, Ultra Beasts e o lendário Solgaleo (Psíquico/Aço).',
+      'Pós-game com missão do Looker, Battle Tree, Battle Royal Dome, Poké Pelago, Festival Plaza e Island Scan.',
+    ],
+    versionNotes:
+      'Exclusivos de Pokémon Sun: Solgaleo, Passimian, Turtonator, Lycanroc forma Midday, Buzzwole e Kartana. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Sun e Moon eliminaram os HMs pela primeira vez na série principal, substituindo-os pelo sistema Poké Ride.',
+      'Ao evoluir Rockruff durante o dia em Sun ele vira Lycanroc Midday; à noite em Moon vira Lycanroc Midnight.',
+    ],
+  },
+  moon: {
+    generation: '7ª Geração',
+    releaseJapan: '18 nov 2016',
+    releaseWest: '18 nov 2016 (NA/JP) · 23 nov 2016 (EU)',
+    region: 'Alola',
+    badges: '4 Ilhas / Provas & Kahunas + Objetivos & Marcos',
+    pokedex: '302 (Alola)',
+    developer: 'Game Freak',
+    director: 'Shigeru Ohmori',
+    playtime: '35–45h (Pós-game 70h+)',
+    overview:
+      'Versão irmã de Pokémon Sun em Alola com o relógio deslocado em 12 horas (horário invertido!), estrelada por Lunala. Mesma campanha tropical com Provas, Kahunas, Z-Moves, formas de Alola, Ultra Beasts e Objetivos & Marcos.',
+    highlights: [
+      'Pokédex de Alola com 302 registros e as estreantes formas regionais de Alola.',
+      'Horário do jogo invertido em 12 horas em relação ao relógio do 3DS (dia real = noite em Alola).',
+      'Trama envolvendo a Aether Foundation, Ultra Beasts e o lendário Lunala (Psíquico/Fantasma).',
+      'Pós-game com missão do Looker, Battle Tree, Battle Royal Dome, Poké Pelago, Festival Plaza e Island Scan.',
+    ],
+    versionNotes:
+      'Exclusivos de Pokémon Moon: Lunala, Oranguru, Drampa, Lycanroc forma Midnight, Celesteela e Guzzlord. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Por causa do horário invertido em 12 horas, jogar Pokémon Moon durante a tarde é equivalente à madrugada em Alola — facilitando evoluções noturnas!',
+      'Após entrar no Hall of Fame, você pode atravessar a fenda do Altar of the Moone no horário invertido para obter um segundo Cosmog no Lake of the Sunne.',
+    ],
+  },
+  ultrasun: {
+    generation: '7ª Geração (Versão Expandida)',
+    releaseJapan: '17 nov 2017',
+    releaseWest: '17 nov 2017 (Mundial)',
+    region: 'Alola',
+    badges: '4 Ilhas / Provas & Kahunas + Objetivos & Marcos',
+    pokedex: '403 (Alola expandida)',
+    developer: 'Game Freak',
+    director: 'Kazumasa Iwao',
+    playtime: '40–50h (Pós-game 90h+)',
+    overview:
+      'Versão expandida de Pokémon Sun no Nintendo 3DS. Apresenta o Ultra Recon Squad, Ultra Megalopolis, Ultra Necrozma, Dusk Mane Necrozma, Mantine Surf, Totem Stickers, Battle Agency, episódio Team Rainbow Rocket e Pokédex de Alola ampliada para 403 registros.',
+    highlights: [
+      'Pokédex de Alola expandida para 403 registros, incluindo Poipole, Naganadel e Blacephalon.',
+      'Horário normal alinhado ao relógio do console (12h à frente de Ultra Moon).',
+      'Ultra Warp Ride permite caçar lendários de todas as gerações anteriores nos Ultra Wormholes.',
+      'Episódio pós-game Team Rainbow Rocket reunindo todos os vilões clássicos liderados por Giovanni.',
+    ],
+    versionNotes:
+      'Exclusivos de Pokémon Ultra Sun: Dusk Mane Necrozma (Solgaleo), Passimian, Turtonator, Lycanroc forma Midday, Buzzwole, Kartana e Blacephalon. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Ultra Sun e Ultra Moon são os últimos jogos da série principal lançados para o Nintendo 3DS.',
+      'É possível usar Mantine Surf entre as 4 ilhas de Alola para ganhar Battle Points (BP) e aprender golpes raros de Move Tutor.',
+    ],
+  },
+  ultramoon: {
+    generation: '7ª Geração (Versão Expandida)',
+    releaseJapan: '17 nov 2017',
+    releaseWest: '17 nov 2017 (Mundial)',
+    region: 'Alola',
+    badges: '4 Ilhas / Provas & Kahunas + Objetivos & Marcos',
+    pokedex: '403 (Alola expandida)',
+    developer: 'Game Freak',
+    director: 'Kazumasa Iwao',
+    playtime: '40–50h (Pós-game 90h+)',
+    overview:
+      'Versão expandida de Pokémon Moon no Nintendo 3DS com horário invertido em 12 horas! Traz Ultra Recon Squad, Ultra Megalopolis, Ultra Necrozma, Dawn Wings Necrozma, Mantine Surf, Totem Stickers, Battle Agency, episódio Team Rainbow Rocket e 403 registros na Pokédex.',
+    highlights: [
+      'Pokédex de Alola expandida para 403 registros, incluindo Poipole, Naganadel e Stakataka.',
+      'Horário do jogo invertido em 12 horas em relação ao relógio do console.',
+      'Ultra Warp Ride permite caçar lendários de todas as gerações anteriores nos Ultra Wormholes.',
+      'Episódio pós-game Team Rainbow Rocket reunindo todos os vilões clássicos liderados por Giovanni.',
+    ],
+    versionNotes:
+      'Exclusivos de Pokémon Ultra Moon: Dawn Wings Necrozma (Lunala), Oranguru, Drampa, Lycanroc forma Midnight, Celesteela, Guzzlord e Stakataka. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Reunindo 100 Totem Stickers espalhados pelas 4 ilhas, Samson Oak presenteia você com versões gigantes (Totem-sized) de Pokémon exclusivos da versão!',
+      'Na Battle Agency do Festival Plaza você pode atingir o Grade 50 usando Pokémon emprestados e vencer chefes de organizações vilãs.',
+    ],
+  },
 };

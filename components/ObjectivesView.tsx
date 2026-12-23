@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { useAppTheme } from '@/hooks/useAppTheme';
 import { useCollapsibleSections } from '@/hooks/useCollapsibleSections';
+import { isOrasGame, isSunMoonGame, isUltraSunMoonGame } from '@/data/games';
 import { getObjectivesForGame } from '@/data/game-registry';
 import { GameObjectiveCategory } from '@/lib/types';
 
@@ -34,6 +35,7 @@ const CATEGORY_ORDER: GameObjectiveCategory[] = [
   'História',
   'Pokédex',
   'Lendários',
+  'Lendários e Ultra Beasts',
   'Batalha',
   'Coleção e extras',
 ];
@@ -45,6 +47,7 @@ function getCategoryMeta(category: GameObjectiveCategory) {
     case 'Pokédex':
       return { Icon: BookOpen, accent: 'text-sky-700', softBg: 'bg-sky-50 border-sky-200/80' };
     case 'Lendários':
+    case 'Lendários e Ultra Beasts':
       return { Icon: Sparkles, accent: 'text-indigo-700', softBg: 'bg-indigo-50 border-indigo-200/80' };
     case 'Batalha':
       return { Icon: Swords, accent: 'text-rose-700', softBg: 'bg-rose-50 border-rose-200/80' };
@@ -100,8 +103,16 @@ export default function ObjectivesView({
     });
   }, [objectives, categoryFilter, statusFilter, searchQuery, completedSet]);
 
+  const visibleCategories = useMemo(
+    () =>
+      CATEGORY_ORDER.filter((category) =>
+        objectives.some((o) => o.category === category)
+      ),
+    [objectives]
+  );
+
   const groupedByCategory = useMemo(() => {
-    return CATEGORY_ORDER.map((category) => {
+    return visibleCategories.map((category) => {
       const allInCat = objectives.filter((o) => o.category === category);
       const visibleInCat = filteredObjectives.filter((o) => o.category === category);
       const doneInCat = allInCat.filter((o) => completedSet.has(o.id)).length;
@@ -112,9 +123,9 @@ export default function ObjectivesView({
         items: visibleInCat,
       };
     }).filter((g) => g.items.length > 0);
-  }, [objectives, filteredObjectives, completedSet]);
+  }, [visibleCategories, objectives, filteredObjectives, completedSet]);
 
-  const groupKeys = CATEGORY_ORDER.map((c) => `cat-${c}`);
+  const groupKeys = visibleCategories.map((c) => `cat-${c}`);
 
   return (
     <div
@@ -173,7 +184,7 @@ export default function ObjectivesView({
 
         {/* Category Summary Strip */}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2">
-          {CATEGORY_ORDER.map((category) => {
+          {visibleCategories.map((category) => {
             const allInCat = objectives.filter((o) => o.category === category);
             const doneInCat = allInCat.filter((o) => completedSet.has(o.id)).length;
             const catPct = allInCat.length > 0 ? Math.round((doneInCat / allInCat.length) * 100) : 0;
@@ -409,8 +420,12 @@ export default function ObjectivesView({
                               {obj.version && obj.version !== 'ambas' && (
                                 <span
                                   className={`rounded-md border px-1.5 py-0.5 font-mono text-[10px] font-bold uppercase ${
-                                    obj.version === 'X'
+                                    obj.version === 'X' || obj.version === 'AS'
                                       ? 'border-sky-200 bg-sky-50 text-sky-800'
+                                      : obj.version === 'Sun' || obj.version === 'US'
+                                      ? 'border-amber-200 bg-amber-50 text-amber-800'
+                                      : obj.version === 'Moon' || obj.version === 'UM'
+                                      ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
                                       : 'border-rose-200 bg-rose-50 text-rose-800'
                                   }`}
                                 >
@@ -455,7 +470,15 @@ export default function ObjectivesView({
       <footer className="pt-2 text-center text-[11px] text-slate-400">
         Guia de referência de {activeGameTitle}:{' '}
         <a
-          href="https://www.pokemythology.net/detonados/detonado-x-y/"
+          href={
+            isOrasGame(activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-omegaruby-alphasapphire/'
+              : isSunMoonGame(activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-sun-moon/'
+              : isUltraSunMoonGame(activeGameId)
+              ? 'https://www.pokemythology.net/conteudo/detonados/detonado_usum.htm'
+              : 'https://www.pokemythology.net/detonados/detonado-x-y/'
+          }
           target="_blank"
           rel="noopener noreferrer"
           className="text-slate-500 underline underline-offset-2 hover:text-slate-700"

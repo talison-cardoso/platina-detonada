@@ -58,6 +58,9 @@ import {
   isRubySapphireGame,
   isYellowGame,
   isXyGame,
+  isOrasGame,
+  isSunMoonGame,
+  isUltraSunMoonGame,
 } from '@/data/games';
 import { playCatchSound } from '@/lib/sound-effects';
 
@@ -90,6 +93,9 @@ const STARTER_META: Record<
   chespin: { id: 650, name: 'Chespin', type: 'Planta' },
   fennekin: { id: 653, name: 'Fennekin', type: 'Fogo' },
   froakie: { id: 656, name: 'Froakie', type: 'Água' },
+  rowlet: { id: 722, name: 'Rowlet', type: 'Planta' },
+  litten: { id: 725, name: 'Litten', type: 'Fogo' },
+  popplio: { id: 728, name: 'Popplio', type: 'Água' },
 };
 
 export default function SettingsView() {
@@ -1492,6 +1498,12 @@ export default function SettingsView() {
               ? 'https://www.pokemythology.net/detonados/detonado-black-2-white-2/'
               : progress.journeyStarted && isXyGame(progress.activeGameId)
               ? 'https://www.pokemythology.net/detonados/detonado-x-y/'
+              : progress.journeyStarted && isOrasGame(progress.activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-omegaruby-alphasapphire/'
+              : progress.journeyStarted && isSunMoonGame(progress.activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-sun-moon/'
+              : progress.journeyStarted && isUltraSunMoonGame(progress.activeGameId)
+              ? 'https://www.pokemythology.net/conteudo/detonados/detonado_usum.htm'
               : 'https://www.pokemythology.net/detonados/detonado-firered-leafgreen/'
           }
           target="_blank"

@@ -10,6 +10,9 @@ import {
   isRbyGame,
   isRubySapphireGame,
   isXyGame,
+  isOrasGame,
+  isSunMoonGame,
+  isUltraSunMoonGame,
 } from '@/data/games';
 import { FIRERED_CHAPTERS } from '@/data/gen1-frlg/walkthrough';
 import { FIRERED_ROUTE_AREAS } from '@/data/gen1-frlg/routes-pokedex';
@@ -80,6 +83,15 @@ import {
 import { getXyChapters } from '@/data/gen6-xy/walkthrough';
 import { getXyRouteAreas } from '@/data/gen6-xy/routes-pokedex';
 import { getXyObjectives } from '@/data/gen6-xy/objectives';
+import { getOrasChapters } from '@/data/gen6-oras/walkthrough';
+import { getOrasRouteAreas } from '@/data/gen6-oras/routes-pokedex';
+import { getOrasObjectives } from '@/data/gen6-oras/objectives';
+import { getSmChapters } from '@/data/gen7-sm/walkthrough';
+import { getSmRouteAreas } from '@/data/gen7-sm/routes-pokedex';
+import { getSmObjectives } from '@/data/gen7-sm/objectives';
+import { getUsumChapters } from '@/data/gen7-usum/walkthrough';
+import { getUsumRouteAreas } from '@/data/gen7-usum/routes-pokedex';
+import { getUsumObjectives } from '@/data/gen7-usum/objectives';
 import {
   BuiltinAchievement,
   GameObjective,
@@ -121,6 +133,15 @@ export function getChaptersForGame(gameId: string): WalkthroughChapter[] {
   if (isXyGame(gameId)) {
     return getXyChapters(gameId);
   }
+  if (isOrasGame(gameId)) {
+    return getOrasChapters(gameId);
+  }
+  if (isSunMoonGame(gameId)) {
+    return getSmChapters(gameId);
+  }
+  if (isUltraSunMoonGame(gameId)) {
+    return getUsumChapters(gameId);
+  }
   return FIRERED_CHAPTERS;
 }
 
@@ -157,6 +178,15 @@ export function getRouteAreasForGame(gameId: string): RouteGuideArea[] {
   }
   if (isXyGame(gameId)) {
     return getXyRouteAreas(gameId);
+  }
+  if (isOrasGame(gameId)) {
+    return getOrasRouteAreas(gameId);
+  }
+  if (isSunMoonGame(gameId)) {
+    return getSmRouteAreas(gameId);
+  }
+  if (isUltraSunMoonGame(gameId)) {
+    return getUsumRouteAreas(gameId);
   }
   return FIRERED_ROUTE_AREAS;
 }
@@ -204,7 +234,7 @@ export function getBuiltinAchievementsByGame(
   if (isBlackWhite2Game(gameId) || raGameId === 5853 || raGameId === 16197) {
     return getB2w2BuiltinAchievements(gameId, raGameId);
   }
-  if (isXyGame(gameId)) {
+  if (isXyGame(gameId) || isOrasGame(gameId) || isSunMoonGame(gameId) || isUltraSunMoonGame(gameId)) {
     return [];
   }
   return getFrlgBuiltinAchievements(gameId, raGameId);
@@ -213,6 +243,15 @@ export function getBuiltinAchievementsByGame(
 export function getObjectivesForGame(gameId: string): GameObjective[] {
   if (isXyGame(gameId)) {
     return getXyObjectives(gameId);
+  }
+  if (isOrasGame(gameId)) {
+    return getOrasObjectives(gameId);
+  }
+  if (isSunMoonGame(gameId)) {
+    return getSmObjectives(gameId);
+  }
+  if (isUltraSunMoonGame(gameId)) {
+    return getUsumObjectives(gameId);
   }
   return [];
 }
@@ -274,6 +313,99 @@ export function getBeginnerTypeTipsForGame(gameId: string) {
           'A variedade de Pokémon em Kalos é enorme (457 registros divididos em Central, Costeira e Montanha).',
         bullets: [
           'Fletchling, Honedge, Ralts, Gible, Goomy e Lucario se destacam durante toda a jornada.',
+          'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
+        ],
+      },
+    ];
+  }
+  if (isOrasGame(gameId)) {
+    return [
+      {
+        topic: 'Primal Reversion, Mega Evoluções e Delta Episode',
+        summary:
+          'Omega Ruby e Alpha Sapphire trazem de volta Hoenn na 6ª Geração com o tipo Fada, novas Mega Evoluções (Sceptile, Swampert, Metagross, Salamence, Rayquaza) e as formas Primal Groudon e Primal Kyogre.',
+        bullets: [
+          'Primal Groudon (Terra/Fogo) anula golpes de Água com Desolate Land; Primal Kyogre (Água) anula golpes de Fogo com Primordial Sea.',
+          'Após vencer a Liga, o Delta Episode permite capturar Rayquaza (Nv. 70) e Deoxys (Nv. 80) na própria campanha.',
+        ],
+      },
+      {
+        topic: 'DexNav, Soaring e Portais Mirage',
+        summary:
+          'O DexNav está disponível logo no início da aventura para localizar Pokémon com Hidden Abilities, Egg Moves e IVs mais altos.',
+        bullets: [
+          'Ao receber a Eon Flute após a Cave of Origin, voe pelos céus (Soaring) para descobrir Mirage Spots diários e lendários de outras gerações.',
+          'Lembre-se: leve Castform para liberar Tornadus/Thundurus, o trio de lagos para Palkia/Dialga e um Pokémon Nv. 100 para Reshiram/Zekrom.',
+        ],
+      },
+      {
+        topic: 'Hoenn Pokédex (211) e Fontes do Guia',
+        summary:
+          'A Pokédex regional atualizada reúne 211 espécies — incluindo pré-evoluções e evoluções de Sinnoh como Gallade, Magnezone, Froslass e Dusknoir.',
+        bullets: [
+          'Troque os exclusivos (Seedot/Mawile/Zangoose/Solrock no OR; Lotad/Sableye/Seviper/Lunatone no AS) para concluir o Oval Charm.',
+          'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
+        ],
+      },
+    ];
+  }
+  if (isSunMoonGame(gameId)) {
+    return [
+      {
+        topic: 'Provas da Ilha, Z-Moves e Sem HMs!',
+        summary:
+          'Alola substitui os ginásios tradicionais pelas Provas (Totem Pokémon) e Grand Trials (Kahunas), além de trocar os HMs pelo Poké Ride.',
+        bullets: [
+          'Cada Pokémon pode usar um Z-Move poderoso uma vez por batalha segurando o Z-Crystal correspondente.',
+          'Atenção ao horário em Pokémon Moon: o relógio do jogo é invertido em 12 horas em relação ao console!',
+        ],
+      },
+      {
+        topic: 'Formas Regionais e Ultra Beasts',
+        summary:
+          'Sun e Moon apresentam formas regionais de Alola (Raichu Elétrico/Psíquico, Ninetales Gelo/Fada, Marowak Fogo/Fantasma) e as misteriosas Ultra Beasts.',
+        bullets: [
+          'Use Beast Balls (fornecidas por Looker no pós-game) para capturar Buzzwole/Kartana (Sun) ou Celesteela/Guzzlord (Moon).',
+          'As 95 células e 5 núcleos de Zygarde podem ser reunidos pelas 4 ilhas para liberar Zygarde 100% na Rota 16.',
+        ],
+      },
+      {
+        topic: 'Pokédex de Alola (302) e Fontes do Guia',
+        summary:
+          'Em Sun e Moon não existe Pokédex Nacional dentro do jogo — completar as 302 espécies regionais (exceto míticos) já garante o Shiny Charm!',
+        bullets: [
+          'Aproveite o Poké Pelago e o Festival Plaza no pós-game, além do Island Scan via QR Code.',
+          'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
+        ],
+      },
+    ];
+  }
+  if (isUltraSunMoonGame(gameId)) {
+    return [
+      {
+        topic: 'Ultra Necrozma, Ultra Wormholes & Rainbow Rocket',
+        summary:
+          'Ultra Sun e Ultra Moon expandem Alola com o Ultra Recon Squad, Ultra Megalopolis, a nova prova Fada de Mina e o épico episódio Team Rainbow Rocket.',
+        bullets: [
+          'Em Ultra Moon o relógio é invertido em 12 horas em relação ao console!',
+          'Use o Ultra Warp Ride no pós-game para capturar lendários de todas as gerações anteriores (e aumentar a chance de shiny nos portais com auroras).',
+        ],
+      },
+      {
+        topic: 'Mantine Surf, Battle Agency & Totem Stickers',
+        summary:
+          'Mantine Surf permite farmar BP viajando entre as 4 ilhas; os 100 Totem Stickers liberam Pokémon gigantes com Samson Oak!',
+        bullets: [
+          'A Battle Agency no Festival Plaza usa Pokémon emprestados e vai até o Grade 50.',
+          'Use Zorua (Trainers’ School) disfarçado para facilitar a difícil batalha contra Ultra Necrozma.',
+        ],
+      },
+      {
+        topic: 'Pokédex de Alola (403) e Fontes do Guia',
+        summary:
+          'Com 403 espécies (incluindo Poipole, Naganadel e Blacephalon/Stakataka), completar a Pokédex de Alola rende o Shiny Charm em Heahea City.',
+        bullets: [
+          'Os exclusivos de versão incluem Passimian/Turtonator/Buzzwole/Kartana/Blacephalon (US) e Oranguru/Drampa/Celesteela/Guzzlord/Stakataka (UM).',
           'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
         ],
       },

@@ -32,6 +32,9 @@ import {
   isRbyGame,
   isRubySapphireGame,
   isXyGame,
+  isOrasGame,
+  isSunMoonGame,
+  isUltraSunMoonGame,
 } from '@/data/games';
 import { getRouteAreasForGame } from '@/data/game-registry';
 import {
@@ -91,7 +94,11 @@ type PokedexEraFilter =
   | 'unova'
   | 'kalos-central'
   | 'kalos-coastal'
-  | 'kalos-mountain';
+  | 'kalos-mountain'
+  | 'alola-melemele'
+  | 'alola-akala'
+  | 'alola-ulaula'
+  | 'alola-poni';
 type ViewTab = 'rotas' | 'pokedex' | 'diferencas';
 
 function parseViewTabParam(raw?: string | null): ViewTab | null {
@@ -244,6 +251,9 @@ export default function RoutesPokedexView({
   const isBw = isBlackWhiteGame(activeGameId);
   const isBw2 = isBlackWhite2Game(activeGameId);
   const isXy = isXyGame(activeGameId);
+  const isOras = isOrasGame(activeGameId);
+  const isSm = isSunMoonGame(activeGameId);
+  const isUsum = isUltraSunMoonGame(activeGameId);
   const isRby = isRbyGame(activeGameId);
   const isSilver = activeGameId === 'silver';
   const isPearl = activeGameId === 'pearl';
@@ -294,6 +304,18 @@ export default function RoutesPokedexView({
       ? 'X'
       : activeGameId === 'y'
       ? 'Y'
+      : activeGameId === 'omegaruby'
+      ? 'Omega Ruby'
+      : activeGameId === 'alphasapphire'
+      ? 'Alpha Sapphire'
+      : activeGameId === 'sun'
+      ? 'Sun'
+      : activeGameId === 'moon'
+      ? 'Moon'
+      : activeGameId === 'ultrasun'
+      ? 'Ultra Sun'
+      : activeGameId === 'ultramoon'
+      ? 'Ultra Moon'
       : activeGameId === 'leafgreen'
       ? 'LeafGreen'
       : 'FireRed';
@@ -437,6 +459,27 @@ export default function RoutesPokedexView({
         { id: 'kalos-coastal', label: 'Costeira (153)' },
         { id: 'kalos-mountain', label: 'Montanha (151)' },
       ]
+    : isOras
+    ? [
+        { id: 'todas', label: 'Todas (211)' },
+        { id: 'hoenn', label: 'Hoenn (211)' },
+      ]
+    : isSm
+    ? [
+        { id: 'todas', label: 'Todas (302)' },
+        { id: 'alola-melemele', label: 'Melemele' },
+        { id: 'alola-akala', label: 'Akala' },
+        { id: 'alola-ulaula', label: 'Ula’ula' },
+        { id: 'alola-poni', label: 'Poni' },
+      ]
+    : isUsum
+    ? [
+        { id: 'todas', label: 'Todas (403)' },
+        { id: 'alola-melemele', label: 'Melemele' },
+        { id: 'alola-akala', label: 'Akala' },
+        { id: 'alola-ulaula', label: 'Ula’ula' },
+        { id: 'alola-poni', label: 'Poni' },
+      ]
     : isRby
     ? [
         { id: 'todas', label: 'Todas' },
@@ -513,7 +556,7 @@ export default function RoutesPokedexView({
           } else if (fam.primaryEra !== effectiveDexEraFilter) {
             return false;
           }
-        } else if (isGs || isCrystal || isEmerald || isRs || isDp || isPlatinum || isBw || isBw2 || isXy) {
+        } else if (isGs || isCrystal || isEmerald || isRs || isDp || isPlatinum || isBw || isBw2 || isXy || isSm || isUsum) {
           const matchesEra =
             fam.primaryEra === effectiveDexEraFilter ||
             fam.nodes.some((n) => n.era === effectiveDexEraFilter);
@@ -583,6 +626,8 @@ export default function RoutesPokedexView({
     isBw,
     isBw2,
     isXy,
+    isSm,
+    isUsum,
   ]);
 
   const dexProgressPct =

@@ -10,10 +10,16 @@ import {
   isRbyGame,
   isRubySapphireGame,
   isXyGame,
+  isOrasGame,
+  isSunMoonGame,
+  isUltraSunMoonGame,
 } from '@/data/games';
 import { UNOVA_POKEDEX_FAMILIES } from '@/data/gen5-bw/unova-pokedex';
 import { B2W2_POKEDEX_FAMILIES } from '@/data/gen5-b2w2/b2w2-pokedex';
 import { KALOS_POKEDEX_FAMILIES } from '@/data/gen6-xy/kalos-pokedex';
+import { ORAS_HOENN_POKEDEX_FAMILIES } from '@/data/gen6-oras/hoenn-pokedex';
+import { ALOLA_POKEDEX_FAMILIES } from '@/data/gen7-sm/alola-pokedex';
+import { USUM_ALOLA_POKEDEX_FAMILIES } from '@/data/gen7-usum/alola-pokedex';
 import { PokemonType } from '@/lib/pokemon-types';
 
 export type DexEra =
@@ -25,7 +31,11 @@ export type DexEra =
   | 'unova'
   | 'kalos-central'
   | 'kalos-coastal'
-  | 'kalos-mountain';
+  | 'kalos-mountain'
+  | 'alola-melemele'
+  | 'alola-akala'
+  | 'alola-ulaula'
+  | 'alola-poni';
 
 export interface PokedexNode {
   pokemonId: number;
@@ -58,6 +68,12 @@ export interface PokedexNode {
     white2?: string;
     x?: string;
     y?: string;
+    omegaruby?: string;
+    alphasapphire?: string;
+    sun?: string;
+    moon?: string;
+    ultrasun?: string;
+    ultramoon?: string;
   };
 }
 
@@ -2644,6 +2660,18 @@ export function getPokedexFamiliesForGame(gameId: string): PokedexFamily[] {
     return KALOS_POKEDEX_FAMILIES;
   }
 
+  if (isOrasGame(gameId)) {
+    return ORAS_HOENN_POKEDEX_FAMILIES;
+  }
+
+  if (isSunMoonGame(gameId)) {
+    return ALOLA_POKEDEX_FAMILIES;
+  }
+
+  if (isUltraSunMoonGame(gameId)) {
+    return USUM_ALOLA_POKEDEX_FAMILIES;
+  }
+
   const maxGen = 3;
   return ALL_POKEDEX_FAMILIES.map((family) => {
     const filteredNodes = family.nodes.filter(
@@ -2687,5 +2715,11 @@ export function getNodeExclusivityNote(
   if (gameId === 'white2') return node.exclusiveNote.white2 ?? null;
   if (gameId === 'x') return node.exclusiveNote.x ?? null;
   if (gameId === 'y') return node.exclusiveNote.y ?? null;
+  if (gameId === 'omegaruby') return node.exclusiveNote.omegaruby ?? null;
+  if (gameId === 'alphasapphire') return node.exclusiveNote.alphasapphire ?? null;
+  if (gameId === 'sun') return node.exclusiveNote.sun ?? null;
+  if (gameId === 'moon') return node.exclusiveNote.moon ?? null;
+  if (gameId === 'ultrasun') return node.exclusiveNote.ultrasun ?? null;
+  if (gameId === 'ultramoon') return node.exclusiveNote.ultramoon ?? null;
   return null;
 }

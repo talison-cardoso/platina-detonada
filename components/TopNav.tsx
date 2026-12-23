@@ -45,6 +45,9 @@ const STARTER_INFO: Record<StarterId, { pokemonId: number; name: string }> = {
   chespin: { pokemonId: 650, name: 'Chespin' },
   fennekin: { pokemonId: 653, name: 'Fennekin' },
   froakie: { pokemonId: 656, name: 'Froakie' },
+  rowlet: { pokemonId: 722, name: 'Rowlet' },
+  litten: { pokemonId: 725, name: 'Litten' },
+  popplio: { pokemonId: 728, name: 'Popplio' },
 };
 
 const JOURNEY_NAV_ITEMS = [

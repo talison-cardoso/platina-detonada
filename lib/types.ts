@@ -5,6 +5,7 @@ export type GameObjectiveCategory =
   | 'História'
   | 'Pokédex'
   | 'Lendários'
+  | 'Lendários e Ultra Beasts'
   | 'Batalha'
   | 'Coleção e extras';
 
@@ -13,7 +14,7 @@ export interface GameObjective {
   title: string;
   description: string;
   category: GameObjectiveCategory;
-  version?: 'X' | 'Y' | 'ambas';
+  version?: 'X' | 'Y' | 'OR' | 'AS' | 'Sun' | 'Moon' | 'US' | 'UM' | 'ambas';
   chapterId?: string;
   tip?: string;
 }
@@ -49,7 +50,10 @@ export type StarterId =
   | 'oshawott'
   | 'chespin'
   | 'fennekin'
-  | 'froakie';
+  | 'froakie'
+  | 'rowlet'
+  | 'litten'
+  | 'popplio';
 
 export type EncounterMethod =
   | 'Grama Alta'

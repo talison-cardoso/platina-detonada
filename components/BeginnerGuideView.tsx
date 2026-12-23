@@ -126,6 +126,18 @@ function getGameShortName(gameId: string): string {
       return 'X';
     case 'y':
       return 'Y';
+    case 'omegaruby':
+      return 'Omega Ruby';
+    case 'alphasapphire':
+      return 'Alpha Sapphire';
+    case 'sun':
+      return 'Sun';
+    case 'moon':
+      return 'Moon';
+    case 'ultrasun':
+      return 'Ultra Sun';
+    case 'ultramoon':
+      return 'Ultra Moon';
     case 'leafgreen':
       return 'LeafGreen';
     default:

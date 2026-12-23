@@ -13,6 +13,9 @@ import {
   isRubySapphireGame,
   isSinnohGame,
   isXyGame,
+  isOrasGame,
+  isSunMoonGame,
+  isUltraSunMoonGame,
   isYellowGame,
 } from '@/data/games';
 import { DEFAULT_APP_THEME, isValidAppThemeId } from '@/lib/themes';
@@ -54,6 +57,8 @@ export function getDefaultStarterForGame(gameId: string): StarterId {
   if (isSinnohGame(gameId)) return 'chimchar';
   if (isBlackWhiteGame(gameId) || isBlackWhite2Game(gameId)) return 'oshawott';
   if (isXyGame(gameId)) return 'froakie';
+  if (isOrasGame(gameId)) return 'mudkip';
+  if (isSunMoonGame(gameId) || isUltraSunMoonGame(gameId)) return 'rowlet';
   return 'bulbasaur';
 }
 
@@ -100,6 +105,9 @@ export function getDefaultChapterIdForGame(gameId: string): string {
   if (isBlackWhiteGame(gameId)) return 'bw-cap-01';
   if (isBlackWhite2Game(gameId)) return 'b2w2-cap-01';
   if (isXyGame(gameId)) return 'xy-cap-01';
+  if (isOrasGame(gameId)) return 'oras-cap-01';
+  if (isSunMoonGame(gameId)) return 'sm-cap-01';
+  if (isUltraSunMoonGame(gameId)) return 'usum-cap-01';
   return 'cap-01';
 }
 
@@ -123,7 +131,10 @@ function isValidStarterForAny(val: unknown): val is StarterId {
     val === 'oshawott' ||
     val === 'chespin' ||
     val === 'fennekin' ||
-    val === 'froakie'
+    val === 'froakie' ||
+    val === 'rowlet' ||
+    val === 'litten' ||
+    val === 'popplio'
   );
 }
 
@@ -167,6 +178,12 @@ export function getDefaultTeamForStarter(starter: StarterId): number[] {
       return [653];
     case 'froakie':
       return [656];
+    case 'rowlet':
+      return [722];
+    case 'litten':
+      return [725];
+    case 'popplio':
+      return [728];
   }
 }
 
@@ -179,7 +196,7 @@ export function sanitizeTeamPokemonIds(rawIds: unknown): number[] {
       typeof raw === 'number' &&
       Number.isInteger(raw) &&
       raw >= 1 &&
-      raw <= 721 &&
+      raw <= 807 &&
       !seen.has(raw)
     ) {
       seen.add(raw);
