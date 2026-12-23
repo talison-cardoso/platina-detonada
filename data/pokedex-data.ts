@@ -13,6 +13,7 @@ import {
   isOrasGame,
   isSunMoonGame,
   isUltraSunMoonGame,
+  isLetsGoGame,
 } from '@/data/games';
 import { UNOVA_POKEDEX_FAMILIES } from '@/data/gen5-bw/unova-pokedex';
 import { B2W2_POKEDEX_FAMILIES } from '@/data/gen5-b2w2/b2w2-pokedex';
@@ -20,6 +21,7 @@ import { KALOS_POKEDEX_FAMILIES } from '@/data/gen6-xy/kalos-pokedex';
 import { ORAS_HOENN_POKEDEX_FAMILIES } from '@/data/gen6-oras/hoenn-pokedex';
 import { ALOLA_POKEDEX_FAMILIES } from '@/data/gen7-sm/alola-pokedex';
 import { USUM_ALOLA_POKEDEX_FAMILIES } from '@/data/gen7-usum/alola-pokedex';
+import { LETS_GO_POKEDEX_FAMILIES } from '@/data/gen7-lgpe/kanto-pokedex';
 import { PokemonType } from '@/lib/pokemon-types';
 
 export type DexEra =
@@ -74,6 +76,8 @@ export interface PokedexNode {
     moon?: string;
     ultrasun?: string;
     ultramoon?: string;
+    letsgopikachu?: string;
+    letsgoeevee?: string;
   };
 }
 
@@ -2672,6 +2676,10 @@ export function getPokedexFamiliesForGame(gameId: string): PokedexFamily[] {
     return USUM_ALOLA_POKEDEX_FAMILIES;
   }
 
+  if (isLetsGoGame(gameId)) {
+    return LETS_GO_POKEDEX_FAMILIES;
+  }
+
   const maxGen = 3;
   return ALL_POKEDEX_FAMILIES.map((family) => {
     const filteredNodes = family.nodes.filter(
@@ -2721,5 +2729,7 @@ export function getNodeExclusivityNote(
   if (gameId === 'moon') return node.exclusiveNote.moon ?? null;
   if (gameId === 'ultrasun') return node.exclusiveNote.ultrasun ?? null;
   if (gameId === 'ultramoon') return node.exclusiveNote.ultramoon ?? null;
+  if (gameId === 'letsgopikachu') return node.exclusiveNote.letsgopikachu ?? null;
+  if (gameId === 'letsgoeevee') return node.exclusiveNote.letsgoeevee ?? null;
   return null;
 }

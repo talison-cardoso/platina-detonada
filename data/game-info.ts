@@ -734,4 +734,54 @@ export const GAME_INFO_BY_ID: Record<string, GameInfoDetails> = {
       'Na Battle Agency do Festival Plaza você pode atingir o Grade 50 usando Pokémon emprestados e vencer chefes de organizações vilãs.',
     ],
   },
+  letsgopikachu: {
+    generation: '7ª Geração (Remake de Yellow no Switch)',
+    releaseJapan: '16 nov 2018',
+    releaseWest: '16 nov 2018 (Mundial)',
+    region: 'Kanto',
+    badges: '8 Insígnias + Objetivos & Marcos',
+    pokedex: '153 (Kanto + Meltan e Melmetal)',
+    developer: 'Game Freak',
+    director: 'Junichi Masuda',
+    playtime: '25–35h (Pós-game 60h+)',
+    overview:
+      'Reimaginação de Pokémon Yellow no Nintendo Switch protagonizada por Pikachu como parceiro fixo. Traz encontros visíveis no mapa, mecânica de captura via Catch Combo, Mega Evoluções, formas de Alola, GO Park (Meltan/Melmetal) e acompanhamento por Objetivos & Marcos.',
+    highlights: [
+      'Pokédex de Kanto com 153 registros (#001 Bulbasaur a #151 Mew, além de #808 Meltan e #809 Melmetal).',
+      'Pikachu parceiro recusa Thunder Stone, viaja fora da Pokébola e aprende movimentos exclusivos (Zippy Zap, Splishy Splash e Floaty Fall).',
+      'Mega Evoluções disponíveis em Kanto (Charizard X/Y, Venusaur, Blastoise, Mewtwo X/Y e mais), além das formas regionais de Alola por trocas em Centros Pokémon.',
+      'Pós-game completo com Mewtwo na Cerulean Cave, batalhas especiais contra Green, Blue e Red, revanches dos líderes e Master Trainers.',
+    ],
+    versionNotes:
+      'Exclusivos de Pokémon Let’s Go, Pikachu!: Pikachu parceiro, Oddish/Gloom/Vileplume, Sandshrew/Sandslash (+ Alola), Growlithe/Arcanine, Grimer/Muk (+ Alola), Mankey/Primeape e Scyther. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Os três iniciais clássicos de Kanto (Bulbasaur, Charmander e Squirtle) podem ser recebidos gratuitamente de NPCs ao atingir metas de capturas na Pokédex.',
+      'Após derrotar 6 Master Trainers no pós-game, Red aparece do lado de fora do Indigo Plateau com uma equipe de nível 85.',
+    ],
+  },
+  letsgoeevee: {
+    generation: '7ª Geração (Remake de Yellow no Switch)',
+    releaseJapan: '16 nov 2018',
+    releaseWest: '16 nov 2018 (Mundial)',
+    region: 'Kanto',
+    badges: '8 Insígnias + Objetivos & Marcos',
+    pokedex: '153 (Kanto + Meltan e Melmetal)',
+    developer: 'Game Freak',
+    director: 'Junichi Masuda',
+    playtime: '25–35h (Pós-game 60h+)',
+    overview:
+      'Reimaginação de Pokémon Yellow no Nintendo Switch protagonizada por Eevee como parceiro fixo. Traz encontros visíveis no mapa, Catch Combo, Mega Evoluções, formas de Alola, GO Park (Meltan/Melmetal) e acompanhamento por Objetivos & Marcos.',
+    highlights: [
+      'Pokédex de Kanto com 153 registros (#001 Bulbasaur a #151 Mew, além de #808 Meltan e #809 Melmetal).',
+      'Eevee parceiro recusa evolução e aprende 8 golpes secretos exclusivos cobrindo múltiplos tipos (Bouncy Bubble, Buzzy Buzz, Sizzly Slide, Glitzy Glow, Baddy Bad, Sappy Seed, Freezy Frost e Sparkly Swirl).',
+      'Mega Evoluções disponíveis em Kanto, além das formas regionais de Alola obtidas com NPCs em Centros Pokémon.',
+      'Pós-game completo com Mewtwo, Green, Blue, Red, revanches dos 8 Líderes de Ginásio e Master Trainers.',
+    ],
+    versionNotes:
+      'Exclusivos de Pokémon Let’s Go, Eevee!: Eevee parceiro, Bellsprout/Weepinbell/Victreebel, Vulpix/Ninetales (+ Alola), Meowth/Persian (+ Alola), Ekans/Arbok, Koffing/Weezing e Pinsir. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'O parceiro Eevee possui status base elevados e acesso a 8 movimentos exclusivos de assinatura que aplicam efeitos extras como cura e barreiras.',
+      'Conectando o Nintendo Switch ao Pokémon GO pelo GO Park em Fuchsia City, você recebe a Mystery Box para capturar Meltan e evoluir Melmetal.',
+    ],
+  },
 };

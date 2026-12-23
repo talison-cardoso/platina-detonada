@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import { useAppTheme } from '@/hooks/useAppTheme';
 import { useCollapsibleSections } from '@/hooks/useCollapsibleSections';
-import { isOrasGame, isSunMoonGame, isUltraSunMoonGame } from '@/data/games';
+import { isLetsGoGame, isOrasGame, isSunMoonGame, isUltraSunMoonGame } from '@/data/games';
 import { getObjectivesForGame } from '@/data/game-registry';
 import { GameObjectiveCategory } from '@/lib/types';
 
@@ -422,8 +422,12 @@ export default function ObjectivesView({
                                   className={`rounded-md border px-1.5 py-0.5 font-mono text-[10px] font-bold uppercase ${
                                     obj.version === 'X' || obj.version === 'AS'
                                       ? 'border-sky-200 bg-sky-50 text-sky-800'
-                                      : obj.version === 'Sun' || obj.version === 'US'
+                                      : obj.version === 'Sun' ||
+                                        obj.version === 'US' ||
+                                        obj.version === 'Pikachu'
                                       ? 'border-amber-200 bg-amber-50 text-amber-800'
+                                      : obj.version === 'Eevee'
+                                      ? 'border-orange-200 bg-orange-50 text-orange-800'
                                       : obj.version === 'Moon' || obj.version === 'UM'
                                       ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
                                       : 'border-rose-200 bg-rose-50 text-rose-800'
@@ -477,6 +481,8 @@ export default function ObjectivesView({
               ? 'https://www.pokemythology.net/detonados/detonado-sun-moon/'
               : isUltraSunMoonGame(activeGameId)
               ? 'https://www.pokemythology.net/conteudo/detonados/detonado_usum.htm'
+              : isLetsGoGame(activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-lets-go-pikachu-lets-go-eevee/'
               : 'https://www.pokemythology.net/detonados/detonado-x-y/'
           }
           target="_blank"

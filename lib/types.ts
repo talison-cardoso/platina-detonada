@@ -14,7 +14,7 @@ export interface GameObjective {
   title: string;
   description: string;
   category: GameObjectiveCategory;
-  version?: 'X' | 'Y' | 'OR' | 'AS' | 'Sun' | 'Moon' | 'US' | 'UM' | 'ambas';
+  version?: 'X' | 'Y' | 'OR' | 'AS' | 'Sun' | 'Moon' | 'US' | 'UM' | 'Pikachu' | 'Eevee' | 'ambas';
   chapterId?: string;
   tip?: string;
 }
@@ -53,7 +53,8 @@ export type StarterId =
   | 'froakie'
   | 'rowlet'
   | 'litten'
-  | 'popplio';
+  | 'popplio'
+  | 'eevee';
 
 export type EncounterMethod =
   | 'Grama Alta'

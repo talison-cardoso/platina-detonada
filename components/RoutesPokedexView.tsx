@@ -35,6 +35,7 @@ import {
   isOrasGame,
   isSunMoonGame,
   isUltraSunMoonGame,
+  isLetsGoGame,
 } from '@/data/games';
 import { getRouteAreasForGame } from '@/data/game-registry';
 import {
@@ -254,6 +255,7 @@ export default function RoutesPokedexView({
   const isOras = isOrasGame(activeGameId);
   const isSm = isSunMoonGame(activeGameId);
   const isUsum = isUltraSunMoonGame(activeGameId);
+  const isLetsGo = isLetsGoGame(activeGameId);
   const isRby = isRbyGame(activeGameId);
   const isSilver = activeGameId === 'silver';
   const isPearl = activeGameId === 'pearl';
@@ -316,6 +318,10 @@ export default function RoutesPokedexView({
       ? 'Ultra Sun'
       : activeGameId === 'ultramoon'
       ? 'Ultra Moon'
+      : activeGameId === 'letsgopikachu'
+      ? "Let's Go, Pikachu!"
+      : activeGameId === 'letsgoeevee'
+      ? "Let's Go, Eevee!"
       : activeGameId === 'leafgreen'
       ? 'LeafGreen'
       : 'FireRed';
@@ -479,6 +485,11 @@ export default function RoutesPokedexView({
         { id: 'alola-akala', label: 'Akala' },
         { id: 'alola-ulaula', label: 'Ula’ula' },
         { id: 'alola-poni', label: 'Poni' },
+      ]
+    : isLetsGo
+    ? [
+        { id: 'todas', label: 'Todas (153)' },
+        { id: 'kanto', label: 'Kanto (153)' },
       ]
     : isRby
     ? [
@@ -902,6 +913,8 @@ export default function RoutesPokedexView({
       ? 'Explore encontros por área em Sinnoh e marque suas capturas.'
       : isBw || isBw2
       ? 'Explore encontros por área em Unova e marque suas capturas.'
+      : isLetsGo
+      ? 'Explore encontros por área em Kanto (Switch) e marque suas capturas na Pokédex de 153 espécies.'
       : isRby
       ? 'Explore encontros por área na Kanto clássica e marque suas capturas.'
       : 'Explore encontros por área em Kanto e nas Ilhas Sevii e marque suas capturas.';

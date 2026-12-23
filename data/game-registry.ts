@@ -13,6 +13,7 @@ import {
   isOrasGame,
   isSunMoonGame,
   isUltraSunMoonGame,
+  isLetsGoGame,
 } from '@/data/games';
 import { FIRERED_CHAPTERS } from '@/data/gen1-frlg/walkthrough';
 import { FIRERED_ROUTE_AREAS } from '@/data/gen1-frlg/routes-pokedex';
@@ -92,6 +93,9 @@ import { getSmObjectives } from '@/data/gen7-sm/objectives';
 import { getUsumChapters } from '@/data/gen7-usum/walkthrough';
 import { getUsumRouteAreas } from '@/data/gen7-usum/routes-pokedex';
 import { getUsumObjectives } from '@/data/gen7-usum/objectives';
+import { getLgpeChapters } from '@/data/gen7-lgpe/walkthrough';
+import { getLgpeRouteAreas } from '@/data/gen7-lgpe/routes-pokedex';
+import { getLgpeObjectives } from '@/data/gen7-lgpe/objectives';
 import {
   BuiltinAchievement,
   GameObjective,
@@ -142,6 +146,9 @@ export function getChaptersForGame(gameId: string): WalkthroughChapter[] {
   if (isUltraSunMoonGame(gameId)) {
     return getUsumChapters(gameId);
   }
+  if (isLetsGoGame(gameId)) {
+    return getLgpeChapters(gameId);
+  }
   return FIRERED_CHAPTERS;
 }
 
@@ -187,6 +194,9 @@ export function getRouteAreasForGame(gameId: string): RouteGuideArea[] {
   }
   if (isUltraSunMoonGame(gameId)) {
     return getUsumRouteAreas(gameId);
+  }
+  if (isLetsGoGame(gameId)) {
+    return getLgpeRouteAreas(gameId);
   }
   return FIRERED_ROUTE_AREAS;
 }
@@ -234,7 +244,7 @@ export function getBuiltinAchievementsByGame(
   if (isBlackWhite2Game(gameId) || raGameId === 5853 || raGameId === 16197) {
     return getB2w2BuiltinAchievements(gameId, raGameId);
   }
-  if (isXyGame(gameId) || isOrasGame(gameId) || isSunMoonGame(gameId) || isUltraSunMoonGame(gameId)) {
+  if (isXyGame(gameId) || isOrasGame(gameId) || isSunMoonGame(gameId) || isUltraSunMoonGame(gameId) || isLetsGoGame(gameId)) {
     return [];
   }
   return getFrlgBuiltinAchievements(gameId, raGameId);
@@ -252,6 +262,9 @@ export function getObjectivesForGame(gameId: string): GameObjective[] {
   }
   if (isUltraSunMoonGame(gameId)) {
     return getUsumObjectives(gameId);
+  }
+  if (isLetsGoGame(gameId)) {
+    return getLgpeObjectives(gameId);
   }
   return [];
 }
@@ -406,6 +419,37 @@ export function getBeginnerTypeTipsForGame(gameId: string) {
           'Com 403 espécies (incluindo Poipole, Naganadel e Blacephalon/Stakataka), completar a Pokédex de Alola rende o Shiny Charm em Heahea City.',
         bullets: [
           'Os exclusivos de versão incluem Passimian/Turtonator/Buzzwole/Kartana/Blacephalon (US) e Oranguru/Drampa/Celesteela/Guzzlord/Stakataka (UM).',
+          'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
+        ],
+      },
+    ];
+  }
+  if (isLetsGoGame(gameId)) {
+    return [
+      {
+        topic: 'Capturas, Catch Combo e Parceiro Inicial',
+        summary:
+          'Em Let’s Go Pikachu & Eevee, todo XP de encontros selvagens vem da captura (sem batalhas selvagens comuns, exceto estáticos e lendários).',
+        bullets: [
+          'Seu parceiro inicial (Pikachu ou Eevee) tem IVs máximos garantidos, não evolui e aprende golpes exclusivos com o Move Tutor nos Centros Pokémon.',
+          'Faça Catch Combos (31+ capturas seguidas da mesma espécie) para garantir 4+ IVs perfeitos e elevar muito a chance de Shiny!',
+        ],
+      },
+      {
+        topic: 'Pokédex de Kanto (153), Formas de Alola & GO Park',
+        summary:
+          'A Pokédex inclui os 151 originais de Kanto mais Meltan (#808) e Melmetal (#809) integrados ao Pokémon GO pelo GO Park Complex em Fuchsia.',
+        bullets: [
+          'Os 150 Pokémon não-míticos originais (#001–#150) já liberam o Shiny Charm nos Celadon Condominiums.',
+          'Realize as trocas de formas de Alola nos Centros Pokémon de Kanto para registrar todas.',
+        ],
+      },
+      {
+        topic: 'Exclusivos e Pós-Game (Master Trainers, Green, Blue e Red)',
+        summary:
+          'Após vencer a Liga Pokémon, capture Mewtwo na Cerulean Cave, enfrente Green, revanches dos líderes com Blue e desafie os Master Trainers e Red.',
+        bullets: [
+          'Exclusivos principais: Oddish, Sandshrew e Growlithe em Pikachu; Bellsprout, Vulpix e Meowth em Eevee.',
           'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
         ],
       },

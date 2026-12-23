@@ -48,6 +48,7 @@ const STARTER_INFO: Record<StarterId, { pokemonId: number; name: string }> = {
   rowlet: { pokemonId: 722, name: 'Rowlet' },
   litten: { pokemonId: 725, name: 'Litten' },
   popplio: { pokemonId: 728, name: 'Popplio' },
+  eevee: { pokemonId: 133, name: 'Eevee' },
 };
 
 const JOURNEY_NAV_ITEMS = [

@@ -11,6 +11,7 @@ import {
   isOrasGame,
   isSunMoonGame,
   isUltraSunMoonGame,
+  isLetsGoGame,
 } from '@/data/games';
 import {
   getChaptersForGame,
@@ -199,7 +200,8 @@ export function getTeamSpeciesCatalogForGame(gameId: string): TeamSpeciesEntry[]
     !isXyGame(gameId) &&
     !isOrasGame(gameId) &&
     !isSunMoonGame(gameId) &&
-    !isUltraSunMoonGame(gameId)
+    !isUltraSunMoonGame(gameId) &&
+    !isLetsGoGame(gameId)
   ) {
     for (const entry of KANTO_CORE_EVOLUTIONS) {
       byId.set(entry.pokemonId, entry);

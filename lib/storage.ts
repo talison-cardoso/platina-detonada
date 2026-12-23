@@ -16,6 +16,7 @@ import {
   isOrasGame,
   isSunMoonGame,
   isUltraSunMoonGame,
+  isLetsGoGame,
   isYellowGame,
 } from '@/data/games';
 import { DEFAULT_APP_THEME, isValidAppThemeId } from '@/lib/themes';
@@ -59,6 +60,8 @@ export function getDefaultStarterForGame(gameId: string): StarterId {
   if (isXyGame(gameId)) return 'froakie';
   if (isOrasGame(gameId)) return 'mudkip';
   if (isSunMoonGame(gameId) || isUltraSunMoonGame(gameId)) return 'rowlet';
+  if (gameId === 'letsgopikachu') return 'pikachu';
+  if (gameId === 'letsgoeevee') return 'eevee';
   return 'bulbasaur';
 }
 
@@ -108,6 +111,7 @@ export function getDefaultChapterIdForGame(gameId: string): string {
   if (isOrasGame(gameId)) return 'oras-cap-01';
   if (isSunMoonGame(gameId)) return 'sm-cap-01';
   if (isUltraSunMoonGame(gameId)) return 'usum-cap-01';
+  if (isLetsGoGame(gameId)) return 'lgpe-cap-01';
   return 'cap-01';
 }
 
@@ -134,7 +138,8 @@ function isValidStarterForAny(val: unknown): val is StarterId {
     val === 'froakie' ||
     val === 'rowlet' ||
     val === 'litten' ||
-    val === 'popplio'
+    val === 'popplio' ||
+    val === 'eevee'
   );
 }
 
@@ -184,6 +189,8 @@ export function getDefaultTeamForStarter(starter: StarterId): number[] {
       return [725];
     case 'popplio':
       return [728];
+    case 'eevee':
+      return [133];
   }
 }
 
@@ -196,7 +203,7 @@ export function sanitizeTeamPokemonIds(rawIds: unknown): number[] {
       typeof raw === 'number' &&
       Number.isInteger(raw) &&
       raw >= 1 &&
-      raw <= 807 &&
+      raw <= 809 &&
       !seen.has(raw)
     ) {
       seen.add(raw);

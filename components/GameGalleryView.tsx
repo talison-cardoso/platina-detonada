@@ -60,6 +60,7 @@ import {
   isOrasGame,
   isSunMoonGame,
   isUltraSunMoonGame,
+  isLetsGoGame,
   isYellowGame,
 } from '@/data/games';
 import { useAppTheme } from '@/hooks/useAppTheme';
@@ -246,6 +247,24 @@ function getPendingCoverMeta(gameId: string, platform: string) {
       gradient: 'bg-gradient-to-br from-indigo-950 via-purple-900 to-cyan-600',
       textColor: 'text-indigo-950',
       badgeLabel: 'Alola · Dawn Wings Necrozma',
+    };
+  }
+  if (gameId === 'letsgopikachu') {
+    return {
+      pokemonId: 25,
+      shortCode: 'LGP',
+      gradient: 'bg-gradient-to-br from-amber-300 via-yellow-400 to-orange-400',
+      textColor: 'text-amber-950',
+      badgeLabel: 'Kanto (Switch) · Parceiro Pikachu',
+    };
+  }
+  if (gameId === 'letsgoeevee') {
+    return {
+      pokemonId: 133,
+      shortCode: 'LGE',
+      gradient: 'bg-gradient-to-br from-orange-200 via-amber-400 to-amber-700',
+      textColor: 'text-amber-950',
+      badgeLabel: 'Kanto (Switch) · Parceiro Eevee',
     };
   }
   return {
@@ -806,6 +825,50 @@ const YELLOW_STARTER_OPTIONS: StarterOption[] = [
   },
 ];
 
+function getLetsGoStarterOptions(gameId: string): StarterOption[] {
+  const isEevee = gameId === 'letsgoeevee';
+  if (isEevee) {
+    return [
+      {
+        id: 'eevee',
+        pokemonId: 133,
+        name: 'Eevee (Parceiro)',
+        type: 'Normal',
+        hintLead:
+          'Parceiro fixo em Let’s Go, Eevee! com status elevados e 9 golpes exclusivos de vários tipos.',
+        previewPrefix: 'Exclusivos principais: ',
+        previewSuffix: ' + Ekans, Koffing e Pinsir.',
+        spriteFrameClass: 'border-orange-200/80 bg-orange-50/75',
+        preview: {
+          id: 37,
+          name: 'Bellsprout, Vulpix & Meowth',
+          subtitle: 'Exclusivos de Let’s Go, Eevee! · 153 na Dex',
+          tip: 'Seu Eevee não evolui, aprende golpes exclusivos (Bouncy Bubble, Buzzy Buzz, Sizzly Slide, Glitzy Glow, Baddy Bad, Sappy Seed, Freezy Frost, Sparkly Swirl e Veevee Volley) e você pode capturar Bulbasaur, Charmander e Squirtle/presentes em Kanto!',
+        },
+      },
+    ];
+  }
+  return [
+    {
+      id: 'pikachu',
+      pokemonId: 25,
+      name: 'Pikachu (Parceiro)',
+      type: 'Elétrico',
+      hintLead:
+        'Parceiro fixo em Let’s Go, Pikachu! com status elevados e golpes exclusivos como Zippy Zap e Splishy Splash.',
+      previewPrefix: 'Exclusivos principais: ',
+      previewSuffix: ' + Mankey, Grimer e Scyther.',
+      spriteFrameClass: 'border-amber-200/80 bg-amber-50/75',
+      preview: {
+        id: 58,
+        name: 'Oddish, Sandshrew & Growlithe',
+        subtitle: 'Exclusivos de Let’s Go, Pikachu! · 153 na Dex',
+        tip: 'Seu Pikachu não evolui, aprende golpes exclusivos (Zippy Zap, Splishy Splash, Floaty Fall e Pika Papow) e você ganha Arcanine montável em Vermilion além de Bulbasaur, Charmander e Squirtle em Kanto!',
+      },
+    },
+  ];
+}
+
 export default function GameGalleryView({
   activeGameId,
   journeyStarted,
@@ -933,6 +996,8 @@ export default function GameGalleryView({
       ? getOrasStarterOptions(configuringGame.id)
       : configuringGame && (isSunMoonGame(configuringGame.id) || isUltraSunMoonGame(configuringGame.id))
       ? getAlolaStarterOptions(configuringGame.id)
+      : configuringGame && isLetsGoGame(configuringGame.id)
+      ? getLetsGoStarterOptions(configuringGame.id)
       : configuringGame && isYellowGame(configuringGame.id)
       ? YELLOW_STARTER_OPTIONS
       : configuringGame && isRedBlueGame(configuringGame.id)
@@ -998,6 +1063,8 @@ export default function GameGalleryView({
         ? getOrasStarterOptions(game.id)
         : isSunMoonGame(game.id) || isUltraSunMoonGame(game.id)
         ? getAlolaStarterOptions(game.id)
+        : isLetsGoGame(game.id)
+        ? getLetsGoStarterOptions(game.id)
         : isYellowGame(game.id)
         ? YELLOW_STARTER_OPTIONS
         : isRedBlueGame(game.id)
@@ -1817,6 +1884,10 @@ export default function GameGalleryView({
                       ? configuringGame.id === 'ultramoon'
                         ? 'Em Pokémon Ultra Moon o relógio é invertido em 12 horas! Enfrente Dawn Wings/Ultra Necrozma, o episódio Team Rainbow Rocket e acompanhe os 23 marcos em Objetivos & Marcos.'
                         : 'Em Pokémon Ultra Sun você vive a Alola expandida com Dusk Mane/Ultra Necrozma, o episódio Team Rainbow Rocket, Ultra Wormholes e 23 marcos em Objetivos & Marcos.'
+                      : isLetsGoGame(configuringGame.id)
+                      ? configuringGame.id === 'letsgoeevee'
+                        ? 'Em Let’s Go, Eevee! você começa sempre com o Eevee parceiro (com golpes exclusivos e sem evoluir), captura exclusivos como Bellsprout, Vulpix e Meowth e acompanha os 17 marcos e 153 espécies da Pokédex (incluindo Meltan e Melmetal).'
+                        : 'Em Let’s Go, Pikachu! você começa sempre com o Pikachu parceiro (com golpes exclusivos e sem evoluir), captura exclusivos como Oddish, Sandshrew e Growlithe e acompanha os 17 marcos e 153 espécies da Pokédex (incluindo Meltan e Melmetal).'
                       : isYellowGame(configuringGame.id)
                       ? 'Em Pokémon Yellow você começa sempre com Pikachu (que segue você fora da Pokébola e recusa Thunderstone), mas pode pegar Bulbasaur, Charmander e Squirtle ao longo de Kanto!'
                       : isRedBlueGame(configuringGame.id)

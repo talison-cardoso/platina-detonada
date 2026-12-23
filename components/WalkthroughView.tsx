@@ -344,6 +344,9 @@ const STARTER_EXTRA_ADVICE: Record<StarterId, Record<string, string>> = {
     'sm-cap-01': 'Popplio/Brionne facilita bastante contra Hala e a prova de Kiawe!',
     'sm-cap-07': 'Primarina (Água/Fada) é excelente contra o Totem Kommo-o no Vast Poni Canyon!',
   },
+  eevee: {
+    'lgpe-cap-04': 'Visite o Tamer nos Centros Pokémon de Cerulean, Celadon e Fuchsia para ensinar os 8 golpes exclusivos do Eevee!',
+  },
 };
 
 const STARTER_POKEMON_IDS: Record<StarterId, number> = {
@@ -369,6 +372,7 @@ const STARTER_POKEMON_IDS: Record<StarterId, number> = {
   rowlet: 722,
   litten: 725,
   popplio: 728,
+  eevee: 133,
 };
 
 const GYM_BADGE_ART: Record<string, { src: StaticImageData; alt: string }> = {

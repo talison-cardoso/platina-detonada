@@ -309,6 +309,28 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     totalAchievements: 23,
     targetPokedexCount: 403,
   },
+  {
+    id: 'letsgopikachu',
+    title: "Pokémon Let's Go, Pikachu!",
+    subtitle: 'Nintendo Switch · Kanto com Pikachu parceiro, Mega Evoluções e Objetivos & Marcos',
+    platform: 'Switch',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 17,
+    targetPokedexCount: 153,
+  },
+  {
+    id: 'letsgoeevee',
+    title: "Pokémon Let's Go, Eevee!",
+    subtitle: 'Nintendo Switch · Kanto com Eevee parceiro, Mega Evoluções e Objetivos & Marcos',
+    platform: 'Switch',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 17,
+    targetPokedexCount: 153,
+  },
 ];
 
 export function isHgssGame(gameId: string): boolean {
@@ -385,6 +407,10 @@ export function isSunMoonGame(gameId: string): boolean {
 
 export function isUltraSunMoonGame(gameId: string): boolean {
   return gameId === 'ultrasun' || gameId === 'ultramoon';
+}
+
+export function isLetsGoGame(gameId: string): boolean {
+  return gameId === 'letsgopikachu' || gameId === 'letsgoeevee';
 }
 
 export function isObjectivesGame(

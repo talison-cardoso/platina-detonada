@@ -138,6 +138,10 @@ function getGameShortName(gameId: string): string {
       return 'Ultra Sun';
     case 'ultramoon':
       return 'Ultra Moon';
+    case 'letsgopikachu':
+      return "Let's Go, Pikachu!";
+    case 'letsgoeevee':
+      return "Let's Go, Eevee!";
     case 'leafgreen':
       return 'LeafGreen';
     default:
