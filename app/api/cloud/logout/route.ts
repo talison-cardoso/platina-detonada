@@ -29,6 +29,7 @@ export async function POST(req: NextRequest) {
         .deleteOne({
           $or: [
             { tokenHash },
+            { pendingTokenHash: tokenHash },
             { prevTokenHash: tokenHash, prevTokenGraceUntil: { $gt: new Date() } },
           ],
         });

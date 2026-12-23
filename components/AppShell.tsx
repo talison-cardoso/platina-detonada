@@ -51,8 +51,6 @@ function ShellInner({ children }: { children: React.ReactNode }) {
 
       {showWorkspaceChrome && (
         <ProgressStrip
-          activeGameTitle={activeGame.title}
-          starter={progress.starter}
           completedSteps={progress.completedStepIds.length}
           totalSteps={totalSteps}
           caughtCount={progress.caughtPokemonIds.length}
@@ -62,8 +60,6 @@ function ShellInner({ children }: { children: React.ReactNode }) {
           raConnectedUsername={
             liveData?.configured ? liveData.username ?? progress.raUsername : ''
           }
-          showPokemonSprites={progress.showPokemonSprites}
-          spriteStyle={progress.spriteStyle}
           compactMode={progress.compactMode}
         />
       )}

@@ -1,15 +1,10 @@
 'use client';
 
-import { useState } from 'react';
-import Image from 'next/image';
 import { Award, Compass, ListChecks } from 'lucide-react';
 import CloudSyncIndicator from '@/components/CloudSyncIndicator';
 import { useAppTheme } from '@/hooks/useAppTheme';
-import { SpriteStyle, StarterId } from '@/lib/types';
 
 interface ProgressStripProps {
-  activeGameTitle: string;
-  starter: StarterId;
   completedSteps: number;
   totalSteps: number;
   caughtCount: number;
@@ -17,33 +12,10 @@ interface ProgressStripProps {
   achievementsDone: number;
   achievementsTotal: number;
   raConnectedUsername: string;
-  showPokemonSprites?: boolean;
-  spriteStyle?: SpriteStyle;
   compactMode?: boolean;
 }
 
-const STARTER_INFO: Record<StarterId, { pokemonId: number; name: string }> = {
-  bulbasaur: { pokemonId: 1, name: 'Bulbasaur' },
-  charmander: { pokemonId: 4, name: 'Charmander' },
-  squirtle: { pokemonId: 7, name: 'Squirtle' },
-  pikachu: { pokemonId: 25, name: 'Pikachu' },
-  chikorita: { pokemonId: 152, name: 'Chikorita' },
-  cyndaquil: { pokemonId: 155, name: 'Cyndaquil' },
-  totodile: { pokemonId: 158, name: 'Totodile' },
-  treecko: { pokemonId: 252, name: 'Treecko' },
-  torchic: { pokemonId: 255, name: 'Torchic' },
-  mudkip: { pokemonId: 258, name: 'Mudkip' },
-  turtwig: { pokemonId: 387, name: 'Turtwig' },
-  chimchar: { pokemonId: 390, name: 'Chimchar' },
-  piplup: { pokemonId: 393, name: 'Piplup' },
-  snivy: { pokemonId: 495, name: 'Snivy' },
-  tepig: { pokemonId: 498, name: 'Tepig' },
-  oshawott: { pokemonId: 501, name: 'Oshawott' },
-};
-
 export default function ProgressStrip({
-  activeGameTitle,
-  starter,
   completedSteps,
   totalSteps,
   caughtCount,
@@ -51,11 +23,8 @@ export default function ProgressStrip({
   achievementsDone,
   achievementsTotal,
   raConnectedUsername,
-  showPokemonSprites = true,
-  spriteStyle = 'gba',
   compactMode = false,
 }: ProgressStripProps) {
-  const [imgFailedKey, setImgFailedKey] = useState<string | null>(null);
   const { themeId, tokens } = useAppTheme();
   const isVibrant = themeId === 'vibrant';
 
@@ -67,14 +36,6 @@ export default function ProgressStrip({
       : 0;
   const overallPct = Math.round((stepPct + achPct) / 2);
 
-  const starterMeta = STARTER_INFO[starter] ?? STARTER_INFO.bulbasaur;
-  const spriteKey = `${starterMeta.pokemonId}-${spriteStyle}`;
-  const spriteSrc =
-    spriteStyle === 'artwork'
-      ? `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${starterMeta.pokemonId}.png`
-      : `/api/sprite?id=${starterMeta.pokemonId}`;
-  const showSprite = showPokemonSprites && imgFailedKey !== spriteKey;
-
   return (
     <section
       aria-label="Resumo do progresso"
@@ -85,48 +46,9 @@ export default function ProgressStrip({
           compactMode ? 'py-2' : 'py-2.5'
         }`}
       >
-        <div className="flex flex-col gap-2 lg:flex-row lg:items-center lg:justify-between">
-          {/* Active Game & Starter Surface */}
-          <div
-            className={`inline-flex items-center gap-2.5 self-start max-w-full ${tokens.progressStrip.starterPill}`}
-          >
-            <div
-              className={`flex h-6 w-6 shrink-0 items-center justify-center overflow-hidden ${tokens.progressStrip.starterFrame}`}
-            >
-              {showSprite ? (
-                <Image
-                  src={spriteSrc}
-                  alt={starterMeta.name}
-                  width={24}
-                  height={24}
-                  unoptimized
-                  referrerPolicy="no-referrer"
-                  onError={() => setImgFailedKey(spriteKey)}
-                  className={`h-5 w-5 object-contain ${
-                    spriteStyle === 'gba' ? '[image-rendering:pixelated]' : ''
-                  }`}
-                />
-              ) : (
-                <span className="font-mono text-[9px] font-bold text-slate-500">
-                  #{starterMeta.pokemonId}
-                </span>
-              )}
-            </div>
-            <p className="truncate text-xs text-slate-500 whitespace-nowrap">
-              <span className="font-semibold text-slate-900">
-                {activeGameTitle}
-              </span>
-              <span aria-hidden="true" className="mx-1.5 text-slate-300">
-                ·
-              </span>
-              <span className={isVibrant ? 'font-semibold text-emerald-700' : ''}>
-                Inicial: {starterMeta.name}
-              </span>
-            </p>
-          </div>
-
+        <div className="flex flex-col gap-1.5 sm:flex-row sm:items-center sm:justify-between text-xs">
           {/* 4 Structured Progress Metrics */}
-          <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:items-center gap-1.5 sm:gap-2 text-xs">
+          <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:items-center gap-1.5 sm:gap-2">
             <div
               className={`inline-flex items-center justify-between sm:justify-start gap-1.5 whitespace-nowrap min-w-0 ${tokens.progressStrip.metricPill}`}
             >
@@ -200,9 +122,9 @@ export default function ProgressStrip({
                 </span>
               </div>
             </div>
-
-            <CloudSyncIndicator variant="inline" />
           </div>
+
+          <CloudSyncIndicator variant="inline" />
         </div>
       </div>
     </section>

@@ -299,3 +299,8 @@ export type CloudSyncStatus =
   | 'synced'
   | 'conflict'
   | 'error';
+
+export interface CloudRestoreIssue {
+  reason: 'missing_cookie' | 'session_invalid' | 'forbidden' | 'transient';
+  message: string;
+}

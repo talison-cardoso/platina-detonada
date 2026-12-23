@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import {
+  PENDING_ROTATION_REISSUE_MS,
+  REFRESH_TOKEN_ROTATION_INTERVAL_MS,
   REFRESH_TOKEN_TTL_SECONDS,
   buildClearRefreshCookieHeader,
   buildRefreshCookieHeader,
@@ -19,14 +21,13 @@ import {
   isMongoConfigured,
 } from '@/lib/mongodb';
 
-const CONCURRENT_TAB_ROTATION_GRACE_MS = 15_000;
-
 function unauthorizedWithClearedCookie(
   req: NextRequest,
   error: string,
+  code: 'MISSING_COOKIE' | 'SESSION_INVALID',
   clearCookie = true
 ) {
-  const res = NextResponse.json({ error }, { status: 401 });
+  const res = NextResponse.json({ error, code }, { status: 401 });
   if (clearCookie) {
     res.headers.append('Set-Cookie', buildClearRefreshCookieHeader(req));
   }
@@ -46,7 +47,10 @@ export async function POST(req: NextRequest) {
 
   if (!verifyCookieCsrfRequest(req)) {
     return NextResponse.json(
-      { error: 'Requisição de renovação de sessão rejeitada.' },
+      {
+        error: 'Requisição de renovação de sessão rejeitada.',
+        code: 'CSRF_REJECTED',
+      },
       { status: 403 }
     );
   }
@@ -56,6 +60,7 @@ export async function POST(req: NextRequest) {
     return unauthorizedWithClearedCookie(
       req,
       'Sessão não encontrada.',
+      'MISSING_COOKIE',
       hasRawRefreshCookie(req)
     );
   }
@@ -67,47 +72,140 @@ export async function POST(req: NextRequest) {
     );
     const tokenHash = hashRefreshToken(rawToken);
     const now = new Date();
-    const nextRawToken = generateRefreshToken();
-    const nextTokenHash = hashRefreshToken(nextRawToken);
     const nextExpiresAt = new Date(
       now.getTime() + REFRESH_TOKEN_TTL_SECONDS * 1000
     );
-    const prevGraceUntil = new Date(
-      now.getTime() + CONCURRENT_TAB_ROTATION_GRACE_MS
-    );
 
-    // Atomically rotate the active session token on the same session record so sid stays stable
-    let sessionDoc = await refreshCol.findOneAndUpdate(
-      { tokenHash, expiresAt: { $gt: now } },
+    let sessionDoc: CloudRefreshTokenDocument | null = null;
+    let cookieTokenToSend: string | null = null;
+
+    // 1. If the browser presents the pending rotated token, it proved it persisted the cookie.
+    // Atomically promote it to the primary tokenHash and drop the previous hash.
+    const promoted = await refreshCol.findOneAndUpdate(
+      { pendingTokenHash: tokenHash, expiresAt: { $gt: now } },
       {
         $set: {
-          tokenHash: nextTokenHash,
-          prevTokenHash: tokenHash,
-          prevTokenGraceUntil: prevGraceUntil,
+          tokenHash,
+          tokenRotatedAt: now,
           lastUsedAt: now,
           expiresAt: nextExpiresAt,
+        },
+        $unset: {
+          pendingTokenHash: '',
+          pendingTokenIssuedAt: '',
+          prevTokenHash: '',
+          prevTokenGraceUntil: '',
         },
       },
       { returnDocument: 'after' }
     );
 
-    let issuedNewCookie = Boolean(sessionDoc);
+    if (promoted) {
+      sessionDoc = promoted;
+      cookieTokenToSend = rawToken;
+    } else {
+      // 2. Primary confirmed token hash: keep it valid until a newly rotated token is confirmed.
+      const existing = await refreshCol.findOne({
+        tokenHash,
+        expiresAt: { $gt: now },
+      });
 
-    // Allow concurrent tabs that loaded with the previous cookie within 15s to stay signed in
-    // without invalidating or overwriting the newly rotated cookie.
+      if (existing && existing._id) {
+        const lastRotatedMs = (
+          existing.tokenRotatedAt ?? existing.createdAt
+        ).getTime();
+        const needsRotation =
+          now.getTime() - lastRotatedMs >= REFRESH_TOKEN_ROTATION_INTERVAL_MS;
+
+        if (!needsRotation) {
+          sessionDoc = await refreshCol.findOneAndUpdate(
+            { _id: existing._id, tokenHash, expiresAt: { $gt: now } },
+            {
+              $set: {
+                lastUsedAt: now,
+                expiresAt: nextExpiresAt,
+              },
+            },
+            { returnDocument: 'after' }
+          );
+          cookieTokenToSend = rawToken;
+        } else {
+          const pendingStillFresh = Boolean(
+            existing.pendingTokenHash &&
+              existing.pendingTokenIssuedAt &&
+              now.getTime() - existing.pendingTokenIssuedAt.getTime() <
+                PENDING_ROTATION_REISSUE_MS
+          );
+
+          if (pendingStillFresh) {
+            // Another tab just started rotating within the last 30s; don't overwrite its cookie.
+            sessionDoc = await refreshCol.findOneAndUpdate(
+              { _id: existing._id, tokenHash, expiresAt: { $gt: now } },
+              {
+                $set: {
+                  lastUsedAt: now,
+                  expiresAt: nextExpiresAt,
+                },
+              },
+              { returnDocument: 'after' }
+            );
+            cookieTokenToSend = null;
+          } else {
+            // Stage a new token in pendingTokenHash while keeping tokenHash valid
+            // so a dropped response or closed tab never locks the user out overnight.
+            const nextRawToken = generateRefreshToken();
+            const nextTokenHash = hashRefreshToken(nextRawToken);
+            const expectedPendingFilter = existing.pendingTokenHash
+              ? { pendingTokenHash: existing.pendingTokenHash }
+              : { pendingTokenHash: { $exists: false } };
+            const staged = await refreshCol.findOneAndUpdate(
+              {
+                _id: existing._id,
+                tokenHash,
+                ...expectedPendingFilter,
+                expiresAt: { $gt: now },
+              },
+              {
+                $set: {
+                  pendingTokenHash: nextTokenHash,
+                  pendingTokenIssuedAt: now,
+                  lastUsedAt: now,
+                  expiresAt: nextExpiresAt,
+                },
+              },
+              { returnDocument: 'after' }
+            );
+            if (staged) {
+              sessionDoc = staged;
+              cookieTokenToSend = nextRawToken;
+            } else {
+              // Another tab raced ahead to stage or promote a rotated token.
+              sessionDoc = await refreshCol.findOne({
+                _id: existing._id,
+                expiresAt: { $gt: now },
+              });
+              cookieTokenToSend = null;
+            }
+          }
+        }
+      }
+    }
+
+    // 3. Backwards compatibility for sessions rotated by the previous single-phase logic
     if (!sessionDoc) {
       sessionDoc = await refreshCol.findOne({
         prevTokenHash: tokenHash,
         prevTokenGraceUntil: { $gt: now },
         expiresAt: { $gt: now },
       });
-      issuedNewCookie = false;
+      cookieTokenToSend = null;
     }
 
     if (!sessionDoc || !sessionDoc._id) {
       return unauthorizedWithClearedCookie(
         req,
         'Sessão inválida ou expirada.',
+        'SESSION_INVALID',
         true
       );
     }
@@ -124,6 +222,7 @@ export async function POST(req: NextRequest) {
       return unauthorizedWithClearedCookie(
         req,
         'Conta não encontrada.',
+        'SESSION_INVALID',
         true
       );
     }
@@ -147,10 +246,10 @@ export async function POST(req: NextRequest) {
       },
       { status: 200 }
     );
-    if (issuedNewCookie) {
+    if (cookieTokenToSend) {
       res.headers.append(
         'Set-Cookie',
-        buildRefreshCookieHeader(req, nextRawToken)
+        buildRefreshCookieHeader(req, cookieTokenToSend)
       );
     }
     return res;

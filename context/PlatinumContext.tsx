@@ -50,6 +50,7 @@ import {
   CloudActionResult,
   CloudAuthResult,
   CloudRegenerateResult,
+  CloudRestoreIssue,
   CloudSessionInfo,
   CloudSyncPayload,
   CloudSyncStatus,
@@ -113,6 +114,7 @@ interface PlatinumContextValue {
   newlyUnlockedTitles: string[];
   cloudConfigured: boolean | null;
   cloudSessionRestoring: boolean;
+  cloudRestoreIssue: CloudRestoreIssue | null;
   cloudUser: CloudUserSummary | null;
   cloudSyncStatus: CloudSyncStatus;
   cloudSyncVersion: number;
@@ -121,6 +123,7 @@ interface PlatinumContextValue {
   cloudConflictData: CloudSyncPayload | null;
   pendingRecoveryCode: string | null;
   clearPendingRecoveryCode: () => void;
+  retryCloudRestore: () => Promise<void>;
   authenticateCloud: (
     mode: 'login' | 'register' | 'recover',
     username: string,
@@ -189,6 +192,8 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
   // refresh token persists in an HttpOnly cookie rotated on /api/cloud/refresh
   const [cloudConfigured, setCloudConfigured] = useState<boolean | null>(null);
   const [cloudSessionRestoring, setCloudSessionRestoring] = useState(true);
+  const [cloudRestoreIssue, setCloudRestoreIssue] =
+    useState<CloudRestoreIssue | null>(null);
   const [cloudUser, setCloudUser] = useState<CloudUserSummary | null>(null);
   const [cloudSyncStatus, setCloudSyncStatus] =
     useState<CloudSyncStatus>('idle');
@@ -209,14 +214,28 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
   const cloudSyncInFlightRef = useRef<boolean>(false);
   const lastKeepaliveFlushKeyRef = useRef<string | null>(null);
   const reconcilingCloudRef = useRef<boolean>(false);
+  const cloudRestoreInFlightRef = useRef<boolean>(false);
   const lastCloudFocusCheckRef = useRef<number>(0);
   const lastBadgePrefChangedAtRef = useRef<number>(0);
   const refreshPromiseRef = useRef<
-    Promise<{
-      token: string;
-      user: CloudUserSummary;
-      cloudData: CloudSyncPayload | null;
-    } | null> | null
+    Promise<
+      | {
+          ok: true;
+          token: string;
+          user: CloudUserSummary;
+          cloudData: CloudSyncPayload | null;
+        }
+      | {
+          ok: false;
+          reason:
+            | 'missing_cookie'
+            | 'session_invalid'
+            | 'forbidden'
+            | 'transient'
+            | 'unconfigured';
+          error?: string;
+        }
+    > | null
   >(null);
 
   useEffect(() => {
@@ -768,42 +787,130 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
     [setSyncedVersion]
   );
 
-  const requestCloudRefresh = useCallback(async () => {
+  const requestCloudRefreshDetailed = useCallback(async () => {
     if (refreshPromiseRef.current) {
       return refreshPromiseRef.current;
     }
 
     const promise = runWithCloudLock('pokeplatina-cloud-refresh', async () => {
+      const retryDelaysMs = [0, 800, 2000];
       try {
-        const res = await fetch('/api/cloud/refresh', {
-          method: 'POST',
-          credentials: 'include',
-          cache: 'no-store',
-          headers: {
-            'X-Requested-With': 'XMLHttpRequest',
-          },
-        });
-        if (!res.ok) {
-          return null;
+        for (let attempt = 0; attempt < retryDelaysMs.length; attempt += 1) {
+          const waitMs = retryDelaysMs[attempt];
+          if (waitMs > 0) {
+            await new Promise((resolve) => window.setTimeout(resolve, waitMs));
+          }
+
+          try {
+            const res = await fetch('/api/cloud/refresh', {
+              method: 'POST',
+              credentials: 'include',
+              cache: 'no-store',
+              headers: {
+                'X-Requested-With': 'XMLHttpRequest',
+              },
+            });
+
+            if (res.status === 503) {
+              const payload = (await res.json().catch(() => null)) as {
+                configured?: boolean;
+                error?: string;
+              } | null;
+              if (payload?.configured === false) {
+                return {
+                  ok: false as const,
+                  reason: 'unconfigured' as const,
+                  error: payload.error,
+                };
+              }
+              if (attempt < retryDelaysMs.length - 1) continue;
+              return {
+                ok: false as const,
+                reason: 'transient' as const,
+                error: payload?.error,
+              };
+            }
+
+            if (
+              res.status === 500 ||
+              res.status === 502 ||
+              res.status === 504
+            ) {
+              if (attempt < retryDelaysMs.length - 1) continue;
+              const payload = (await res.json().catch(() => null)) as {
+                error?: string;
+              } | null;
+              return {
+                ok: false as const,
+                reason: 'transient' as const,
+                error: payload?.error,
+              };
+            }
+
+            if (res.status === 403) {
+              const payload = (await res.json().catch(() => null)) as {
+                error?: string;
+              } | null;
+              return {
+                ok: false as const,
+                reason: 'forbidden' as const,
+                error: payload?.error,
+              };
+            }
+
+            if (res.status === 401) {
+              const payload = (await res.json().catch(() => null)) as {
+                code?: string;
+                error?: string;
+              } | null;
+              const reason =
+                payload?.code === 'MISSING_COOKIE'
+                  ? ('missing_cookie' as const)
+                  : ('session_invalid' as const);
+              return {
+                ok: false as const,
+                reason,
+                error: payload?.error,
+              };
+            }
+
+            if (!res.ok) {
+              return {
+                ok: false as const,
+                reason: 'transient' as const,
+              };
+            }
+
+            const data = (await res.json()) as {
+              token?: string;
+              user?: CloudUserSummary;
+              cloudData?: CloudSyncPayload | null;
+            };
+            if (!data.token || !data.user) {
+              return {
+                ok: false as const,
+                reason: 'transient' as const,
+              };
+            }
+            cloudTokenRef.current = data.token;
+            cloudUserRef.current = data.user;
+            setCloudUser(data.user);
+            setCloudRestoreIssue(null);
+            return {
+              ok: true as const,
+              token: data.token,
+              user: data.user,
+              cloudData: data.cloudData ?? null,
+            };
+          } catch {
+            if (attempt < retryDelaysMs.length - 1) continue;
+            return {
+              ok: false as const,
+              reason: 'transient' as const,
+            };
+          }
         }
-        const data = (await res.json()) as {
-          token?: string;
-          user?: CloudUserSummary;
-          cloudData?: CloudSyncPayload | null;
-        };
-        if (!data.token || !data.user) {
-          return null;
-        }
-        cloudTokenRef.current = data.token;
-        cloudUserRef.current = data.user;
-        setCloudUser(data.user);
-        return {
-          token: data.token,
-          user: data.user,
-          cloudData: data.cloudData ?? null,
-        };
-      } catch {
-        return null;
+        return { ok: false as const, reason: 'transient' as const };
       } finally {
         refreshPromiseRef.current = null;
       }
@@ -812,6 +919,11 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
     refreshPromiseRef.current = promise;
     return promise;
   }, []);
+
+  const requestCloudRefresh = useCallback(async () => {
+    const result = await requestCloudRefreshDetailed();
+    return result.ok ? result : null;
+  }, [requestCloudRefreshDetailed]);
 
   const applyCloudPayloadLocally = useCallback(
     (cloudData: CloudSyncPayload, usernameOverride?: string) => {
@@ -986,11 +1098,17 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
               });
 
             let res = await sendPut(curToken);
+            let transientRefreshFailure = false;
             if (res.status === 401 && !options?.keepalive) {
-              const refreshed = await requestCloudRefresh();
-              if (refreshed?.token) {
-                curToken = refreshed.token;
+              const refreshResult = await requestCloudRefreshDetailed();
+              if (refreshResult.ok) {
+                curToken = refreshResult.token;
                 res = await sendPut(curToken);
+              } else if (
+                refreshResult.reason === 'transient' ||
+                refreshResult.reason === 'forbidden'
+              ) {
+                transientRefreshFailure = true;
               }
             }
 
@@ -1004,6 +1122,13 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
             };
 
             if (res.status === 401) {
+              if (transientRefreshFailure) {
+                setCloudSyncStatus('error');
+                setCloudError(
+                  'Não foi possível renovar sua sessão agora. Verifique sua conexão e tente novamente.'
+                );
+                return false;
+              }
               cloudTokenRef.current = null;
               cloudUserRef.current = null;
               setCloudUser(null);
@@ -1153,7 +1278,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
     [
       applyCloudPayloadLocally,
       persistSyncedCloudMeta,
-      requestCloudRefresh,
+      requestCloudRefreshDetailed,
       runAutoMergeLocally,
       setSyncedVersion,
     ]
@@ -1315,49 +1440,111 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
     ]
   );
 
-  // Check whether MongoDB Atlas is configured and silently restore persisted HttpOnly session
-  useEffect(() => {
-    let cancelled = false;
+  const runCloudRestore = useCallback(async () => {
+    if (cloudRestoreInFlightRef.current) return;
+    cloudRestoreInFlightRef.current = true;
+    setCloudSessionRestoring(true);
+    setCloudRestoreIssue(null);
 
-    const initCloud = async () => {
-      try {
-        const res = await fetch('/api/cloud/status', { cache: 'no-store' });
-        const data = (await res.json()) as { configured?: boolean };
-        if (cancelled) return;
-
-        const configured = Boolean(data.configured);
-        setCloudConfigured(configured);
-        if (!configured) {
-          return;
-        }
-
-        const restored = await requestCloudRefresh();
-        if (cancelled || !restored) {
-          return;
-        }
-
-        await reconcileAuthenticatedSession(
-          'restore',
-          restored.token,
-          restored.cloudData,
-          restored.user.username
-        );
-      } catch {
-        if (!cancelled) {
-          setCloudConfigured(false);
-        }
-      } finally {
-        if (!cancelled) {
-          setCloudSessionRestoring(false);
+    try {
+      let statusRes: Response | null = null;
+      for (let attempt = 0; attempt < 2; attempt += 1) {
+        try {
+          statusRes = await fetch('/api/cloud/status', { cache: 'no-store' });
+          break;
+        } catch {
+          if (attempt === 0) {
+            await new Promise((resolve) => window.setTimeout(resolve, 600));
+          }
         }
       }
-    };
 
-    void initCloud();
-    return () => {
-      cancelled = true;
+      if (!statusRes || !statusRes.ok) {
+        setCloudRestoreIssue({
+          reason: 'transient',
+          message:
+            'Não foi possível verificar sua sessão agora (servidor ou internet indisponível). Tente reconectar em instantes.',
+        });
+        return;
+      }
+
+      const data = (await statusRes.json()) as { configured?: boolean };
+      const configured = Boolean(data.configured);
+      setCloudConfigured(configured);
+      if (!configured) {
+        return;
+      }
+
+      const restored = await requestCloudRefreshDetailed();
+      if (!restored.ok) {
+        if (restored.reason === 'unconfigured') {
+          setCloudConfigured(false);
+          return;
+        }
+        if (restored.reason === 'transient') {
+          setCloudRestoreIssue({
+            reason: 'transient',
+            message:
+              'Não foi possível restaurar sua sessão salva agora devido a uma falha temporária de conexão com o servidor.',
+          });
+          return;
+        }
+        if (restored.reason === 'forbidden') {
+          setCloudRestoreIssue({
+            reason: 'forbidden',
+            message:
+              'O navegador recusou a verificação de origem ao restaurar a sessão. Recarregue a página ou entre novamente.',
+          });
+          return;
+        }
+        const hadLocalMeta = readCloudSyncMeta() !== null;
+        if (hadLocalMeta) {
+          setCloudRestoreIssue(
+            restored.reason === 'missing_cookie'
+              ? {
+                  reason: 'missing_cookie',
+                  message:
+                    'Não encontramos o cookie de sessão neste navegador. Se você entrou pelo preview ou em outro endereço, ou se o navegador bloqueou cookies, entre novamente.',
+                }
+              : {
+                  reason: 'session_invalid',
+                  message:
+                    'Sua sessão anterior expirou ou foi encerrada em outro dispositivo. Entre novamente para sincronizar.',
+                }
+          );
+        }
+        return;
+      }
+
+      setCloudRestoreIssue(null);
+      await reconcileAuthenticatedSession(
+        'restore',
+        restored.token,
+        restored.cloudData,
+        restored.user.username
+      );
+    } finally {
+      cloudRestoreInFlightRef.current = false;
+      setCloudSessionRestoring(false);
+    }
+  }, [reconcileAuthenticatedSession, requestCloudRefreshDetailed]);
+
+  // Check whether MongoDB Atlas is configured and silently restore persisted HttpOnly session
+  useEffect(() => {
+    void runCloudRestore();
+  }, [runCloudRestore]);
+
+  // Retry session restoration automatically when connectivity returns after a transient error
+  useEffect(() => {
+    if (cloudUser || cloudRestoreIssue?.reason !== 'transient') return;
+    const handleOnline = () => {
+      void runCloudRestore();
     };
-  }, [reconcileAuthenticatedSession, requestCloudRefresh]);
+    window.addEventListener('online', handleOnline);
+    return () => {
+      window.removeEventListener('online', handleOnline);
+    };
+  }, [cloudRestoreIssue, cloudUser, runCloudRestore]);
 
   const callAuthenticatedCloudFetch = useCallback(
     async (
@@ -1584,6 +1771,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
         cloudTokenRef.current = data.token;
         cloudUserRef.current = data.user;
         setCloudUser(data.user);
+        setCloudRestoreIssue(null);
         if (data.recoveryCode) {
           setPendingRecoveryCode(data.recoveryCode);
         }
@@ -1734,6 +1922,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
       clearCloudSyncMeta({ broadcast: options?.broadcast });
       setSyncedVersion(0);
       setCloudUser(null);
+      setCloudRestoreIssue(null);
       setCloudConflictData(null);
       setCloudLastSyncedAt(null);
       setCloudError(null);
@@ -2242,6 +2431,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
         newlyUnlockedTitles,
         cloudConfigured,
         cloudSessionRestoring,
+        cloudRestoreIssue,
         cloudUser,
         cloudSyncStatus,
         cloudSyncVersion,
@@ -2250,6 +2440,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
         cloudConflictData,
         pendingRecoveryCode,
         clearPendingRecoveryCode,
+        retryCloudRestore: runCloudRestore,
         authenticateCloud,
         resolveCloudConflict,
         syncCloudNow,

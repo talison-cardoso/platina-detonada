@@ -27,6 +27,9 @@ export interface CloudRefreshTokenDocument {
   _id?: ObjectId;
   userId: ObjectId;
   tokenHash: string;
+  pendingTokenHash?: string;
+  pendingTokenIssuedAt?: Date;
+  tokenRotatedAt?: Date;
   prevTokenHash?: string;
   prevTokenGraceUntil?: Date;
   deviceLabel?: string;
@@ -141,6 +144,7 @@ export async function getMongoDb(): Promise<Db> {
         .collection<CloudSaveDocument>('cloud_saves')
         .createIndex({ userId: 1 }, { unique: true }),
       refreshTokensCol.createIndex({ tokenHash: 1 }, { unique: true }),
+      refreshTokensCol.createIndex({ pendingTokenHash: 1 }, { sparse: true }),
       refreshTokensCol.createIndex({ prevTokenHash: 1 }, { sparse: true }),
       refreshTokensCol.createIndex({ userId: 1, createdAt: -1 }),
       refreshTokensCol.createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 }),

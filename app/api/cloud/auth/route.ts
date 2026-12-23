@@ -3,6 +3,8 @@ import { ObjectId } from 'mongodb';
 import {
   buildRefreshCookieHeader,
   checkRateLimit,
+  deleteMatchingSessionForCookie,
+  extractRefreshCookie,
   formatCloudPayloadResponse,
   generateRecoveryCode,
   hashPassword,
@@ -326,6 +328,12 @@ export async function POST(req: NextRequest) {
         { status: 401 }
       );
     }
+
+    await deleteMatchingSessionForCookie(
+      db,
+      userDoc._id,
+      extractRefreshCookie(req)
+    );
 
     const [saveDoc, issuedSession] = await Promise.all([
       savesCol.findOne({ userId: userDoc._id }),

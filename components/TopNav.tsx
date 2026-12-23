@@ -1,5 +1,6 @@
 'use client';
 
+import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -22,6 +23,25 @@ interface TopNavProps {
   showPokemonSprites?: boolean;
   spriteStyle?: SpriteStyle;
 }
+
+const STARTER_INFO: Record<StarterId, { pokemonId: number; name: string }> = {
+  bulbasaur: { pokemonId: 1, name: 'Bulbasaur' },
+  charmander: { pokemonId: 4, name: 'Charmander' },
+  squirtle: { pokemonId: 7, name: 'Squirtle' },
+  pikachu: { pokemonId: 25, name: 'Pikachu' },
+  chikorita: { pokemonId: 152, name: 'Chikorita' },
+  cyndaquil: { pokemonId: 155, name: 'Cyndaquil' },
+  totodile: { pokemonId: 158, name: 'Totodile' },
+  treecko: { pokemonId: 252, name: 'Treecko' },
+  torchic: { pokemonId: 255, name: 'Torchic' },
+  mudkip: { pokemonId: 258, name: 'Mudkip' },
+  turtwig: { pokemonId: 387, name: 'Turtwig' },
+  chimchar: { pokemonId: 390, name: 'Chimchar' },
+  piplup: { pokemonId: 393, name: 'Piplup' },
+  snivy: { pokemonId: 495, name: 'Snivy' },
+  tepig: { pokemonId: 498, name: 'Tepig' },
+  oshawott: { pokemonId: 501, name: 'Oshawott' },
+};
 
 const JOURNEY_NAV_ITEMS = [
   {
@@ -60,7 +80,12 @@ const JOURNEY_NAV_ITEMS = [
 export default function TopNav({
   journeyStarted,
   expertMode = false,
+  activeGameTitle,
+  starter = 'bulbasaur',
+  showPokemonSprites = true,
+  spriteStyle = 'gba',
 }: TopNavProps) {
+  const [imgFailedKey, setImgFailedKey] = useState<string | null>(null);
   const pathname = usePathname();
   const { themeId, tokens } = useAppTheme();
   const isVibrant = themeId === 'vibrant';
@@ -68,33 +93,100 @@ export default function TopNav({
   const isSettings = pathname === '/settings';
   const showJourneyTabs = journeyStarted && !isHome;
 
+  const starterMeta = STARTER_INFO[starter] ?? STARTER_INFO.bulbasaur;
+  const spriteKey = `${starterMeta.pokemonId}-${spriteStyle}`;
+  const spriteSrc =
+    spriteStyle === 'artwork'
+      ? `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${starterMeta.pokemonId}.png`
+      : `/api/sprite?id=${starterMeta.pokemonId}`;
+  const showSprite = showPokemonSprites && imgFailedKey !== spriteKey;
+  const displayGameTitle =
+    activeGameTitle?.replace(/^Pokémon\s+/i, '').trim() || 'Platina';
+
   return (
     <header className={`sticky top-0 z-40 ${tokens.nav.header}`}>
-      <div className="mx-auto flex h-14 sm:h-16 max-w-[1360px] items-center justify-between gap-3 lg:gap-8 px-4 sm:px-6">
-        {/* Desktop & Mobile Brand Logo */}
-        <Link
-          href="/"
-          aria-label="Platina Detonada — Início"
-          className="inline-flex items-center whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 rounded-lg"
-        >
-          <Image
-            src="/icons/logo-topbar-light.svg"
-            alt="Platina Detonada"
-            width={182}
-            height={36}
-            priority
-            unoptimized
-            className="h-7 sm:h-8 lg:h-9 w-auto shrink-0 object-contain"
-          />
-        </Link>
+      <div className="mx-auto flex h-14 sm:h-16 max-w-[1360px] items-center justify-between gap-2.5 md:gap-4 xl:gap-6 px-4 sm:px-6">
+        {/* Desktop & Mobile Brand Logo (full logo on home/no-save; compact icon + game + starter when save is active) */}
+        {showJourneyTabs ? (
+          <Link
+            href="/"
+            aria-label={`Platina Detonada — ${activeGameTitle ?? displayGameTitle} · Inicial: ${starterMeta.name} · Ir para início`}
+            className="inline-flex items-center gap-2 sm:gap-2.5 min-w-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 rounded-lg"
+          >
+            <Image
+              src="/icons/icon.svg"
+              alt="Platina Detonada"
+              width={32}
+              height={32}
+              priority
+              unoptimized
+              className="h-7 w-7 sm:h-8 sm:w-8 shrink-0 object-contain"
+            />
+            <span className="inline-flex items-center gap-1.5 min-w-0 text-xs sm:text-[13px]">
+              <span className="font-display font-bold tracking-tight text-slate-900 truncate">
+                {displayGameTitle}
+              </span>
+              <span aria-hidden="true" className="text-slate-300 shrink-0">
+                •
+              </span>
+              <span className="inline-flex items-center gap-1.5 min-w-0">
+                <span
+                  className={`flex h-5 w-5 sm:h-6 sm:w-6 shrink-0 items-center justify-center overflow-hidden ${tokens.progressStrip.starterFrame}`}
+                >
+                  {showSprite ? (
+                    <Image
+                      src={spriteSrc}
+                      alt={starterMeta.name}
+                      width={24}
+                      height={24}
+                      unoptimized
+                      referrerPolicy="no-referrer"
+                      onError={() => setImgFailedKey(spriteKey)}
+                      className={`h-4 w-4 sm:h-5 sm:w-5 object-contain ${
+                        spriteStyle === 'gba' ? '[image-rendering:pixelated]' : ''
+                      }`}
+                    />
+                  ) : (
+                    <span className="font-mono text-[9px] font-bold text-slate-500">
+                      #{starterMeta.pokemonId}
+                    </span>
+                  )}
+                </span>
+                <span
+                  className={`truncate font-semibold ${
+                    isVibrant ? 'text-emerald-700' : 'text-slate-600'
+                  }`}
+                >
+                  {starterMeta.name}
+                </span>
+              </span>
+            </span>
+          </Link>
+        ) : (
+          <Link
+            href="/"
+            aria-label="Platina Detonada — Início"
+            className="inline-flex items-center whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 rounded-lg"
+          >
+            <Image
+              src="/icons/logo-topbar-light.svg"
+              alt="Platina Detonada"
+              width={182}
+              height={36}
+              priority
+              unoptimized
+              className="h-7 sm:h-8 lg:h-9 w-auto shrink-0 object-contain"
+            />
+          </Link>
+        )}
 
         {showJourneyTabs ? (
           <nav
             aria-label="Navegação principal"
-            className={`hidden md:flex h-full items-center ${
+            className={`hidden md:flex h-full items-center shrink-0 ${
               isVibrant
-                ? 'gap-1.5 lg:gap-2.5 xl:gap-3.5'
-                : 'gap-3.5 lg:gap-5 xl:gap-7'
+                ? 'gap-1.5 lg:gap-2 xl:gap-3'
+                : 'gap-3.5 lg:gap-4 xl:gap-6'
             }`}
           >
             {JOURNEY_NAV_ITEMS.map((item) => {
@@ -117,8 +209,8 @@ export default function TopNav({
                     }`}
                     aria-hidden="true"
                   />
-                  <span className="hidden lg:inline">{resolvedFull}</span>
-                  <span className="lg:hidden">{item.shortLabel}</span>
+                  <span className="hidden xl:inline">{resolvedFull}</span>
+                  <span className="xl:hidden">{item.shortLabel}</span>
                   {isActive && tokens.nav.showUnderline && (
                     <span
                       aria-hidden="true"

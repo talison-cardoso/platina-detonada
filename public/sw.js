@@ -1,4 +1,4 @@
-const SW_VERSION = 'v9';
+const SW_VERSION = 'v10';
 const STATIC_CACHE = `platina-detonada-static-${SW_VERSION}`;
 const PAGE_CACHE = `platina-detonada-pages-${SW_VERSION}`;
 const ASSET_CACHE = `platina-detonada-assets-${SW_VERSION}`;
@@ -164,7 +164,12 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 4. API Routes: Network-First (no-store) with Offline Cache Fallback
+  // 4. API Routes: Never intercept or cache authenticated cloud endpoints
+  if (url.pathname.startsWith('/api/cloud/')) {
+    return;
+  }
+
+  // Network-First (no-store) with Offline Cache Fallback for non-cloud API routes
   if (url.pathname.startsWith('/api/')) {
     event.respondWith(
       fetch(request, { cache: 'no-store' })

@@ -53,6 +53,7 @@ export default function CloudSyncCard({
     savesByGameId,
     cloudConfigured,
     cloudSessionRestoring,
+    cloudRestoreIssue,
     cloudUser,
     cloudSyncStatus,
     cloudSyncVersion,
@@ -61,6 +62,7 @@ export default function CloudSyncCard({
     cloudConflictData,
     pendingRecoveryCode,
     clearPendingRecoveryCode,
+    retryCloudRestore,
     authenticateCloud,
     resolveCloudConflict,
     syncCloudNow,
@@ -648,6 +650,44 @@ export default function CloudSyncCard({
               </div>
             ) : !cloudUser ? (
               <div className="space-y-4">
+                {cloudRestoreIssue && (
+                  <div
+                    role="status"
+                    className={`rounded-xl p-3.5 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between text-xs leading-relaxed ${
+                      cloudRestoreIssue.reason === 'transient'
+                        ? isVibrant
+                          ? 'border-2 border-amber-600/70 bg-amber-50/80 text-amber-950'
+                          : 'border border-amber-200 bg-amber-50/70 text-amber-900'
+                        : isVibrant
+                        ? 'border-2 border-slate-300 bg-slate-50 text-slate-800'
+                        : 'border border-slate-200 bg-slate-50/80 text-slate-700'
+                    }`}
+                  >
+                    <span className="inline-flex items-start gap-2 min-w-0">
+                      <AlertTriangle
+                        className={`h-4 w-4 shrink-0 mt-0.5 ${
+                          cloudRestoreIssue.reason === 'transient'
+                            ? 'text-amber-600'
+                            : 'text-slate-500'
+                        }`}
+                        aria-hidden="true"
+                      />
+                      <span>{cloudRestoreIssue.message}</span>
+                    </span>
+                    {(cloudRestoreIssue.reason === 'transient' ||
+                      cloudRestoreIssue.reason === 'forbidden') && (
+                      <button
+                        type="button"
+                        onClick={() => void retryCloudRestore()}
+                        className={`inline-flex items-center justify-center gap-1.5 shrink-0 self-start sm:self-auto min-h-[36px] ${tokens.controls.buttonOutline}`}
+                      >
+                        <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Tentar reconectar</span>
+                      </button>
+                    )}
+                  </div>
+                )}
+
                 <div
                   role="tablist"
                   aria-label="Opções de acesso à sincronização em nuvem"

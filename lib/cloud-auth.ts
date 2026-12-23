@@ -38,7 +38,9 @@ const RECOVERY_CODE_NORMALIZED_REGEX = new RegExp(
 );
 
 export const ACCESS_TOKEN_TTL_SECONDS = 60 * 15; // 15 minutes
-export const REFRESH_TOKEN_TTL_SECONDS = 60 * 60 * 24 * 10; // 10 days
+export const REFRESH_TOKEN_TTL_SECONDS = 60 * 60 * 24 * 10; // 10 days (sliding)
+export const REFRESH_TOKEN_ROTATION_INTERVAL_MS = 1000 * 60 * 60 * 24; // Rotate every 24h once confirmed
+export const PENDING_ROTATION_REISSUE_MS = 1000 * 30; // Wait 30s before replacing an unconfirmed rotated token
 export const REFRESH_COOKIE_NAME = 'pokeplatina_rt';
 const MAX_REFRESH_TOKENS_PER_USER = 10;
 const BCRYPT_ROUNDS = 12;
@@ -420,10 +422,14 @@ export function buildRefreshCookieHeader(
   req: NextRequest,
   rawToken: string
 ): string {
+  const expiresAt = new Date(
+    Date.now() + REFRESH_TOKEN_TTL_SECONDS * 1000
+  ).toUTCString();
   const parts = [
     `${REFRESH_COOKIE_NAME}=${rawToken}`,
     'Path=/api/cloud',
     `Max-Age=${REFRESH_TOKEN_TTL_SECONDS}`,
+    `Expires=${expiresAt}`,
     'HttpOnly',
   ];
   if (isHttpsRequest(req)) {
@@ -439,6 +445,7 @@ export function buildClearRefreshCookieHeader(req: NextRequest): string {
     `${REFRESH_COOKIE_NAME}=`,
     'Path=/api/cloud',
     'Max-Age=0',
+    'Expires=Thu, 01 Jan 1970 00:00:00 GMT',
     'HttpOnly',
   ];
   if (isHttpsRequest(req)) {
@@ -591,6 +598,7 @@ export async function issueRefreshTokenForUser(
     _id: sessionId,
     userId,
     tokenHash,
+    tokenRotatedAt: now,
     deviceLabel,
     createdAt: now,
     lastUsedAt: now,
@@ -610,6 +618,25 @@ export async function issueRefreshTokenForUser(
   }
 
   return { rawToken, sessionIdHex: sessionId.toHexString() };
+}
+
+export async function deleteMatchingSessionForCookie(
+  db: Db,
+  userId: ObjectId,
+  rawToken: string | null
+): Promise<void> {
+  if (!rawToken) return;
+  const tokenHash = hashRefreshToken(rawToken);
+  await db
+    .collection<CloudRefreshTokenDocument>('cloud_refresh_tokens')
+    .deleteMany({
+      userId,
+      $or: [
+        { tokenHash },
+        { pendingTokenHash: tokenHash },
+        { prevTokenHash: tokenHash },
+      ],
+    });
 }
 
 export function isObjectIdHex(value: string): boolean {
