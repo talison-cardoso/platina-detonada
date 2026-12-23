@@ -532,4 +532,56 @@ export const GAME_INFO_BY_ID: Record<string, GameInfoDetails> = {
       'Em White 2, a Rota 4 preserva ruínas antigas do deserto, enquanto em Black 2 ela se tornou uma área urbana moderna.',
     ],
   },
+  x: {
+    generation: '6ª Geração',
+    releaseJapan: '12 out 2013',
+    releaseWest: '12 out 2013 (Mundial)',
+    region: 'Kalos',
+    badges: '8 Insígnias + Objetivos & Marcos',
+    pokedex: '457 (Kalos: Central, Costeira e Montanha)',
+    developer: 'Game Freak',
+    director: 'Junichi Masuda',
+    playtime: '35–45h (Pós-game 70h+)',
+    overview:
+      'Estreia da série principal em 3D no Nintendo 3DS. Apresenta a região de Kalos, inspirada na França, o tipo Fada (Fairy), as Mega Evoluções, o lendário Xerneas e o modo de acompanhamento por Objetivos & Marcos.',
+    highlights: [
+      'Primeiro título da série principal com lançamento mundial simultâneo e gráficos totalmente em 3D.',
+      'Introduz o tipo Fada (Fairy), as Mega Evoluções (Charizardite X, Mewtwonite X e outras) e o Super Training.',
+      'Pokédex de Kalos dividida em 3 seções — Central (153), Costeira (153) e Montanha (151), totalizando 457 espécies.',
+      'Pós-game completo com episódios do Looker em Lumiose City, Kiloude City, Battle Maison, Battle Chateau, Zygarde e Mewtwo.',
+      'Este título não possui conquistas no RetroAchievements; o guia utiliza o checklist manual de Objetivos & Marcos.',
+    ],
+    versionNotes:
+      'Exclusivos de Pokémon X: Xerneas, Swirlix/Slurpuff, Clauncher/Clawitzer, Staryu/Starmie, Pinsir, Houndour/Houndoom, Poochyena/Mightyena, Aron/Lairon/Aggron, Sawk, além das Mega Stones Charizardite X, Mewtwonite X, Pinsirite, Manectite e Tyranitarite. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'A ave lendária errante de Kanto muda conforme o inicial escolhido em Kalos: Chespin libera Articuno, Fennekin libera Zapdos e Froakie libera Moltres.',
+      'O estilo máximo em Lumiose City libera descontos de táxi, novos cortes de cabelo e reduz drasticamente o preço das Mega Stones dos iniciais de Kanto no Stone Emporium.',
+    ],
+  },
+  y: {
+    generation: '6ª Geração',
+    releaseJapan: '12 out 2013',
+    releaseWest: '12 out 2013 (Mundial)',
+    region: 'Kalos',
+    badges: '8 Insígnias + Objetivos & Marcos',
+    pokedex: '457 (Kalos: Central, Costeira e Montanha)',
+    developer: 'Game Freak',
+    director: 'Junichi Masuda',
+    playtime: '35–45h (Pós-game 70h+)',
+    overview:
+      'Versão irmã de Pokémon X no Nintendo 3DS, estrelada por Yveltal. Entrega a mesma campanha completa por Kalos com exclusivos próprios, Mega Evoluções, tipo Fada e acompanhamento por Objetivos & Marcos.',
+    highlights: [
+      'Estreia mundial da 6ª Geração com visuais em 3D, personalização do treinador, O-Powers e Super Training.',
+      'Yveltal (Noturno/Voador Nv. 50) no Team Flare Secret HQ com o golpe assinatura Oblivion Wing.',
+      'Pokédex de Kalos dividida em 3 seções — Central (153), Costeira (153) e Montanha (151), totalizando 457 espécies.',
+      'Pós-game completo com episódios do Looker, Battle Maison, Battle Chateau, Zygarde, Mewtwo e ave lendária errante.',
+      'Este título não possui conquistas no RetroAchievements; o guia utiliza o checklist manual de Objetivos & Marcos.',
+    ],
+    versionNotes:
+      'Exclusivos de Pokémon Y: Yveltal, Spritzee/Aromatisse, Skrelp/Dragalge, Shellder/Cloyster, Heracross, Electrike/Manectric, Purrloin/Liepard, Larvitar/Pupitar/Tyranitar, Throh, além das Mega Stones Charizardite Y, Mewtwonite Y, Heracronite, Houndoominite e Aggronite. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'A primeira versão de Pokémon Y mantém os lendários Xerneas/Yveltal com taxa de captura elevada na história para agilizar a sequência narrativa da base da Team Flare.',
+      'No Battle Chateau de Kalos, é possível alcançar o título máximo de Grand Duke ou Grand Duchess e enfrentar os próprios Líderes de Ginásio, a Elite Four e a Campeã Diantha.',
+    ],
+  },
 };

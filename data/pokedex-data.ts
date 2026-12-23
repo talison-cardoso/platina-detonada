@@ -9,12 +9,23 @@ import {
   isPlatinumGame,
   isRbyGame,
   isRubySapphireGame,
+  isXyGame,
 } from '@/data/games';
 import { UNOVA_POKEDEX_FAMILIES } from '@/data/gen5-bw/unova-pokedex';
 import { B2W2_POKEDEX_FAMILIES } from '@/data/gen5-b2w2/b2w2-pokedex';
+import { KALOS_POKEDEX_FAMILIES } from '@/data/gen6-xy/kalos-pokedex';
 import { PokemonType } from '@/lib/pokemon-types';
 
-export type DexEra = 'kanto' | 'sevii' | 'johto' | 'hoenn' | 'sinnoh' | 'unova';
+export type DexEra =
+  | 'kanto'
+  | 'sevii'
+  | 'johto'
+  | 'hoenn'
+  | 'sinnoh'
+  | 'unova'
+  | 'kalos-central'
+  | 'kalos-coastal'
+  | 'kalos-mountain';
 
 export interface PokedexNode {
   pokemonId: number;
@@ -45,6 +56,8 @@ export interface PokedexNode {
     white?: string;
     black2?: string;
     white2?: string;
+    x?: string;
+    y?: string;
   };
 }
 
@@ -2627,6 +2640,10 @@ export function getPokedexFamiliesForGame(gameId: string): PokedexFamily[] {
     return B2W2_POKEDEX_FAMILIES;
   }
 
+  if (isXyGame(gameId)) {
+    return KALOS_POKEDEX_FAMILIES;
+  }
+
   const maxGen = 3;
   return ALL_POKEDEX_FAMILIES.map((family) => {
     const filteredNodes = family.nodes.filter(
@@ -2668,5 +2685,7 @@ export function getNodeExclusivityNote(
   if (gameId === 'white') return node.exclusiveNote.white ?? null;
   if (gameId === 'black2') return node.exclusiveNote.black2 ?? null;
   if (gameId === 'white2') return node.exclusiveNote.white2 ?? null;
+  if (gameId === 'x') return node.exclusiveNote.x ?? null;
+  if (gameId === 'y') return node.exclusiveNote.y ?? null;
   return null;
 }

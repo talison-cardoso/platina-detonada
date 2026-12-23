@@ -43,7 +43,7 @@ import coverBlack2 from '@/src/assets/images/covers/black-2.png';
 import coverWhite2 from '@/src/assets/images/covers/white-2.png';
 import PokemonSprite from '@/components/PokemonSprite';
 import { GAME_INFO_BY_ID } from '@/data/game-info';
-import { getChaptersForGame } from '@/data/game-registry';
+import { getChaptersForGame, getObjectivesForGame } from '@/data/game-registry';
 import {
   POKEMON_GAMES,
   isBlackWhite2Game,
@@ -56,6 +56,7 @@ import {
   isPlatinumGame,
   isRedBlueGame,
   isRubySapphireGame,
+  isXyGame,
   isYellowGame,
 } from '@/data/games';
 import { useAppTheme } from '@/hooks/useAppTheme';
@@ -170,6 +171,24 @@ function getPendingCoverMeta(gameId: string, platform: string) {
       shortCode: 'WHT2',
       gradient: 'bg-gradient-to-br from-orange-50 via-white to-sky-100',
       textColor: 'text-slate-900',
+    };
+  }
+  if (gameId === 'x') {
+    return {
+      pokemonId: 716,
+      shortCode: 'X',
+      gradient: 'bg-gradient-to-br from-sky-950 via-blue-800 to-indigo-500',
+      textColor: 'text-sky-950',
+      badgeLabel: 'Kalos · Xerneas',
+    };
+  }
+  if (gameId === 'y') {
+    return {
+      pokemonId: 717,
+      shortCode: 'Y',
+      gradient: 'bg-gradient-to-br from-slate-950 via-red-900 to-rose-600',
+      textColor: 'text-rose-950',
+      badgeLabel: 'Kalos · Yveltal',
     };
   }
   return {
@@ -403,6 +422,57 @@ const BW_STARTER_OPTIONS: StarterOption[] = [
   },
 ];
 
+const XY_STARTER_OPTIONS: StarterOption[] = [
+  {
+    id: 'froakie',
+    pokemonId: 656,
+    name: 'Froakie',
+    type: 'Água',
+    hintLead: 'Mais rápido e versátil; vira Água/Noturno (Greninja) no Nv. 36.',
+    previewPrefix: 'Libera ',
+    previewSuffix: ' como ave errante no pós-game.',
+    spriteFrameClass: 'border-sky-200/80 bg-sky-50/75',
+    preview: {
+      id: 146,
+      name: 'Moltres',
+      subtitle: 'Tipo: Fogo / Voador · Lendário Errante',
+      tip: 'Aparece após o Hall of Fame nos gramados de Kalos e depois no Sea Spirit’s Den (Azure Bay).',
+    },
+  },
+  {
+    id: 'fennekin',
+    pokemonId: 653,
+    name: 'Fennekin',
+    type: 'Fogo',
+    hintLead: 'Ótimo contra Viola e Wulfric; vira Fogo/Psíquico (Delphox).',
+    previewPrefix: 'Libera ',
+    previewSuffix: ' como ave errante no pós-game.',
+    spriteFrameClass: 'border-amber-200/80 bg-amber-50/75',
+    preview: {
+      id: 145,
+      name: 'Zapdos',
+      subtitle: 'Tipo: Elétrico / Voador · Lendário Errante',
+      tip: 'Aparece após o Hall of Fame nos gramados de Kalos e depois no Sea Spirit’s Den (Azure Bay).',
+    },
+  },
+  {
+    id: 'chespin',
+    pokemonId: 650,
+    name: 'Chespin',
+    type: 'Planta',
+    hintLead: 'Resistente e físico; vira Planta/Lutador (Chesnaught) e vence Grant.',
+    previewPrefix: 'Libera ',
+    previewSuffix: ' como ave errante no pós-game.',
+    spriteFrameClass: 'border-emerald-200/80 bg-emerald-50/75',
+    preview: {
+      id: 144,
+      name: 'Articuno',
+      subtitle: 'Tipo: Gelo / Voador · Lendário Errante',
+      tip: 'Aparece após o Hall of Fame nos gramados de Kalos e depois no Sea Spirit’s Den (Azure Bay).',
+    },
+  },
+];
+
 const PLATINUM_STARTER_OPTIONS: StarterOption[] = [
   {
     id: 'chimchar',
@@ -615,6 +685,7 @@ export default function GameGalleryView({
     useState<PokemonGameModule | null>(null);
   const [infoGame, setInfoGame] = useState<PokemonGameModule | null>(null);
   const [activeFilter, setActiveFilter] = useState<string>('ALL');
+  const [activeTypeFilter, setActiveTypeFilter] = useState<'ALL' | 'RA' | 'NO_RA'>('ALL');
   const [hoveredBeastStarter, setHoveredBeastStarter] =
     useState<StarterId | null>(null);
   const [pinnedBeastStarter, setPinnedBeastStarter] =
@@ -659,9 +730,9 @@ export default function GameGalleryView({
 
   const favoriteSet = new Set(favoriteGameIds);
   const favoriteCount = availableGames.filter((g) => favoriteSet.has(g.id)).length;
-  const platformOrder = ['GB', 'GBC', 'GBA', 'NDS', '3DS'];
+  const platformOrder = ['GB', 'GBC', 'GBA', 'NDS', '3DS', 'Switch'];
   const uniquePlatforms = Array.from(
-    new Set(availableGames.map((g) => g.platform))
+    new Set([...availableGames.map((g) => g.platform), '3DS', 'Switch'])
   ).sort((a, b) => {
     const ia = platformOrder.indexOf(a);
     const ib = platformOrder.indexOf(b);
@@ -670,6 +741,12 @@ export default function GameGalleryView({
 
   const filteredGames = availableGames
     .filter((game) => {
+      if (activeTypeFilter === 'RA' && game.type !== 'retroachievements') {
+        return false;
+      }
+      if (activeTypeFilter === 'NO_RA' && game.type !== 'objetivos') {
+        return false;
+      }
       if (activeFilter === 'FAV') return favoriteSet.has(game.id);
       if (activeFilter === 'ALL') return true;
       return game.platform === activeFilter;
@@ -698,6 +775,8 @@ export default function GameGalleryView({
       ? PLATINUM_STARTER_OPTIONS
       : configuringGame && (isBlackWhiteGame(configuringGame.id) || isBlackWhite2Game(configuringGame.id))
       ? BW_STARTER_OPTIONS
+      : configuringGame && isXyGame(configuringGame.id)
+      ? XY_STARTER_OPTIONS
       : configuringGame && isYellowGame(configuringGame.id)
       ? YELLOW_STARTER_OPTIONS
       : configuringGame && isRedBlueGame(configuringGame.id)
@@ -757,6 +836,8 @@ export default function GameGalleryView({
         ? PLATINUM_STARTER_OPTIONS
         : isBlackWhiteGame(game.id) || isBlackWhite2Game(game.id)
         ? BW_STARTER_OPTIONS
+        : isXyGame(game.id)
+        ? XY_STARTER_OPTIONS
         : isYellowGame(game.id)
         ? YELLOW_STARTER_OPTIONS
         : isRedBlueGame(game.id)
@@ -903,11 +984,43 @@ export default function GameGalleryView({
           })}
         </div>
 
-        <span className="font-mono text-[11px] tabular-nums text-slate-500">
-          {activeFilter === 'ALL'
-            ? `${availableGames.length} jogos`
-            : `${filteredGames.length} de ${availableGames.length}`}
-        </span>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="flex items-center gap-1.5" role="group" aria-label="Filtrar por tipo de acompanhamento">
+            {([
+              { id: 'RA', label: 'Com RA' },
+              { id: 'NO_RA', label: 'Sem RA' },
+            ] as const).map((chip) => {
+              const isActive = activeTypeFilter === chip.id;
+              return (
+                <button
+                  key={chip.id}
+                  type="button"
+                  aria-pressed={isActive}
+                  onClick={() =>
+                    setActiveTypeFilter(isActive ? 'ALL' : chip.id)
+                  }
+                  className={`inline-flex items-center rounded-full px-3 py-1.5 text-xs font-semibold transition-all whitespace-nowrap select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600/70 focus-visible:ring-offset-1 ${
+                    isVibrant
+                      ? isActive
+                        ? 'border-2 border-slate-900 bg-emerald-300 text-slate-950 shadow-[0_2px_0_0_#0F172A]'
+                        : 'border-2 border-slate-900/15 bg-white text-slate-700 hover:border-slate-900/60 hover:text-slate-950'
+                      : isActive
+                      ? 'border border-emerald-700 bg-emerald-700 text-white shadow-xs'
+                      : 'border border-slate-200/90 bg-white text-slate-600 hover:border-slate-300 hover:text-slate-900'
+                  }`}
+                >
+                  {chip.label}
+                </button>
+              );
+            })}
+          </div>
+
+          <span className="font-mono text-[11px] tabular-nums text-slate-500">
+            {activeFilter === 'ALL' && activeTypeFilter === 'ALL'
+              ? `${availableGames.length} jogos`
+              : `${filteredGames.length} de ${availableGames.length}`}
+          </span>
+        </div>
       </div>
 
       {/* Playable Games Grid */}
@@ -920,15 +1033,21 @@ export default function GameGalleryView({
             aria-hidden="true"
           />
           <p className="text-sm font-semibold text-slate-800">
-            Nenhum jogo favoritado ainda
+            {activeFilter === 'FAV' && activeTypeFilter === 'ALL'
+              ? 'Nenhum jogo favoritado ainda'
+              : 'Nenhum jogo encontrado para esta combinação de filtros'}
           </p>
           <p className="max-w-xs text-xs text-slate-500">
-            Toque na estrela de qualquer capa para deixar seus jogos preferidos
-            no topo da lista.
+            {activeFilter === 'FAV' && activeTypeFilter === 'ALL'
+              ? 'Toque na estrela de qualquer capa para deixar seus jogos preferidos no topo da lista.'
+              : 'Experimente limpar o filtro de plataforma ou tipo para ver os títulos disponíveis.'}
           </p>
           <button
             type="button"
-            onClick={() => setActiveFilter('ALL')}
+            onClick={() => {
+              setActiveFilter('ALL');
+              setActiveTypeFilter('ALL');
+            }}
             className={`mt-1 inline-flex items-center rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors ${
               isVibrant
                 ? 'border-2 border-slate-900 bg-white text-slate-900 shadow-[0_2px_0_0_#0F172A] hover:bg-amber-200'
@@ -949,6 +1068,14 @@ export default function GameGalleryView({
           const isCurrent = journeyStarted && activeGameId === game.id;
           const isStarted = isCurrent || Boolean(gameSave?.journeyStarted);
           const isFavorite = favoriteSet.has(game.id);
+          const isObjectives = game.type === 'objetivos';
+          const gameObjectives = isObjectives ? getObjectivesForGame(game.id) : [];
+          const gameTotalObjectives = gameObjectives.length;
+          const doneObjectives = isObjectives
+            ? gameObjectives.filter((o) =>
+                (gameSave?.manualAchievementIds ?? []).includes(o.id)
+              ).length
+            : 0;
           const gameTotalSteps = getChaptersForGame(game.id).reduce(
             (acc, ch) => acc + ch.steps.length,
             0
@@ -959,10 +1086,13 @@ export default function GameGalleryView({
             ? gameSave.completedStepIds.length
             : 0;
           const maxSteps = isCurrent ? totalSteps : gameTotalSteps;
-          const pct =
-            isStarted && maxSteps > 0
-              ? Math.round((doneSteps / maxSteps) * 100)
-              : 0;
+          const pct = isObjectives
+            ? gameTotalObjectives > 0
+              ? Math.round((doneObjectives / gameTotalObjectives) * 100)
+              : 0
+            : isStarted && maxSteps > 0
+            ? Math.round((doneSteps / maxSteps) * 100)
+            : 0;
           const coverImg = COVER_MAP[game.id];
 
           return (
@@ -1078,9 +1208,11 @@ export default function GameGalleryView({
                           size="lg"
                         />
                         <span
-                          className={`mt-1 rounded-full bg-white/80 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide ${fallback.textColor}`}
+                          className={`mt-1 rounded-full bg-white/85 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide ${fallback.textColor}`}
                         >
-                          Capa pendente
+                          {'badgeLabel' in fallback && fallback.badgeLabel
+                            ? fallback.badgeLabel
+                            : 'Capa pendente'}
                         </span>
                       </div>
                     );
@@ -1103,12 +1235,17 @@ export default function GameGalleryView({
                 <div className="hidden sm:block absolute inset-x-0 bottom-0 p-3.5 sm:p-4 text-white">
                   <div className="flex items-center gap-1.5 text-[11px] font-mono tabular-nums text-white/80">
                     <span>{game.platform}</span>
-                    {game.retroAchievementsId > 0 && (
+                    {isObjectives ? (
+                      <>
+                        <span aria-hidden="true">·</span>
+                        <span>Marcos</span>
+                      </>
+                    ) : game.retroAchievementsId > 0 ? (
                       <>
                         <span aria-hidden="true">·</span>
                         <span>RA #{game.retroAchievementsId}</span>
                       </>
-                    )}
+                    ) : null}
                   </div>
                   <h2 className="mt-0.5 font-display text-sm sm:text-base font-bold leading-tight">
                     {game.title}
@@ -1125,12 +1262,17 @@ export default function GameGalleryView({
                   <div className="sm:hidden pr-[4.5rem]">
                     <div className="flex items-center gap-1.5 text-[11px] font-mono tabular-nums text-slate-500">
                       <span>{game.platform}</span>
-                      {game.retroAchievementsId > 0 && (
+                      {isObjectives ? (
+                        <>
+                          <span aria-hidden="true">·</span>
+                          <span>Marcos</span>
+                        </>
+                      ) : game.retroAchievementsId > 0 ? (
                         <>
                           <span aria-hidden="true">·</span>
                           <span>RA #{game.retroAchievementsId}</span>
                         </>
-                      )}
+                      ) : null}
                     </div>
                     <h2 className="mt-0.5 font-display text-sm font-bold leading-tight text-slate-900">
                       {game.title}
@@ -1202,7 +1344,9 @@ export default function GameGalleryView({
                           : 'text-slate-500'
                       }`}
                     >
-                      {isStarted
+                      {isObjectives
+                        ? `${doneObjectives}/${gameTotalObjectives}`
+                        : isStarted
                         ? `${doneSteps}/${maxSteps}`
                         : `${game.totalAchievements} RA`}
                     </span>
@@ -1497,6 +1641,10 @@ export default function GameGalleryView({
                       ? configuringGame.id === 'white2'
                         ? 'Hugh escolhe o inicial com vantagem sobre o seu. Em White 2 você enfrenta Iris como Campeã, libera Easy Mode e Iceberg Key (Regice), captura Reshiram e White Kyurem e ganha um Dratini Shiny na White Treehollow!'
                         : 'Hugh escolhe o inicial com vantagem sobre o seu. Em Black 2 você enfrenta Iris como Campeã, libera Challenge Mode e Iron Key (Registeel), captura Zekrom e Black Kyurem e ganha um Gible Shiny na Black Tower!'
+                      : isXyGame(configuringGame.id)
+                      ? configuringGame.id === 'y'
+                        ? 'Em Kalos o inicial define qual pássaro lendário errante de Kanto aparece no pós-game (Chespin → Articuno, Fennekin → Zapdos, Froakie → Moltres). Em Pokémon Y você captura Yveltal e acompanha seu progresso em Objetivos & Marcos.'
+                        : 'Em Kalos o inicial define qual pássaro lendário errante de Kanto aparece no pós-game (Chespin → Articuno, Fennekin → Zapdos, Froakie → Moltres). Em Pokémon X você captura Xerneas e acompanha seu progresso em Objetivos & Marcos.'
                       : isYellowGame(configuringGame.id)
                       ? 'Em Pokémon Yellow você começa sempre com Pikachu (que segue você fora da Pokébola e recusa Thunderstone), mas pode pegar Bulbasaur, Charmander e Squirtle ao longo de Kanto!'
                       : isRedBlueGame(configuringGame.id)
@@ -1893,7 +2041,9 @@ export default function GameGalleryView({
                     <p className="text-xs font-semibold text-red-700 font-mono">
                       {infoGame.platform}
                       {info ? ` · ${info.generation}` : ''}
-                      {infoGame.retroAchievementsId > 0
+                      {infoGame.type === 'objetivos'
+                        ? ' · Marcos'
+                        : infoGame.retroAchievementsId > 0
                         ? ` · RA #${infoGame.retroAchievementsId}`
                         : ''}
                     </p>

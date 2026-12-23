@@ -3,6 +3,7 @@
 import { Award, Compass, ListChecks } from 'lucide-react';
 import CloudSyncIndicator from '@/components/CloudSyncIndicator';
 import { useAppTheme } from '@/hooks/useAppTheme';
+import { GameProgressType } from '@/lib/types';
 
 interface ProgressStripProps {
   completedSteps: number;
@@ -11,6 +12,7 @@ interface ProgressStripProps {
   totalTrackedEncounters: number;
   achievementsDone: number;
   achievementsTotal: number;
+  gameType?: GameProgressType;
   raConnectedUsername: string;
   compactMode?: boolean;
 }
@@ -22,6 +24,7 @@ export default function ProgressStrip({
   totalTrackedEncounters,
   achievementsDone,
   achievementsTotal,
+  gameType = 'retroachievements',
   raConnectedUsername,
   compactMode = false,
 }: ProgressStripProps) {
@@ -88,7 +91,11 @@ export default function ProgressStrip({
                   aria-hidden="true"
                 />
                 <span className="truncate text-slate-600">
-                  {raConnectedUsername ? `RA (${raConnectedUsername})` : 'Conquistas'}
+                  {gameType === 'objetivos'
+                    ? 'Marcos'
+                    : raConnectedUsername
+                    ? `RA (${raConnectedUsername})`
+                    : 'Conquistas'}
                 </span>
               </span>
               <span className="font-mono tabular-nums font-semibold text-slate-900 shrink-0">

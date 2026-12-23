@@ -102,6 +102,11 @@ export const TYPE_FRAME_STYLES: Record<PokemonType, TypeFrameStyle> = {
     fill: 'bg-slate-500 text-white',
     divider: 'border-slate-300',
   },
+  Fairy: {
+    border: 'border-rose-500',
+    fill: 'bg-rose-400 text-white',
+    divider: 'border-rose-200',
+  },
 };
 
 export const TYPE_SOFT_STYLES: Record<PokemonType, string> = {
@@ -122,6 +127,7 @@ export const TYPE_SOFT_STYLES: Record<PokemonType, string> = {
   Dragon: 'bg-indigo-200/75 text-indigo-950 border-indigo-500/80',
   Dark: 'bg-slate-300/70 text-slate-950 border-slate-500/85',
   Steel: 'bg-slate-200/75 text-slate-800 border-slate-400',
+  Fairy: 'bg-rose-100/85 text-rose-950 border-rose-400/85',
 };
 
 export type PokemonTypeBadgeVariant = 'solid' | 'neutral' | 'amber' | 'danger';

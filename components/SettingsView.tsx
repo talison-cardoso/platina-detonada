@@ -57,6 +57,7 @@ import {
   isRedBlueGame,
   isRubySapphireGame,
   isYellowGame,
+  isXyGame,
 } from '@/data/games';
 import { playCatchSound } from '@/lib/sound-effects';
 
@@ -86,6 +87,9 @@ const STARTER_META: Record<
   snivy: { id: 495, name: 'Snivy', type: 'Planta' },
   tepig: { id: 498, name: 'Tepig', type: 'Fogo' },
   oshawott: { id: 501, name: 'Oshawott', type: 'Água' },
+  chespin: { id: 650, name: 'Chespin', type: 'Planta' },
+  fennekin: { id: 653, name: 'Fennekin', type: 'Fogo' },
+  froakie: { id: 656, name: 'Froakie', type: 'Água' },
 };
 
 export default function SettingsView() {
@@ -1486,6 +1490,8 @@ export default function SettingsView() {
               ? 'https://www.pokemythology.net/detonados/detonado-black-white/'
               : progress.journeyStarted && isBlackWhite2Game(progress.activeGameId)
               ? 'https://www.pokemythology.net/detonados/detonado-black-2-white-2/'
+              : progress.journeyStarted && isXyGame(progress.activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-x-y/'
               : 'https://www.pokemythology.net/detonados/detonado-firered-leafgreen/'
           }
           target="_blank"

@@ -31,6 +31,7 @@ import {
   isPlatinumGame,
   isRbyGame,
   isRubySapphireGame,
+  isXyGame,
 } from '@/data/games';
 import { getRouteAreasForGame } from '@/data/game-registry';
 import {
@@ -80,7 +81,17 @@ interface RoutesPokedexViewProps {
 
 type StatusFilter = 'todos' | 'faltam' | 'capturados' | 'raros';
 type PokedexStatusFilter = 'todos' | 'faltam' | 'para_evoluir' | 'completos';
-type PokedexEraFilter = 'todas' | 'kanto' | 'sevii' | 'johto' | 'hoenn' | 'sinnoh' | 'unova';
+type PokedexEraFilter =
+  | 'todas'
+  | 'kanto'
+  | 'sevii'
+  | 'johto'
+  | 'hoenn'
+  | 'sinnoh'
+  | 'unova'
+  | 'kalos-central'
+  | 'kalos-coastal'
+  | 'kalos-mountain';
 type ViewTab = 'rotas' | 'pokedex' | 'diferencas';
 
 function parseViewTabParam(raw?: string | null): ViewTab | null {
@@ -232,6 +243,7 @@ export default function RoutesPokedexView({
   const isPlatinum = isPlatinumGame(activeGameId);
   const isBw = isBlackWhiteGame(activeGameId);
   const isBw2 = isBlackWhite2Game(activeGameId);
+  const isXy = isXyGame(activeGameId);
   const isRby = isRbyGame(activeGameId);
   const isSilver = activeGameId === 'silver';
   const isPearl = activeGameId === 'pearl';
@@ -278,6 +290,10 @@ export default function RoutesPokedexView({
       ? 'Black 2'
       : activeGameId === 'white2'
       ? 'White 2'
+      : activeGameId === 'x'
+      ? 'X'
+      : activeGameId === 'y'
+      ? 'Y'
       : activeGameId === 'leafgreen'
       ? 'LeafGreen'
       : 'FireRed';
@@ -414,6 +430,13 @@ export default function RoutesPokedexView({
         { id: 'johto', label: 'Johto (Gen 2)' },
         { id: 'kanto', label: 'Kanto (Gen 1)' },
       ]
+    : isXy
+    ? [
+        { id: 'todas', label: 'Todas (457)' },
+        { id: 'kalos-central', label: 'Central (153)' },
+        { id: 'kalos-coastal', label: 'Costeira (153)' },
+        { id: 'kalos-mountain', label: 'Montanha (151)' },
+      ]
     : isRby
     ? [
         { id: 'todas', label: 'Todas' },
@@ -490,7 +513,7 @@ export default function RoutesPokedexView({
           } else if (fam.primaryEra !== effectiveDexEraFilter) {
             return false;
           }
-        } else if (isGs || isCrystal || isEmerald || isRs || isDp || isPlatinum || isBw || isBw2) {
+        } else if (isGs || isCrystal || isEmerald || isRs || isDp || isPlatinum || isBw || isBw2 || isXy) {
           const matchesEra =
             fam.primaryEra === effectiveDexEraFilter ||
             fam.nodes.some((n) => n.era === effectiveDexEraFilter);
@@ -559,6 +582,7 @@ export default function RoutesPokedexView({
     isPlatinum,
     isBw,
     isBw2,
+    isXy,
   ]);
 
   const dexProgressPct =

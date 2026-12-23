@@ -13,12 +13,13 @@ import {
   Users,
 } from 'lucide-react';
 import { useAppTheme } from '@/hooks/useAppTheme';
-import { SpriteStyle, StarterId } from '@/lib/types';
+import { GameProgressType, SpriteStyle, StarterId } from '@/lib/types';
 
 interface TopNavProps {
   journeyStarted: boolean;
   expertMode?: boolean;
   activeGameTitle?: string;
+  gameType?: GameProgressType;
   starter?: StarterId;
   showPokemonSprites?: boolean;
   spriteStyle?: SpriteStyle;
@@ -41,6 +42,9 @@ const STARTER_INFO: Record<StarterId, { pokemonId: number; name: string }> = {
   snivy: { pokemonId: 495, name: 'Snivy' },
   tepig: { pokemonId: 498, name: 'Tepig' },
   oshawott: { pokemonId: 501, name: 'Oshawott' },
+  chespin: { pokemonId: 650, name: 'Chespin' },
+  fennekin: { pokemonId: 653, name: 'Fennekin' },
+  froakie: { pokemonId: 656, name: 'Froakie' },
 };
 
 const JOURNEY_NAV_ITEMS = [
@@ -81,6 +85,7 @@ export default function TopNav({
   journeyStarted,
   expertMode = false,
   activeGameTitle,
+  gameType = 'retroachievements',
   starter = 'bulbasaur',
   showPokemonSprites = true,
   spriteStyle = 'gba',
@@ -191,8 +196,14 @@ export default function TopNav({
           >
             {JOURNEY_NAV_ITEMS.map((item) => {
               const isActive = pathname === item.href;
-              const resolvedFull =
-                expertMode && item.expertLabel ? item.expertLabel : item.label;
+              const isObjectivesTab =
+                item.href === '/conquistas' && gameType === 'objetivos';
+              const resolvedFull = isObjectivesTab
+                ? 'Objetivos & Marcos'
+                : expertMode && item.expertLabel
+                ? item.expertLabel
+                : item.label;
+              const resolvedShort = isObjectivesTab ? 'Marcos' : item.shortLabel;
               const { Icon } = item;
 
               return (
@@ -210,7 +221,7 @@ export default function TopNav({
                     aria-hidden="true"
                   />
                   <span className="hidden xl:inline">{resolvedFull}</span>
-                  <span className="xl:hidden">{item.shortLabel}</span>
+                  <span className="xl:hidden">{resolvedShort}</span>
                   {isActive && tokens.nav.showUnderline && (
                     <span
                       aria-hidden="true"

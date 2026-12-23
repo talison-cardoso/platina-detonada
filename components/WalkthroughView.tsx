@@ -318,6 +318,20 @@ const STARTER_EXTRA_ADVICE: Record<StarterId, Record<string, string>> = {
     'b2w2-cap-06': 'Dewott/Samurott derruba Krokorok, Sandslash e Excadrill de Clay com facilidade!',
     'b2w2-cap-10': 'Ensine Ice Beam a Samurott para ajudar contra Drayden e Iris.',
   },
+  chespin: {
+    'xy-cap-03': 'Quilladin aprende Needle Arm e domina Grant no ginásio de Pedra.',
+    'xy-cap-14': 'Por escolher Chespin, sua ave lendária errante será Articuno (Gelo/Voador)!',
+  },
+  fennekin: {
+    'xy-cap-02': 'Ember facilita muito o 1º ginásio contra Viola (Inseto).',
+    'xy-cap-04': 'Braixen/Delphox (Fogo/Psíquico) derruba Korrina e Wulfric com tranquilidade.',
+    'xy-cap-14': 'Por escolher Fennekin, sua ave lendária errante será Zapdos (Elétrico/Voador)!',
+  },
+  froakie: {
+    'xy-cap-03': 'Water Pulse ajuda bastante contra os Pokémon de Pedra de Grant.',
+    'xy-cap-08': 'Greninja (Água/Noturno) é perfeito contra o ginásio Psíquico de Olympia!',
+    'xy-cap-14': 'Por escolher Froakie, sua ave lendária errante será Moltres (Fogo/Voador)!',
+  },
 };
 
 const STARTER_POKEMON_IDS: Record<StarterId, number> = {
@@ -337,6 +351,9 @@ const STARTER_POKEMON_IDS: Record<StarterId, number> = {
   snivy: 495,
   tepig: 498,
   oshawott: 501,
+  chespin: 650,
+  fennekin: 653,
+  froakie: 656,
 };
 
 const GYM_BADGE_ART: Record<string, { src: StaticImageData; alt: string }> = {
@@ -875,6 +892,7 @@ export default function WalkthroughView({
   );
 
   const hasLiveAchievements =
+    raGameId > 0 &&
     Boolean(liveData?.configured) &&
     liveData?.gameId === raGameId &&
     Array.isArray(liveData?.achievements) &&

@@ -21,6 +21,7 @@ const TYPE_FALLBACK_DOT: Record<PokemonType, string> = {
   Dragon: 'bg-indigo-700',
   Dark: 'bg-slate-700',
   Steel: 'bg-slate-400',
+  Fairy: 'bg-rose-400',
 };
 
 export function getTypeIconUrl(type: PokemonType): string {

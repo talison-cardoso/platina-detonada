@@ -9,6 +9,7 @@ import {
   isPlatinumGame,
   isRbyGame,
   isRubySapphireGame,
+  isXyGame,
 } from '@/data/games';
 import { FIRERED_CHAPTERS } from '@/data/gen1-frlg/walkthrough';
 import { FIRERED_ROUTE_AREAS } from '@/data/gen1-frlg/routes-pokedex';
@@ -76,8 +77,12 @@ import {
   B2W2_BEGINNER_TYPE_TIPS,
   getB2w2BuiltinAchievements,
 } from '@/data/gen5-b2w2/achievements';
+import { getXyChapters } from '@/data/gen6-xy/walkthrough';
+import { getXyRouteAreas } from '@/data/gen6-xy/routes-pokedex';
+import { getXyObjectives } from '@/data/gen6-xy/objectives';
 import {
   BuiltinAchievement,
+  GameObjective,
   RouteGuideArea,
   WalkthroughChapter,
 } from '@/lib/types';
@@ -113,6 +118,9 @@ export function getChaptersForGame(gameId: string): WalkthroughChapter[] {
   if (isBlackWhite2Game(gameId)) {
     return getB2w2Chapters(gameId);
   }
+  if (isXyGame(gameId)) {
+    return getXyChapters(gameId);
+  }
   return FIRERED_CHAPTERS;
 }
 
@@ -146,6 +154,9 @@ export function getRouteAreasForGame(gameId: string): RouteGuideArea[] {
   }
   if (isBlackWhite2Game(gameId)) {
     return getB2w2RouteAreas(gameId);
+  }
+  if (isXyGame(gameId)) {
+    return getXyRouteAreas(gameId);
   }
   return FIRERED_ROUTE_AREAS;
 }
@@ -193,7 +204,17 @@ export function getBuiltinAchievementsByGame(
   if (isBlackWhite2Game(gameId) || raGameId === 5853 || raGameId === 16197) {
     return getB2w2BuiltinAchievements(gameId, raGameId);
   }
+  if (isXyGame(gameId)) {
+    return [];
+  }
   return getFrlgBuiltinAchievements(gameId, raGameId);
+}
+
+export function getObjectivesForGame(gameId: string): GameObjective[] {
+  if (isXyGame(gameId)) {
+    return getXyObjectives(gameId);
+  }
+  return [];
 }
 
 export function getBeginnerTypeTipsForGame(gameId: string) {
@@ -226,6 +247,37 @@ export function getBeginnerTypeTipsForGame(gameId: string) {
   }
   if (isBlackWhite2Game(gameId)) {
     return B2W2_BEGINNER_TYPE_TIPS;
+  }
+  if (isXyGame(gameId)) {
+    return [
+      {
+        topic: 'Novo Tipo Fada (Fairy) na 6ª Geração',
+        summary:
+          'Pokémon X e Y introduzem o tipo Fada: imune a Dragão, super efetivo contra Dragão, Lutador e Noturno, e fraco contra Veneno e Aço.',
+        bullets: [
+          'A partir de Kalos, o tipo Aço deixou de resistir a Fantasma e Noturno — atenção ao usar Aegislash!',
+          'Ralts/Gardevoir (Rota 4), Flabébé (Rota 4) e Sylveon (Eevee da Rota 10) são ótimas opções Fada.',
+        ],
+      },
+      {
+        topic: 'Mega Evoluções e Mega Ring',
+        summary:
+          'Após vencer Korrina em Shalour City, você pode Mega Evoluir 1 Pokémon por batalha usando sua Mega Stone específica.',
+        bullets: [
+          'O Prof. Sycamore entrega um inicial de Kanto com Mega Stone em Lumiose City (Charizardite X ou Y conforme a versão).',
+          'Depois do Hall of Fame e da revanche do rival em Kiloude City, atualize o Mega Ring em Anistar para encontrar Mega Stones ocultas entre 20h e 21h.',
+        ],
+      },
+      {
+        topic: 'Exp. Share e Montagem de Time em Kalos',
+        summary:
+          'A variedade de Pokémon em Kalos é enorme (457 registros divididos em Central, Costeira e Montanha).',
+        bullets: [
+          'Fletchling, Honedge, Ralts, Gible, Goomy e Lucario se destacam durante toda a jornada.',
+          'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
+        ],
+      },
+    ];
   }
   return FRLG_BEGINNER_TYPE_TIPS;
 }

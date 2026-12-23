@@ -1,10 +1,29 @@
 export type GameStatus = 'available' | 'coming_soon';
+export type GameProgressType = 'retroachievements' | 'objetivos';
+
+export type GameObjectiveCategory =
+  | 'História'
+  | 'Pokédex'
+  | 'Lendários'
+  | 'Batalha'
+  | 'Coleção e extras';
+
+export interface GameObjective {
+  id: string;
+  title: string;
+  description: string;
+  category: GameObjectiveCategory;
+  version?: 'X' | 'Y' | 'ambas';
+  chapterId?: string;
+  tip?: string;
+}
 
 export interface PokemonGameModule {
   id: string;
   title: string;
   subtitle: string;
   platform: string;
+  type: GameProgressType;
   retroAchievementsId: number;
   status: GameStatus;
   totalAchievements: number;
@@ -27,7 +46,10 @@ export type StarterId =
   | 'piplup'
   | 'snivy'
   | 'tepig'
-  | 'oshawott';
+  | 'oshawott'
+  | 'chespin'
+  | 'fennekin'
+  | 'froakie';
 
 export type EncounterMethod =
   | 'Grama Alta'

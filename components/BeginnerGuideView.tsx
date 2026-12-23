@@ -122,6 +122,10 @@ function getGameShortName(gameId: string): string {
       return 'Black 2';
     case 'white2':
       return 'White 2';
+    case 'x':
+      return 'X';
+    case 'y':
+      return 'Y';
     case 'leafgreen':
       return 'LeafGreen';
     default:

@@ -17,7 +17,8 @@ export type PokemonType =
   | 'Ghost'
   | 'Dragon'
   | 'Dark'
-  | 'Steel';
+  | 'Steel'
+  | 'Fairy';
 
 export interface TeamSpeciesEntry {
   pokemonId: number;
@@ -45,6 +46,11 @@ export const ALL_POKEMON_TYPES: PokemonType[] = [
   'Steel',
 ];
 
+export const GEN6_POKEMON_TYPES: PokemonType[] = [
+  ...ALL_POKEMON_TYPES,
+  'Fairy',
+];
+
 export const TYPE_LABEL_PT: Record<PokemonType, string> = {
   Normal: 'Normal',
   Fire: 'Fogo',
@@ -63,6 +69,7 @@ export const TYPE_LABEL_PT: Record<PokemonType, string> = {
   Dragon: 'Dragão',
   Dark: 'Noturno',
   Steel: 'Metal',
+  Fairy: 'Fada',
 };
 
 export const TYPE_BADGE_CLASSES: Record<PokemonType, string> = {
@@ -83,6 +90,7 @@ export const TYPE_BADGE_CLASSES: Record<PokemonType, string> = {
   Dragon: 'bg-indigo-100 text-indigo-900 border-indigo-200',
   Dark: 'bg-slate-100 text-slate-800 border-slate-300',
   Steel: 'bg-slate-100 text-slate-700 border-slate-300',
+  Fairy: 'bg-pink-50 text-pink-800 border-pink-200',
 };
 
 // Gen 3 / Gen 4 exact effectiveness chart (Steel resists Ghost & Dark; no Fairy)
@@ -226,6 +234,15 @@ const TYPE_CHART: Record<PokemonType, Partial<Record<PokemonType, number>>> = {
     Ice: 2,
     Rock: 2,
     Steel: 0.5,
+    Fairy: 2,
+  },
+  Fairy: {
+    Fire: 0.5,
+    Fighting: 2,
+    Poison: 0.5,
+    Dragon: 2,
+    Dark: 2,
+    Steel: 0.5,
   },
 };
 
@@ -272,6 +289,8 @@ export function normalizePokemonType(raw: string): PokemonType | null {
     steel: 'Steel',
     metal: 'Steel',
     aço: 'Steel',
+    fairy: 'Fairy',
+    fada: 'Fairy',
   };
   return map[clean] ?? null;
 }
@@ -302,6 +321,7 @@ export function parseSpecialtyTypes(specialty: string): PokemonType[] {
 
 export interface TypeMatchupOptions {
   isGen1?: boolean;
+  isGen6?: boolean;
 }
 
 const GEN1_TYPE_OVERRIDES: Partial<

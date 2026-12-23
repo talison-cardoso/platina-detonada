@@ -7,6 +7,7 @@ import {
   isHoennGame,
   isRbyGame,
   isSinnohGame,
+  isXyGame,
 } from '@/data/games';
 import {
   getChaptersForGame,
@@ -191,7 +192,8 @@ export function getTeamSpeciesCatalogForGame(gameId: string): TeamSpeciesEntry[]
     !isHoennGame(gameId) &&
     !isSinnohGame(gameId) &&
     !isBlackWhiteGame(gameId) &&
-    !isBlackWhite2Game(gameId)
+    !isBlackWhite2Game(gameId) &&
+    !isXyGame(gameId)
   ) {
     for (const entry of KANTO_CORE_EVOLUTIONS) {
       byId.set(entry.pokemonId, entry);

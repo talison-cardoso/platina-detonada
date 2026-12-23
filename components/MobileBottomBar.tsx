@@ -10,6 +10,7 @@ import {
   Users,
 } from 'lucide-react';
 import { useAppTheme } from '@/hooks/useAppTheme';
+import { GameProgressType } from '@/lib/types';
 
 const ITEMS = [
   { href: '/detonado', label: 'Detonado', Icon: BookOpen },
@@ -21,8 +22,10 @@ const ITEMS = [
 
 export default function MobileBottomBar({
   expertMode = false,
+  gameType = 'retroachievements',
 }: {
   expertMode?: boolean;
+  gameType?: GameProgressType;
 }) {
   const pathname = usePathname();
   const { themeId, tokens } = useAppTheme();
@@ -36,7 +39,12 @@ export default function MobileBottomBar({
       <div className="grid h-14 grid-cols-5">
         {ITEMS.map(({ href, label, expertLabel, Icon }) => {
           const isActive = pathname === href;
-          const resolvedLabel = expertMode && expertLabel ? expertLabel : label;
+          const resolvedLabel =
+            href === '/conquistas' && gameType === 'objetivos'
+              ? 'Marcos'
+              : expertMode && expertLabel
+              ? expertLabel
+              : label;
           return (
             <Link
               key={href}

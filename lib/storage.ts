@@ -12,6 +12,7 @@ import {
   isRbyGame,
   isRubySapphireGame,
   isSinnohGame,
+  isXyGame,
   isYellowGame,
 } from '@/data/games';
 import { DEFAULT_APP_THEME, isValidAppThemeId } from '@/lib/themes';
@@ -52,11 +53,15 @@ export function getDefaultStarterForGame(gameId: string): StarterId {
   if (isHoennGame(gameId)) return 'mudkip';
   if (isSinnohGame(gameId)) return 'chimchar';
   if (isBlackWhiteGame(gameId) || isBlackWhite2Game(gameId)) return 'oshawott';
+  if (isXyGame(gameId)) return 'froakie';
   return 'bulbasaur';
 }
 
 export function getDefaultRaGameIdForGame(gameId: string): number {
   const matched = POKEMON_GAMES.find((g) => g.id === gameId);
+  if (matched?.type === 'objetivos') {
+    return 0;
+  }
   if (matched && matched.retroAchievementsId > 0) {
     return matched.retroAchievementsId;
   }
@@ -94,6 +99,7 @@ export function getDefaultChapterIdForGame(gameId: string): string {
   if (isPlatinumGame(gameId)) return 'pt-cap-01';
   if (isBlackWhiteGame(gameId)) return 'bw-cap-01';
   if (isBlackWhite2Game(gameId)) return 'b2w2-cap-01';
+  if (isXyGame(gameId)) return 'xy-cap-01';
   return 'cap-01';
 }
 
@@ -114,7 +120,10 @@ function isValidStarterForAny(val: unknown): val is StarterId {
     val === 'piplup' ||
     val === 'snivy' ||
     val === 'tepig' ||
-    val === 'oshawott'
+    val === 'oshawott' ||
+    val === 'chespin' ||
+    val === 'fennekin' ||
+    val === 'froakie'
   );
 }
 
@@ -152,6 +161,12 @@ export function getDefaultTeamForStarter(starter: StarterId): number[] {
       return [498];
     case 'oshawott':
       return [501];
+    case 'chespin':
+      return [650];
+    case 'fennekin':
+      return [653];
+    case 'froakie':
+      return [656];
   }
 }
 
@@ -164,7 +179,7 @@ export function sanitizeTeamPokemonIds(rawIds: unknown): number[] {
       typeof raw === 'number' &&
       Number.isInteger(raw) &&
       raw >= 1 &&
-      raw <= 649 &&
+      raw <= 721 &&
       !seen.has(raw)
     ) {
       seen.add(raw);
@@ -340,7 +355,9 @@ export function sanitizeGameSave(gameId: string, rawObj: unknown): GameSaveState
 
   const defaultRaId = getDefaultRaGameIdForGame(gameId);
   const rawRaId =
-    typeof rawObj.raGameId === 'number' && rawObj.raGameId > 0
+    defaultRaId === 0
+      ? 0
+      : typeof rawObj.raGameId === 'number' && rawObj.raGameId > 0
       ? rawObj.raGameId
       : defaultRaId;
   const raGameId =

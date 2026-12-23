@@ -74,6 +74,7 @@ const TYPE_TEXT_COLOR: Record<PokemonType, string> = {
   Dragon: 'text-indigo-800',
   Dark: 'text-slate-800',
   Steel: 'text-slate-600',
+  Fairy: 'text-rose-700',
 };
 
 export default function TeamBuilderSection({

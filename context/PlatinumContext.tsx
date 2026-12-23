@@ -11,10 +11,11 @@ import {
   useSyncExternalStore,
 } from 'react';
 import { useIsMounted } from '@/hooks/useIsMounted';
-import { POKEMON_GAMES } from '@/data/games';
+import { POKEMON_GAMES, isObjectivesGame } from '@/data/games';
 import {
   getBuiltinAchievementsByGame,
   getChaptersForGame,
+  getObjectivesForGame,
 } from '@/data/game-registry';
 import { getPokedexNodesForGame } from '@/data/pokedex-data';
 import {
@@ -326,15 +327,21 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
 
   const fetchRetroAchievements = useCallback(
     async (usernameOverride?: string) => {
+      if (isObjectivesGame(progress.activeGameId) || progress.raGameId <= 0) {
+        return;
+      }
       const targetUser =
         usernameOverride !== undefined ? usernameOverride : progress.raUsername;
       await runFetchRa(targetUser, progress.raGameId);
     },
-    [progress.raUsername, progress.raGameId, runFetchRa]
+    [progress.activeGameId, progress.raUsername, progress.raGameId, runFetchRa]
   );
 
   useEffect(() => {
     if (!progress.journeyStarted) return;
+    if (isObjectivesGame(progress.activeGameId) || progress.raGameId <= 0) {
+      return;
+    }
     let cancelled = false;
     const timer = window.setTimeout(() => {
       if (!cancelled) {
@@ -354,7 +361,12 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
   ]);
 
   useEffect(() => {
-    if (!progress.raLivePolling || !progress.raUsername.trim()) {
+    if (
+      !progress.raLivePolling ||
+      !progress.raUsername.trim() ||
+      isObjectivesGame(progress.activeGameId) ||
+      progress.raGameId <= 0
+    ) {
       return;
     }
 
@@ -363,7 +375,13 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
     }, 30000);
 
     return () => window.clearInterval(interval);
-  }, [progress.raLivePolling, progress.raUsername, progress.raGameId, runFetchRa]);
+  }, [
+    progress.raLivePolling,
+    progress.activeGameId,
+    progress.raUsername,
+    progress.raGameId,
+    runFetchRa,
+  ]);
 
   const chapters = useMemo(
     () => getChaptersForGame(progress.activeGameId),
@@ -2353,20 +2371,41 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
     pushSnapshotToCloud,
   ]);
 
+  const activeGame =
+    POKEMON_GAMES.find((g) => g.id === progress.activeGameId) ??
+    POKEMON_GAMES[0];
+
+  const isObjectives = activeGame.type === 'objetivos';
+
+  const objectivesList = useMemo(
+    () => (isObjectives ? getObjectivesForGame(progress.activeGameId) : []),
+    [isObjectives, progress.activeGameId]
+  );
+
   const activeLiveData =
-    liveData && liveData.gameId === progress.raGameId ? liveData : null;
+    !isObjectives && liveData && liveData.gameId === progress.raGameId
+      ? liveData
+      : null;
 
   const builtinList = useMemo(
-    () => getBuiltinAchievementsByGame(progress.activeGameId, progress.raGameId),
-    [progress.activeGameId, progress.raGameId]
+    () =>
+      isObjectives
+        ? []
+        : getBuiltinAchievementsByGame(progress.activeGameId, progress.raGameId),
+    [isObjectives, progress.activeGameId, progress.raGameId]
   );
 
   const hasConnectedUserProgress =
+    !isObjectives &&
     Boolean(activeLiveData?.configured) &&
     !activeLiveData?.gameOnly &&
     Boolean(progress.raUsername.trim());
 
-  const achievementsDoneCount = hasConnectedUserProgress
+  const achievementsDoneCount = isObjectives
+    ? objectivesList.filter((obj) =>
+        progress.manualAchievementIds.includes(obj.id)
+      ).length
+    : hasConnectedUserProgress
     ? Number(activeLiveData?.numAwardedToUser ?? 0)
     : activeLiveData?.configured &&
       activeLiveData.gameOnly &&
@@ -2376,14 +2415,12 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
       ).length
     : builtinList.filter((a) => progress.manualAchievementIds.includes(a.id)).length;
 
-  const achievementsTotalCount =
-    activeLiveData?.configured && typeof activeLiveData.numAchievements === 'number'
-      ? activeLiveData.numAchievements
-      : builtinList.length;
-
-  const activeGame =
-    POKEMON_GAMES.find((g) => g.id === progress.activeGameId) ??
-    POKEMON_GAMES[0];
+  const achievementsTotalCount = isObjectives
+    ? objectivesList.length
+    : activeLiveData?.configured &&
+      typeof activeLiveData.numAchievements === 'number'
+    ? activeLiveData.numAchievements
+    : builtinList.length;
 
   return (
     <PlatinumContext.Provider

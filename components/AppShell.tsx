@@ -44,6 +44,7 @@ function ShellInner({ children }: { children: React.ReactNode }) {
         journeyStarted={progress.journeyStarted}
         expertMode={progress.expertMode}
         activeGameTitle={activeGame.title}
+        gameType={activeGame.type}
         starter={progress.starter}
         showPokemonSprites={progress.showPokemonSprites}
         spriteStyle={progress.spriteStyle}
@@ -57,8 +58,13 @@ function ShellInner({ children }: { children: React.ReactNode }) {
           totalTrackedEncounters={totalTrackedEncounters}
           achievementsDone={achievementsDoneCount}
           achievementsTotal={achievementsTotalCount}
+          gameType={activeGame.type}
           raConnectedUsername={
-            liveData?.configured ? liveData.username ?? progress.raUsername : ''
+            activeGame.type === 'objetivos'
+              ? ''
+              : liveData?.configured
+              ? liveData.username ?? progress.raUsername
+              : ''
           }
           compactMode={progress.compactMode}
         />
@@ -69,7 +75,10 @@ function ShellInner({ children }: { children: React.ReactNode }) {
       <main className="flex-1">{children}</main>
 
       {progress.journeyStarted && (
-        <MobileBottomBar expertMode={progress.expertMode} />
+        <MobileBottomBar
+          expertMode={progress.expertMode}
+          gameType={activeGame.type}
+        />
       )}
 
       <OfflineIndicator />

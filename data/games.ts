@@ -6,6 +6,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon FireRed',
     subtitle: 'Game Boy Advance · Guia Completo Kanto + Sevii',
     platform: 'GBA',
+    type: 'retroachievements',
     retroAchievementsId: 515,
     status: 'available',
     totalAchievements: 61,
@@ -16,6 +17,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon LeafGreen',
     subtitle: 'Game Boy Advance · Mesma jornada com exclusivos próprios',
     platform: 'GBA',
+    type: 'retroachievements',
     retroAchievementsId: 788,
     status: 'available',
     totalAchievements: 128,
@@ -26,6 +28,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon HeartGold',
     subtitle: 'Nintendo DS · Guia Completo Johto + Kanto (16 Insígnias)',
     platform: 'NDS',
+    type: 'retroachievements',
     retroAchievementsId: 7212,
     status: 'available',
     totalAchievements: 125,
@@ -36,6 +39,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon SoulSilver',
     subtitle: 'Nintendo DS · Jornada Johto + Kanto com exclusivos próprios',
     platform: 'NDS',
+    type: 'retroachievements',
     retroAchievementsId: 39076,
     status: 'available',
     totalAchievements: 236,
@@ -46,6 +50,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Ruby',
     subtitle: 'Game Boy Advance · Hoenn original com Team Magma e Groudon',
     platform: 'GBA',
+    type: 'retroachievements',
     retroAchievementsId: 790,
     status: 'available',
     totalAchievements: 49,
@@ -56,6 +61,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Sapphire',
     subtitle: 'Game Boy Advance · Hoenn original com Team Aqua e Kyogre',
     platform: 'GBA',
+    type: 'retroachievements',
     retroAchievementsId: 791,
     status: 'available',
     totalAchievements: 49,
@@ -66,6 +72,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Emerald',
     subtitle: 'Game Boy Advance · Guia Completo Hoenn + Battle Frontier',
     platform: 'GBA',
+    type: 'retroachievements',
     retroAchievementsId: 668,
     status: 'available',
     totalAchievements: 197,
@@ -76,6 +83,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Red',
     subtitle: 'Game Boy · Clássico original de Kanto com exclusivos próprios',
     platform: 'GB',
+    type: 'retroachievements',
     retroAchievementsId: 724,
     status: 'available',
     totalAchievements: 93,
@@ -86,6 +94,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Blue',
     subtitle: 'Game Boy · Clássico original de Kanto com desafios mono-tipo',
     platform: 'GB',
+    type: 'retroachievements',
     retroAchievementsId: 586,
     status: 'available',
     totalAchievements: 90,
@@ -96,6 +105,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Yellow',
     subtitle: 'Game Boy · Edição Especial do Pikachu com os 3 iniciais de Kanto',
     platform: 'GB',
+    type: 'retroachievements',
     retroAchievementsId: 723,
     status: 'available',
     totalAchievements: 76,
@@ -106,6 +116,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Gold',
     subtitle: 'Game Boy Color · Johto + Kanto clássicos (16 Insígnias) e Ho-Oh',
     platform: 'GBC',
+    type: 'retroachievements',
     retroAchievementsId: 576,
     status: 'available',
     totalAchievements: 72,
@@ -116,6 +127,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Silver',
     subtitle: 'Game Boy Color · Johto + Kanto clássicos (16 Insígnias) e Lugia',
     platform: 'GBC',
+    type: 'retroachievements',
     retroAchievementsId: 722,
     status: 'available',
     totalAchievements: 75,
@@ -126,6 +138,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Crystal',
     subtitle: 'Game Boy Color · Edição definitiva de Johto + Kanto, Suicune e Battle Tower',
     platform: 'GBC',
+    type: 'retroachievements',
     retroAchievementsId: 810,
     status: 'available',
     totalAchievements: 113,
@@ -136,6 +149,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Diamond',
     subtitle: 'Nintendo DS · Sinnoh original com Team Galactic e Dialga',
     platform: 'NDS',
+    type: 'retroachievements',
     retroAchievementsId: 9852,
     status: 'available',
     totalAchievements: 121,
@@ -146,6 +160,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Pearl',
     subtitle: 'Nintendo DS · Sinnoh original com Team Galactic e Palkia',
     platform: 'NDS',
+    type: 'retroachievements',
     retroAchievementsId: 25369,
     status: 'available',
     totalAchievements: 210,
@@ -156,6 +171,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Platinum',
     subtitle: 'Nintendo DS · Guia Completo Sinnoh + Distortion World',
     platform: 'NDS',
+    type: 'retroachievements',
     retroAchievementsId: 11732,
     status: 'available',
     totalAchievements: 101,
@@ -166,6 +182,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Black',
     subtitle: 'Nintendo DS · Unova com Reshiram, Black City e Drayden',
     platform: 'NDS',
+    type: 'retroachievements',
     retroAchievementsId: 3887,
     status: 'available',
     totalAchievements: 118,
@@ -176,6 +193,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon White',
     subtitle: 'Nintendo DS · Unova com Zekrom, White Forest e Iris',
     platform: 'NDS',
+    type: 'retroachievements',
     retroAchievementsId: 16211,
     status: 'available',
     totalAchievements: 73,
@@ -186,6 +204,7 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon Black 2',
     subtitle: 'Nintendo DS · Sequência de Unova com Black Kyurem, Challenge Mode e Black Tower',
     platform: 'NDS',
+    type: 'retroachievements',
     retroAchievementsId: 5853,
     status: 'available',
     totalAchievements: 45,
@@ -196,10 +215,33 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     title: 'Pokémon White 2',
     subtitle: 'Nintendo DS · Sequência de Unova com White Kyurem, Easy Mode e White Treehollow',
     platform: 'NDS',
+    type: 'retroachievements',
     retroAchievementsId: 16197,
     status: 'available',
     totalAchievements: 45,
     targetPokedexCount: 301,
+  },
+  {
+    id: 'x',
+    title: 'Pokémon X',
+    subtitle: 'Nintendo 3DS · Kalos com Xerneas, Mega Evoluções e Objetivos & Marcos',
+    platform: '3DS',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 22,
+    targetPokedexCount: 457,
+  },
+  {
+    id: 'y',
+    title: 'Pokémon Y',
+    subtitle: 'Nintendo 3DS · Kalos com Yveltal, Mega Evoluções e Objetivos & Marcos',
+    platform: '3DS',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 22,
+    targetPokedexCount: 457,
   },
 ];
 
@@ -261,4 +303,18 @@ export function isBlackWhiteGame(gameId: string): boolean {
 
 export function isBlackWhite2Game(gameId: string): boolean {
   return gameId === 'black2' || gameId === 'white2';
+}
+
+export function isXyGame(gameId: string): boolean {
+  return gameId === 'x' || gameId === 'y';
+}
+
+export function isObjectivesGame(
+  gameOrId: PokemonGameModule | string
+): boolean {
+  if (typeof gameOrId === 'string') {
+    const matched = POKEMON_GAMES.find((g) => g.id === gameOrId);
+    return matched?.type === 'objetivos';
+  }
+  return gameOrId.type === 'objetivos';
 }
