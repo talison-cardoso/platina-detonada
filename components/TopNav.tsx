@@ -49,6 +49,12 @@ const STARTER_INFO: Record<StarterId, { pokemonId: number; name: string }> = {
   litten: { pokemonId: 725, name: 'Litten' },
   popplio: { pokemonId: 728, name: 'Popplio' },
   eevee: { pokemonId: 133, name: 'Eevee' },
+  grookey: { pokemonId: 810, name: 'Grookey' },
+  scorbunny: { pokemonId: 813, name: 'Scorbunny' },
+  sobble: { pokemonId: 816, name: 'Sobble' },
+  sprigatito: { pokemonId: 906, name: 'Sprigatito' },
+  fuecoco: { pokemonId: 909, name: 'Fuecoco' },
+  quaxly: { pokemonId: 912, name: 'Quaxly' },
 };
 
 const JOURNEY_NAV_ITEMS = [

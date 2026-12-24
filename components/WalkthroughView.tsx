@@ -347,6 +347,30 @@ const STARTER_EXTRA_ADVICE: Record<StarterId, Record<string, string>> = {
   eevee: {
     'lgpe-cap-04': 'Visite o Tamer nos Centros Pokémon de Cerulean, Celadon e Fuchsia para ensinar os 8 golpes exclusivos do Eevee!',
   },
+  grookey: {
+    'swsh-cap-03': 'Thwackey domina o ginásio Aquático de Nessa em Hulbury com ataques de Planta.',
+    'swsh-cap-06': 'Rillaboom (Drum Beating) também ajuda bastante contra Gordie (Pedra) em Sword.',
+  },
+  scorbunny: {
+    'swsh-cap-02': 'Raboot facilita muito o 1º ginásio contra Milo (Planta) em Turffield!',
+    'swsh-cap-07': 'Cinderace (Pyro Ball) resolve Melony (Gelo) em Shield e garante ótimo dano neutro na Liga.',
+  },
+  sobble: {
+    'swsh-cap-04': 'Drizzile resolve o ginásio de Fogo de Kabu em Motostoke com ataques de Água.',
+    'swsh-cap-06': 'Inteleon (Snipe Shot) derrota facilmente os Pokémon de Pedra de Gordie em Sword.',
+  },
+  sprigatito: {
+    'sv-cap-03': 'Floragato derruba facilmente o ginásio Aquático de Kofu (Cascarrafa) e o Titã Klawf!',
+    'sv-cap-05': 'Meowscarada (Planta/Noturno) ganha golpe Flower Trick com acerto crítico garantido!',
+  },
+  fuecoco: {
+    'sv-cap-01': 'Fuecoco atropela Katy (Inseto) e Brassius (Planta) logo no início do Treasure Hunt!',
+    'sv-cap-06': 'Skeledirge (Fogo/Fantasma) com Torch Song é o melhor atacante para os últimos ginásios e Área Zero.',
+  },
+  quaxly: {
+    'sv-cap-02': 'Quaxwell facilita contra o Titã Klawf (Pedra) e contra a base de Fogo da Team Star (Mela).',
+    'sv-cap-05': 'Quaquaval (Água/Lutador) aprende Aqua Step para acumular velocidade em batalhas longas.',
+  },
 };
 
 const STARTER_POKEMON_IDS: Record<StarterId, number> = {
@@ -373,6 +397,12 @@ const STARTER_POKEMON_IDS: Record<StarterId, number> = {
   litten: 725,
   popplio: 728,
   eevee: 133,
+  grookey: 810,
+  scorbunny: 813,
+  sobble: 816,
+  sprigatito: 906,
+  fuecoco: 909,
+  quaxly: 912,
 };
 
 const GYM_BADGE_ART: Record<string, { src: StaticImageData; alt: string }> = {

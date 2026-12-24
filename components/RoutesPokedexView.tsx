@@ -36,6 +36,10 @@ import {
   isSunMoonGame,
   isUltraSunMoonGame,
   isLetsGoGame,
+  isSwordShieldGame,
+  isBdspGame,
+  isLegendsArceusGame,
+  isScarletVioletGame,
 } from '@/data/games';
 import { getRouteAreasForGame } from '@/data/game-registry';
 import {
@@ -99,7 +103,11 @@ type PokedexEraFilter =
   | 'alola-melemele'
   | 'alola-akala'
   | 'alola-ulaula'
-  | 'alola-poni';
+  | 'alola-poni'
+  | 'galar'
+  | 'nacional'
+  | 'hisui'
+  | 'paldea';
 type ViewTab = 'rotas' | 'pokedex' | 'diferencas';
 
 function parseViewTabParam(raw?: string | null): ViewTab | null {
@@ -256,6 +264,10 @@ export default function RoutesPokedexView({
   const isSm = isSunMoonGame(activeGameId);
   const isUsum = isUltraSunMoonGame(activeGameId);
   const isLetsGo = isLetsGoGame(activeGameId);
+  const isSwsh = isSwordShieldGame(activeGameId);
+  const isBdsp = isBdspGame(activeGameId);
+  const isPla = isLegendsArceusGame(activeGameId);
+  const isSv = isScarletVioletGame(activeGameId);
   const isRby = isRbyGame(activeGameId);
   const isSilver = activeGameId === 'silver';
   const isPearl = activeGameId === 'pearl';
@@ -322,6 +334,20 @@ export default function RoutesPokedexView({
       ? "Let's Go, Pikachu!"
       : activeGameId === 'letsgoeevee'
       ? "Let's Go, Eevee!"
+      : activeGameId === 'sword'
+      ? 'Sword'
+      : activeGameId === 'shield'
+      ? 'Shield'
+      : activeGameId === 'brilliantdiamond'
+      ? 'Brilliant Diamond'
+      : activeGameId === 'shiningpearl'
+      ? 'Shining Pearl'
+      : activeGameId === 'legendsarceus'
+      ? 'Legends: Arceus'
+      : activeGameId === 'scarlet'
+      ? 'Scarlet'
+      : activeGameId === 'violet'
+      ? 'Violet'
       : activeGameId === 'leafgreen'
       ? 'LeafGreen'
       : 'FireRed';
@@ -491,6 +517,30 @@ export default function RoutesPokedexView({
         { id: 'todas', label: 'Todas (153)' },
         { id: 'kanto', label: 'Kanto (153)' },
       ]
+    : isSwsh
+    ? [
+        { id: 'todas', label: 'Todas (400)' },
+        { id: 'galar', label: 'Galar (400)' },
+      ]
+    : isBdsp
+    ? [
+        { id: 'todas', label: 'Nacional (493)' },
+        { id: 'sinnoh', label: 'Sinnoh Dex (151)' },
+        { id: 'nacional', label: 'Pós-Game / Ramanas' },
+        { id: 'hoenn', label: 'Hoenn (Nacional)' },
+        { id: 'johto', label: 'Johto (Nacional)' },
+        { id: 'kanto', label: 'Kanto (Nacional)' },
+      ]
+    : isPla
+    ? [
+        { id: 'todas', label: 'Todas (242)' },
+        { id: 'hisui', label: 'Hisui (242)' },
+      ]
+    : isSv
+    ? [
+        { id: 'todas', label: 'Todas (400)' },
+        { id: 'paldea', label: 'Paldea (400)' },
+      ]
     : isRby
     ? [
         { id: 'todas', label: 'Todas' },
@@ -567,7 +617,7 @@ export default function RoutesPokedexView({
           } else if (fam.primaryEra !== effectiveDexEraFilter) {
             return false;
           }
-        } else if (isGs || isCrystal || isEmerald || isRs || isDp || isPlatinum || isBw || isBw2 || isXy || isSm || isUsum) {
+        } else if (isGs || isCrystal || isEmerald || isRs || isDp || isPlatinum || isBw || isBw2 || isXy || isSm || isUsum || isBdsp) {
           const matchesEra =
             fam.primaryEra === effectiveDexEraFilter ||
             fam.nodes.some((n) => n.era === effectiveDexEraFilter);
@@ -639,6 +689,7 @@ export default function RoutesPokedexView({
     isXy,
     isSm,
     isUsum,
+    isBdsp,
   ]);
 
   const dexProgressPct =
@@ -915,6 +966,14 @@ export default function RoutesPokedexView({
       ? 'Explore encontros por área em Unova e marque suas capturas.'
       : isLetsGo
       ? 'Explore encontros por área em Kanto (Switch) e marque suas capturas na Pokédex de 153 espécies.'
+      : isSwsh
+      ? 'Explore rotas, Wild Area, Isle of Armor e Crown Tundra em Galar e marque suas capturas na Pokédex de 400 espécies.'
+      : isBdsp
+      ? 'Explore rotas de Sinnoh, Grand Underground e Ramanas Park e marque suas capturas até completar as 493 espécies.'
+      : isPla
+      ? 'Explore as áreas abertas de Hisui, Space-Time Distortions e santuários lendários para completar os 242 registros.'
+      : isSv
+      ? 'Explore as províncias de Paldea, Área Zero e DLCs e marque suas capturas na Pokédex de 400 espécies.'
       : isRby
       ? 'Explore encontros por área na Kanto clássica e marque suas capturas.'
       : 'Explore encontros por área em Kanto e nas Ilhas Sevii e marque suas capturas.';

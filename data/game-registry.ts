@@ -14,6 +14,10 @@ import {
   isSunMoonGame,
   isUltraSunMoonGame,
   isLetsGoGame,
+  isSwordShieldGame,
+  isBdspGame,
+  isLegendsArceusGame,
+  isScarletVioletGame,
 } from '@/data/games';
 import { FIRERED_CHAPTERS } from '@/data/gen1-frlg/walkthrough';
 import { FIRERED_ROUTE_AREAS } from '@/data/gen1-frlg/routes-pokedex';
@@ -96,6 +100,18 @@ import { getUsumObjectives } from '@/data/gen7-usum/objectives';
 import { getLgpeChapters } from '@/data/gen7-lgpe/walkthrough';
 import { getLgpeRouteAreas } from '@/data/gen7-lgpe/routes-pokedex';
 import { getLgpeObjectives } from '@/data/gen7-lgpe/objectives';
+import { getSwshChapters } from '@/data/gen8-swsh/walkthrough';
+import { getSwshRouteAreas } from '@/data/gen8-swsh/routes-pokedex';
+import { getSwshObjectives } from '@/data/gen8-swsh/objectives';
+import { getBdspChapters } from '@/data/gen8-bdsp/walkthrough';
+import { getBdspRouteAreas } from '@/data/gen8-bdsp/routes-pokedex';
+import { getBdspObjectives } from '@/data/gen8-bdsp/objectives';
+import { getPlaChapters } from '@/data/gen8-pla/walkthrough';
+import { getPlaRouteAreas } from '@/data/gen8-pla/routes-pokedex';
+import { getPlaObjectives } from '@/data/gen8-pla/objectives';
+import { getSvChapters } from '@/data/gen9-sv/walkthrough';
+import { getSvRouteAreas } from '@/data/gen9-sv/routes-pokedex';
+import { getSvObjectives } from '@/data/gen9-sv/objectives';
 import {
   BuiltinAchievement,
   GameObjective,
@@ -149,6 +165,18 @@ export function getChaptersForGame(gameId: string): WalkthroughChapter[] {
   if (isLetsGoGame(gameId)) {
     return getLgpeChapters(gameId);
   }
+  if (isSwordShieldGame(gameId)) {
+    return getSwshChapters(gameId);
+  }
+  if (isBdspGame(gameId)) {
+    return getBdspChapters(gameId);
+  }
+  if (isLegendsArceusGame(gameId)) {
+    return getPlaChapters();
+  }
+  if (isScarletVioletGame(gameId)) {
+    return getSvChapters(gameId);
+  }
   return FIRERED_CHAPTERS;
 }
 
@@ -198,6 +226,18 @@ export function getRouteAreasForGame(gameId: string): RouteGuideArea[] {
   if (isLetsGoGame(gameId)) {
     return getLgpeRouteAreas(gameId);
   }
+  if (isSwordShieldGame(gameId)) {
+    return getSwshRouteAreas(gameId);
+  }
+  if (isBdspGame(gameId)) {
+    return getBdspRouteAreas(gameId);
+  }
+  if (isLegendsArceusGame(gameId)) {
+    return getPlaRouteAreas();
+  }
+  if (isScarletVioletGame(gameId)) {
+    return getSvRouteAreas(gameId);
+  }
   return FIRERED_ROUTE_AREAS;
 }
 
@@ -244,7 +284,17 @@ export function getBuiltinAchievementsByGame(
   if (isBlackWhite2Game(gameId) || raGameId === 5853 || raGameId === 16197) {
     return getB2w2BuiltinAchievements(gameId, raGameId);
   }
-  if (isXyGame(gameId) || isOrasGame(gameId) || isSunMoonGame(gameId) || isUltraSunMoonGame(gameId) || isLetsGoGame(gameId)) {
+  if (
+    isXyGame(gameId) ||
+    isOrasGame(gameId) ||
+    isSunMoonGame(gameId) ||
+    isUltraSunMoonGame(gameId) ||
+    isLetsGoGame(gameId) ||
+    isSwordShieldGame(gameId) ||
+    isBdspGame(gameId) ||
+    isLegendsArceusGame(gameId) ||
+    isScarletVioletGame(gameId)
+  ) {
     return [];
   }
   return getFrlgBuiltinAchievements(gameId, raGameId);
@@ -265,6 +315,18 @@ export function getObjectivesForGame(gameId: string): GameObjective[] {
   }
   if (isLetsGoGame(gameId)) {
     return getLgpeObjectives(gameId);
+  }
+  if (isSwordShieldGame(gameId)) {
+    return getSwshObjectives(gameId);
+  }
+  if (isBdspGame(gameId)) {
+    return getBdspObjectives(gameId);
+  }
+  if (isLegendsArceusGame(gameId)) {
+    return getPlaObjectives();
+  }
+  if (isScarletVioletGame(gameId)) {
+    return getSvObjectives(gameId);
   }
   return [];
 }
@@ -450,6 +512,94 @@ export function getBeginnerTypeTipsForGame(gameId: string) {
           'Após vencer a Liga Pokémon, capture Mewtwo na Cerulean Cave, enfrente Green, revanches dos líderes com Blue e desafie os Master Trainers e Red.',
         bullets: [
           'Exclusivos principais: Oddish, Sandshrew e Growlithe em Pikachu; Bellsprout, Vulpix e Meowth em Eevee.',
+          'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
+        ],
+      },
+    ];
+  }
+  if (isSwordShieldGame(gameId)) {
+    return [
+      {
+        topic: 'Wild Area, Dynamax & Formas Gigantamax',
+        summary:
+          'Sword e Shield estreiam a Wild Area com câmera livre, clima dinâmico e as Max Raid Battles usando o fenômeno Dynamax / Gigantamax nos estádios.',
+        bullets: [
+          'Use a Max Soup na Isle of Armor (3 Max Mushrooms) para dar o fator Gigantamax a espécies compatíveis — inclusive seu inicial de Galar!',
+          'Os Ginásios de Stow-on-Side (Bea/Allister) e Circhester (Gordie/Melony) mudam conforme a versão.',
+        ],
+      },
+      {
+        topic: 'Pokédex de Galar (400), Isle of Armor & Crown Tundra',
+        summary:
+          'Completar as 400 espécies de Galar rende o Shiny Charm no Hotel Ionia (Circhester). As expansões trazem Kubfu/Urshifu, Calyrex, os novos Regis e as Dynamax Adventures.',
+        bullets: [
+          'Exclusivos principais: Sirfetch’d, Flapple, Stonjourner, Zacian (Sword) e Ponyta de Galar, Appletun, Eiscue, Zamazenta (Shield).',
+          'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
+        ],
+      },
+    ];
+  }
+  if (isBdspGame(gameId)) {
+    return [
+      {
+        topic: 'Grand Underground, Hideaways & Ramanas Park',
+        summary:
+          'Brilliant Diamond e Shining Pearl recriam Sinnoh fielmente (ordem Maylene → Wake → Fantina) e adicionam 18 biomas no Grand Underground e o Ramanas Park no pós-game.',
+        bullets: [
+          'Capture Houndour, Togepi, Ralts, Absol e exclusividades nos Hideaways do Grand Underground logo após Eterna City!',
+          'A Elite Four e a Campeã Cynthia possuem EVs e Held Items competitivos — prepare-se bem para o Garchomp (Yache Berry)!',
+        ],
+      },
+      {
+        topic: 'Sinnoh Dex (151), National Dex (493) & Exclusivos',
+        summary:
+          'Veja os 151 de Sinnoh para liberar a National Dex (493) e o Ramanas Park; completar a Nacional entrega o Shiny Charm em Valor Lakefront.',
+        bullets: [
+          'Exclusivos principais: Cranidos, Murkrow, Stunky e Dialga (BD); Shieldon, Misdreavus, Glameow e Palkia (SP).',
+          'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
+        ],
+      },
+    ];
+  }
+  if (isLegendsArceusGame(gameId)) {
+    return [
+      {
+        topic: 'Missões Principais, Nobres & Captura em Tempo Real',
+        summary:
+          'Legends: Arceus troca os ginásios pela exploração de 5 áreas de Hisui, combates contra Pokémon Nobres com Balms e estilos Agile/Strong nas batalhas.',
+        bullets: [
+          'Capture furtivamente agachado na grama alta ou use Heavy/Wing Balls pelas costas para bônus de captura!',
+          'Acompanhe o Research Level até Nv. 10 em cada uma das 242 espécies para liberar o Shiny Charm com o Prof. Laventon.',
+        ],
+      },
+      {
+        topic: 'Formas Origem, Enamorus, 107 Wisps & Arceus',
+        summary:
+          'Reúna as Plates no pós-game, vença Volo & Giratina no Temple of Sinnoh e capture os 237 não-míticos para tocar a Azure Flute diante de Arceus.',
+        bullets: [
+          'Space-Time Distortions em Coronet Highlands, Crimson Mirelands e Cobalt Coastlands trazem fósseis, Porygon e iniciais raros.',
+          'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
+        ],
+      },
+    ];
+  }
+  if (isScarletVioletGame(gameId)) {
+    return [
+      {
+        topic: 'Mundo Aberto em 3 Rotas & Terastallização',
+        summary:
+          'Scarlet e Violet dividem a campanha em Victory Road (8 Ginásios), Starfall Street (Team Star) e Path of Legends (5 Titãs), culminando na Área Zero.',
+        bullets: [
+          'Priorize derrotar os Titãs cedo para liberar Corrida, Surf, Salto Alto, Planagem e Escalada em Koraidon/Miraidon!',
+          'Em Área Zero (The Way Home) você captura os Pokémon Paradox exclusivos de sua versão e um 2º Koraidon/Miraidon no pós-game.',
+        ],
+      },
+      {
+        topic: 'Paldea (400), Tesouros da Ruína, Kitakami & Blueberry',
+        summary:
+          'Arranque as 32 estacas pelos santuários de Paldea, conclua as aulas da Academia e explore The Teal Mask (Ogerpon), The Indigo Disk (Terapagos) e o epílogo Mochi Mayhem (Pecharunt).',
+        bullets: [
+          'Exclusivos: Armarouge, Stonjourner e Paradox do Passado (Scarlet); Ceruledge, Eiscue e Paradox do Futuro (Violet).',
           'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
         ],
       },

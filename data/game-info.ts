@@ -784,4 +784,179 @@ export const GAME_INFO_BY_ID: Record<string, GameInfoDetails> = {
       'Conectando o Nintendo Switch ao Pokémon GO pelo GO Park em Fuchsia City, você recebe a Mystery Box para capturar Meltan e evoluir Melmetal.',
     ],
   },
+  sword: {
+    generation: '8ª Geração',
+    releaseJapan: '15 nov 2019',
+    releaseWest: '15 nov 2019 (Mundial)',
+    region: 'Galar',
+    badges: '8 Insígnias + Objetivos & Marcos',
+    pokedex: '400 (Galar) + Isle of Armor & Crown Tundra',
+    developer: 'Game Freak',
+    director: 'Shigeru Ohmori',
+    playtime: '30–40h (Com DLCs 80h+)',
+    overview:
+      'Estreia da 8ª Geração no Nintendo Switch em Galar, inspirada no Reino Unido. Traz a Wild Area com câmera livre, fenômeno Dynamax / Gigantamax, Copa dos Campeões contra Leon, Zacian e as expansões Isle of Armor e Crown Tundra.',
+    highlights: [
+      'Pokédex de Galar com 400 espécies e Shiny Charm no Hotel Ionia (Circhester), além das expansões Isle of Armor e Crown Tundra.',
+      'Ginásios exclusivos de versão em Stow-on-Side (Bea — Lutador) e Circhester (Gordie — Pedra).',
+      'Pós-game com Sordward e Shielbert, Zacian (Fada/Aço) no Tower Summit e Battle Tower em Wyndon.',
+      'Expansões incluem Kubfu/Urshifu, Calyrex + Glastrier, Regis (Regidrago/Regigigas), Aves de Galar e Dynamax Adventures.',
+    ],
+    versionNotes:
+      'Exclusivos principais de Pokémon Sword: Zacian, Sirfetch’d, Flapple, Stonjourner, Regidrago (escolha na Crown Tundra), Glastrier (escolha de cenoura), Deino, Jangmo-o e Darumaka de Galar. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Foi o primeiro jogo principal de console de mesa da franquia a receber expansões digitais (Isle of Armor e Crown Tundra) em vez de uma terceira versão tradicional.',
+      'Na Isle of Armor, 3 Max Mushrooms permitem preparar a Max Soup para dar fator Gigantamax até mesmo ao seu inicial de Galar!',
+    ],
+  },
+  shield: {
+    generation: '8ª Geração',
+    releaseJapan: '15 nov 2019',
+    releaseWest: '15 nov 2019 (Mundial)',
+    region: 'Galar',
+    badges: '8 Insígnias + Objetivos & Marcos',
+    pokedex: '400 (Galar) + Isle of Armor & Crown Tundra',
+    developer: 'Game Freak',
+    director: 'Shigeru Ohmori',
+    playtime: '30–40h (Com DLCs 80h+)',
+    overview:
+      'Versão irmã de Pokémon Sword no Nintendo Switch estrelada por Zamazenta. Explora Galar com Wild Area, Dynamax / Gigantamax, Copa dos Campeões e as expansões Isle of Armor e Crown Tundra.',
+    highlights: [
+      'Pokédex de Galar com 400 espécies e Shiny Charm no Hotel Ionia (Circhester), além das expansões Isle of Armor e Crown Tundra.',
+      'Ginásios exclusivos de versão em Stow-on-Side (Allister — Fantasma) e Circhester (Melony — Gelo).',
+      'Pós-game com Sordward e Shielbert, Zamazenta (Lutador/Aço) no Tower Summit e Battle Tower em Wyndon.',
+      'Expansões incluem Kubfu/Urshifu, Calyrex + Spectrier, Regis (Regieleki/Regigigas), Aves de Galar e Dynamax Adventures.',
+    ],
+    versionNotes:
+      'Exclusivos principais de Pokémon Shield: Zamazenta, Ponyta/Rapidash de Galar, Appletun, Eiscue, Regieleki (escolha na Crown Tundra), Spectrier (escolha de cenoura), Larvitar, Goomy e Corsola/Cursola de Galar. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Allister e Melony trazem estádios e músicas próprias exclusivos de Pokémon Shield, além do rival Avery na Isle of Armor.',
+      'Nas Dynamax Adventures do Max Lair a chance de encontrar um lendário Shiny sobe para 1 em 300 (ou 1 em 100 com Shiny Charm)!',
+    ],
+  },
+  brilliantdiamond: {
+    generation: '8ª Geração (Remake de Gen 4)',
+    releaseJapan: '19 nov 2021',
+    releaseWest: '19 nov 2021 (Mundial)',
+    region: 'Sinnoh',
+    badges: '8 Insígnias + Objetivos & Marcos',
+    pokedex: '151 (Sinnoh) / 493 (Nacional)',
+    developer: 'ILCA',
+    director: 'Yuichi Ueda / Junichi Masuda',
+    playtime: '35–45h (Nacional 85h+)',
+    overview:
+      'Remake fiel de Pokémon Diamond no Nintendo Switch estrelado por Dialga. Traz Sinnoh renovada com o Grand Underground repleto de Hideaways, Ramanas Park no pós-game, Super Contests, Battle Tower e liga competitiva contra Cynthia.',
+    highlights: [
+      'Sinnoh Dex clássica com 151 registros e National Pokédex completa até #493 Arceus.',
+      'Grand Underground expandido com 18 biomas para capturar espécies raras desde cedo e minerar Mysterious Shards.',
+      'Ramanas Park substitui o Pal Park com lendários de Kanto, Johto e Hoenn + Regigigas, Heatran, Cresselia e Giratina.',
+      'Elite Four e Campeã Cynthia com times completos de IVs, EVs e Held Items competitivos (inclusive revanche Nv. 88)!',
+    ],
+    versionNotes:
+      'Exclusivos principais de Pokémon Brilliant Diamond: Dialga, Cranidos/Rampardos, Murkrow/Honchkrow, Stunky/Skuntank, Scyther, Elekid, Larvitar e Cães Lendários + Ho-Oh no Ramanas Park. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Em Floaroma Town você recebe Mew (com save de Let’s Go) e Jirachi (com save de Sword/Shield) gratuitamente.',
+      'Caso já tenha capturado Arceus em Pokémon Legends: Arceus, a Azure Flute aparece em seu quarto em Twinleaf Town para invocar Arceus Nv. 80 em BDSP!',
+    ],
+  },
+  shiningpearl: {
+    generation: '8ª Geração (Remake de Gen 4)',
+    releaseJapan: '19 nov 2021',
+    releaseWest: '19 nov 2021 (Mundial)',
+    region: 'Sinnoh',
+    badges: '8 Insígnias + Objetivos & Marcos',
+    pokedex: '151 (Sinnoh) / 493 (Nacional)',
+    developer: 'ILCA',
+    director: 'Yuichi Ueda / Junichi Masuda',
+    playtime: '35–45h (Nacional 85h+)',
+    overview:
+      'Remake fiel de Pokémon Pearl no Nintendo Switch estrelado por Palkia. Inclui o Grand Underground expandido, Ramanas Park no pós-game, Super Contests, Battle Tower e a liga desafiadora contra Cynthia.',
+    highlights: [
+      'Sinnoh Dex clássica com 151 registros e National Pokédex completa com 493 espécies.',
+      'Grand Underground expandido com biomas elementais para capturar Magby, Houndoom, Togepi e fósseis.',
+      'Ramanas Park traz as Aves de Kanto e Lugia exclusivos da versão, além do Trio de Hoenn, Regis, Eon Duo e Mewtwo.',
+      'Elite Four e Cynthia recebem revanches cada vez mais desafiadoras até o nível 88 após o evento da Stark Mountain.',
+    ],
+    versionNotes:
+      'Exclusivos principais de Pokémon Shining Pearl: Palkia, Shieldon/Bastiodon, Misdreavus/Mismagius, Glameow/Purugly, Pinsir, Magby, Bagon e Articuno/Zapdos/Moltres + Lugia no Ramanas Park. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Mesmo tendo a Sinnoh Dex de 151 espécies, os Hideaways do Grand Underground permitem montar equipes muito mais variadas (como Houndoom e Magmortar) logo após Eterna City.',
+      'Você pode visitar a avó da Cynthia em Celestic Town após zerar para ganhar o registro "Seen" do lendário da versão oposta e destravar a National Dex sem depender de troca.',
+    ],
+  },
+  legendsarceus: {
+    generation: '8ª Geração (Hisui — Mundo Semiaberto)',
+    releaseJapan: '28 jan 2022',
+    releaseWest: '28 jan 2022 (Mundial)',
+    region: 'Hisui (Sinnoh Antiga)',
+    badges: 'Missões Principais, Nobres & 10 Estrelas',
+    pokedex: '242 (Hisui)',
+    developer: 'Game Freak',
+    director: 'Kazumasa Iwao',
+    playtime: '35–50h (Pokédex 100% 90h+)',
+    overview:
+      'Experiência revolucionária na antiga Sinnoh chamada Hisui: sem ginásios tradicionais, foca em captura furtiva em tempo real, pesquisa de Pokédex até Nv. 10, combates contra Pokémon Nobres, montarias e encontro definitivo com Arceus.',
+    highlights: [
+      'Pokédex de Hisui com 242 espécies incluindo evoluções inéditas (Wyrdeer, Kleavor, Ursaluna, Basculegion, Sneasler, Overqwil) e formas regionais.',
+      'Sistema de estilos Agile e Strong nas batalhas, capturas furtivas pelas costas e chefes Nobres apaziguados com Balms.',
+      'Pós-game inesquecível envolvendo Cogita, Volo e Giratina Origin, as 107 Wisps (Spiritomb), 28 Unowns e a batalha final contra Arceus.',
+      'Atividades extras completas: Path of Solitude, Eternal Battle Reverie, Forças da Natureza com Enamorus e Rank 10 Estrelas.',
+    ],
+    versionNotes:
+      'Versão única no Nintendo Switch (sem divisão em duas versões). Os três iniciais (Rowlet, Cyndaquil e Oshawott) ganham formas regionais exclusivas de Hisui na evolução final e os outros dois são recebidos gratuitamente no pós-jogo. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'As três evoluções finais dos iniciais homenageiam arqueiro samurai (Decidueye), xamã espiritual (Typhlosion) e rōnin (Samurott).',
+      'Com Research Level 10 + Pokédex Perfeita + Shiny Charm + Massive Mass Outbreaks, a taxa de encontrar Pokémon Shiny pode passar de 1 em 130!',
+    ],
+  },
+  scarlet: {
+    generation: '9ª Geração',
+    releaseJapan: '18 nov 2022',
+    releaseWest: '18 nov 2022 (Mundial)',
+    region: 'Paldea (+ Kitakami & Blueberry)',
+    badges: '8 Ginásios + 5 Bases + 5 Titãs + Marcos',
+    pokedex: '400 (Paldea) + Kitakami & Blueberry',
+    developer: 'Game Freak',
+    director: 'Shigeru Ohmori',
+    playtime: '35–50h (Com DLCs 90h+)',
+    overview:
+      'Primeiro mundo aberto completo da série principal em Paldea no Nintendo Switch. Dividido em 3 campanhas simultâneas (Victory Road, Starfall Street e Path of Legends), culminando na Área Zero com Koraidon, Paradox do Passado e os DLCs The Hidden Treasure of Area Zero.',
+    highlights: [
+      'Mundo aberto livre com fenômeno Terastallization (18 tipos + Stellar Tera Type), Sandwich Picnics e montaria evolutiva Koraidon.',
+      'Pokédex de Paldea com 400 espécies + Kitakami (200) + Blueberry Academy (240).',
+      'Trama emocionante na Área Zero com Arven, Nemona, Penny e a Professora Sada.',
+      'Pós-game completo com Tesouros da Ruína (32 estacas), The Teal Mask (Ogerpon), The Indigo Disk (Terapagos) e Mochi Mayhem (Pecharunt).',
+    ],
+    versionNotes:
+      'Exclusivos principais de Pokémon Scarlet: Koraidon, Armarouge (Auspicious Armor), Stonjourner, Larvitar, Drifloon, Stunky, Deino, Skrelp, Oranguru, Tauros Blaze Breed e os Paradox do Passado (Great Tusk, Flutter Mane, Roaring Moon, Gouging Fire, Raging Bolt etc.). Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Os Paradox do Passado em Pokémon Scarlet remetem a ancestrais pré-históricos e possuem a habilidade Protosynthesis (ativada por Sol forte ou Booster Energy).',
+      'No DLC The Indigo Disk você pode desbloquear todos os Pokémon iniciais de gerações anteriores no Terarium usando Blueberry Points (BP)!',
+    ],
+  },
+  violet: {
+    generation: '9ª Geração',
+    releaseJapan: '18 nov 2022',
+    releaseWest: '18 nov 2022 (Mundial)',
+    region: 'Paldea (+ Kitakami & Blueberry)',
+    badges: '8 Ginásios + 5 Bases + 5 Titãs + Marcos',
+    pokedex: '400 (Paldea) + Kitakami & Blueberry',
+    developer: 'Game Freak',
+    director: 'Shigeru Ohmori',
+    playtime: '35–50h (Com DLCs 90h+)',
+    overview:
+      'Versão irmã em mundo aberto de Paldea no Nintendo Switch protagonizada por Miraidon. Permite explorar livremente Victory Road, Starfall Street e Path of Legends antes de descer à Área Zero com os Paradox do Futuro e os DLCs The Hidden Treasure of Area Zero.',
+    highlights: [
+      'Mundo aberto livre com Terastallization, Auto-Battle (Let’s Go!) e montaria futurista Miraidon.',
+      'Pokédex de Paldea com 400 espécies + Kitakami (200) + Blueberry Academy (240).',
+      'Trama na Área Zero com Arven, Nemona, Penny e o Professor Turo.',
+      'Pós-game completo com Tesouros da Ruína, Blueberry League (Kieran), Ogerpon, Terapagos e o epílogo Mochi Mayhem (Pecharunt).',
+    ],
+    versionNotes:
+      'Exclusivos principais de Pokémon Violet: Miraidon, Ceruledge (Malicious Armor), Eiscue, Bagon, Misdreavus, Gulpin, Dreepy, Clauncher, Passimian, Tauros Aqua Breed e os Paradox do Futuro (Iron Treads, Iron Hands, Iron Valiant, Iron Boulder, Iron Crown etc.). Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Os Paradox do Futuro de Pokémon Violet carregam visuais cibernéticos e a habilidade Quark Drive (ativada por Electric Terrain ou Booster Energy).',
+      'Vencer a Blueberry League em The Indigo Disk foca 100% em Double Battles estratégicas inspiradas no formato competitivo oficial (VGC)!',
+    ],
+  },
 };

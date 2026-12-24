@@ -331,6 +331,83 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     totalAchievements: 17,
     targetPokedexCount: 153,
   },
+  {
+    id: 'sword',
+    title: 'Pokémon Sword',
+    subtitle: 'Nintendo Switch · Galar com Zacian, Wild Area, Expansões e Objetivos & Marcos',
+    platform: 'Switch',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 20,
+    targetPokedexCount: 400,
+  },
+  {
+    id: 'shield',
+    title: 'Pokémon Shield',
+    subtitle: 'Nintendo Switch · Galar com Zamazenta, Wild Area, Expansões e Objetivos & Marcos',
+    platform: 'Switch',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 20,
+    targetPokedexCount: 400,
+  },
+  {
+    id: 'brilliantdiamond',
+    title: 'Pokémon Brilliant Diamond',
+    subtitle: 'Nintendo Switch · Sinnoh com Dialga, Grand Underground, Ramanas Park e Marcos',
+    platform: 'Switch',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 19,
+    targetPokedexCount: 493,
+  },
+  {
+    id: 'shiningpearl',
+    title: 'Pokémon Shining Pearl',
+    subtitle: 'Nintendo Switch · Sinnoh com Palkia, Grand Underground, Ramanas Park e Marcos',
+    platform: 'Switch',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 19,
+    targetPokedexCount: 493,
+  },
+  {
+    id: 'legendsarceus',
+    title: 'Pokémon Legends: Arceus',
+    subtitle: 'Nintendo Switch · Hisui em mundo semiaberto com Missões, Pedidos, Research 10 e Arceus',
+    platform: 'Switch',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 19,
+    targetPokedexCount: 242,
+  },
+  {
+    id: 'scarlet',
+    title: 'Pokémon Scarlet',
+    subtitle: 'Nintendo Switch · Paldea com Koraidon, 3 Rotas, Paradox do Passado, DLCs e Marcos',
+    platform: 'Switch',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 19,
+    targetPokedexCount: 400,
+  },
+  {
+    id: 'violet',
+    title: 'Pokémon Violet',
+    subtitle: 'Nintendo Switch · Paldea com Miraidon, 3 Rotas, Paradox do Futuro, DLCs e Marcos',
+    platform: 'Switch',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 19,
+    targetPokedexCount: 400,
+  },
 ];
 
 export function isHgssGame(gameId: string): boolean {
@@ -411,6 +488,22 @@ export function isUltraSunMoonGame(gameId: string): boolean {
 
 export function isLetsGoGame(gameId: string): boolean {
   return gameId === 'letsgopikachu' || gameId === 'letsgoeevee';
+}
+
+export function isSwordShieldGame(gameId: string): boolean {
+  return gameId === 'sword' || gameId === 'shield';
+}
+
+export function isBdspGame(gameId: string): boolean {
+  return gameId === 'brilliantdiamond' || gameId === 'shiningpearl';
+}
+
+export function isLegendsArceusGame(gameId: string): boolean {
+  return gameId === 'legendsarceus';
+}
+
+export function isScarletVioletGame(gameId: string): boolean {
+  return gameId === 'scarlet' || gameId === 'violet';
 }
 
 export function isObjectivesGame(

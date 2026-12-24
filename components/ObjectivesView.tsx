@@ -15,7 +15,16 @@ import {
 } from 'lucide-react';
 import { useAppTheme } from '@/hooks/useAppTheme';
 import { useCollapsibleSections } from '@/hooks/useCollapsibleSections';
-import { isLetsGoGame, isOrasGame, isSunMoonGame, isUltraSunMoonGame } from '@/data/games';
+import {
+  isBdspGame,
+  isLegendsArceusGame,
+  isLetsGoGame,
+  isOrasGame,
+  isScarletVioletGame,
+  isSunMoonGame,
+  isSwordShieldGame,
+  isUltraSunMoonGame,
+} from '@/data/games';
 import { getObjectivesForGame } from '@/data/game-registry';
 import { GameObjectiveCategory } from '@/lib/types';
 
@@ -38,6 +47,7 @@ const CATEGORY_ORDER: GameObjectiveCategory[] = [
   'Lendários e Ultra Beasts',
   'Batalha',
   'Coleção e extras',
+  'Conteúdo extra',
 ];
 
 function getCategoryMeta(category: GameObjectiveCategory) {
@@ -53,6 +63,8 @@ function getCategoryMeta(category: GameObjectiveCategory) {
       return { Icon: Swords, accent: 'text-rose-700', softBg: 'bg-rose-50 border-rose-200/80' };
     case 'Coleção e extras':
       return { Icon: Compass, accent: 'text-teal-700', softBg: 'bg-teal-50 border-teal-200/80' };
+    case 'Conteúdo extra':
+      return { Icon: Compass, accent: 'text-violet-700', softBg: 'bg-violet-50 border-violet-200/80' };
   }
 }
 
@@ -420,7 +432,10 @@ export default function ObjectivesView({
                               {obj.version && obj.version !== 'ambas' && (
                                 <span
                                   className={`rounded-md border px-1.5 py-0.5 font-mono text-[10px] font-bold uppercase ${
-                                    obj.version === 'X' || obj.version === 'AS'
+                                    obj.version === 'X' ||
+                                    obj.version === 'AS' ||
+                                    obj.version === 'Sword' ||
+                                    obj.version === 'BD'
                                       ? 'border-sky-200 bg-sky-50 text-sky-800'
                                       : obj.version === 'Sun' ||
                                         obj.version === 'US' ||
@@ -428,7 +443,9 @@ export default function ObjectivesView({
                                       ? 'border-amber-200 bg-amber-50 text-amber-800'
                                       : obj.version === 'Eevee'
                                       ? 'border-orange-200 bg-orange-50 text-orange-800'
-                                      : obj.version === 'Moon' || obj.version === 'UM'
+                                      : obj.version === 'Moon' ||
+                                        obj.version === 'UM' ||
+                                        obj.version === 'Violet'
                                       ? 'border-indigo-200 bg-indigo-50 text-indigo-800'
                                       : 'border-rose-200 bg-rose-50 text-rose-800'
                                   }`}
@@ -483,6 +500,14 @@ export default function ObjectivesView({
               ? 'https://www.pokemythology.net/conteudo/detonados/detonado_usum.htm'
               : isLetsGoGame(activeGameId)
               ? 'https://www.pokemythology.net/detonados/detonado-lets-go-pikachu-lets-go-eevee/'
+              : isSwordShieldGame(activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-sword-shield/'
+              : isBdspGame(activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-brilliantdiamond-shiningpearl/'
+              : isLegendsArceusGame(activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-legends-arceus/'
+              : isScarletVioletGame(activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-scarlet-violet/'
               : 'https://www.pokemythology.net/detonados/detonado-x-y/'
           }
           target="_blank"

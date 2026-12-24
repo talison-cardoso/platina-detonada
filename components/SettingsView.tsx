@@ -62,6 +62,10 @@ import {
   isSunMoonGame,
   isUltraSunMoonGame,
   isLetsGoGame,
+  isSwordShieldGame,
+  isBdspGame,
+  isLegendsArceusGame,
+  isScarletVioletGame,
 } from '@/data/games';
 import { playCatchSound } from '@/lib/sound-effects';
 
@@ -98,6 +102,12 @@ const STARTER_META: Record<
   litten: { id: 725, name: 'Litten', type: 'Fogo' },
   popplio: { id: 728, name: 'Popplio', type: 'Água' },
   eevee: { id: 133, name: 'Eevee', type: 'Normal' },
+  grookey: { id: 810, name: 'Grookey', type: 'Planta' },
+  scorbunny: { id: 813, name: 'Scorbunny', type: 'Fogo' },
+  sobble: { id: 816, name: 'Sobble', type: 'Água' },
+  sprigatito: { id: 906, name: 'Sprigatito', type: 'Planta' },
+  fuecoco: { id: 909, name: 'Fuecoco', type: 'Fogo' },
+  quaxly: { id: 912, name: 'Quaxly', type: 'Água' },
 };
 
 export default function SettingsView() {
@@ -1508,6 +1518,14 @@ export default function SettingsView() {
               ? 'https://www.pokemythology.net/conteudo/detonados/detonado_usum.htm'
               : progress.journeyStarted && isLetsGoGame(progress.activeGameId)
               ? 'https://www.pokemythology.net/detonados/detonado-lets-go-pikachu-lets-go-eevee/'
+              : progress.journeyStarted && isSwordShieldGame(progress.activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-sword-shield/'
+              : progress.journeyStarted && isBdspGame(progress.activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-brilliantdiamond-shiningpearl/'
+              : progress.journeyStarted && isLegendsArceusGame(progress.activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-legends-arceus/'
+              : progress.journeyStarted && isScarletVioletGame(progress.activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-scarlet-violet/'
               : 'https://www.pokemythology.net/detonados/detonado-firered-leafgreen/'
           }
           target="_blank"

@@ -142,6 +142,20 @@ function getGameShortName(gameId: string): string {
       return "Let's Go, Pikachu!";
     case 'letsgoeevee':
       return "Let's Go, Eevee!";
+    case 'sword':
+      return 'Sword';
+    case 'shield':
+      return 'Shield';
+    case 'brilliantdiamond':
+      return 'Brilliant Diamond';
+    case 'shiningpearl':
+      return 'Shining Pearl';
+    case 'legendsarceus':
+      return 'Legends: Arceus';
+    case 'scarlet':
+      return 'Scarlet';
+    case 'violet':
+      return 'Violet';
     case 'leafgreen':
       return 'LeafGreen';
     default:

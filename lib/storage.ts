@@ -17,6 +17,10 @@ import {
   isSunMoonGame,
   isUltraSunMoonGame,
   isLetsGoGame,
+  isSwordShieldGame,
+  isBdspGame,
+  isLegendsArceusGame,
+  isScarletVioletGame,
   isYellowGame,
 } from '@/data/games';
 import { DEFAULT_APP_THEME, isValidAppThemeId } from '@/lib/themes';
@@ -62,6 +66,10 @@ export function getDefaultStarterForGame(gameId: string): StarterId {
   if (isSunMoonGame(gameId) || isUltraSunMoonGame(gameId)) return 'rowlet';
   if (gameId === 'letsgopikachu') return 'pikachu';
   if (gameId === 'letsgoeevee') return 'eevee';
+  if (isSwordShieldGame(gameId)) return 'scorbunny';
+  if (isBdspGame(gameId)) return 'chimchar';
+  if (isLegendsArceusGame(gameId)) return 'rowlet';
+  if (isScarletVioletGame(gameId)) return 'fuecoco';
   return 'bulbasaur';
 }
 
@@ -112,6 +120,10 @@ export function getDefaultChapterIdForGame(gameId: string): string {
   if (isSunMoonGame(gameId)) return 'sm-cap-01';
   if (isUltraSunMoonGame(gameId)) return 'usum-cap-01';
   if (isLetsGoGame(gameId)) return 'lgpe-cap-01';
+  if (isSwordShieldGame(gameId)) return 'swsh-cap-01';
+  if (isBdspGame(gameId)) return 'bdsp-cap-01';
+  if (isLegendsArceusGame(gameId)) return 'pla-cap-01';
+  if (isScarletVioletGame(gameId)) return 'sv-cap-01';
   return 'cap-01';
 }
 
@@ -139,7 +151,13 @@ function isValidStarterForAny(val: unknown): val is StarterId {
     val === 'rowlet' ||
     val === 'litten' ||
     val === 'popplio' ||
-    val === 'eevee'
+    val === 'eevee' ||
+    val === 'grookey' ||
+    val === 'scorbunny' ||
+    val === 'sobble' ||
+    val === 'sprigatito' ||
+    val === 'fuecoco' ||
+    val === 'quaxly'
   );
 }
 
@@ -191,6 +209,18 @@ export function getDefaultTeamForStarter(starter: StarterId): number[] {
       return [728];
     case 'eevee':
       return [133];
+    case 'grookey':
+      return [810];
+    case 'scorbunny':
+      return [813];
+    case 'sobble':
+      return [816];
+    case 'sprigatito':
+      return [906];
+    case 'fuecoco':
+      return [909];
+    case 'quaxly':
+      return [912];
   }
 }
 
@@ -203,7 +233,7 @@ export function sanitizeTeamPokemonIds(rawIds: unknown): number[] {
       typeof raw === 'number' &&
       Number.isInteger(raw) &&
       raw >= 1 &&
-      raw <= 809 &&
+      raw <= 1025 &&
       !seen.has(raw)
     ) {
       seen.add(raw);

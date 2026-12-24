@@ -7,14 +7,32 @@ export type GameObjectiveCategory =
   | 'Lendários'
   | 'Lendários e Ultra Beasts'
   | 'Batalha'
-  | 'Coleção e extras';
+  | 'Coleção e extras'
+  | 'Conteúdo extra';
 
 export interface GameObjective {
   id: string;
   title: string;
   description: string;
   category: GameObjectiveCategory;
-  version?: 'X' | 'Y' | 'OR' | 'AS' | 'Sun' | 'Moon' | 'US' | 'UM' | 'Pikachu' | 'Eevee' | 'ambas';
+  version?:
+    | 'X'
+    | 'Y'
+    | 'OR'
+    | 'AS'
+    | 'Sun'
+    | 'Moon'
+    | 'US'
+    | 'UM'
+    | 'Pikachu'
+    | 'Eevee'
+    | 'Sword'
+    | 'Shield'
+    | 'BD'
+    | 'SP'
+    | 'Scarlet'
+    | 'Violet'
+    | 'ambas';
   chapterId?: string;
   tip?: string;
 }
@@ -54,7 +72,13 @@ export type StarterId =
   | 'rowlet'
   | 'litten'
   | 'popplio'
-  | 'eevee';
+  | 'eevee'
+  | 'grookey'
+  | 'scorbunny'
+  | 'sobble'
+  | 'sprigatito'
+  | 'fuecoco'
+  | 'quaxly';
 
 export type EncounterMethod =
   | 'Grama Alta'

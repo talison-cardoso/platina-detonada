@@ -14,6 +14,10 @@ import {
   isSunMoonGame,
   isUltraSunMoonGame,
   isLetsGoGame,
+  isSwordShieldGame,
+  isBdspGame,
+  isLegendsArceusGame,
+  isScarletVioletGame,
 } from '@/data/games';
 import { UNOVA_POKEDEX_FAMILIES } from '@/data/gen5-bw/unova-pokedex';
 import { B2W2_POKEDEX_FAMILIES } from '@/data/gen5-b2w2/b2w2-pokedex';
@@ -22,6 +26,10 @@ import { ORAS_HOENN_POKEDEX_FAMILIES } from '@/data/gen6-oras/hoenn-pokedex';
 import { ALOLA_POKEDEX_FAMILIES } from '@/data/gen7-sm/alola-pokedex';
 import { USUM_ALOLA_POKEDEX_FAMILIES } from '@/data/gen7-usum/alola-pokedex';
 import { LETS_GO_POKEDEX_FAMILIES } from '@/data/gen7-lgpe/kanto-pokedex';
+import { GALAR_POKEDEX_FAMILIES } from '@/data/gen8-swsh/galar-pokedex';
+import { BDSP_POKEDEX_FAMILIES } from '@/data/gen8-bdsp/sinnoh-pokedex';
+import { HISUI_POKEDEX_FAMILIES } from '@/data/gen8-pla/hisui-pokedex';
+import { PALDEA_POKEDEX_FAMILIES } from '@/data/gen9-sv/paldea-pokedex';
 import { PokemonType } from '@/lib/pokemon-types';
 
 export type DexEra =
@@ -37,7 +45,11 @@ export type DexEra =
   | 'alola-melemele'
   | 'alola-akala'
   | 'alola-ulaula'
-  | 'alola-poni';
+  | 'alola-poni'
+  | 'galar'
+  | 'nacional'
+  | 'hisui'
+  | 'paldea';
 
 export interface PokedexNode {
   pokemonId: number;
@@ -78,6 +90,12 @@ export interface PokedexNode {
     ultramoon?: string;
     letsgopikachu?: string;
     letsgoeevee?: string;
+    sword?: string;
+    shield?: string;
+    brilliantdiamond?: string;
+    shiningpearl?: string;
+    scarlet?: string;
+    violet?: string;
   };
 }
 
@@ -2680,6 +2698,22 @@ export function getPokedexFamiliesForGame(gameId: string): PokedexFamily[] {
     return LETS_GO_POKEDEX_FAMILIES;
   }
 
+  if (isSwordShieldGame(gameId)) {
+    return GALAR_POKEDEX_FAMILIES;
+  }
+
+  if (isBdspGame(gameId)) {
+    return BDSP_POKEDEX_FAMILIES;
+  }
+
+  if (isLegendsArceusGame(gameId)) {
+    return HISUI_POKEDEX_FAMILIES;
+  }
+
+  if (isScarletVioletGame(gameId)) {
+    return PALDEA_POKEDEX_FAMILIES;
+  }
+
   const maxGen = 3;
   return ALL_POKEDEX_FAMILIES.map((family) => {
     const filteredNodes = family.nodes.filter(
@@ -2731,5 +2765,11 @@ export function getNodeExclusivityNote(
   if (gameId === 'ultramoon') return node.exclusiveNote.ultramoon ?? null;
   if (gameId === 'letsgopikachu') return node.exclusiveNote.letsgopikachu ?? null;
   if (gameId === 'letsgoeevee') return node.exclusiveNote.letsgoeevee ?? null;
+  if (gameId === 'sword') return node.exclusiveNote.sword ?? null;
+  if (gameId === 'shield') return node.exclusiveNote.shield ?? null;
+  if (gameId === 'brilliantdiamond') return node.exclusiveNote.brilliantdiamond ?? null;
+  if (gameId === 'shiningpearl') return node.exclusiveNote.shiningpearl ?? null;
+  if (gameId === 'scarlet') return node.exclusiveNote.scarlet ?? null;
+  if (gameId === 'violet') return node.exclusiveNote.violet ?? null;
   return null;
 }

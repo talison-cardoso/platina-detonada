@@ -61,6 +61,10 @@ import {
   isSunMoonGame,
   isUltraSunMoonGame,
   isLetsGoGame,
+  isSwordShieldGame,
+  isBdspGame,
+  isLegendsArceusGame,
+  isScarletVioletGame,
   isYellowGame,
 } from '@/data/games';
 import { useAppTheme } from '@/hooks/useAppTheme';
@@ -265,6 +269,69 @@ function getPendingCoverMeta(gameId: string, platform: string) {
       gradient: 'bg-gradient-to-br from-orange-200 via-amber-400 to-amber-700',
       textColor: 'text-amber-950',
       badgeLabel: 'Kanto (Switch) · Parceiro Eevee',
+    };
+  }
+  if (gameId === 'sword') {
+    return {
+      pokemonId: 888,
+      shortCode: 'SW',
+      gradient: 'bg-gradient-to-br from-sky-950 via-cyan-700 to-blue-500',
+      textColor: 'text-sky-950',
+      badgeLabel: 'Galar · Zacian',
+    };
+  }
+  if (gameId === 'shield') {
+    return {
+      pokemonId: 889,
+      shortCode: 'SH',
+      gradient: 'bg-gradient-to-br from-rose-950 via-pink-700 to-red-500',
+      textColor: 'text-rose-950',
+      badgeLabel: 'Galar · Zamazenta',
+    };
+  }
+  if (gameId === 'brilliantdiamond') {
+    return {
+      pokemonId: 483,
+      shortCode: 'BD',
+      gradient: 'bg-gradient-to-br from-sky-950 via-cyan-600 to-sky-400',
+      textColor: 'text-sky-950',
+      badgeLabel: 'Sinnoh (Switch) · Dialga',
+    };
+  }
+  if (gameId === 'shiningpearl') {
+    return {
+      pokemonId: 484,
+      shortCode: 'SP',
+      gradient: 'bg-gradient-to-br from-fuchsia-950 via-pink-600 to-rose-400',
+      textColor: 'text-rose-950',
+      badgeLabel: 'Sinnoh (Switch) · Palkia',
+    };
+  }
+  if (gameId === 'legendsarceus') {
+    return {
+      pokemonId: 493,
+      shortCode: 'PLA',
+      gradient: 'bg-gradient-to-br from-slate-900 via-amber-700 to-emerald-600',
+      textColor: 'text-amber-950',
+      badgeLabel: 'Hisui · Arceus',
+    };
+  }
+  if (gameId === 'scarlet') {
+    return {
+      pokemonId: 1007,
+      shortCode: 'SC',
+      gradient: 'bg-gradient-to-br from-red-950 via-rose-700 to-orange-500',
+      textColor: 'text-rose-950',
+      badgeLabel: 'Paldea · Koraidon',
+    };
+  }
+  if (gameId === 'violet') {
+    return {
+      pokemonId: 1008,
+      shortCode: 'VL',
+      gradient: 'bg-gradient-to-br from-indigo-950 via-violet-800 to-purple-500',
+      textColor: 'text-indigo-950',
+      badgeLabel: 'Paldea · Miraidon',
     };
   }
   return {
@@ -869,6 +936,227 @@ function getLetsGoStarterOptions(gameId: string): StarterOption[] {
   ];
 }
 
+function getGalarStarterOptions(gameId: string): StarterOption[] {
+  const isShield = gameId === 'shield';
+  return [
+    {
+      id: 'scorbunny',
+      pokemonId: 813,
+      name: 'Scorbunny',
+      type: 'Fogo',
+      hintLead: 'Excelente começo em Galar: vence Milo (1º) e Melony (6º em Shield) com folga.',
+      previewPrefix: 'Hop escolhe ',
+      previewSuffix: ' (Grookey) e Leon fica com Sobble.',
+      spriteFrameClass: 'border-amber-200/80 bg-amber-50/75',
+      preview: {
+        id: 810,
+        name: 'Grookey',
+        subtitle: 'Tipo: Planta · Time de Hop',
+        tip: isShield
+          ? 'Cinderace com Pyro Ball domina Milo e Melony (Gelo) em Shield!'
+          : 'Cinderace aprende Pyro Ball e High Jump Kick, excelente na Copa dos Campeões!',
+      },
+    },
+    {
+      id: 'sobble',
+      pokemonId: 816,
+      name: 'Sobble',
+      type: 'Água',
+      hintLead: 'Especialista veloz que resolve Kabu (Fogo) e Gordie (Pedra em Sword).',
+      previewPrefix: 'Hop escolhe ',
+      previewSuffix: ' (Scorbunny) e Leon fica com Grookey.',
+      spriteFrameClass: 'border-sky-200/80 bg-sky-50/75',
+      preview: {
+        id: 813,
+        name: 'Scorbunny',
+        subtitle: 'Tipo: Fogo · Time de Hop',
+        tip: isShield
+          ? 'Inteleon derruba Kabu e pode usar Shadow Ball/Ice Beam na reta final em Shield.'
+          : 'Inteleon derruba Kabu e Gordie (6º Ginásio exclusivo de Sword) rapidamente!',
+      },
+    },
+    {
+      id: 'grookey',
+      pokemonId: 810,
+      name: 'Grookey',
+      type: 'Planta',
+      hintLead: 'Físico poderoso que varre Nessa (Água) em Hulbury e Gordie em Sword.',
+      previewPrefix: 'Hop escolhe ',
+      previewSuffix: ' (Sobble) e Leon fica com Scorbunny.',
+      spriteFrameClass: 'border-emerald-200/80 bg-emerald-50/75',
+      preview: {
+        id: 816,
+        name: 'Sobble',
+        subtitle: 'Tipo: Água · Time de Hop',
+        tip: 'Rillaboom aprende Drum Beating e é peça fortíssima contra Nessa, Raihan e nas Dynamax Adventures!',
+      },
+    },
+  ];
+}
+
+function getBdspStarterOptions(gameId: string): StarterOption[] {
+  const isSp = gameId === 'shiningpearl';
+  return [
+    {
+      id: 'chimchar',
+      pokemonId: 390,
+      name: 'Chimchar',
+      type: 'Fogo',
+      hintLead: 'Melhor escolha em Sinnoh pela escassez de tipos Fogo na Sinnoh Dex (151).',
+      previewPrefix: 'Barry escolhe ',
+      previewSuffix: ' (Piplup → Empoleon).',
+      spriteFrameClass: 'border-amber-200/80 bg-amber-50/75',
+      preview: {
+        id: 393,
+        name: 'Piplup',
+        subtitle: 'Tipo: Água · Inicial de Barry',
+        tip: isSp
+          ? 'Infernape (Fogo/Lutador) derrota Roark, Gardenia, Maylene (em parte), Byron e Candice. Em Shining Pearl há Shieldon, Misdreavus, Glameow e Palkia!'
+          : 'Infernape (Fogo/Lutador) derrota Roark, Gardenia, Byron e Candice. Em Brilliant Diamond há Cranidos, Murkrow, Stunky e Dialga!',
+      },
+    },
+    {
+      id: 'turtwig',
+      pokemonId: 387,
+      name: 'Turtwig',
+      type: 'Planta',
+      hintLead: 'Muito resistente; Torterra ganha tipo Terra e Earthquake no Nv. 32.',
+      previewPrefix: 'Barry escolhe ',
+      previewSuffix: ' (Chimchar → Infernape).',
+      spriteFrameClass: 'border-emerald-200/80 bg-emerald-50/75',
+      preview: {
+        id: 390,
+        name: 'Chimchar',
+        subtitle: 'Tipo: Fogo · Inicial de Barry',
+        tip: 'Torterra resolve Roark, Crasher Wake e Volkner, além de ajudar no Grand Underground!',
+      },
+    },
+    {
+      id: 'piplup',
+      pokemonId: 393,
+      name: 'Piplup',
+      type: 'Água',
+      hintLead: 'Evolui para Empoleon (Água/Aço) com ótimas resistências na Elite Four.',
+      previewPrefix: 'Barry escolhe ',
+      previewSuffix: ' (Turtwig → Torterra).',
+      spriteFrameClass: 'border-sky-200/80 bg-sky-50/75',
+      preview: {
+        id: 387,
+        name: 'Turtwig',
+        subtitle: 'Tipo: Planta · Inicial de Barry',
+        tip: 'Empoleon aprende Ice Beam e Flash Cannon, ótimo contra Bertha e o Garchomp de Cynthia!',
+      },
+    },
+  ];
+}
+
+const PLA_STARTER_OPTIONS: StarterOption[] = [
+  {
+    id: 'rowlet',
+    pokemonId: 722,
+    name: 'Rowlet',
+    type: 'Planta / Voador',
+    hintLead: 'Vira Decidueye de Hisui (Planta/Lutador) com Triple Arrows para Noble e Alpha Pokémon.',
+    previewPrefix: 'Outros 2 iniciais ',
+    previewSuffix: ' podem ser pegos com Laventon no pós-jogo!',
+    spriteFrameClass: 'border-emerald-200/80 bg-emerald-50/75',
+    preview: {
+      id: 493,
+      name: 'Iniciais completos em Hisui',
+      subtitle: 'Rowlet · Cyndaquil · Oshawott (242 na Pokédex)',
+      tip: 'No pós-jogo o Prof. Laventon entrega os 2 iniciais restantes e todos também aparecem em Space-Time Distortions — nenhum registro é perdível!',
+    },
+  },
+  {
+    id: 'cyndaquil',
+    pokemonId: 155,
+    name: 'Cyndaquil',
+    type: 'Fogo',
+    hintLead: 'Vira Typhlosion de Hisui (Fogo/Fantasma) com Infernal Parade e ótimo Special Attack.',
+    previewPrefix: 'Outros 2 iniciais ',
+    previewSuffix: ' podem ser pegos com Laventon no pós-jogo!',
+    spriteFrameClass: 'border-amber-200/80 bg-amber-50/75',
+    preview: {
+      id: 493,
+      name: 'Iniciais completos em Hisui',
+      subtitle: 'Rowlet · Cyndaquil · Oshawott (242 na Pokédex)',
+      tip: 'Typhlosion de Hisui é ótimo contra Kleavor, Lilligant e Avalugg. No pós-jogo você ganha Rowlet e Oshawott gratuitamente com Laventon.',
+    },
+  },
+  {
+    id: 'oshawott',
+    pokemonId: 501,
+    name: 'Oshawott',
+    type: 'Água',
+    hintLead: 'Vira Samurott de Hisui (Água/Noturno) com Ceaseless Edge para lutas difíceis.',
+    previewPrefix: 'Outros 2 iniciais ',
+    previewSuffix: ' podem ser pegos com Laventon no pós-jogo!',
+    spriteFrameClass: 'border-sky-200/80 bg-sky-50/75',
+    preview: {
+      id: 493,
+      name: 'Iniciais completos em Hisui',
+      subtitle: 'Rowlet · Cyndaquil · Oshawott (242 na Pokédex)',
+      tip: 'Samurott de Hisui ajuda muito contra Arcanine de Hisui e batalhas do pós-jogo em Temple of Sinnoh!',
+    },
+  },
+];
+
+function getSvStarterOptions(gameId: string): StarterOption[] {
+  const isViolet = gameId === 'violet';
+  return [
+    {
+      id: 'fuecoco',
+      pokemonId: 909,
+      name: 'Fuecoco',
+      type: 'Fogo',
+      hintLead: 'Melhor inicial de Paldea: domina Katy, Brassius, Grusha e brilha com Torch Song.',
+      previewPrefix: 'Nemona escolhe ',
+      previewSuffix: ' (Sprigatito) e Clavell fica com Quaxly.',
+      spriteFrameClass: 'border-amber-200/80 bg-amber-50/75',
+      preview: {
+        id: 906,
+        name: 'Sprigatito',
+        subtitle: 'Tipo: Planta · Time de Nemona',
+        tip: isViolet
+          ? 'Skeledirge (Fogo/Fantasma) facilita quase todos os ginásios e raids. Em Violet você monta em Miraidon e captura Ceruledge, Eiscue e os Paradox do Futuro!'
+          : 'Skeledirge (Fogo/Fantasma) facilita quase todos os ginásios e raids. Em Scarlet você monta em Koraidon e captura Armarouge, Stonjourner e os Paradox do Passado!',
+      },
+    },
+    {
+      id: 'sprigatito',
+      pokemonId: 906,
+      name: 'Sprigatito',
+      type: 'Planta',
+      hintLead: 'Muito veloz; Meowscarada (Planta/Noturno) tem Flower Trick com crítico garantido.',
+      previewPrefix: 'Nemona escolhe ',
+      previewSuffix: ' (Quaxly) e Clavell fica com Fuecoco.',
+      spriteFrameClass: 'border-emerald-200/80 bg-emerald-50/75',
+      preview: {
+        id: 912,
+        name: 'Quaxly',
+        subtitle: 'Tipo: Água · Time de Nemona',
+        tip: 'Meowscarada derruba Klawf, Kofu, Great Tusk/Iron Treads e Tulip com grande velocidade!',
+      },
+    },
+    {
+      id: 'quaxly',
+      pokemonId: 912,
+      name: 'Quaxly',
+      type: 'Água',
+      hintLead: 'Quaquaval (Água/Lutador) acumula velocidade com Aqua Step e vence bases da Team Star.',
+      previewPrefix: 'Nemona escolhe ',
+      previewSuffix: ' (Fuecoco) e Clavell fica com Sprigatito.',
+      spriteFrameClass: 'border-sky-200/80 bg-sky-50/75',
+      preview: {
+        id: 909,
+        name: 'Fuecoco',
+        subtitle: 'Tipo: Fogo · Time de Nemona',
+        tip: 'Quaquaval cobre Giacomo (Noturno), Mela (Fogo), Titã Klawf e a maioria das lutas da Liga!',
+      },
+    },
+  ];
+}
+
 export default function GameGalleryView({
   activeGameId,
   journeyStarted,
@@ -998,6 +1286,14 @@ export default function GameGalleryView({
       ? getAlolaStarterOptions(configuringGame.id)
       : configuringGame && isLetsGoGame(configuringGame.id)
       ? getLetsGoStarterOptions(configuringGame.id)
+      : configuringGame && isSwordShieldGame(configuringGame.id)
+      ? getGalarStarterOptions(configuringGame.id)
+      : configuringGame && isBdspGame(configuringGame.id)
+      ? getBdspStarterOptions(configuringGame.id)
+      : configuringGame && isLegendsArceusGame(configuringGame.id)
+      ? PLA_STARTER_OPTIONS
+      : configuringGame && isScarletVioletGame(configuringGame.id)
+      ? getSvStarterOptions(configuringGame.id)
       : configuringGame && isYellowGame(configuringGame.id)
       ? YELLOW_STARTER_OPTIONS
       : configuringGame && isRedBlueGame(configuringGame.id)
@@ -1065,6 +1361,14 @@ export default function GameGalleryView({
         ? getAlolaStarterOptions(game.id)
         : isLetsGoGame(game.id)
         ? getLetsGoStarterOptions(game.id)
+        : isSwordShieldGame(game.id)
+        ? getGalarStarterOptions(game.id)
+        : isBdspGame(game.id)
+        ? getBdspStarterOptions(game.id)
+        : isLegendsArceusGame(game.id)
+        ? PLA_STARTER_OPTIONS
+        : isScarletVioletGame(game.id)
+        ? getSvStarterOptions(game.id)
         : isYellowGame(game.id)
         ? YELLOW_STARTER_OPTIONS
         : isRedBlueGame(game.id)
@@ -1888,6 +2192,20 @@ export default function GameGalleryView({
                       ? configuringGame.id === 'letsgoeevee'
                         ? 'Em Let’s Go, Eevee! você começa sempre com o Eevee parceiro (com golpes exclusivos e sem evoluir), captura exclusivos como Bellsprout, Vulpix e Meowth e acompanha os 17 marcos e 153 espécies da Pokédex (incluindo Meltan e Melmetal).'
                         : 'Em Let’s Go, Pikachu! você começa sempre com o Pikachu parceiro (com golpes exclusivos e sem evoluir), captura exclusivos como Oddish, Sandshrew e Growlithe e acompanha os 17 marcos e 153 espécies da Pokédex (incluindo Meltan e Melmetal).'
+                      : isSwordShieldGame(configuringGame.id)
+                      ? configuringGame.id === 'shield'
+                        ? 'Em Pokémon Shield você enfrenta Allister (4º) e Melony (6º), captura Zamazenta, Ponyta de Galar, Appletun, Eiscue, Regieleki/Spectrier (Crown Tundra) e acompanha a Pokédex de 400 espécies e os 20 marcos em Objetivos & Marcos.'
+                        : 'Em Pokémon Sword você enfrenta Bea (4ª) e Gordie (6º), captura Zacian, Sirfetch’d, Flapple, Stonjourner, Regidrago/Glastrier (Crown Tundra) e acompanha a Pokédex de 400 espécies e os 20 marcos em Objetivos & Marcos.'
+                      : isBdspGame(configuringGame.id)
+                      ? configuringGame.id === 'shiningpearl'
+                        ? 'Em Shining Pearl você enfrenta a Team Galactic, captura Palkia, Shieldon, Misdreavus, Glameow e as aves/Lugia no Ramanas Park, além de completar a Sinnoh Dex (151) e a Nacional (493) em Objetivos & Marcos.'
+                        : 'Em Brilliant Diamond você enfrenta a Team Galactic, captura Dialga, Cranidos, Murkrow, Stunky e os cães lendários/Ho-Oh no Ramanas Park, além de completar a Sinnoh Dex (151) e a Nacional (493) em Objetivos & Marcos.'
+                      : isLegendsArceusGame(configuringGame.id)
+                      ? 'Em Pokémon Legends: Arceus você explora as áreas abertas de Hisui, apazigua os Nobres em missões principais e pedidos do Galaxy Team, completa a Pokédex de 242 espécies com Pesquisa Nv. 10/Perfeita e encontra Arceus.'
+                      : isScarletVioletGame(configuringGame.id)
+                      ? configuringGame.id === 'violet'
+                        ? 'Em Pokémon Violet você monta em Miraidon pelas 3 rotas abertas de Paldea, captura Ceruledge, Eiscue e os Paradox do Futuro, explora Área Zero + DLCs (The Teal Mask & The Indigo Disk) e acompanha 19 marcos + Pokédex de 400 espécies.'
+                        : 'Em Pokémon Scarlet você monta em Koraidon pelas 3 rotas abertas de Paldea, captura Armarouge, Stonjourner e os Paradox do Passado, explora Área Zero + DLCs (The Teal Mask & The Indigo Disk) e acompanha 19 marcos + Pokédex de 400 espécies.'
                       : isYellowGame(configuringGame.id)
                       ? 'Em Pokémon Yellow você começa sempre com Pikachu (que segue você fora da Pokébola e recusa Thunderstone), mas pode pegar Bulbasaur, Charmander e Squirtle ao longo de Kanto!'
                       : isRedBlueGame(configuringGame.id)
