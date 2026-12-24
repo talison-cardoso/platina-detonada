@@ -4,18 +4,21 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
   const isViolet = gameId === 'violet';
   const coverName = isViolet ? 'Miraidon' : 'Koraidon';
   const coverId = isViolet ? 1008 : 1007;
+  const quakingTitanName = isViolet ? 'Iron Treads' : 'Great Tusk';
+  const quakingTitanId = isViolet ? 990 : 984;
+  const quakingTitanTypes = isViolet ? ['Ground', 'Steel'] : ['Ground', 'Fighting'];
 
   return [
     {
       id: 'sv-cap-01',
       number: '01',
-      title: 'Cabo Poco, Mesagoza & Os Primeiros Ginásios (Katy & Brassius)',
-      regionArea: 'Cabo Poco → Mesagoza → Cortondo (1º) → Artazon (2º)',
-      recommendedLevelRange: 'Nv. 5–18',
+      title: 'Cabo Poco, Mesagoza & 1º Ginásio (Katy em Cortondo)',
+      regionArea: 'Cabo Poco → Mesagoza → South Province → Cortondo',
+      recommendedLevelRange: 'Nv. 5–16',
       summary:
-        'Escolha Sprigatito, Fuecoco ou Quaxly, salve Koraidon/Miraidon na gruta marinha, chegue à Academia em Mesagoza para iniciar o Treasure Hunt e vença Katy (Inseto) e Brassius (Planta).',
+        'Escolha Sprigatito, Fuecoco ou Quaxly, salve Koraidon/Miraidon na gruta marinha, chegue à Academia em Mesagoza para iniciar o Treasure Hunt e vença Katy em Cortondo pela Bug Badge.',
       beginnerNote:
-        'Paldea não possui ajuste automático de nível — siga sempre os objetivos de menor nível primeiro: Katy (Nv. 15) à esquerda de Mesagoza, depois Brassius (Nv. 17) a leste!',
+        'Paldea não possui ajuste automático de nível — comece por Cortondo (1º ginásio, Nv. 15) a oeste de Mesagoza!',
       missableAlerts: [],
       relatedAchievementIds: ['sv-obj-hist-gyms'],
       steps: [
@@ -25,19 +28,96 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
           description: 'Resgate o lendário de capa na Inlet Grotto, enfrente Nemona e desbloqueie as 3 rotas do mapa aberto.',
         },
         {
-          id: 'sv-01-katy-brassius',
-          title: 'Vencer Katy (Cortondo) e Brassius (Artazon)',
-          description: 'Empurre a oliva gigante de Cortondo e encontre os 10 Sunflora de Artazon pelas 2 primeiras insígnias.',
+          id: 'sv-01-katy',
+          title: 'Empurrar a oliva gigante e vencer Katy em Cortondo (1º Ginásio)',
+          description: 'Complete o Olive Roll em Cortondo e derrote Nymble, Tarountula e Teddiursa Tera Inseto pela Bug Badge.',
         },
       ],
       keyEncounters: [
-        { pokemonId: 932, name: 'Nacli', types: ['Rock'], location: 'South Province', method: 'Grama Alta', levelRange: 'Nv. 10–15', rate: 'Comum', beginnerTip: 'Ótimo contra Katy (Teddiursa Tera Inseto) e Mela!', priority: 'essencial' },
+        { pokemonId: 932, name: 'Nacli', types: ['Rock'], location: 'South Province', method: 'Grama Alta', levelRange: 'Nv. 10–15', rate: 'Comum', beginnerTip: 'Ótimo contra Katy (Teddiursa Tera Inseto), Bombirdier e Mela!', priority: 'essencial' },
       ],
       gymStrategy: {
-        leader: 'Brassius (2º Ginásio)',
+        leader: 'Katy',
+        city: 'Cortondo',
+        badgeName: 'Bug Badge (Victory Road)',
+        specialty: 'Inseto (Tera Teddiursa)',
+        recommendedLevel: 15,
+        acePokemon: 'Teddiursa (Nv. 15 · Tera Inseto)',
+        teamPokemon: [
+          { pokemonId: 919, name: 'Nymble', level: 14, types: ['Bug'], tip: 'Fraco a Fogo, Voador e Pedra.' },
+          { pokemonId: 917, name: 'Tarountula', level: 14, types: ['Bug'], tip: 'Defesa baixa; Fogo ou Voador vencem rápido.' },
+          { pokemonId: 216, name: 'Teddiursa', level: 15, types: ['Normal'], tip: 'Terastalliza para Inseto (Fury Cutter) — finalize com Fogo, Voador ou Pedra!' },
+        ],
+        beginnerCounters: ['Fuecoco', 'Fletchling', 'Nacli'],
+        tactic: 'Ataques de Fogo, Voador e Pedra derrubam todos os Pokémon de Katy sem dificuldade.',
+      },
+    },
+    {
+      id: 'sv-cap-02',
+      number: '02',
+      title: '1º Titã: Stony Cliff Titan — Klawf (South Province Area 3)',
+      regionArea: 'Mesagoza Leste → South Province Area 3',
+      recommendedLevelRange: 'Nv. 14–17',
+      summary:
+        'Siga pela saída leste de Mesagoza até South Province Area 3 para enfrentar o colossal Klawf (Titã Stony Cliff), liberar a corrida (Dash) em Koraidon/Miraidon e conquistar a Rock Titan Badge!',
+      beginnerNote:
+        'Derrote Klawf logo cedo — liberar o Dash de montaria deixa toda a exploração de Paldea muito mais rápida.',
+      missableAlerts: [],
+      relatedAchievementIds: ['sv-obj-hist-titans'],
+      steps: [
+        {
+          id: 'sv-02-klawf',
+          title: 'Rastrear Klawf nas falésias de South Province Area 3',
+          description: 'Derrube a primeira barra de HP do Titã, siga-o até comer a Herba Mystica e vença a segunda fase junto com o Shellder de Arven!',
+        },
+      ],
+      keyEncounters: [],
+      gymStrategy: {
+        leader: 'Stony Cliff Titan (Klawf)',
+        city: 'South Province Area 3',
+        badgeName: 'Rock Titan Badge (Path of Legends)',
+        specialty: 'Pedra (Titã)',
+        recommendedLevel: 16,
+        acePokemon: 'Klawf (Nv. 16 · Pedra)',
+        teamPokemon: [
+          { pokemonId: 950, name: 'Klawf', level: 16, types: ['Rock'], tip: 'Anger Shell ativa abaixo de 50% de HP (aumentando Ataque e Velocidade) — finalize rápido com Água, Planta ou Lutador!' },
+        ],
+        beginnerCounters: ['Sprigatito / Floragato', 'Quaxly / Quaxwell', 'Mankey'],
+        tactic: 'Use golpes especiais de Água ou Planta para ignorar a boa Defesa física de Klawf e desbloquear o Dash!',
+      },
+    },
+    {
+      id: 'sv-cap-03',
+      number: '03',
+      title: 'East Province & 2º Ginásio (Brassius em Artazon)',
+      regionArea: 'South Province Area 3 → East Province Area 1 → Artazon',
+      recommendedLevelRange: 'Nv. 15–18',
+      summary:
+        'Explore a região leste de Paldea após derrotar Klawf, encontre os 10 Sunflora espalhados por Artazon e conquiste a Grass Badge contra Brassius.',
+      beginnerNote:
+        'Cuidado com o ás de Brassius: Sudowoodo é tipo Pedra, mas Terastalliza para Planta puro (“Truleewoodo”) — troque ataques de Água por Fogo ou Voador!',
+      missableAlerts: [],
+      relatedAchievementIds: ['sv-obj-hist-gyms'],
+      steps: [
+        {
+          id: 'sv-02-east-route',
+          title: 'Explorar East Province Area 1 até Artazon',
+          description: 'Capture reforços de Fogo/Voador no caminho e fale com Brassius na praça de Artazon.',
+        },
+        {
+          id: 'sv-01-katy-brassius',
+          title: 'Encontrar os 10 Sunflora e vencer Brassius (2º Ginásio)',
+          description: 'Reúna os Sunflora pela cidade e derrote Petilil, Smoliv e Sudowoodo Tera Planta pela Grass Badge.',
+        },
+      ],
+      keyEncounters: [
+        { pokemonId: 957, name: 'Tinkatink', types: ['Fairy', 'Steel'], location: 'Ruínas de South/East Province', method: 'Grama Alta', levelRange: 'Nv. 14–18', rate: 'Comum', beginnerTip: 'Fada/Aço fantástico contra Team Star e Dragões!', priority: 'essencial' },
+      ],
+      gymStrategy: {
+        leader: 'Brassius',
         city: 'Artazon',
-        badgeName: 'Grass Badge',
-        specialty: 'Planta (Terra: Sudowoodo)',
+        badgeName: 'Grass Badge (Victory Road)',
+        specialty: 'Planta (Tera Sudowoodo)',
         recommendedLevel: 17,
         acePokemon: 'Sudowoodo (Nv. 17 · Tera Planta)',
         teamPokemon: [
@@ -50,42 +130,105 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       },
     },
     {
-      id: 'sv-cap-02',
-      number: '02',
-      title: 'Titã Klawf, Base Segin (Giacomo) & 3º Ginásio (Iono em Levincia)',
-      regionArea: 'South Province Area 3 → West Province Area 1 → Levincia',
-      recommendedLevelRange: 'Nv. 16–25',
+      id: 'sv-cap-04',
+      number: '04',
+      title: '2º Titã: Open Sky Titan — Bombirdier (West Province Area 1)',
+      regionArea: 'Cortondo Norte → West Province Area 1',
+      recommendedLevelRange: 'Nv. 18–21',
       summary:
-        'Derrote o Titã Stony Cliff (Klawf) para ganhar Dash com Koraidon/Miraidon, invada a Base Segin de Giacomo (Noturno) e vença Iono em Levincia!',
+        'Suba ao norte de Cortondo pela West Province Area 1 desviando das pedras rolantes para derrotar o Titã Open Sky (Bombirdier), liberar Surf em Koraidon/Miraidon e obter a Flying Titan Badge!',
       beginnerNote:
-        'Pegue a armadura do Charcadet em Zapapico mais tarde e derrote Klawf (Nv. 16) cedo — correr rápido muda completamente a exploração do mapa.',
+        'Ter Surf liberado tão cedo permite atravessar rios e alcançar ilhas e TMs espalhadas pelo litoral.',
       missableAlerts: [],
-      relatedAchievementIds: ['sv-obj-hist-gyms', 'sv-obj-hist-teamstar', 'sv-obj-hist-titans'],
+      relatedAchievementIds: ['sv-obj-hist-titans'],
       steps: [
         {
-          id: 'sv-02-klawf',
-          title: 'Vencer Titã Klawf e Base Noturna de Giacomo',
-          description: 'Libere o Dash de montaria e derrote o Segin Starmobile (Nv. 21) com golpes Lutador.',
+          id: 'sv-04-bombirdier',
+          title: 'Escalar a montanha das pedras e vencer Bombirdier',
+          description: 'Derrote o Titã nas duas fases com apoio do Nacli de Arven para ganhar a habilidade Swim/Surf!',
         },
+      ],
+      keyEncounters: [],
+      gymStrategy: {
+        leader: 'Open Sky Titan (Bombirdier)',
+        city: 'West Province Area 1',
+        badgeName: 'Flying Titan Badge (Path of Legends)',
+        specialty: 'Voador / Noturno (Titã)',
+        recommendedLevel: 19,
+        acePokemon: 'Bombirdier (Nv. 19 · Voador/Noturno)',
+        teamPokemon: [
+          { pokemonId: 962, name: 'Bombirdier', level: 19, types: ['Flying', 'Dark'], tip: 'Fraco a Pedra, Elétrico, Gelo e Fada — evite usar Psíquico!' },
+        ],
+        beginnerCounters: ['Nacli / Naclstack', 'Wattrel / Pawmo', 'Tinkatink'],
+        tactic: 'Ataques de Pedra e Elétrico derrotam Bombirdier rapidamente nas duas fases.',
+      },
+    },
+    {
+      id: 'sv-cap-05',
+      number: '05',
+      title: '1ª Base Team Star: Giacomo — Segin Squad (West Province)',
+      regionArea: 'West Province Area 1 (Base Segin)',
+      recommendedLevelRange: 'Nv. 19–22',
+      summary:
+        'Infiltre-se na primeira base da Team Star ao norte de Cortondo, use o recurso Let’s Go para derrotar 30 Pokémon em 10 minutos e enfrente Giacomo pela Dark Crew Badge!',
+      beginnerNote:
+        'Os Starmobiles da Team Star são máquinas modificadas imunes a status e com tipagem pura da base — leve golpes Lutador, Fada ou Inseto!',
+      missableAlerts: [],
+      relatedAchievementIds: ['sv-obj-hist-teamstar'],
+      steps: [
+        {
+          id: 'sv-05-giacomo',
+          title: 'Limpar o Star Barrage e vencer Giacomo (Segin Squad)',
+          description: 'Derrote 30 Pokémon no modo automático e supere Pawniard + Segin Starmobile (Nv. 20) pela Dark Crew Badge.',
+        },
+      ],
+      keyEncounters: [],
+      gymStrategy: {
+        leader: 'Giacomo (Segin Squad)',
+        city: 'West Province Area 1',
+        badgeName: 'Dark Crew Badge (Starfall Street)',
+        specialty: 'Noturno (Segin Starmobile)',
+        recommendedLevel: 21,
+        acePokemon: 'Segin Starmobile (Nv. 20 · Noturno)',
+        teamPokemon: [
+          { pokemonId: 624, name: 'Pawniard', level: 21, types: ['Dark', 'Steel'], tip: 'Fraqueza 4x a Lutador; fraco também a Fogo e Terra.' },
+          { pokemonId: 966, name: 'Segin Starmobile (Revavroom)', level: 20, types: ['Dark'], tip: 'Habilidade Intimidate e golpe Wicked Torque — use Lutador Especial, Fada ou Inseto!' },
+        ],
+        beginnerCounters: ['Mankey / Primeape', 'Tinkatink / Tinkatuff', 'Crocalor', 'Nymble / Lokix'],
+        tactic: 'Golpes de Fada (Tinkatuff) ou Lutador derrubam tanto Pawniard quanto o Starmobile Noturno.',
+      },
+    },
+    {
+      id: 'sv-cap-06',
+      number: '06',
+      title: 'Levincia & 3º Ginásio (Iono)',
+      regionArea: 'East Province Area 2 → Levincia',
+      recommendedLevelRange: 'Nv. 22–25',
+      summary:
+        'Chegue à metrópole costeira de Levincia, participe da livestream de esconde-esconde com Mr. Walksabout e vença Iono pela Electric Badge!',
+      beginnerNote:
+        'O ás Mismagius ganha Tera Elétrico somado à habilidade Levitate — ficando sem nenhuma fraqueza elemental direta!',
+      missableAlerts: [],
+      relatedAchievementIds: ['sv-obj-hist-gyms'],
+      steps: [
         {
           id: 'sv-02-iono',
           title: 'Vencer Iono em Levincia (3º Ginásio)',
-          description: 'Encontre Mr. Walksabout no esconde-esconde e vença o Mismagius Tera Elétrico (sem fraquezas por ter Levitate!).',
+          description: 'Encontre Mr. Walksabout no esconde-esconde e vença Wattrel, Bellibolt, Luxio e Mismagius Tera Elétrico.',
         },
       ],
-      keyEncounters: [
-        { pokemonId: 957, name: 'Tinkatink', types: ['Fairy', 'Steel'], location: 'Ruínas de South/East Province', method: 'Grama Alta', levelRange: 'Nv. 14–18', rate: 'Comum', beginnerTip: 'Fada/Aço fantástico contra Team Star e Dragões!', priority: 'essencial' },
-      ],
+      keyEncounters: [],
       gymStrategy: {
         leader: 'Iono',
         city: 'Levincia',
-        badgeName: 'Electric Badge',
+        badgeName: 'Electric Badge (Victory Road)',
         specialty: 'Elétrico (Tera Mismagius)',
         recommendedLevel: 24,
         acePokemon: 'Mismagius (Nv. 24 · Tera Elétrico)',
         teamPokemon: [
           { pokemonId: 940, name: 'Wattrel', level: 23, types: ['Electric', 'Flying'], tip: 'Fraco a Pedra e Gelo.' },
           { pokemonId: 939, name: 'Bellibolt', level: 23, types: ['Electric'], tip: 'Use Terra.' },
+          { pokemonId: 404, name: 'Luxio', level: 23, types: ['Electric'], tip: 'Fraco a Terra.' },
           { pokemonId: 429, name: 'Mismagius', level: 24, types: ['Ghost'], tip: 'Tera Elétrico + Levitate anula Terra! Ataque com golpes neutros fortes ou Mold Breaker (Tinkatuff)!' },
         ],
         beginnerCounters: ['Clodsire', 'Tinkatuff', 'Crocalor / Floragato'],
@@ -93,35 +236,99 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       },
     },
     {
-      id: 'sv-cap-03',
-      number: '03',
-      title: 'Titã Bombirdier (Surf), Base Schedar (Mela) & 4º Ginásio (Kofu)',
-      regionArea: 'West Province → East Province Area 2 → Cascarrafa',
-      recommendedLevelRange: 'Nv. 21–31',
+      id: 'sv-cap-07',
+      number: '07',
+      title: '2ª Base Team Star: Mela — Schedar Squad (East Province)',
+      regionArea: 'East Province Area 1 → Base Schedar',
+      recommendedLevelRange: 'Nv. 25–28',
       summary:
-        'Vença o Titã Open Sky (Bombirdier) para nadar sobre lagos e mares, derrote a base de Fogo de Mela (Nv. 27) e recupere a carteira de Kofu em Porto Marinada pelo 4º Ginásio.',
+        'Invada a base de Fogo da Team Star ao norte de Artazon, supere os Pokémon de fogo de Mela e vença o veloz Schedar Starmobile para conquistar a Fire Crew Badge!',
       beginnerNote:
-        'Aproveite a visita a Porto Marinada (leilão) para conferir itens raros e capturar Magikarp/Veluza se precisar.',
+        'Torkoal ativa sol forte (Drought), enfraquecendo ataques de Água — leve também golpes de Terra ou Pedra como Clodsire ou Naclstack!',
       missableAlerts: [],
-      relatedAchievementIds: ['sv-obj-hist-gyms', 'sv-obj-hist-teamstar', 'sv-obj-hist-titans'],
+      relatedAchievementIds: ['sv-obj-hist-teamstar'],
       steps: [
         {
-          id: 'sv-03-bombirdier-mela',
-          title: 'Vencer Bombirdier (Surf) e Base de Fogo de Mela',
-          description: 'Derrote Bombirdier (Voador/Noturno Nv. 20) e o Schedar Starmobile com Água ou Terra!',
+          id: 'sv-07-mela',
+          title: 'Derrotar Mela na Base Schedar (Fogo)',
+          description: 'Complete o Star Barrage da base e vença Torkoal + Schedar Starmobile (Nv. 26) pela Fire Crew Badge.',
         },
+      ],
+      keyEncounters: [],
+      gymStrategy: {
+        leader: 'Mela (Schedar Squad)',
+        city: 'East Province Area 1',
+        badgeName: 'Fire Crew Badge (Starfall Street)',
+        specialty: 'Fogo (Schedar Starmobile)',
+        recommendedLevel: 27,
+        acePokemon: 'Schedar Starmobile (Nv. 26 · Fogo)',
+        teamPokemon: [
+          { pokemonId: 324, name: 'Torkoal', level: 27, types: ['Fire'], tip: 'Drought ativa sol e enfraquece Água — prefira Terra ou Pedra!' },
+          { pokemonId: 966, name: 'Schedar Starmobile (Revavroom)', level: 26, types: ['Fire'], tip: 'Ganha Speed Boost a cada turno + Blazing Torque — derrube rápido com Earthquake/Bulldoze ou Rock Slide!' },
+        ],
+        beginnerCounters: ['Clodsire', 'Naclstack', 'Quaxwell', 'Gyarados'],
+        tactic: 'Terra e Pedra ignoram o nerf de chuva/sol de Drought e punem Mela com facilidade.',
+      },
+    },
+    {
+      id: 'sv-cap-08',
+      number: '08',
+      title: '3º Titã: Lurking Steel Titan — Orthworm (East Province Area 3)',
+      regionArea: 'Levincia Norte → East Province Area 3',
+      recommendedLevelRange: 'Nv. 27–30',
+      summary:
+        'Persiga a minhoca metálica gigante pelos morros de East Province Area 3 até derrotar Orthworm, liberar o Salto Alto (High Jump) de montaria e receber a Steel Titan Badge!',
+      beginnerNote:
+        'Atenção à habilidade Earth Eater de Orthworm: ataques do tipo Terra o CURAM em vez de causar dano — use apenas Fogo ou Lutador!',
+      missableAlerts: [],
+      relatedAchievementIds: ['sv-obj-hist-titans'],
+      steps: [
+        {
+          id: 'sv-08-orthworm',
+          title: 'Perseguir e derrotar o Titã Orthworm',
+          description: 'Acerte Orthworm em campo aberto, vença as duas fases junto ao Toedscool de Arven e desbloqueie o High Jump!',
+        },
+      ],
+      keyEncounters: [],
+      gymStrategy: {
+        leader: 'Lurking Steel Titan (Orthworm)',
+        city: 'East Province Area 3',
+        badgeName: 'Steel Titan Badge (Path of Legends)',
+        specialty: 'Aço (Titã · Earth Eater)',
+        recommendedLevel: 28,
+        acePokemon: 'Orthworm (Nv. 28 · Aço)',
+        teamPokemon: [
+          { pokemonId: 968, name: 'Orthworm', level: 28, types: ['Steel'], tip: 'Earth Eater anula e CURA golpes Terra! Ataque exclusivamente com Fogo ou Lutador.' },
+        ],
+        beginnerCounters: ['Crocalor', 'Armarouge / Ceruledge', 'Primeape / Lucario'],
+        tactic: 'Nunca use ataques Terra! Fogo e Lutador derrubam Orthworm em poucos turnos.',
+      },
+    },
+    {
+      id: 'sv-cap-09',
+      number: '09',
+      title: 'Porto Marinada & 4º Ginásio (Kofu em Cascarrafa)',
+      regionArea: 'Asado Desert → Cascarrafa → Porto Marinada → Cascarrafa Gym',
+      recommendedLevelRange: 'Nv. 28–31',
+      summary:
+        'Atravesse o oeste rumo a Cascarrafa, recupere a carteira de Kofu vencendo o leilão em Porto Marinada e derrote o chef aquático pela Water Badge!',
+      beginnerNote:
+        'Aproveite o mercado de leilões de Porto Marinada para conferir itens raros e Pokébolas especiais.',
+      missableAlerts: [],
+      relatedAchievementIds: ['sv-obj-hist-gyms'],
+      steps: [
         {
           id: 'sv-03-kofu',
           title: 'Vencer o leilão de Porto Marinada e Kofu (4º Ginásio)',
-          description: 'Devolva a carteira a Kofu e derrote Veluza, Wugtrio e Crabominable Tera Água.',
+          description: 'Devolva a carteira a Kofu e derrote Veluza, Wugtrio e Crabominable Tera Água pela Water Badge.',
         },
       ],
       keyEncounters: [],
       gymStrategy: {
         leader: 'Kofu',
         city: 'Cascarrafa',
-        badgeName: 'Water Badge',
-        specialty: 'Água (Water)',
+        badgeName: 'Water Badge (Victory Road)',
+        specialty: 'Água (Tera Crabominable)',
         recommendedLevel: 30,
         acePokemon: 'Crabominable (Nv. 30 · Tera Água)',
         teamPokemon: [
@@ -134,34 +341,66 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       },
     },
     {
-      id: 'sv-cap-04',
-      number: '04',
-      title: 'Titã Orthworm (High Jump), Base Navi (Atticus) & 5º Ginásio (Larry)',
-      regionArea: 'East Province Area 3 → Tagtree Thicket → Medali',
-      recommendedLevelRange: 'Nv. 28–37',
+      id: 'sv-cap-10',
+      number: '10',
+      title: '3ª Base Team Star: Atticus — Navi Squad (Tagtree Thicket)',
+      regionArea: 'East Province Area 3 → Tagtree Thicket (Base Navi)',
+      recommendedLevelRange: 'Nv. 31–34',
       summary:
-        'Vença o Titã Orthworm (Nv. 28) para liberar o Salto Alto, limpe a Base Venenosa de Atticus em Tagtree Thicket (Nv. 33) e peça o prato secreto em Medali contra Larry (5º Ginásio)!',
+        'Entre na floresta colorida de Tagtree Thicket, enfrente a tropa ninja venenosa de Atticus e supere o Navi Starmobile para conquistar a Poison Crew Badge!',
+      beginnerNote:
+        'O Navi Starmobile tem Toxic Debris (espalha Toxic Spikes ao tomar golpe físico) — ataques especiais de Terra ou Psíquico (Earth Power, Psychic) evitam armadilhas!',
+      missableAlerts: [],
+      relatedAchievementIds: ['sv-obj-hist-teamstar'],
+      steps: [
+        {
+          id: 'sv-10-atticus',
+          title: 'Vencer Atticus na Base Navi (Tagtree Thicket)',
+          description: 'Complete o Star Barrage e derrote Skuntank, Muk, Revavroom e Navi Starmobile Venenoso (Nv. 32).',
+        },
+      ],
+      keyEncounters: [],
+      gymStrategy: {
+        leader: 'Atticus (Navi Squad)',
+        city: 'Tagtree Thicket',
+        badgeName: 'Poison Crew Badge (Starfall Street)',
+        specialty: 'Venenoso (Navi Starmobile)',
+        recommendedLevel: 33,
+        acePokemon: 'Navi Starmobile (Nv. 32 · Veneno)',
+        teamPokemon: [
+          { pokemonId: 435, name: 'Skuntank', level: 32, types: ['Poison', 'Dark'], tip: 'Imune a Psíquico — ataque com Terra!' },
+          { pokemonId: 89, name: 'Muk', level: 32, types: ['Poison'], tip: 'Fraco a Terra e Psíquico.' },
+          { pokemonId: 966, name: 'Revavroom', level: 33, types: ['Steel', 'Poison'], tip: 'Fraqueza 4x a Terra (cuidado com Fogo não-efetivo se usar apenas Psíquico).' },
+          { pokemonId: 966, name: 'Navi Starmobile (Revavroom)', level: 32, types: ['Poison'], tip: 'Toxic Debris ativa em golpes físicos; finalize com golpes de Terra ou Psíquico!' },
+        ],
+        beginnerCounters: ['Clodsire', 'Garchomp / Krokorok', 'Armarouge / Gardevoir'],
+        tactic: 'Ataques do tipo Terra acertam os 4 Pokémon de Atticus com dano super efetivo!',
+      },
+    },
+    {
+      id: 'sv-cap-11',
+      number: '11',
+      title: 'Medali & 5º Ginásio (Larry)',
+      regionArea: 'West Province Area 3 → Medali',
+      recommendedLevelRange: 'Nv. 34–37',
+      summary:
+        'Chegue a Medali, descubra o prato secreto no restaurante Treasure Eatery enfrentando treinadores com dicas culinárias e derrote o icônico Larry pela Normal Badge!',
       beginnerNote:
         'A resposta do pedido secreto no Treasure Eatery em Medali é: Grilled Rice Balls, porção Média, assado com Fire Blast, com limão!',
       missableAlerts: [],
-      relatedAchievementIds: ['sv-obj-hist-gyms', 'sv-obj-hist-teamstar', 'sv-obj-hist-titans'],
+      relatedAchievementIds: ['sv-obj-hist-gyms'],
       steps: [
         {
-          id: 'sv-04-orthworm-atticus',
-          title: 'Vencer Orthworm (High Jump) e Atticus (Base Veneno)',
-          description: 'Derrote Orthworm (cuidado: Earth Eater o cura de golpes Terra!) e o Navi Starmobile Venenoso usando golpes Psíquicos ou Terra.',
-        },
-        {
           id: 'sv-04-larry',
-          title: 'Resolver o pedido de Medali e derrotar Larry (5º)',
-          description: 'Vença Komala, Dudunsparce e Staraptor Tera Normal usando golpes Lutadores!',
+          title: 'Resolver o pedido de Medali e derrotar Larry (5º Ginásio)',
+          description: 'Vença Komala, Dudunsparce e Staraptor Tera Normal usando golpes Lutadores pela Normal Badge!',
         },
       ],
       keyEncounters: [],
       gymStrategy: {
         leader: 'Larry',
         city: 'Medali',
-        badgeName: 'Normal Badge',
+        badgeName: 'Normal Badge (Victory Road)',
         specialty: 'Normal (Tera Staraptor)',
         recommendedLevel: 36,
         acePokemon: 'Staraptor (Nv. 36 · Tera Normal)',
@@ -175,27 +414,155 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       },
     },
     {
-      id: 'sv-cap-05',
-      number: '05',
-      title: '6º Ginásio (Ryme), 7º Ginásio (Tulip) & 8º Ginásio (Grusha)',
-      regionArea: 'Montenevera → Alfornada → Glaseado Mountain',
-      recommendedLevelRange: 'Nv. 41–49',
+      id: 'sv-cap-12',
+      number: '12',
+      title: 'Montenevera & 6º Ginásio (Ryme)',
+      regionArea: 'Dalizapa Passage → Montenevera',
+      recommendedLevelRange: 'Nv. 40–43',
       summary:
-        'Domine as batalhas em dupla musicais de Ryme (Fantasma), supere a psicoterapeuta Tulip em Alfornada (Psíquico) e vença o esquiador Grusha em Glaseado (Gelo) para conquistar as 8 insígnias!',
+        'Suba as encostas sul de Glaseado até o palco gelado de Montenevera, aqueça a plateia e enfrente as batalhas em dupla musicais de Ryme pela Ghost Badge!',
       beginnerNote:
-        'Para chegar rápido a Alfornada, passe pela caverna Alfornada Cavern ao sudoeste de Cortondo após ter High Jump/Surf.',
+        'O ginásio de Ryme inteiro usa Double Battles — ataques em área ou duplas Noturno/Fantasma (como Meowscarada, Skeledirge e Houndoom) dominam a apresentação!',
       missableAlerts: [],
       relatedAchievementIds: ['sv-obj-hist-gyms'],
       steps: [
         {
+          id: 'sv-06-dalizapa',
+          title: 'Subir Dalizapa Passage até Montenevera',
+          description: 'Explore os túneis de neve, fale com os treinadores e inscreva-se no desafio musical de Montenevera.',
+        },
+        {
           id: 'sv-05-ryme-tulip',
-          title: 'Vencer Ryme (Double Battle) e Tulip (Psíquico)',
-          description: 'Use ataques Noturnos e Fantasmas em ambos os ginásios (cuidado com Florges Tera Psíquico de Tulip!).',
+          title: 'Aquecer a plateia e vencer Ryme em Double Battle (6º Ginásio)',
+          description: 'Derrote Banette, Mimikyu, Houndstone e Toxtricity Tera Fantasma para conquistar a Ghost Badge.',
+        },
+      ],
+      keyEncounters: [],
+      gymStrategy: {
+        leader: 'Ryme',
+        city: 'Montenevera',
+        badgeName: 'Ghost Badge (Victory Road)',
+        specialty: 'Fantasma (Double Battle)',
+        recommendedLevel: 42,
+        acePokemon: 'Toxtricity (Nv. 42 · Tera Fantasma)',
+        teamPokemon: [
+          { pokemonId: 354, name: 'Banette', level: 41, types: ['Ghost'], tip: 'Fraco a Noturno e Fantasma.' },
+          { pokemonId: 778, name: 'Mimikyu', level: 41, types: ['Ghost', 'Fairy'], tip: 'Quebre Disguise primeiro e finalize.' },
+          { pokemonId: 972, name: 'Houndstone', level: 41, types: ['Ghost'], tip: 'Cuidado com Phantom Force e Play Rough.' },
+          { pokemonId: 849, name: 'Toxtricity', level: 42, types: ['Electric', 'Poison'], tip: 'Tera Fantasma — ataques Noturnos, Fantasmas ou em área resolvem!' },
+        ],
+        beginnerCounters: ['Meowscarada', 'Skeledirge', 'Kingambit / Krookodile', 'Garchomp'],
+        tactic: 'Ataques Noturnos (Crunch/Sucker Punch/Night Slash) e Shadow Ball derrotam Ryme com folga.',
+      },
+    },
+    {
+      id: 'sv-cap-13',
+      number: '13',
+      title: `4º Titã: Quaking Earth Titan — ${quakingTitanName} (Asado Desert)`,
+      regionArea: 'Cascarrafa Oeste → Asado Desert',
+      recommendedLevelRange: 'Nv. 42–46',
+      summary: `Vá até o centro do Asado Desert para enfrentar o Paradoxo ancestral/futurista ${quakingTitanName} (Titã Quaking Earth), desbloquear a Planagem (Glide) de montaria e garantir a Ground Titan Badge!`,
+      beginnerNote: `Após vencê-lo e concluir a rota, você pode voltar ao ponto exato do deserto para capturar um exemplar normal de ${quakingTitanName} Nv. 45!`,
+      missableAlerts: [],
+      relatedAchievementIds: ['sv-obj-hist-titans'],
+      steps: [
+        {
+          id: 'sv-13-quaking-titan',
+          title: `Derrotar o Titã ${quakingTitanName} no Asado Desert`,
+          description: `Supere as duas fases de ${quakingTitanName} (Nv. 44) com o Scovillain de Arven para liberar a habilidade Glide!`,
+        },
+      ],
+      keyEncounters: [],
+      gymStrategy: {
+        leader: `Quaking Earth Titan (${quakingTitanName})`,
+        city: 'Asado Desert',
+        badgeName: 'Ground Titan Badge (Path of Legends)',
+        specialty: isViolet ? 'Terra / Aço (Titã)' : 'Terra / Lutador (Titã)',
+        recommendedLevel: 44,
+        acePokemon: `${quakingTitanName} (Nv. 44 · ${isViolet ? 'Terra/Aço' : 'Terra/Lutador'})`,
+        teamPokemon: [
+          {
+            pokemonId: quakingTitanId,
+            name: quakingTitanName,
+            level: 44,
+            types: quakingTitanTypes,
+            tip: isViolet
+              ? 'Iron Treads é fraco a Água, Fogo, Terra e Lutador!'
+              : 'Great Tusk é fraco a Água, Planta, Gelo, Voador, Psíquico e Fada!',
+          },
+        ],
+        beginnerCounters: isViolet
+          ? ['Quaquaval', 'Skeledirge', 'Garchomp', 'Annihilape']
+          : ['Quaquaval', 'Meowscarada', 'Tinkaton', 'Kilowattrel'],
+        tactic: isViolet
+          ? 'Golpes de Água e Fogo derrubam Iron Treads nas duas fases e desbloqueiam Glide.'
+          : 'Golpes especiais de Água, Planta ou Fada superam a alta Defesa física de Great Tusk e liberam Glide.',
+      },
+    },
+    {
+      id: 'sv-cap-14',
+      number: '14',
+      title: 'Alfornada Cavern & 7º Ginásio (Tulip)',
+      regionArea: 'South Province Area 6 → Alfornada Cavern → Alfornada',
+      recommendedLevelRange: 'Nv. 43–46',
+      summary:
+        'Atravesse a caverna ao sudoeste de Cortondo até a cidade artística de Alfornada, complete o Emotional Spectrum Practice e vença Tulip pela Psychic Badge.',
+      beginnerNote:
+        'Para chegar rápido a Alfornada, entre na Alfornada Cavern ao sudoeste de Cortondo após ter High Jump/Surf.',
+      missableAlerts: [],
+      relatedAchievementIds: ['sv-obj-hist-gyms'],
+      steps: [
+        {
+          id: 'sv-07-alfornada-cavern',
+          title: 'Atravesse Alfornada Cavern até o sudoeste de Paldea',
+          description: 'Capture espécies raras da caverna (como Sableye e Bagon/Larvitar exclusivos) até sair em Alfornada.',
+        },
+        {
+          id: 'sv-07-tulip',
+          title: 'Completar o Emotional Practice e vencer Tulip (7º Ginásio)',
+          description: 'Derrote Farigiraf, Gardevoir, Espathra e Florges Tera Psíquico pela Psychic Badge.',
+        },
+      ],
+      keyEncounters: [],
+      gymStrategy: {
+        leader: 'Tulip',
+        city: 'Alfornada',
+        badgeName: 'Psychic Badge (Victory Road)',
+        specialty: 'Psíquico (Tera Florges)',
+        recommendedLevel: 45,
+        acePokemon: 'Florges (Nv. 45 · Tera Psíquico)',
+        teamPokemon: [
+          { pokemonId: 981, name: 'Farigiraf', level: 44, types: ['Normal', 'Psychic'], tip: 'Imune a Fantasma — ataque com Noturno ou Inseto!' },
+          { pokemonId: 282, name: 'Gardevoir', level: 44, types: ['Psychic', 'Fairy'], tip: 'Use Fantasma ou Aço (cuidado com Dazzling Gleam se usar Noturno).' },
+          { pokemonId: 956, name: 'Espathra', level: 44, types: ['Psychic'], tip: 'Muito rápida; Shadow Sneak ou golpes Noturnos vencem.' },
+          { pokemonId: 671, name: 'Florges', level: 45, types: ['Fairy'], tip: 'Tera Psíquico ganha fraqueza a Noturno, Fantasma e Inseto, mas mantém Moonblast!' },
+        ],
+        beginnerCounters: ['Skeledirge (Shadow Ball)', 'Ceruledge / Gholdengo', 'Kingambit', 'Tinkaton'],
+        tactic: 'Ataques Fantasma e Aço são mais seguros porque Gardevoir e Florges punem tipos Noturnos com Fada!',
+      },
+    },
+    {
+      id: 'sv-cap-15',
+      number: '15',
+      title: 'Glaseado Mountain & 8º Ginásio (Grusha)',
+      regionArea: 'Glaseado Mountain → Glaseado Gym',
+      recommendedLevelRange: 'Nv. 46–49',
+      summary:
+        'Escale os picos nevados de Glaseado Mountain, desça a pista de Snowboard no desafio final dos ginásios e derrote Grusha para reunir as 8 insígnias de Paldea!',
+      beginnerNote:
+        'O Altaria de Grusha muda de Dragão/Voador para Gelo puro ao Terastallizar — aproveite golpes de Fogo, Lutador, Pedra e Aço!',
+      missableAlerts: [],
+      relatedAchievementIds: ['sv-obj-hist-gyms'],
+      steps: [
+        {
+          id: 'sv-08-mountain',
+          title: 'Explorar Glaseado Mountain e capturar Frigibax',
+          description: 'Suba até o topo da montanha procurando Frigibax e Cetoddle antes de iniciar o teste do último ginásio.',
         },
         {
           id: 'sv-05-grusha',
           title: 'Descer a pista de neve e vencer Grusha (8º Ginásio)',
-          description: 'Derrote Frosmoth, Beartic, Cetitan e Altaria Tera Gelo usando Fogo, Lutador ou Aço!',
+          description: 'Derrote Frosmoth, Beartic, Cetitan e Altaria Tera Gelo usando Fogo, Lutador ou Aço pela Ice Badge!',
         },
       ],
       keyEncounters: [
@@ -204,7 +571,7 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       gymStrategy: {
         leader: 'Grusha',
         city: 'Glaseado Mountain',
-        badgeName: 'Ice Badge',
+        badgeName: 'Ice Badge (Victory Road)',
         specialty: 'Gelo (Tera Altaria)',
         recommendedLevel: 48,
         acePokemon: 'Altaria (Nv. 48 · Tera Gelo)',
@@ -219,47 +586,100 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       },
     },
     {
-      id: 'sv-cap-06',
-      number: '06',
-      title: 'Titãs Finais (Quaking Earth & Dondozo) + Duelo contra Arven',
-      regionArea: 'Asado Desert → Casseroya Lake → Poco Path Lighthouse',
-      recommendedLevelRange: 'Nv. 45–63',
-      summary: `Derrote ${isViolet ? 'Iron Treads' : 'Great Tusk'} no deserto para liberar Glide e o falso dragão Dondozo/Tatsugiri em Casseroya Lake para liberar Climb, depois enfrente Arven no farol!`,
+      id: 'sv-cap-16',
+      number: '16',
+      title: '4ª Base Team Star: Ortega — Ruchbah Squad (North Province)',
+      regionArea: 'North Province Area 3 (Base Ruchbah)',
+      recommendedLevelRange: 'Nv. 49–52',
+      summary:
+        'Explore o extremo norte de Paldea próximo a Glaseado para invadir a Base Ruchbah de Ortega, superar suas fadas resistentes e garantir a Fairy Crew Badge!',
       beginnerNote:
-        'A batalha contra Arven no Poco Path Lighthouse chega ao Nv. 63 (Mabosstiff) — leve seu time no mínimo em Nv. 56–60 antes de entrar no farol.',
+        'O Ruchbah Starmobile ativa Misty Terrain (Misty Surge), impedindo status e reduzindo golpes Dragão — use ataques de Aço ou Veneno!',
+      missableAlerts: [],
+      relatedAchievementIds: ['sv-obj-hist-teamstar'],
+      steps: [
+        {
+          id: 'sv-16-ortega',
+          title: 'Vencer Ortega na Base Ruchbah (North Province Area 3)',
+          description: 'Complete o Star Barrage e derrote Azumarill, Wigglytuff, Dachsbun e Ruchbah Starmobile Fada (Nv. 50).',
+        },
+      ],
+      keyEncounters: [],
+      gymStrategy: {
+        leader: 'Ortega (Ruchbah Squad)',
+        city: 'North Province Area 3',
+        badgeName: 'Fairy Crew Badge (Starfall Street)',
+        specialty: 'Fada (Ruchbah Starmobile)',
+        recommendedLevel: 51,
+        acePokemon: 'Ruchbah Starmobile (Nv. 50 · Fada)',
+        teamPokemon: [
+          { pokemonId: 184, name: 'Azumarill', level: 50, types: ['Water', 'Fairy'], tip: 'Use Elétrico, Planta ou Veneno.' },
+          { pokemonId: 40, name: 'Wigglytuff', level: 50, types: ['Normal', 'Fairy'], tip: 'Fraco a Aço e Veneno.' },
+          { pokemonId: 927, name: 'Dachsbun', level: 51, types: ['Fairy'], tip: 'Well-Baked Body dá imunidade a Fogo — ataque com Aço ou Veneno!' },
+          { pokemonId: 966, name: 'Ruchbah Starmobile (Revavroom)', level: 50, types: ['Fairy'], tip: 'Misty Surge impede status; finalize com Gigaton Hammer (Tinkaton) ou Iron Head!' },
+        ],
+        beginnerCounters: ['Tinkaton', 'Clodsire', 'Corviknight', 'Revavroom / Kingambit'],
+        tactic: 'Um tipo Aço (Tinkaton ou Corviknight) resiste a quase tudo de Ortega e pune com dano super efetivo.',
+      },
+    },
+    {
+      id: 'sv-cap-17',
+      number: '17',
+      title: '5º Titã: False Dragon Titan (Dondozo & Tatsugiri) & Duelo contra Arven',
+      regionArea: 'Casseroya Lake → Poco Path Lighthouse',
+      recommendedLevelRange: 'Nv. 53–63',
+      summary:
+        'Navegue pelas ilhotas de Casseroya Lake para derrotar Dondozo e Tatsugiri pela Dragon Titan Badge (Climb) e conclua Path of Legends enfrentando Arven no farol!',
+      beginnerNote:
+        'A batalha contra Arven no Poco Path Lighthouse chega ao Nv. 63 (Mabosstiff) — cure seu time e treine ao redor do Nv. 58–60 antes de entrar no laboratório do farol!',
       missableAlerts: [],
       relatedAchievementIds: ['sv-obj-hist-titans'],
       steps: [
         {
           id: 'sv-06-titans',
-          title: 'Vencer o Titã do Deserto e Dondozo + Tatsugiri',
-          description: 'Libere Planagem (Glide) e Escalada (Climb) em Koraidon/Miraidon para explorar 100% do mapa de Paldea!',
+          title: 'Vencer Dondozo & Tatsugiri em Casseroya Lake (Climb)',
+          description: 'Derrote Dondozo (Água) na ilha e depois Tatsugiri (Dragão/Água Nv. 55) com o Greedent de Arven pela Dragon Titan Badge!',
         },
         {
           id: 'sv-06-arven',
-          title: 'Curar Mabosstiff e derrotar Arven no farol',
-          description: 'Vença os 6 Pokémon de Arven (Greedent, Cloyster, Scovillain, Toedscruel, Garganacl e Mabosstiff Tera Noturno) para concluir Path of Legends!',
+          title: 'Curar Mabosstiff e derrotar Arven no Poco Path Lighthouse',
+          description: 'Vença os 6 Pokémon de Arven (Greedent, Cloyster, Scovillain, Toedscruel, Garganacl e Mabosstiff Tera Noturno Nv. 63)!',
         },
       ],
       keyEncounters: [],
+      gymStrategy: {
+        leader: 'False Dragon Titan & Arven',
+        city: 'Casseroya Lake → Poco Path',
+        badgeName: 'Dragon Titan Badge (Path of Legends)',
+        specialty: 'Água / Dragão → Equipe Nv. 63',
+        recommendedLevel: 56,
+        acePokemon: 'Tatsugiri (Nv. 55) / Mabosstiff (Nv. 63 · Tera Noturno)',
+        teamPokemon: [
+          { pokemonId: 977, name: 'Dondozo', level: 55, types: ['Water'], tip: 'Primeira fase em Casseroya Lake — use Planta ou Elétrico!' },
+          { pokemonId: 978, name: 'Tatsugiri', level: 55, types: ['Dragon', 'Water'], tip: 'Segunda fase do Titã — fraqueza a Fada e Dragão! Libera Escalada (Climb).' },
+          { pokemonId: 943, name: 'Mabosstiff (Arven)', level: 63, types: ['Dark'], tip: 'Ás do duelo no farol com Tera Noturno — leve Lutador, Fada ou Inseto!' },
+        ],
+        beginnerCounters: ['Tinkaton', 'Meowscarada', 'Baxcalibur', 'Kilowattrel'],
+        tactic: 'Fada e Elétrico/Planta vencem o último Titã para liberar Climb; depois leve Lutador/Fada para a revanche com Arven.',
+      },
     },
     {
-      id: 'sv-cap-07',
-      number: '07',
-      title: 'Bases Finais Team Star (Ortega, Eri) & Cassiopeia (Penny)',
-      regionArea: 'North Province Area 3 → Area 2 → Mesagoza Courtyard',
-      recommendedLevelRange: 'Nv. 50–63',
+      id: 'sv-cap-18',
+      number: '18',
+      title: '5ª Base Team Star: Eri — Caph Squad & Cassiopeia (Penny)',
+      regionArea: 'North Province Area 2 → Mesagoza Courtyard',
+      recommendedLevelRange: 'Nv. 54–63',
       summary:
-        'Infiltre-se na Base Ruchbah de Ortega (Fada) e na temida Base Caph de Eri (Lutador Nv. 56), enfrente o Diretor Clavell e encerre Starfall Street contra Penny à noite!',
+        'Enfrente a temida Base Caph de Eri (Lutador Nv. 56) pela Fighting Crew Badge, descubra a identidade do líder misterioso enfrentando Clavell e encerre Starfall Street contra Penny à noite!',
       beginnerNote:
-        'A Base Caph de Eri tem o maior salto de nível da rota Team Star (Annihilape, Lucario, Passimian, Toxicroak e Caph Starmobile Lutador Nv. 56)!',
+        'O Caph Starmobile tem a habilidade Stamina (sobe Defesa cada vez que toma hit!) — use ataques Especiais fortes de Psíquico, Fada ou Voador para nocauteá-lo em 1–2 golpes!',
       missableAlerts: [],
       relatedAchievementIds: ['sv-obj-hist-teamstar'],
       steps: [
         {
           id: 'sv-07-ortega-eri',
-          title: 'Derrotar Ortega (Fada) e Eri (Lutador)',
-          description: 'Use Aço/Veneno contra Ortega e Voador/Psíquico/Fada contra o temido time Nv. 56 de Eri.',
+          title: 'Derrotar Eri na Base Caph (Fighting Crew Badge)',
+          description: 'Vença Toxicroak, Passimian, Primeape, Lucario, Annihilape e o Caph Starmobile Lutador (Nv. 56).',
         },
         {
           id: 'sv-07-penny',
@@ -268,10 +688,27 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [],
+      gymStrategy: {
+        leader: 'Eri (Caph Squad) & Penny',
+        city: 'North Province Area 2 → Mesagoza',
+        badgeName: 'Fighting Crew Badge (Starfall Street)',
+        specialty: 'Lutador (Caph Starmobile) → Eeveelutions',
+        recommendedLevel: 56,
+        acePokemon: 'Caph Starmobile (Nv. 56) / Sylveon (Nv. 63 · Tera Fada)',
+        teamPokemon: [
+          { pokemonId: 454, name: 'Toxicroak', level: 55, types: ['Poison', 'Fighting'], tip: 'Fraqueza 4x a Psíquico!' },
+          { pokemonId: 979, name: 'Annihilape', level: 56, types: ['Fighting', 'Ghost'], tip: 'Rage Fist fica mais forte ao apanhar — finalize rápido com Voador, Fada ou Fantasma!' },
+          { pokemonId: 448, name: 'Lucario', level: 55, types: ['Fighting', 'Steel'], tip: 'Fraco a Fogo, Lutador e Terra.' },
+          { pokemonId: 966, name: 'Caph Starmobile (Revavroom)', level: 56, types: ['Fighting'], tip: 'Stamina aumenta Defesa ao sofrer dano — ataque com Psíquico, Fada ou Voador Especial!' },
+          { pokemonId: 700, name: 'Sylveon (Penny)', level: 63, types: ['Fairy'], tip: 'Ás de Cassiopeia no pátio da escola — finalize com Aço ou Veneno!' },
+        ],
+        beginnerCounters: ['Armarouge / Gardevoir', 'Tinkaton', 'Kilowattrel', 'Skeledirge'],
+        tactic: 'Ataques Especiais de Psíquico e Fada varrem Eri sem ativar Stamina; depois leve Aço/Veneno contra o Sylveon de Penny.',
+      },
     },
     {
-      id: 'sv-cap-08',
-      number: '08',
+      id: 'sv-cap-19',
+      number: '19',
       title: 'Elite Four, La Primera Geeta & Rival Nemona (Victory Road)',
       regionArea: 'Pokémon League → Mesagoza Plaza',
       recommendedLevelRange: 'Nv. 58–66',
@@ -311,8 +748,8 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       },
     },
     {
-      id: 'sv-cap-09',
-      number: '09',
+      id: 'sv-cap-20',
+      number: '20',
       title: `Área Zero (The Way Home), Professor ${isViolet ? 'Turo' : 'Sada'} & 2º ${coverName}`,
       regionArea: 'Zero Gate → Área Zero (Stations 1–4) → Zero Lab',
       recommendedLevelRange: 'Nv. 60–72',
@@ -337,8 +774,8 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       ],
     },
     {
-      id: 'sv-cap-10',
-      number: '10',
+      id: 'sv-cap-21',
+      number: '21',
       title: 'Pós-Jogo Paldea: Tesouros da Ruína, Revanches, Ace Tournament & Shiny Charm',
       regionArea: '4 Santuários de Paldea → Ginásios → Naranja / Uva Academy',
       recommendedLevelRange: 'Nv. 65–75',
@@ -370,8 +807,8 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       ],
     },
     {
-      id: 'sv-cap-11',
-      number: '11',
+      id: 'sv-cap-22',
+      number: '22',
       title: 'DLC Parte I: The Teal Mask (Kitakami, Ogerpon & Bloodmoon)',
       regionArea: 'Mossui Town → Oni Mountain → Timeless Woods',
       recommendedLevelRange: 'Nv. 55–75 (Pós-Área Zero)',
@@ -398,8 +835,8 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       ],
     },
     {
-      id: 'sv-cap-12',
-      number: '12',
+      id: 'sv-cap-23',
+      number: '23',
       title: 'DLC Parte II: The Indigo Disk (Blueberry League, Terapagos & Pecharunt)',
       regionArea: 'Blueberry Academy Terarium → Underdepths Área Zero → Loyalty Plaza',
       recommendedLevelRange: 'Nv. 75–88',

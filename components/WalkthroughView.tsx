@@ -61,16 +61,52 @@ import fenBadgeImg from '@/src/assets/images/badges/sinnoh/fen.webp';
 import mineBadgeImg from '@/src/assets/images/badges/sinnoh/mine.webp';
 import icicleBadgeImg from '@/src/assets/images/badges/sinnoh/icicle.webp';
 import beaconBadgeImg from '@/src/assets/images/badges/sinnoh/beacon.webp';
-import trioBadgeImg from '@/src/assets/images/badges/unova/trio.svg';
-import basicBadgeImg from '@/src/assets/images/badges/unova/basic.svg';
-import insectBadgeImg from '@/src/assets/images/badges/unova/insect.svg';
-import boltBadgeImg from '@/src/assets/images/badges/unova/bolt.svg';
-import quakeBadgeImg from '@/src/assets/images/badges/unova/quake.svg';
-import jetBadgeImg from '@/src/assets/images/badges/unova/jet.svg';
-import freezeBadgeImg from '@/src/assets/images/badges/unova/freeze.svg';
-import legendBadgeImg from '@/src/assets/images/badges/unova/legend.svg';
-import toxicBadgeImg from '@/src/assets/images/badges/unova/toxic.svg';
-import waveBadgeImg from '@/src/assets/images/badges/unova/wave.svg';
+import trioBadgeImg from '@/src/assets/images/badges/unova/trio.png';
+import basicBadgeImg from '@/src/assets/images/badges/unova/basic.png';
+import insectBadgeImg from '@/src/assets/images/badges/unova/insect.png';
+import boltBadgeImg from '@/src/assets/images/badges/unova/bolt.png';
+import quakeBadgeImg from '@/src/assets/images/badges/unova/quake.png';
+import jetBadgeImg from '@/src/assets/images/badges/unova/jet.png';
+import freezeBadgeImg from '@/src/assets/images/badges/unova/freeze.png';
+import legendBadgeImg from '@/src/assets/images/badges/unova/legend.png';
+import toxicBadgeImg from '@/src/assets/images/badges/unova/toxic.png';
+import waveBadgeImg from '@/src/assets/images/badges/unova/wave.png';
+import kalosBugBadgeImg from '@/src/assets/images/badges/kalos/bug.png';
+import kalosCliffBadgeImg from '@/src/assets/images/badges/kalos/cliff.png';
+import kalosRumbleBadgeImg from '@/src/assets/images/badges/kalos/rumble.png';
+import kalosPlantBadgeImg from '@/src/assets/images/badges/kalos/plant.png';
+import kalosVoltageBadgeImg from '@/src/assets/images/badges/kalos/voltage.png';
+import kalosFairyBadgeImg from '@/src/assets/images/badges/kalos/fairy.png';
+import kalosPsychicBadgeImg from '@/src/assets/images/badges/kalos/psychic.png';
+import kalosIcebergBadgeImg from '@/src/assets/images/badges/kalos/iceberg.png';
+import galarGrassBadgeImg from '@/src/assets/images/badges/galar/grass.png';
+import galarWaterBadgeImg from '@/src/assets/images/badges/galar/water.png';
+import galarFireBadgeImg from '@/src/assets/images/badges/galar/fire.png';
+import galarFightingBadgeImg from '@/src/assets/images/badges/galar/fighting.png';
+import galarGhostBadgeImg from '@/src/assets/images/badges/galar/ghost.png';
+import galarFairyBadgeImg from '@/src/assets/images/badges/galar/fairy.png';
+import galarRockBadgeImg from '@/src/assets/images/badges/galar/rock.png';
+import galarIceBadgeImg from '@/src/assets/images/badges/galar/ice.png';
+import galarDarkBadgeImg from '@/src/assets/images/badges/galar/dark.png';
+import galarDragonBadgeImg from '@/src/assets/images/badges/galar/dragon.png';
+import paldeaBugBadgeImg from '@/src/assets/images/badges/paldea/bug.png';
+import paldeaGrassBadgeImg from '@/src/assets/images/badges/paldea/grass.png';
+import paldeaElectricBadgeImg from '@/src/assets/images/badges/paldea/electric.png';
+import paldeaWaterBadgeImg from '@/src/assets/images/badges/paldea/water.png';
+import paldeaNormalBadgeImg from '@/src/assets/images/badges/paldea/normal.png';
+import paldeaGhostBadgeImg from '@/src/assets/images/badges/paldea/ghost.png';
+import paldeaPsychicBadgeImg from '@/src/assets/images/badges/paldea/psychic.png';
+import paldeaIceBadgeImg from '@/src/assets/images/badges/paldea/ice.png';
+import paldeaTitanRockBadgeImg from '@/src/assets/images/badges/paldea/titan-rock.png';
+import paldeaTitanFlyingBadgeImg from '@/src/assets/images/badges/paldea/titan-flying.jpg';
+import paldeaTitanSteelBadgeImg from '@/src/assets/images/badges/paldea/titan-steel.png';
+import paldeaTitanGroundBadgeImg from '@/src/assets/images/badges/paldea/titan-ground.png';
+import paldeaTitanDragonBadgeImg from '@/src/assets/images/badges/paldea/titan-dragon.jpg';
+import paldeaStarDarkBadgeImg from '@/src/assets/images/badges/paldea/star-dark.jpg';
+import paldeaStarFireBadgeImg from '@/src/assets/images/badges/paldea/star-fire.jpg';
+import paldeaStarPoisonBadgeImg from '@/src/assets/images/badges/paldea/star-poison.jpg';
+import paldeaStarFairyBadgeImg from '@/src/assets/images/badges/paldea/star-fairy.jpg';
+import paldeaStarFightingBadgeImg from '@/src/assets/images/badges/paldea/star-fighting.jpg';
 import PokemonInlinePreviewList, {
   PokemonPreviewItem,
 } from '@/components/PokemonInlinePreview';
@@ -349,7 +385,7 @@ const STARTER_EXTRA_ADVICE: Record<StarterId, Record<string, string>> = {
   },
   grookey: {
     'swsh-cap-03': 'Thwackey domina o ginásio Aquático de Nessa em Hulbury com ataques de Planta.',
-    'swsh-cap-06': 'Rillaboom (Drum Beating) também ajuda bastante contra Gordie (Pedra) em Sword.',
+    'swsh-cap-07': 'Rillaboom (Drum Beating) também ajuda bastante contra Gordie (Pedra) em Sword.',
   },
   scorbunny: {
     'swsh-cap-02': 'Raboot facilita muito o 1º ginásio contra Milo (Planta) em Turffield!',
@@ -357,19 +393,22 @@ const STARTER_EXTRA_ADVICE: Record<StarterId, Record<string, string>> = {
   },
   sobble: {
     'swsh-cap-04': 'Drizzile resolve o ginásio de Fogo de Kabu em Motostoke com ataques de Água.',
-    'swsh-cap-06': 'Inteleon (Snipe Shot) derrota facilmente os Pokémon de Pedra de Gordie em Sword.',
+    'swsh-cap-07': 'Inteleon (Snipe Shot) derrota facilmente os Pokémon de Pedra de Gordie em Sword.',
   },
   sprigatito: {
-    'sv-cap-03': 'Floragato derruba facilmente o ginásio Aquático de Kofu (Cascarrafa) e o Titã Klawf!',
-    'sv-cap-05': 'Meowscarada (Planta/Noturno) ganha golpe Flower Trick com acerto crítico garantido!',
+    'sv-cap-02': 'Sprigatito/Floragato derrota o Titã Klawf em South Province Area 3 com facilidade!',
+    'sv-cap-09': 'Floragato derruba facilmente o ginásio Aquático de Kofu em Cascarrafa!',
+    'sv-cap-12': 'Meowscarada (Planta/Noturno) domina Ryme em Montenevera com golpes Noturnos e Flower Trick!',
   },
   fuecoco: {
-    'sv-cap-01': 'Fuecoco atropela Katy (Inseto) e Brassius (Planta) logo no início do Treasure Hunt!',
-    'sv-cap-06': 'Skeledirge (Fogo/Fantasma) com Torch Song é o melhor atacante para os últimos ginásios e Área Zero.',
+    'sv-cap-01': 'Fuecoco atropela Katy (Inseto) em Cortondo logo no início do Treasure Hunt!',
+    'sv-cap-08': 'Crocalor vence facilmente o Titã Orthworm (Aço) — lembre que Terra o cura por Earth Eater!',
+    'sv-cap-15': 'Skeledirge (Fogo/Fantasma) com Torch Song varre Grusha em Glaseado e brilha na Área Zero.',
   },
   quaxly: {
-    'sv-cap-02': 'Quaxwell facilita contra o Titã Klawf (Pedra) e contra a base de Fogo da Team Star (Mela).',
-    'sv-cap-05': 'Quaquaval (Água/Lutador) aprende Aqua Step para acumular velocidade em batalhas longas.',
+    'sv-cap-02': 'Quaxly/Quaxwell facilita contra o Titã Klawf (Pedra) logo cedo!',
+    'sv-cap-07': 'Quaxwell ajuda na base de Fogo da Team Star (Mela) — leve também Terra/Pedra por causa de Drought.',
+    'sv-cap-11': 'Quaquaval (Água/Lutador) derrota Larry (Normal) e acumula velocidade com Aqua Step.',
   },
 };
 
@@ -405,7 +444,9 @@ const STARTER_POKEMON_IDS: Record<StarterId, number> = {
   quaxly: 912,
 };
 
-const GYM_BADGE_ART: Record<string, { src: StaticImageData; alt: string }> = {
+type GymBadgeArt = { src: StaticImageData; alt: string; title?: string };
+
+const GYM_BADGE_ART: Record<string, GymBadgeArt | GymBadgeArt[]> = {
   'cap-02': {
     src: boulderBadgeImg,
     alt: 'Insígnia Boulder Badge (Ginásio de Pewter)',
@@ -915,22 +956,206 @@ const GYM_BADGE_ART: Record<string, { src: StaticImageData; alt: string }> = {
     alt: 'Insígnia Cobble Badge (Ginásio de Veilstone)',
   },
   'bdsp-cap-05': {
+    src: fenBadgeImg,
+    alt: 'Insígnia Fen Badge (Ginásio de Pastoria)',
+  },
+  'bdsp-cap-06': {
     src: relicBadgeImg,
     alt: 'Insígnia Relic Badge (Ginásio de Hearthome)',
   },
-  'bdsp-cap-06': {
+  'bdsp-cap-07': {
     src: mineBadgeImg,
     alt: 'Insígnia Mine Badge (Ginásio de Canalave)',
   },
-  'bdsp-cap-07': {
+  'bdsp-cap-08': {
     src: icicleBadgeImg,
     alt: 'Insígnia Icicle Badge (Ginásio de Snowpoint)',
   },
-  'bdsp-cap-08': {
+  'bdsp-cap-09': {
     src: beaconBadgeImg,
     alt: 'Insígnia Beacon Badge (Ginásio de Sunyshore)',
   },
+  'xy-cap-02': {
+    src: kalosBugBadgeImg,
+    alt: 'Insígnia Bug Badge (Ginásio de Santalune)',
+  },
+  'xy-cap-03': {
+    src: kalosCliffBadgeImg,
+    alt: 'Insígnia Cliff Badge (Ginásio de Cyllage)',
+  },
+  'xy-cap-04': {
+    src: kalosRumbleBadgeImg,
+    alt: 'Insígnia Rumble Badge (Ginásio de Shalour)',
+  },
+  'xy-cap-05': {
+    src: kalosPlantBadgeImg,
+    alt: 'Insígnia Plant Badge (Ginásio de Coumarine)',
+  },
+  'xy-cap-06': {
+    src: kalosVoltageBadgeImg,
+    alt: 'Insígnia Voltage Badge (Ginásio de Lumiose)',
+  },
+  'xy-cap-07': {
+    src: kalosFairyBadgeImg,
+    alt: 'Insígnia Fairy Badge (Ginásio de Laverre)',
+  },
+  'xy-cap-08': {
+    src: kalosPsychicBadgeImg,
+    alt: 'Insígnia Psychic Badge (Ginásio de Anistar)',
+  },
+  'xy-cap-10': {
+    src: kalosIcebergBadgeImg,
+    alt: 'Insígnia Iceberg Badge (Ginásio de Snowbelle)',
+  },
+  'swsh-cap-02': {
+    src: galarGrassBadgeImg,
+    alt: 'Insígnia Grass Badge (Ginásio de Turffield)',
+  },
+  'swsh-cap-03': {
+    src: galarWaterBadgeImg,
+    alt: 'Insígnia Water Badge (Ginásio de Hulbury)',
+  },
+  'swsh-cap-04': {
+    src: galarFireBadgeImg,
+    alt: 'Insígnia Fire Badge (Ginásio de Motostoke)',
+  },
+  'swsh-cap-05:sword': {
+    src: galarFightingBadgeImg,
+    alt: 'Insígnia Fighting Badge (Ginásio de Stow-on-Side — Bea)',
+    title: 'Fighting Badge (Bea)',
+  },
+  'swsh-cap-05:shield': {
+    src: galarGhostBadgeImg,
+    alt: 'Insígnia Ghost Badge (Ginásio de Stow-on-Side — Allister)',
+    title: 'Ghost Badge (Allister)',
+  },
+  'swsh-cap-06': {
+    src: galarFairyBadgeImg,
+    alt: 'Insígnia Fairy Badge (Ginásio de Ballonlea — Opal)',
+    title: 'Fairy Badge (Opal)',
+  },
+  'swsh-cap-07:sword': {
+    src: galarRockBadgeImg,
+    alt: 'Insígnia Rock Badge (Ginásio de Circhester — Gordie)',
+    title: 'Rock Badge (Gordie)',
+  },
+  'swsh-cap-07:shield': {
+    src: galarIceBadgeImg,
+    alt: 'Insígnia Ice Badge (Ginásio de Circhester — Melony)',
+    title: 'Ice Badge (Melony)',
+  },
+  'swsh-cap-08': {
+    src: galarDarkBadgeImg,
+    alt: 'Insígnia Dark Badge (Ginásio de Spikemuth — Piers)',
+    title: 'Dark Badge (Piers)',
+  },
+  'swsh-cap-09': {
+    src: galarDragonBadgeImg,
+    alt: 'Insígnia Dragon Badge (Ginásio de Hammerlocke — Raihan)',
+    title: 'Dragon Badge (Raihan)',
+  },
+  'sv-cap-01': {
+    src: paldeaBugBadgeImg,
+    alt: 'Insígnia Bug Badge (Ginásio de Cortondo — Katy)',
+    title: 'Bug Badge (Katy)',
+  },
+  'sv-cap-02': {
+    src: paldeaTitanRockBadgeImg,
+    alt: 'Insígnia Rock Titan Badge (Titã Stony Cliff — Klawf)',
+    title: 'Rock Titan Badge (Klawf)',
+  },
+  'sv-cap-03': {
+    src: paldeaGrassBadgeImg,
+    alt: 'Insígnia Grass Badge (Ginásio de Artazon — Brassius)',
+    title: 'Grass Badge (Brassius)',
+  },
+  'sv-cap-04': {
+    src: paldeaTitanFlyingBadgeImg,
+    alt: 'Insígnia Flying Titan Badge (Titã Open Sky — Bombirdier)',
+    title: 'Flying Titan Badge (Bombirdier)',
+  },
+  'sv-cap-05': {
+    src: paldeaStarDarkBadgeImg,
+    alt: 'Insígnia Dark Crew Badge (Team Star Segin Squad — Giacomo)',
+    title: 'Dark Crew Badge (Giacomo)',
+  },
+  'sv-cap-06': {
+    src: paldeaElectricBadgeImg,
+    alt: 'Insígnia Electric Badge (Ginásio de Levincia — Iono)',
+    title: 'Electric Badge (Iono)',
+  },
+  'sv-cap-07': {
+    src: paldeaStarFireBadgeImg,
+    alt: 'Insígnia Fire Crew Badge (Team Star Schedar Squad — Mela)',
+    title: 'Fire Crew Badge (Mela)',
+  },
+  'sv-cap-08': {
+    src: paldeaTitanSteelBadgeImg,
+    alt: 'Insígnia Steel Titan Badge (Titã Lurking Steel — Orthworm)',
+    title: 'Steel Titan Badge (Orthworm)',
+  },
+  'sv-cap-09': {
+    src: paldeaWaterBadgeImg,
+    alt: 'Insígnia Water Badge (Ginásio de Cascarrafa — Kofu)',
+    title: 'Water Badge (Kofu)',
+  },
+  'sv-cap-10': {
+    src: paldeaStarPoisonBadgeImg,
+    alt: 'Insígnia Poison Crew Badge (Team Star Navi Squad — Atticus)',
+    title: 'Poison Crew Badge (Atticus)',
+  },
+  'sv-cap-11': {
+    src: paldeaNormalBadgeImg,
+    alt: 'Insígnia Normal Badge (Ginásio de Medali — Larry)',
+    title: 'Normal Badge (Larry)',
+  },
+  'sv-cap-12': {
+    src: paldeaGhostBadgeImg,
+    alt: 'Insígnia Ghost Badge (Ginásio de Montenevera — Ryme)',
+    title: 'Ghost Badge (Ryme)',
+  },
+  'sv-cap-13:scarlet': {
+    src: paldeaTitanGroundBadgeImg,
+    alt: 'Insígnia Ground Titan Badge (Titã Quaking Earth — Great Tusk)',
+    title: 'Ground Titan Badge (Great Tusk)',
+  },
+  'sv-cap-13:violet': {
+    src: paldeaTitanGroundBadgeImg,
+    alt: 'Insígnia Ground Titan Badge (Titã Quaking Earth — Iron Treads)',
+    title: 'Ground Titan Badge (Iron Treads)',
+  },
+  'sv-cap-14': {
+    src: paldeaPsychicBadgeImg,
+    alt: 'Insígnia Psychic Badge (Ginásio de Alfornada — Tulip)',
+    title: 'Psychic Badge (Tulip)',
+  },
+  'sv-cap-15': {
+    src: paldeaIceBadgeImg,
+    alt: 'Insígnia Ice Badge (Ginásio de Glaseado — Grusha)',
+    title: 'Ice Badge (Grusha)',
+  },
+  'sv-cap-16': {
+    src: paldeaStarFairyBadgeImg,
+    alt: 'Insígnia Fairy Crew Badge (Team Star Ruchbah Squad — Ortega)',
+    title: 'Fairy Crew Badge (Ortega)',
+  },
+  'sv-cap-17': {
+    src: paldeaTitanDragonBadgeImg,
+    alt: 'Insígnia Dragon Titan Badge (Titã False Dragon — Dondozo & Tatsugiri)',
+    title: 'Dragon Titan Badge (Dondozo & Tatsugiri)',
+  },
+  'sv-cap-18': {
+    src: paldeaStarFightingBadgeImg,
+    alt: 'Insígnia Fighting Crew Badge (Team Star Caph Squad — Eri)',
+    title: 'Fighting Crew Badge (Eri)',
+  },
 };
+
+function getGymBadgeArt(chapterId: string, gameId: string): GymBadgeArt[] {
+  const entry = GYM_BADGE_ART[`${chapterId}:${gameId}`] ?? GYM_BADGE_ART[chapterId];
+  if (!entry) return [];
+  return Array.isArray(entry) ? entry : [entry];
+}
 
 export default function WalkthroughView({
   activeGameId,
@@ -1952,7 +2177,8 @@ export default function WalkthroughView({
           {/* Gym / Boss Strategy */}
           {chapter.gymStrategy &&
             (() => {
-              const specificBadge = GYM_BADGE_ART[chapter.id];
+              const specificBadges = getGymBadgeArt(chapter.id, activeGameId);
+              const hasSpecificBadges = specificBadges.length > 0;
               const gymOpen = isOpen('gym');
               const teamMatchup = analyzeTeamAgainstGym(
                 teamSpecies,
@@ -2034,20 +2260,25 @@ export default function WalkthroughView({
                     </div>
 
                     <div className="flex items-center gap-3 shrink-0">
-                      {specificBadge && (
-                        <div
-                          className={`flex h-11 w-11 items-center justify-center p-1.5 ${tokens.achievements.badgeFrame}`}
-                          title={chapter.gymStrategy.badgeName}
-                        >
-                          <Image
-                            src={specificBadge.src}
-                            alt={specificBadge.alt}
-                            width={32}
-                            height={32}
-                            loading="lazy"
-                            referrerPolicy="no-referrer"
-                            className="h-7 w-7 object-contain"
-                          />
+                      {hasSpecificBadges && (
+                        <div className="flex items-center gap-1.5">
+                          {specificBadges.map((badge) => (
+                            <div
+                              key={badge.alt}
+                              className={`flex h-11 w-11 items-center justify-center p-1.5 ${tokens.achievements.badgeFrame}`}
+                              title={badge.title ?? chapter.gymStrategy!.badgeName}
+                            >
+                              <Image
+                                src={badge.src}
+                                alt={badge.alt}
+                                width={32}
+                                height={32}
+                                loading="lazy"
+                                referrerPolicy="no-referrer"
+                                className="h-7 w-7 object-contain"
+                              />
+                            </div>
+                          ))}
                         </div>
                       )}
                       <ChevronDown
@@ -2066,7 +2297,7 @@ export default function WalkthroughView({
                           ? 'border-t-2 border-slate-900/10'
                           : 'border-t border-slate-100'
                       } ${
-                        specificBadge
+                        hasSpecificBadges
                           ? compactMode
                             ? 'p-4'
                             : 'p-5 sm:p-6'
@@ -2075,7 +2306,7 @@ export default function WalkthroughView({
                     >
                       <div
                         className={
-                          specificBadge
+                          hasSpecificBadges
                             ? ''
                             : compactMode
                             ? 'p-4 md:col-span-8'
@@ -2287,7 +2518,7 @@ export default function WalkthroughView({
                         )}
                       </div>
 
-                      {!specificBadge && (
+                      {!hasSpecificBadges && (
                         <div className="relative min-h-[150px] md:col-span-4 border-t md:border-t-0 md:border-l border-slate-200 bg-slate-900">
                           <Image
                             src={badgesImg}

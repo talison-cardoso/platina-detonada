@@ -239,20 +239,67 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
     {
       id: 'swsh-cap-06',
       number: '06',
-      title: 'Glimwood Tangle, Ballonlea (Opal) & 6º Ginásio (Gordie / Melony)',
-      regionArea: 'Glimwood Tangle → Ballonlea → Rotas 7–8 → Circhester',
-      recommendedLevelRange: 'Nv. 38–44',
+      title: 'Glimwood Tangle, Ballonlea & 5º Ginásio (Opal)',
+      regionArea: 'Glimwood Tangle → Ballonlea Stadium',
+      recommendedLevelRange: 'Nv. 34–39',
       summary:
-        'Atravesse a floresta brilhante de Glimwood Tangle, responda o quiz de Opal em Ballonlea (5º) e conquiste a 6ª insígnia em Circhester.',
+        'Atravesse a floresta brilhante de Glimwood Tangle, capture exclusivos em Ballonlea e responda o quiz ao vivo de Opal para conquistar a Fairy Badge.',
       beginnerNote:
-        'As perguntas no meio da batalha de Opal dão buffs ou debuffs de stats — responda sempre com humor e respeito (16 anos para a idade dela!).',
+        'As perguntas no meio da batalha de Opal dão buffs ou debuffs de stats — responda sempre com bom humor (diga 16 anos para a idade dela e escolha "Pink" ou "Omelette"!).',
       missableAlerts: [],
       relatedAchievementIds: ['swsh-obj-hist-gyms'],
       steps: [
         {
+          id: 'swsh-06-glimwood',
+          title: 'Explorar Glimwood Tangle até Ballonlea',
+          description: 'Atravesse a floresta iluminada por cogumelos, enfrente Bede pelo caminho e cure o time em Ballonlea.',
+        },
+        {
           id: 'swsh-06-opal',
           title: 'Vencer Opal em Ballonlea (5º Ginásio)',
-          description: 'Responda corretamente o quiz de Opal para receber bônus de stats e garantir a Fairy Badge.',
+          description: 'Responda corretamente o quiz de Opal para receber bônus de stats e garantir a Fairy Badge contra Alcremie Gigantamax.',
+        },
+      ],
+      keyEncounters: [
+        isShield
+          ? { pokemonId: 77, name: 'Ponyta (Galar)', types: ['Psychic'], location: 'Glimwood Tangle', method: 'Grama Alta', levelRange: 'Nv. 34–36', rate: 'Exclusivo Shield', beginnerTip: 'Exclusivo de Shield muito procurado — evolui para Rapidash Psíquico/Fada!', priority: 'essencial' }
+          : { pokemonId: 859, name: 'Impidimp', types: ['Dark', 'Fairy'], location: 'Glimwood Tangle', method: 'Grama Alta', levelRange: 'Nv. 33–36', rate: 'Comum', beginnerTip: 'Evolui para Grimmsnarl, ótimo atacante Sombrio/Fada.', priority: 'recomendado' },
+      ],
+      gymStrategy: {
+        leader: 'Opal',
+        city: 'Ballonlea',
+        badgeName: 'Fairy Badge',
+        specialty: 'Fada (Fairy)',
+        recommendedLevel: 38,
+        acePokemon: 'Alcremie (Nv. 38)',
+        teamPokemon: [
+          { pokemonId: 110, name: 'Weezing (Galar)', level: 36, types: ['Poison', 'Fairy'], tip: 'Imune a Terra se tiver Levitate; use Psíquico ou Aço.' },
+          { pokemonId: 303, name: 'Mawile', level: 36, types: ['Steel', 'Fairy'], tip: 'Fraco a Fogo e Terra.' },
+          { pokemonId: 468, name: 'Togekiss', level: 37, types: ['Fairy', 'Flying'], tip: 'Fraco a Aço, Elétrico, Gelo e Pedra.' },
+          { pokemonId: 869, name: 'Alcremie', level: 38, types: ['Fairy'], tip: 'Forma Gigantamax; golpes de Aço (Corviknight/Excadrill) e Veneno vencem rápido!' },
+        ],
+        beginnerCounters: ['Corviknight (Iron Head)', 'Excadrill', 'Toxtricity', 'Coalossal'],
+        tactic: 'Ataques de Aço e Veneno dominam o ginásio de Ballonlea — responda certo ao quiz para ganhar +2 de stats!',
+      },
+    },
+    {
+      id: 'swsh-cap-07',
+      number: '07',
+      title: `Rotas 7–8, Circhester & 6º Ginásio (${isShield ? 'Melony' : 'Gordie'})`,
+      regionArea: 'Rota 7 → Rota 8 → Circhester Stadium',
+      recommendedLevelRange: 'Nv. 39–44',
+      summary:
+        'Siga pelas Rotas 7 e 8 até a cidade nevada de Circhester, enfrente Hop e conquiste a 6ª insígnia exclusiva da sua versão.',
+      beginnerNote: isShield
+        ? 'Em Pokémon Shield a 6ª Líder é Melony (Gelo) — leve ataques Lutador, Fogo e Pedra e quebre o Aurora Veil de Lapras Gigantamax!'
+        : 'Em Pokémon Sword o 6º Líder é Gordie (Pedra) — golpes de Água, Planta e Terra varrem rapidamente o time dele!',
+      missableAlerts: [],
+      relatedAchievementIds: ['swsh-obj-hist-gyms'],
+      steps: [
+        {
+          id: 'swsh-07-routes',
+          title: 'Atravessar as Rotas 7 e 8 até Circhester',
+          description: 'Explore as ruínas da Rota 8, capture exclusivos da região nevada e chegue ao estádio de Circhester.',
         },
         {
           id: 'swsh-06-gym6',
@@ -262,7 +309,7 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       ],
       keyEncounters: [
         isShield
-          ? { pokemonId: 77, name: 'Ponyta (Galar)', types: ['Psychic'], location: 'Glimwood Tangle', method: 'Grama Alta', levelRange: 'Nv. 34–36', rate: 'Exclusivo Shield', beginnerTip: 'Exclusivo de Shield muito procurado!', priority: 'essencial' }
+          ? { pokemonId: 875, name: 'Eiscue', types: ['Ice'], location: 'Rota 10 / Lake of Outrage', method: 'Grama Alta', levelRange: 'Nv. 40–46', rate: 'Exclusivo Shield', beginnerTip: 'Ótimo contra Flygon de Raihan.', priority: 'recomendado' }
           : { pokemonId: 554, name: 'Darumaka (Galar)', types: ['Ice'], location: 'Rota 8', method: 'Grama Alta', levelRange: 'Nv. 39–41', rate: 'Exclusivo Sword', beginnerTip: 'Evolua com Ice Stone para Darmanitan de Galar!', priority: 'essencial' },
       ],
       gymStrategy: isShield
@@ -300,27 +347,27 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
           },
     },
     {
-      id: 'swsh-cap-07',
-      number: '07',
-      title: 'Spikemuth (Piers) & 8º Ginásio de Raihan em Hammerlocke',
-      regionArea: 'Rota 9 → Spikemuth → Hammerlocke Stadium',
-      recommendedLevelRange: 'Nv. 45–50',
+      id: 'swsh-cap-08',
+      number: '08',
+      title: 'Rota 9, Spikemuth & 7º Ginásio (Piers)',
+      regionArea: 'Rota 9 → Spikemuth (Dark Gym)',
+      recommendedLevelRange: 'Nv. 44–47',
       summary:
-        'Consiga o upgrade aquático da Bike na Rota 9, vença Piers sem Dynamax em Spikemuth (7º) e enfrente as Double Battles climáticas de Raihan em Hammerlocke (8º).',
+        'Consiga o upgrade aquático da Rotom Bike na Rota 9, enfrente o Team Yell nos becos de Spikemuth e derrote Piers sem Dynamax pela Dark Badge.',
       beginnerNote:
-        'O ginásio de Raihan funciona em Batalhas em Dupla usando tempestade de areia — leve ataques de Gelo, Fada ou Terra em área como Earthquake/Dazzling Gleam.',
+        'Spikemuth não possui Power Spot — nenhum dos dois lados pode usar Dynamax aqui! Golpes de Fada (Moonblast/Play Rough) e Lutador vencem toda a equipe de Piers.',
       missableAlerts: [],
       relatedAchievementIds: ['swsh-obj-hist-gyms'],
       steps: [
         {
-          id: 'swsh-07-piers',
-          title: 'Vencer Piers em Spikemuth (7º Ginásio)',
-          description: 'Como Spikemuth não possui Power Spot, derrote Scrafty, Malamar, Skuntank e Obstagoon sem usar Dynamax pela Dark Badge.',
+          id: 'swsh-08-route9',
+          title: 'Liberar o upgrade aquático da Bike na Rota 9',
+          description: 'Ajude o doutor contra o Team Yell na entrada da Rota 9 para atravessar as águas até Spikemuth.',
         },
         {
-          id: 'swsh-07-raihan',
-          title: 'Derrotar Raihan em Hammerlocke (8º Ginásio)',
-          description: 'Vença Gigalith, Flygon, Sandaconda e Duraludon Gigantamax para receber a Dragon Badge!',
+          id: 'swsh-07-piers',
+          title: 'Vencer Piers em Spikemuth (7º Ginásio)',
+          description: 'Derrote Scrafty, Malamar, Skuntank e Obstagoon sem usar Dynamax para conquistar a Dark Badge.',
         },
       ],
       keyEncounters: [
@@ -328,6 +375,48 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
           ? { pokemonId: 875, name: 'Eiscue', types: ['Ice'], location: 'Rota 10 / Lake of Outrage', method: 'Grama Alta', levelRange: 'Nv. 44–52', rate: 'Exclusivo Shield', beginnerTip: 'Ótimo contra Flygon de Raihan.', priority: 'raro' }
           : { pokemonId: 874, name: 'Stonjourner', types: ['Rock'], location: 'Rota 10 / Lake of Outrage', method: 'Grama Alta', levelRange: 'Nv. 44–52', rate: 'Exclusivo Sword', beginnerTip: 'Exclusivo de Pokémon Sword.', priority: 'raro' },
       ],
+      gymStrategy: {
+        leader: 'Piers',
+        city: 'Spikemuth',
+        badgeName: 'Dark Badge',
+        specialty: 'Noturno (Sem Dynamax)',
+        recommendedLevel: 46,
+        acePokemon: 'Obstagoon (Nv. 46)',
+        teamPokemon: [
+          { pokemonId: 560, name: 'Scrafty', level: 44, types: ['Dark', 'Fighting'], tip: 'Fraqueza 4x a Fada!' },
+          { pokemonId: 687, name: 'Malamar', level: 45, types: ['Dark', 'Psychic'], tip: 'Fraqueza 4x a Inseto!' },
+          { pokemonId: 435, name: 'Skuntank', level: 45, types: ['Poison', 'Dark'], tip: 'Fraco apenas a Terra!' },
+          { pokemonId: 862, name: 'Obstagoon', level: 46, types: ['Dark', 'Normal'], tip: 'Fraqueza 4x a Lutador — cuidado com Obstruct!' },
+        ],
+        beginnerCounters: ['Grimmsnarl', 'Gardevoir / Hatterene', 'Lucario', 'Excadrill'],
+        tactic: 'Combine golpes Fada (Scrafty), Inseto (Malamar), Terra (Skuntank) e Lutador (Obstagoon).',
+      },
+    },
+    {
+      id: 'swsh-cap-09',
+      number: '09',
+      title: 'Hammerlocke Stadium & 8º Ginásio (Raihan)',
+      regionArea: 'Hammerlocke Vault → Hammerlocke Stadium',
+      recommendedLevelRange: 'Nv. 46–50',
+      summary:
+        'Retorne a Hammerlocke para enfrentar as Double Battles climáticas do líder mais forte de Galar, Raihan, e garantir sua 8ª e última insígnia!',
+      beginnerNote:
+        'O ginásio de Raihan funciona em Batalhas em Dupla usando tempestade de areia — leve ataques de Gelo, Fada ou Terra em área como Earthquake/Dazzling Gleam e lembre-se de que Duraludon é Aço/Dragão.',
+      missableAlerts: [],
+      relatedAchievementIds: ['swsh-obj-hist-gyms'],
+      steps: [
+        {
+          id: 'swsh-09-vault',
+          title: 'Investigar os eventos de Hammerlocke com Leon e Sonia',
+          description: 'Converse com os líderes antes de entrar no estádio final da Gym Challenge.',
+        },
+        {
+          id: 'swsh-07-raihan',
+          title: 'Derrotar Raihan em Hammerlocke (8º Ginásio)',
+          description: 'Vença Gigalith, Flygon, Sandaconda e Duraludon Gigantamax para receber a Dragon Badge!',
+        },
+      ],
+      keyEncounters: [],
       gymStrategy: {
         leader: 'Raihan',
         city: 'Hammerlocke',
@@ -346,8 +435,8 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       },
     },
     {
-      id: 'swsh-cap-08',
-      number: '08',
+      id: 'swsh-cap-10',
+      number: '10',
       title: 'Rose Tower, Darkest Day & Eternatus',
       regionArea: 'Wyndon → Rose Tower → Slumbering Weald → Energy Plant',
       recommendedLevelRange: 'Nv. 52–60',
@@ -374,8 +463,8 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       ],
     },
     {
-      id: 'swsh-cap-09',
-      number: '09',
+      id: 'swsh-cap-11',
+      number: '11',
       title: 'Copa dos Campeões & Campeão Leon em Wyndon',
       regionArea: 'Wyndon Stadium (Champion Cup)',
       recommendedLevelRange: 'Nv. 60–65',
@@ -416,8 +505,8 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       },
     },
     {
-      id: 'swsh-cap-10',
-      number: '10',
+      id: 'swsh-cap-12',
+      number: '12',
       title: `Pós-Jogo: Sordward & Shielbert, ${coverName}, Shiny Charm & Battle Tower`,
       regionArea: 'Slumbering Weald → Estádios → Energy Plant → Battle Tower',
       recommendedLevelRange: 'Nv. 65–75',
@@ -456,8 +545,8 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       ],
     },
     {
-      id: 'swsh-cap-11',
-      number: '11',
+      id: 'swsh-cap-13',
+      number: '13',
       title: 'DLC Parte I: The Isle of Armor (Kubfu, Urshifu & Max Soup)',
       regionArea: 'Armor Station → Master Dojo → Towers of Darkness / Waters',
       recommendedLevelRange: 'Nv. 60–75 (Pós-Jogo)',
@@ -489,8 +578,8 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       ],
     },
     {
-      id: 'swsh-cap-12',
-      number: '12',
+      id: 'swsh-cap-14',
+      number: '14',
       title: 'DLC Parte II: The Crown Tundra (Calyrex, Regis, Aves & Dynamax Adventures)',
       regionArea: 'Freezington → Crown Shrine → Max Lair → Ballimere Lake',
       recommendedLevelRange: 'Nv. 65–80+',

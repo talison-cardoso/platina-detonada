@@ -25,7 +25,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Derrote Roark, Gardenia, Maylene, Crasher Wake, Fantina, Byron, Candice e Volkner seguindo a ordem clássica de Diamond & Pearl para liberar a Victory Road.',
       category: 'História',
       version: 'ambas',
-      chapterId: 'bdsp-cap-08',
+      chapterId: 'bdsp-cap-09',
       tip: 'Em BDSP a ordem do 3º ao 5º ginásio é Maylene (Veilstone) → Crasher Wake (Pastoria) → Fantina (Hearthome), igual a Diamond & Pearl.',
     },
     {
@@ -34,7 +34,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
       description: `Salve os lagos de Sinnoh, invada o QG da Team Galactic em Veilstone para obter a Master Ball e vença Cyrus no topo do Mt. Coronet diante de ${coverName}.`,
       category: 'História',
       version: coverVersion,
-      chapterId: 'bdsp-cap-07',
+      chapterId: 'bdsp-cap-08',
       tip: `Lembrança de encontro perdível: você pode capturar ${coverName} logo após vencer Cyrus ou voltar depois de vencer a Liga Pokémon caso acidentalmente o derrote.`,
     },
     {
@@ -44,7 +44,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Supere Aaron, Bertha, Flint, Lucian e a temida Campeã Cynthia na Pokémon League para entrar no Hall of Fame de Sinnoh.',
       category: 'História',
       version: 'ambas',
-      chapterId: 'bdsp-cap-09',
+      chapterId: 'bdsp-cap-10',
       tip: 'Atenção redobrada em BDSP: toda a Elite Four e Cynthia usam Pokémon com IVs, EVs, Natures competitivas e Held Items (Garchomp com Yache Berry + Swords Dance!).',
     },
     {
@@ -54,7 +54,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Após liberar a Stark Mountain no pós-jogo (Heatran), retorne à Pokémon League para derrotar os times de revanche Nv. 70–88 da Elite Four e de Cynthia.',
       category: 'História',
       version: 'ambas',
-      chapterId: 'bdsp-cap-12',
+      chapterId: 'bdsp-cap-13',
       tip: 'Há 2 revanches de dificuldade crescente: a primeira após entrar no Hall of Fame + Stark Mountain e a versão definitiva Nv. 88 (Garchomp Nv. 88) após finalizar o enredo da Stark Mountain!',
     },
 
@@ -66,7 +66,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Veja ou capture todas as 151 espécies da Sinnoh Dex (#001 Turtwig a #151 Manaphy — os 150 primeiros bastam para a National Dex!) e mostre ao Prof. Rowan em Sandgem Town.',
       category: 'Pokédex',
       version: 'ambas',
-      chapterId: 'bdsp-cap-10',
+      chapterId: 'bdsp-cap-11',
       tip: 'Se faltar apenas o lendário da outra capa para completar 150 vistos, converse com a avó da Cynthia em Celestic Town após a Liga para ganhar o registro "Seen" dele!',
     },
     {
@@ -75,7 +75,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
       description: `Capture e registre todas as 493 espécies de Kanto a Sinnoh usando Grand Underground Hideaways, Swarms diários, Poké Radar, Trophy Garden e Ramanas Park. Exclusivos principais: ${exclList}.`,
       category: 'Pokédex',
       version: coverVersion,
-      chapterId: 'bdsp-cap-11',
+      chapterId: 'bdsp-cap-12',
       tip: 'Você recebe Mew gratuito em Floaroma Town (com save de Let’s Go) e Jirachi (com save de Sword/Shield), além de trocar exclusivos no modo online/local.',
     },
     {
@@ -85,7 +85,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Com os 483 Pokémon não-míticos da National Dex capturados (míticos #151 Mew, #251 Celebi, #385 Jirachi, #386 Deoxys, #489 Phione, #490 Manaphy, #491 Darkrai, #492 Shaymin e #493 Arceus não são exigidos), fale com o diretor da Game Freak em Valor Lakefront.',
       category: 'Pokédex',
       version: 'ambas',
-      chapterId: 'bdsp-cap-11',
+      chapterId: 'bdsp-cap-12',
       tip: 'Importante em BDSP: o Shiny Charm afeta apenas ovos (Masuda Method), não encontros selvagens nem estáticos de Ramanas Park.',
     },
 
@@ -96,7 +96,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
       description: `Enfrente e capture ${coverName} (Nv. 47) no topo do Mt. Coronet após derrotar Cyrus na história principal (ou após a Liga caso tenha escapado).`,
       category: 'Lendários',
       version: coverVersion,
-      chapterId: 'bdsp-cap-07',
+      chapterId: 'bdsp-cap-08',
       tip: `Não esqueça de pegar o ${isSp ? 'Lustrous Orb' : 'Adamant Orb'} atrás do altar onde ${coverName} estava!`,
     },
     {
@@ -106,7 +106,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Após o Spear Pillar, capture Uxie na Acuity Cavern, Azelf na Valor Cavern e persiga Mesprit errante por Sinnoh usando o aplicativo Marking Map do Pokétch.',
       category: 'Lendários',
       version: 'ambas',
-      chapterId: 'bdsp-cap-08',
+      chapterId: 'bdsp-cap-09',
       tip: 'Leve um Pokémon com Mean Look + False Swipe ou Fast/Quick Balls para Mesprit (não esqueça que o dano e status dele persistem entre fugas!).',
     },
     {
@@ -116,7 +116,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'No pós-jogo da Battle Zone, ajude Buck a alcançar o centro da Stark Mountain na Rota 227, devolva a Magma Stone em Survival Area e retorne para capturar Heatran (Nv. 70).',
       category: 'Lendários',
       version: 'ambas',
-      chapterId: 'bdsp-cap-10',
+      chapterId: 'bdsp-cap-11',
       tip: 'Capturar/derrotar Heatran é o gatilho para liberar a revanche máxima Nv. 88 da Elite Four e Cynthia!',
     },
     {
@@ -126,7 +126,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Fale com o garoto em pesadelo na casa do marinheiro Eldritch em Canalave City (National Dex necessária), navegue até a Fullmoon Island para obter a Lunar Wing e persiga Cresselia errante por Sinnoh.',
       category: 'Lendários',
       version: 'ambas',
-      chapterId: 'bdsp-cap-10',
+      chapterId: 'bdsp-cap-11',
       tip: 'Use a função Marking Map do Pokétch para rastrear Cresselia entre Canalave e Twinleaf trocando de rota rapidamente.',
     },
     {
@@ -136,7 +136,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Desbloqueie o Spring Path ao leste da Rota 214 após obter a National Dex, atravesse os 3 pilares aleatórios antes de 30 salas na Turnback Cave e capture Giratina (Nv. 70).',
       category: 'Lendários',
       version: 'ambas',
-      chapterId: 'bdsp-cap-10',
+      chapterId: 'bdsp-cap-11',
       tip: 'Depois de capturá-lo, vença o Shadow Giratina no Ramanas Park (usando a Mysterious Shard no Distortion Room) para ganhar o Griseous Orb!',
     },
     {
@@ -146,7 +146,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Após capturar Regirock, Regice e Registeel no Ramanas Park, leve os três no seu time até o subsolo de Snowpoint Temple (pós-National Dex) e desperte Regigigas (Nv. 70).',
       category: 'Lendários',
       version: 'ambas',
-      chapterId: 'bdsp-cap-11',
+      chapterId: 'bdsp-cap-12',
       tip: 'Lembre-se do puzzle de gelo no Snowpoint Temple para parar exatamente nos pilares certos até o B5F!',
     },
     {
@@ -155,7 +155,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
       description: `Troque Mysterious Shards mineradas no Grand Underground por Slates no Ramanas Park (Rota 221) e capture Regirock, Regice, Registeel, Latios, Latias, Kyogre, Groudon, Rayquaza, Mewtwo e os exclusivos ${isSp ? 'Articuno, Zapdos, Moltres e Lugia' : 'Raikou, Entei, Suicune e Ho-Oh'}.`,
       category: 'Lendários',
       version: coverVersion,
-      chapterId: 'bdsp-cap-11',
+      chapterId: 'bdsp-cap-12',
       tip: 'Você precisa capturar primeiro os 3 Regis (Discovery Slate) para liberar os Slates seguintes na loja do Ramanas Park!',
     },
 
@@ -167,7 +167,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Alcance 21 vitórias consecutivas na Battle Tower (Battle Park) no modo Single e depois chegue à 49ª vitória para superar Palmer em sua equipe lendária e destravar o Master Class.',
       category: 'Batalha',
       version: 'ambas',
-      chapterId: 'bdsp-cap-12',
+      chapterId: 'bdsp-cap-13',
       tip: 'Palmer (49ª luta) usa Regigigas, Cresselia e Heatran. Times clássicos como Cloyster (Skill Link), Garchomp e Latios/Suicune funcionam muito bem!',
     },
     {
@@ -177,7 +177,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Alcance uma sequência de vitórias vencendo os chefes da Battle Tower no formato Double Battle (inclusive Master Class Double no Rank 10).',
       category: 'Batalha',
       version: 'ambas',
-      chapterId: 'bdsp-cap-12',
+      chapterId: 'bdsp-cap-13',
       tip: 'Estrelas duplas como Pelipper + Ludicolo/Kingdra (Rain) ou Cresselia + Heatran dão vitórias consistentes e Battle Points (BP) rápidos.',
     },
 
@@ -189,7 +189,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Prepare Poffins de alto nível em Hearthome City, decore sua Capsule de Pokébola com Stickers e vença as 5 categorias (Coolness, Beauty, Cuteness, Cleverness, Toughness) + Brilliant/Shining Contest no rank Master.',
       category: 'Coleção e extras',
       version: 'ambas',
-      chapterId: 'bdsp-cap-12',
+      chapterId: 'bdsp-cap-13',
       tip: 'O Brilliant/Shining Contest no rank Master exige 20 stickers brilhantes e rende uma estrela extra no seu Trainer Card!',
     },
     {
@@ -209,7 +209,7 @@ export function getBdspObjectives(gameId: string): GameObjective[] {
         'Explore Fight Area, Survival Area e Resort Area (Rota 225–230), obtenha o Pokeradar, conquiste fitas para entrar na casa VIP da Resort Area e adicione estrelas ao seu Trainer Card.',
       category: 'Coleção e extras',
       version: 'ambas',
-      chapterId: 'bdsp-cap-12',
+      chapterId: 'bdsp-cap-13',
       tip: 'Com save de Legends: Arceus no Switch (e após capturar Arceus lá), o quarto em Twinleaf Town libera a Azure Flute para você capturar Arceus Nv. 80 no Hall of Origin de BDSP!',
     },
   ];
