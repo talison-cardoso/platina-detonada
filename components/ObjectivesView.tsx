@@ -24,6 +24,7 @@ import {
   isSunMoonGame,
   isSwordShieldGame,
   isUltraSunMoonGame,
+  isLegendsZaGame,
 } from '@/data/games';
 import { getObjectivesForGame } from '@/data/game-registry';
 import { GameObjectiveCategory } from '@/lib/types';
@@ -508,6 +509,8 @@ export default function ObjectivesView({
               ? 'https://www.pokemythology.net/detonados/detonado-legends-arceus/'
               : isScarletVioletGame(activeGameId)
               ? 'https://www.pokemythology.net/detonados/detonado-scarlet-violet/'
+              : isLegendsZaGame(activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-legends-z-a/'
               : 'https://www.pokemythology.net/detonados/detonado-x-y/'
           }
           target="_blank"

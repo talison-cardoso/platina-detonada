@@ -959,4 +959,29 @@ export const GAME_INFO_BY_ID: Record<string, GameInfoDetails> = {
       'Vencer a Blueberry League em The Indigo Disk foca 100% em Double Battles estratégicas inspiradas no formato competitivo oficial (VGC)!',
     ],
   },
+  legendsza: {
+    generation: '9ª Geração (Legends)',
+    releaseJapan: '16 out 2025',
+    releaseWest: '16 out 2025 (Mundial)',
+    region: 'Lumiose City (Kalos)',
+    badges: 'Z-A Royale (Rank Z → A) + Marcos',
+    pokedex: '232 (Lumiose) + Mega Dimension',
+    developer: 'Game Freak',
+    director: 'Haruka Tohno / Shigeru Ohmori',
+    playtime: '30–45h (Com pós-jogo & DLC 70h+)',
+    overview:
+      'Ambientado integralmente em uma Lumiose City em pleno redesenvolvimento urbano no Nintendo Switch. Substitui os ginásios tradicionais pelo torneio noturno Z-A Royale (Rank Z ao Rank A), batalhas de ação em tempo real contra Rogue Mega Evolutions e a expansão Mega Dimension em Hyperspace Lumiose.',
+    highlights: [
+      'Combate em tempo real com mecânicas de esquiva, Mega Evoluções de volta (incluindo novas formas) e escalada do Rank Z até o Rank A no Z-A Royale.',
+      'Pokédex de Lumiose com 232 registros (de Chikorita, Tepig e Totodile até Xerneas, Yveltal, Zygarde, Diancie e Mewtwo).',
+      'Exploração vertical pelos 5 setores de Lumiose com Holo-vators, Roto-Glide e 100 Colorful Screws trocados por Canari Plushes.',
+      'Pós-jogo completo com Wild Zone 20, Infinite Z-A Royale, Eternal Flower Floette e a DLC Mega Dimension com Hoopa.',
+    ],
+    versionNotes:
+      'Versão única no Nintendo Switch (sem divisão em duas versões). Permite capturar Xerneas, Yveltal, Zygarde (10%, 50%, Completa e Mega), Diancie, Mewtwo e Eternal Flower Floette no mesmo save. Fontes: Pokémon Mythology e Wiki de Pokémon.',
+    funFacts: [
+      'Os três iniciais de Lumiose combinam Chikorita e Totodile (Johto) com Tepig (Unova) em uma mistura inédita fora de suas regiões de origem.',
+      'As lutas contra Rogue Mega Evolutions misturam ação em tempo real inspirada em Legends: Arceus com o retorno completo das Mega Stones e da Mega Evolução.',
+    ],
+  },
 };

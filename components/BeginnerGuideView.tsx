@@ -156,6 +156,8 @@ function getGameShortName(gameId: string): string {
       return 'Scarlet';
     case 'violet':
       return 'Violet';
+    case 'legendsza':
+      return 'Legends: Z-A';
     case 'leafgreen':
       return 'LeafGreen';
     default:

@@ -66,6 +66,7 @@ import {
   isBdspGame,
   isLegendsArceusGame,
   isScarletVioletGame,
+  isLegendsZaGame,
 } from '@/data/games';
 import { playCatchSound } from '@/lib/sound-effects';
 
@@ -1526,6 +1527,8 @@ export default function SettingsView() {
               ? 'https://www.pokemythology.net/detonados/detonado-legends-arceus/'
               : progress.journeyStarted && isScarletVioletGame(progress.activeGameId)
               ? 'https://www.pokemythology.net/detonados/detonado-scarlet-violet/'
+              : progress.journeyStarted && isLegendsZaGame(progress.activeGameId)
+              ? 'https://www.pokemythology.net/detonados/detonado-legends-z-a/'
               : 'https://www.pokemythology.net/detonados/detonado-firered-leafgreen/'
           }
           target="_blank"

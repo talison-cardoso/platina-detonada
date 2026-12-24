@@ -18,6 +18,7 @@ import {
   isBdspGame,
   isLegendsArceusGame,
   isScarletVioletGame,
+  isLegendsZaGame,
 } from '@/data/games';
 import { FIRERED_CHAPTERS } from '@/data/gen1-frlg/walkthrough';
 import { FIRERED_ROUTE_AREAS } from '@/data/gen1-frlg/routes-pokedex';
@@ -112,6 +113,9 @@ import { getPlaObjectives } from '@/data/gen8-pla/objectives';
 import { getSvChapters } from '@/data/gen9-sv/walkthrough';
 import { getSvRouteAreas } from '@/data/gen9-sv/routes-pokedex';
 import { getSvObjectives } from '@/data/gen9-sv/objectives';
+import { getZaChapters } from '@/data/gen9-za/walkthrough';
+import { getZaRouteAreas } from '@/data/gen9-za/routes-pokedex';
+import { getZaObjectives } from '@/data/gen9-za/objectives';
 import {
   BuiltinAchievement,
   GameObjective,
@@ -177,6 +181,9 @@ export function getChaptersForGame(gameId: string): WalkthroughChapter[] {
   if (isScarletVioletGame(gameId)) {
     return getSvChapters(gameId);
   }
+  if (isLegendsZaGame(gameId)) {
+    return getZaChapters();
+  }
   return FIRERED_CHAPTERS;
 }
 
@@ -238,6 +245,9 @@ export function getRouteAreasForGame(gameId: string): RouteGuideArea[] {
   if (isScarletVioletGame(gameId)) {
     return getSvRouteAreas(gameId);
   }
+  if (isLegendsZaGame(gameId)) {
+    return getZaRouteAreas();
+  }
   return FIRERED_ROUTE_AREAS;
 }
 
@@ -293,7 +303,8 @@ export function getBuiltinAchievementsByGame(
     isSwordShieldGame(gameId) ||
     isBdspGame(gameId) ||
     isLegendsArceusGame(gameId) ||
-    isScarletVioletGame(gameId)
+    isScarletVioletGame(gameId) ||
+    isLegendsZaGame(gameId)
   ) {
     return [];
   }
@@ -327,6 +338,9 @@ export function getObjectivesForGame(gameId: string): GameObjective[] {
   }
   if (isScarletVioletGame(gameId)) {
     return getSvObjectives(gameId);
+  }
+  if (isLegendsZaGame(gameId)) {
+    return getZaObjectives();
   }
   return [];
 }
@@ -600,6 +614,28 @@ export function getBeginnerTypeTipsForGame(gameId: string) {
           'Arranque as 32 estacas pelos santuários de Paldea, conclua as aulas da Academia e explore The Teal Mask (Ogerpon), The Indigo Disk (Terapagos) e o epílogo Mochi Mayhem (Pecharunt).',
         bullets: [
           'Exclusivos: Armarouge, Stonjourner e Paradox do Passado (Scarlet); Ceruledge, Eiscue e Paradox do Futuro (Violet).',
+          'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
+        ],
+      },
+    ];
+  }
+  if (isLegendsZaGame(gameId)) {
+    return [
+      {
+        topic: 'Z-A Royale, Rogue Mega Evolutions & Exploração Vertical',
+        summary:
+          'Legends: Z-A troca os ginásios pelo torneio noturno Z-A Royale (Rank Z até Rank A) e pelas batalhas em tempo real contra Rogue Megas em Lumiose City.',
+        bullets: [
+          'Atinja o Rank E cedo para desbloquear o Roto-Glide e alcançar telhados, Holo-vators e os 100 Colorful Screws.',
+          'Troque Colorful Screws na Racine Construction por Canari Plushes (EXP, Dinheiro, Mega Shards e Captura).',
+        ],
+      },
+      {
+        topic: 'Pokédex de Lumiose (232), Lendários & Mega Dimension',
+        summary:
+          'No pós-jogo libere a Wild Zone 20, o Infinite Z-A Royale (15 vitórias para Eternal Flower Floette), Xerneas, Yveltal, Zygarde, Diancie, Mewtwo e a DLC Mega Dimension.',
+        bullets: [
+          'Capture as 230 espécies base de Lumiose para receber o Shiny Charm no Laboratório da Mable.',
           'Fontes de referência do guia: Pokémon Mythology e Wiki de Pokémon.',
         ],
       },

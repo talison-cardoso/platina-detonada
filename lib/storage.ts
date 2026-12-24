@@ -21,6 +21,7 @@ import {
   isBdspGame,
   isLegendsArceusGame,
   isScarletVioletGame,
+  isLegendsZaGame,
   isYellowGame,
 } from '@/data/games';
 import { DEFAULT_APP_THEME, isValidAppThemeId } from '@/lib/themes';
@@ -70,6 +71,7 @@ export function getDefaultStarterForGame(gameId: string): StarterId {
   if (isBdspGame(gameId)) return 'chimchar';
   if (isLegendsArceusGame(gameId)) return 'rowlet';
   if (isScarletVioletGame(gameId)) return 'fuecoco';
+  if (isLegendsZaGame(gameId)) return 'totodile';
   return 'bulbasaur';
 }
 
@@ -124,6 +126,7 @@ export function getDefaultChapterIdForGame(gameId: string): string {
   if (isBdspGame(gameId)) return 'bdsp-cap-01';
   if (isLegendsArceusGame(gameId)) return 'pla-cap-01';
   if (isScarletVioletGame(gameId)) return 'sv-cap-01';
+  if (isLegendsZaGame(gameId)) return 'za-cap-01';
   return 'cap-01';
 }
 

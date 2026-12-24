@@ -16,6 +16,7 @@ import {
   isBdspGame,
   isLegendsArceusGame,
   isScarletVioletGame,
+  isLegendsZaGame,
 } from '@/data/games';
 import {
   getChaptersForGame,
@@ -209,7 +210,8 @@ export function getTeamSpeciesCatalogForGame(gameId: string): TeamSpeciesEntry[]
     !isSwordShieldGame(gameId) &&
     !isBdspGame(gameId) &&
     !isLegendsArceusGame(gameId) &&
-    !isScarletVioletGame(gameId)
+    !isScarletVioletGame(gameId) &&
+    !isLegendsZaGame(gameId)
   ) {
     for (const entry of KANTO_CORE_EVOLUTIONS) {
       byId.set(entry.pokemonId, entry);

@@ -65,6 +65,7 @@ import {
   isBdspGame,
   isLegendsArceusGame,
   isScarletVioletGame,
+  isLegendsZaGame,
   isYellowGame,
 } from '@/data/games';
 import { useAppTheme } from '@/hooks/useAppTheme';
@@ -332,6 +333,15 @@ function getPendingCoverMeta(gameId: string, platform: string) {
       gradient: 'bg-gradient-to-br from-indigo-950 via-violet-800 to-purple-500',
       textColor: 'text-indigo-950',
       badgeLabel: 'Paldea · Miraidon',
+    };
+  }
+  if (gameId === 'legendsza') {
+    return {
+      pokemonId: 718,
+      shortCode: 'ZA',
+      gradient: 'bg-gradient-to-br from-slate-950 via-emerald-800 to-lime-500',
+      textColor: 'text-emerald-950',
+      badgeLabel: 'Lumiose · Zygarde',
     };
   }
   return {
@@ -1157,6 +1167,57 @@ function getSvStarterOptions(gameId: string): StarterOption[] {
   ];
 }
 
+const ZA_STARTER_OPTIONS: StarterOption[] = [
+  {
+    id: 'totodile',
+    pokemonId: 158,
+    name: 'Totodile',
+    type: 'Água',
+    hintLead: 'Forte e direto: Feraligatr tem acesso a Mega Evolução e ótimo dano físico em Lumiose.',
+    previewPrefix: 'Urbain/Taunie escolhem ',
+    previewSuffix: ' (Chikorita e Tepig) no confronto da Prism Tower.',
+    spriteFrameClass: 'border-sky-200/80 bg-sky-50/75',
+    preview: {
+      id: 718,
+      name: 'Team MZ & Z-A Royale',
+      subtitle: 'Chikorita · Tepig · Totodile (232 na Dex)',
+      tip: 'Totodile garante ótimo desempenho contra Camerupt Rogue Mega, inimigos de Fogo/Terra e no clímax do Z-A Royale!',
+    },
+  },
+  {
+    id: 'tepig',
+    pokemonId: 498,
+    name: 'Tepig',
+    type: 'Fogo',
+    hintLead: 'Emboar (Fogo/Lutador) facilita várias Rogue Megas iniciais como Beedrill, Victreebel e Froslass.',
+    previewPrefix: 'Urbain/Taunie escolhem ',
+    previewSuffix: ' (Chikorita e Totodile) no confronto da Prism Tower.',
+    spriteFrameClass: 'border-amber-200/80 bg-amber-50/75',
+    preview: {
+      id: 718,
+      name: 'Team MZ & Z-A Royale',
+      subtitle: 'Chikorita · Tepig · Totodile (232 na Dex)',
+      tip: 'Tepig traz cobertura dupla de Fogo e Lutador muito útil contra Tyranitar, Mawile e oponentes do Z-A Royale.',
+    },
+  },
+  {
+    id: 'chikorita',
+    pokemonId: 152,
+    name: 'Chikorita',
+    type: 'Planta',
+    hintLead: 'Meganium ganha fôlego extra contra Rogue Slowbro, Starmie e Barbaracle nas Wild Zones.',
+    previewPrefix: 'Urbain/Taunie escolhem ',
+    previewSuffix: ' (Tepig e Totodile) no confronto da Prism Tower.',
+    spriteFrameClass: 'border-emerald-200/80 bg-emerald-50/75',
+    preview: {
+      id: 718,
+      name: 'Team MZ & Z-A Royale',
+      subtitle: 'Chikorita · Tepig · Totodile (232 na Dex)',
+      tip: 'Combine Chikorita com Fletchling ou Mareep cedo nas Wild Zones 1–2 para equilibrar toda a campanha!',
+    },
+  },
+];
+
 export default function GameGalleryView({
   activeGameId,
   journeyStarted,
@@ -1294,6 +1355,8 @@ export default function GameGalleryView({
       ? PLA_STARTER_OPTIONS
       : configuringGame && isScarletVioletGame(configuringGame.id)
       ? getSvStarterOptions(configuringGame.id)
+      : configuringGame && isLegendsZaGame(configuringGame.id)
+      ? ZA_STARTER_OPTIONS
       : configuringGame && isYellowGame(configuringGame.id)
       ? YELLOW_STARTER_OPTIONS
       : configuringGame && isRedBlueGame(configuringGame.id)
@@ -1369,6 +1432,8 @@ export default function GameGalleryView({
         ? PLA_STARTER_OPTIONS
         : isScarletVioletGame(game.id)
         ? getSvStarterOptions(game.id)
+        : isLegendsZaGame(game.id)
+        ? ZA_STARTER_OPTIONS
         : isYellowGame(game.id)
         ? YELLOW_STARTER_OPTIONS
         : isRedBlueGame(game.id)
@@ -2206,6 +2271,8 @@ export default function GameGalleryView({
                       ? configuringGame.id === 'violet'
                         ? 'Em Pokémon Violet você monta em Miraidon pelas 3 rotas abertas de Paldea, captura Ceruledge, Eiscue e os Paradox do Futuro, explora Área Zero + DLCs (The Teal Mask & The Indigo Disk) e acompanha 19 marcos + Pokédex de 400 espécies.'
                         : 'Em Pokémon Scarlet você monta em Koraidon pelas 3 rotas abertas de Paldea, captura Armarouge, Stonjourner e os Paradox do Passado, explora Área Zero + DLCs (The Teal Mask & The Indigo Disk) e acompanha 19 marcos + Pokédex de 400 espécies.'
+                      : isLegendsZaGame(configuringGame.id)
+                      ? 'Em Pokémon Legends: Z-A você explora os setores e Wild Zones de Lumiose City com Chikorita, Tepig ou Totodile, sobe do Rank Z ao Rank A no Z-A Royale, enfrenta Rogue Mega Evoluções, coleta 100 Colorful Screws, completa a Pokédex de 232 registros e avança para a DLC Mega Dimension.'
                       : isYellowGame(configuringGame.id)
                       ? 'Em Pokémon Yellow você começa sempre com Pikachu (que segue você fora da Pokébola e recusa Thunderstone), mas pode pegar Bulbasaur, Charmander e Squirtle ao longo de Kanto!'
                       : isRedBlueGame(configuringGame.id)

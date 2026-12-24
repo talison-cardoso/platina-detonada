@@ -18,6 +18,7 @@ import {
   isBdspGame,
   isLegendsArceusGame,
   isScarletVioletGame,
+  isLegendsZaGame,
 } from '@/data/games';
 import { UNOVA_POKEDEX_FAMILIES } from '@/data/gen5-bw/unova-pokedex';
 import { B2W2_POKEDEX_FAMILIES } from '@/data/gen5-b2w2/b2w2-pokedex';
@@ -30,6 +31,7 @@ import { GALAR_POKEDEX_FAMILIES } from '@/data/gen8-swsh/galar-pokedex';
 import { BDSP_POKEDEX_FAMILIES } from '@/data/gen8-bdsp/sinnoh-pokedex';
 import { HISUI_POKEDEX_FAMILIES } from '@/data/gen8-pla/hisui-pokedex';
 import { PALDEA_POKEDEX_FAMILIES } from '@/data/gen9-sv/paldea-pokedex';
+import { LUMIOSE_POKEDEX_FAMILIES } from '@/data/gen9-za/lumiose-pokedex';
 import { PokemonType } from '@/lib/pokemon-types';
 
 export type DexEra =
@@ -49,7 +51,8 @@ export type DexEra =
   | 'galar'
   | 'nacional'
   | 'hisui'
-  | 'paldea';
+  | 'paldea'
+  | 'lumiose';
 
 export interface PokedexNode {
   pokemonId: number;
@@ -2712,6 +2715,10 @@ export function getPokedexFamiliesForGame(gameId: string): PokedexFamily[] {
 
   if (isScarletVioletGame(gameId)) {
     return PALDEA_POKEDEX_FAMILIES;
+  }
+
+  if (isLegendsZaGame(gameId)) {
+    return LUMIOSE_POKEDEX_FAMILIES;
   }
 
   const maxGen = 3;

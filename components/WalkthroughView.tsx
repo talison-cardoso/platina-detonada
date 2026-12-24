@@ -838,6 +838,98 @@ const GYM_BADGE_ART: Record<string, { src: StaticImageData; alt: string }> = {
     src: waveBadgeImg,
     alt: 'Insígnia Wave Badge (Ginásio de Humilau)',
   },
+  'oras-cap-01': {
+    src: stoneBadgeImg,
+    alt: 'Insígnia Stone Badge (Ginásio de Rustboro)',
+  },
+  'oras-cap-02': {
+    src: knuckleBadgeImg,
+    alt: 'Insígnia Knuckle Badge (Ginásio de Dewford)',
+  },
+  'oras-cap-03': {
+    src: dynamoBadgeImg,
+    alt: 'Insígnia Dynamo Badge (Ginásio de Mauville)',
+  },
+  'oras-cap-04': {
+    src: heatBadgeImg,
+    alt: 'Insígnia Heat Badge (Ginásio de Lavaridge)',
+  },
+  'oras-cap-05': {
+    src: balanceBadgeImg,
+    alt: 'Insígnia Balance Badge (Ginásio de Petalburg)',
+  },
+  'oras-cap-06': {
+    src: featherBadgeImg,
+    alt: 'Insígnia Feather Badge (Ginásio de Fortree)',
+  },
+  'oras-cap-07': {
+    src: mindBadgeImg,
+    alt: 'Insígnia Mind Badge (Ginásio de Mossdeep)',
+  },
+  'oras-cap-09': {
+    src: rainBadgeImg,
+    alt: 'Insígnia Rain Badge (Ginásio de Sootopolis)',
+  },
+  'lgpe-cap-01': {
+    src: boulderBadgeImg,
+    alt: 'Insígnia Boulder Badge (Ginásio de Pewter)',
+  },
+  'lgpe-cap-02': {
+    src: cascadeBadgeImg,
+    alt: 'Insígnia Cascade Badge (Ginásio de Cerulean)',
+  },
+  'lgpe-cap-03': {
+    src: thunderBadgeImg,
+    alt: 'Insígnia Thunder Badge (Ginásio de Vermilion)',
+  },
+  'lgpe-cap-04': {
+    src: rainbowBadgeImg,
+    alt: 'Insígnia Rainbow Badge (Ginásio de Celadon)',
+  },
+  'lgpe-cap-06': {
+    src: soulBadgeImg,
+    alt: 'Insígnia Soul Badge (Ginásio de Fuchsia)',
+  },
+  'lgpe-cap-07': {
+    src: marshBadgeImg,
+    alt: 'Insígnia Marsh Badge (Ginásio de Saffron)',
+  },
+  'lgpe-cap-08': {
+    src: volcanoBadgeImg,
+    alt: 'Insígnia Volcano Badge (Ginásio de Cinnabar)',
+  },
+  'lgpe-cap-09': {
+    src: earthBadgeImg,
+    alt: 'Insígnia Earth Badge (Ginásio de Viridian)',
+  },
+  'bdsp-cap-01': {
+    src: coalBadgeImg,
+    alt: 'Insígnia Coal Badge (Ginásio de Oreburgh)',
+  },
+  'bdsp-cap-02': {
+    src: forestBadgeImg,
+    alt: 'Insígnia Forest Badge (Ginásio de Eterna)',
+  },
+  'bdsp-cap-04': {
+    src: cobbleBadgeImg,
+    alt: 'Insígnia Cobble Badge (Ginásio de Veilstone)',
+  },
+  'bdsp-cap-05': {
+    src: relicBadgeImg,
+    alt: 'Insígnia Relic Badge (Ginásio de Hearthome)',
+  },
+  'bdsp-cap-06': {
+    src: mineBadgeImg,
+    alt: 'Insígnia Mine Badge (Ginásio de Canalave)',
+  },
+  'bdsp-cap-07': {
+    src: icicleBadgeImg,
+    alt: 'Insígnia Icicle Badge (Ginásio de Snowpoint)',
+  },
+  'bdsp-cap-08': {
+    src: beaconBadgeImg,
+    alt: 'Insígnia Beacon Badge (Ginásio de Sunyshore)',
+  },
 };
 
 export default function WalkthroughView({

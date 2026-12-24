@@ -40,6 +40,7 @@ import {
   isBdspGame,
   isLegendsArceusGame,
   isScarletVioletGame,
+  isLegendsZaGame,
 } from '@/data/games';
 import { getRouteAreasForGame } from '@/data/game-registry';
 import {
@@ -107,7 +108,8 @@ type PokedexEraFilter =
   | 'galar'
   | 'nacional'
   | 'hisui'
-  | 'paldea';
+  | 'paldea'
+  | 'lumiose';
 type ViewTab = 'rotas' | 'pokedex' | 'diferencas';
 
 function parseViewTabParam(raw?: string | null): ViewTab | null {
@@ -268,6 +270,7 @@ export default function RoutesPokedexView({
   const isBdsp = isBdspGame(activeGameId);
   const isPla = isLegendsArceusGame(activeGameId);
   const isSv = isScarletVioletGame(activeGameId);
+  const isZa = isLegendsZaGame(activeGameId);
   const isRby = isRbyGame(activeGameId);
   const isSilver = activeGameId === 'silver';
   const isPearl = activeGameId === 'pearl';
@@ -348,6 +351,8 @@ export default function RoutesPokedexView({
       ? 'Scarlet'
       : activeGameId === 'violet'
       ? 'Violet'
+      : activeGameId === 'legendsza'
+      ? 'Legends: Z-A'
       : activeGameId === 'leafgreen'
       ? 'LeafGreen'
       : 'FireRed';
@@ -540,6 +545,11 @@ export default function RoutesPokedexView({
     ? [
         { id: 'todas', label: 'Todas (400)' },
         { id: 'paldea', label: 'Paldea (400)' },
+      ]
+    : isZa
+    ? [
+        { id: 'todas', label: 'Todas (232)' },
+        { id: 'lumiose', label: 'Lumiose (232)' },
       ]
     : isRby
     ? [
@@ -974,6 +984,8 @@ export default function RoutesPokedexView({
       ? 'Explore as áreas abertas de Hisui, Space-Time Distortions e santuários lendários para completar os 242 registros.'
       : isSv
       ? 'Explore as províncias de Paldea, Área Zero e DLCs e marque suas capturas na Pokédex de 400 espécies.'
+      : isZa
+      ? 'Explore os setores e Wild Zones de Lumiose City e a DLC Mega Dimension para completar os 232 registros.'
       : isRby
       ? 'Explore encontros por área na Kanto clássica e marque suas capturas.'
       : 'Explore encontros por área em Kanto e nas Ilhas Sevii e marque suas capturas.';

@@ -408,6 +408,17 @@ export const POKEMON_GAMES: PokemonGameModule[] = [
     totalAchievements: 19,
     targetPokedexCount: 400,
   },
+  {
+    id: 'legendsza',
+    title: 'Pokémon Legends: Z-A',
+    subtitle: 'Nintendo Switch · Lumiose City com Z-A Royale, Mega Evoluções, Zygarde e DLC Mega Dimension',
+    platform: 'Switch',
+    type: 'objetivos',
+    retroAchievementsId: 0,
+    status: 'available',
+    totalAchievements: 15,
+    targetPokedexCount: 232,
+  },
 ];
 
 export function isHgssGame(gameId: string): boolean {
@@ -504,6 +515,10 @@ export function isLegendsArceusGame(gameId: string): boolean {
 
 export function isScarletVioletGame(gameId: string): boolean {
   return gameId === 'scarlet' || gameId === 'violet';
+}
+
+export function isLegendsZaGame(gameId: string): boolean {
+  return gameId === 'legendsza';
 }
 
 export function isObjectivesGame(
