@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { ReactNode, useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { X } from 'lucide-react';
 import PokemonSprite from '@/components/PokemonSprite';
@@ -13,9 +13,11 @@ export interface PokemonPreviewItem {
   name: string;
   inlineSuffix?: string;
   subtitle: string;
+  subtitleBadges?: ReactNode;
   summary: string;
   extraLabel?: string;
   extraValue?: string;
+  detailContent?: ReactNode;
 }
 
 type ChipTone = 'red' | 'blue' | 'amber' | 'emerald';
@@ -28,6 +30,9 @@ interface PokemonInlinePreviewListProps {
   hintText?: string;
   variant?: 'inline' | 'chips';
   chipTone?: ChipTone;
+  headerAction?: ReactNode;
+  selectedKey?: string | null;
+  onSelectedKeyChange?: (key: string | null) => void;
 }
 
 interface AnchorCoords {
@@ -66,10 +71,30 @@ export default function PokemonInlinePreviewList({
   hintText = 'Passe o mouse ou toque para detalhes',
   variant = 'inline',
   chipTone = 'red',
+  headerAction,
+  selectedKey: controlledSelectedKey,
+  onSelectedKeyChange,
 }: PokemonInlinePreviewListProps) {
   const { themeId } = useAppTheme();
   const isVibrant = themeId === 'vibrant';
-  const [selectedKey, setSelectedKey] = useState<string | null>(null);
+  const [internalSelectedKey, setInternalSelectedKey] = useState<string | null>(
+    null
+  );
+  const selectedKey =
+    controlledSelectedKey !== undefined
+      ? controlledSelectedKey
+      : internalSelectedKey;
+  const setSelectedKey = (
+    updater: string | null | ((prev: string | null) => string | null)
+  ) => {
+    const next = typeof updater === 'function' ? updater(selectedKey) : updater;
+    if (onSelectedKeyChange) {
+      onSelectedKeyChange(next);
+    }
+    if (controlledSelectedKey === undefined) {
+      setInternalSelectedKey(next);
+    }
+  };
   const [hoveredState, setHoveredState] = useState<{
     item: PokemonPreviewItem;
     coords: AnchorCoords;
@@ -114,7 +139,10 @@ export default function PokemonInlinePreviewList({
     <div>
       {variant === 'chips' ? (
         <div className="space-y-1.5">
-          <p className="text-xs font-semibold text-slate-900">{label}</p>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <p className="text-xs font-semibold text-slate-900">{label}</p>
+            {headerAction}
+          </div>
           <div className="flex flex-wrap items-center gap-1.5">
             {items.map((item) => {
               const isActive = selectedKey === item.key;
@@ -287,7 +315,7 @@ export default function PokemonInlinePreviewList({
                 size="md"
               />
               <div className="min-w-0">
-                <div className="flex flex-wrap items-baseline gap-x-1.5 gap-y-0.5">
+                <div className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
                   <span className="font-mono text-xs text-slate-400">
                     #{String(selectedItem.pokemonId).padStart(3, '0')}
                   </span>
@@ -297,6 +325,11 @@ export default function PokemonInlinePreviewList({
                   <span className="text-xs font-medium text-slate-500">
                     · {selectedItem.subtitle}
                   </span>
+                  {selectedItem.subtitleBadges && (
+                    <span className="inline-flex flex-wrap items-center gap-1">
+                      {selectedItem.subtitleBadges}
+                    </span>
+                  )}
                 </div>
                 {selectedItem.summary && (
                   <p className="mt-1 text-xs leading-relaxed text-slate-700">
@@ -323,6 +356,12 @@ export default function PokemonInlinePreviewList({
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
           </div>
+
+          {selectedItem.detailContent && (
+            <div className="mt-2.5 pt-2.5 border-t border-slate-200/80">
+              {selectedItem.detailContent}
+            </div>
+          )}
         </div>
       )}
 
@@ -354,9 +393,16 @@ export default function PokemonInlinePreviewList({
                     {hoveredState.item.name}
                   </span>
                 </div>
-                <p className="text-[11px] font-medium text-slate-500">
-                  {hoveredState.item.subtitle}
-                </p>
+                <div className="mt-0.5 flex flex-wrap items-center gap-x-1.5 gap-y-1">
+                  <p className="text-[11px] font-medium text-slate-500">
+                    {hoveredState.item.subtitle}
+                  </p>
+                  {hoveredState.item.subtitleBadges && (
+                    <span className="inline-flex flex-wrap items-center gap-1">
+                      {hoveredState.item.subtitleBadges}
+                    </span>
+                  )}
+                </div>
                 {hoveredState.item.summary ? (
                   <p className="mt-1 text-xs leading-relaxed text-slate-700 line-clamp-3">
                     {hoveredState.item.summary}

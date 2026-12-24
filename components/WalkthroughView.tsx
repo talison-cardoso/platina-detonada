@@ -1185,8 +1185,6 @@ export default function WalkthroughView({
   const [stepFilter, setStepFilter] = useState<
     'todos' | 'pendentes' | 'perdiveis'
   >('todos');
-  const [inspectedBossEnemyByChapter, setInspectedBossEnemyByChapter] =
-    useState<Record<string, number>>({});
   const [isMapOpen, setIsMapOpen] = useState(false);
   const stepsCardRef = useRef<HTMLDivElement | null>(null);
   const { isOpen, setOpen, toggle, setAll } = useCollapsibleSections(
@@ -2186,32 +2184,6 @@ export default function WalkthroughView({
                 { isGen1: isRby }
               );
               const bossTeam = chapter.gymStrategy.teamPokemon ?? [];
-              const defaultAceIdx = Math.max(
-                0,
-                bossTeam.findIndex((p) =>
-                  chapter.gymStrategy?.acePokemon
-                    .toLowerCase()
-                    .includes(p.name.toLowerCase())
-                )
-              );
-              const rawSelectedIdx = inspectedBossEnemyByChapter[chapter.id];
-              const activeBossIdx =
-                typeof rawSelectedIdx === 'number' &&
-                rawSelectedIdx >= 0 &&
-                rawSelectedIdx < bossTeam.length
-                  ? rawSelectedIdx
-                  : bossTeam.length > 0
-                  ? defaultAceIdx
-                  : -1;
-              const inspectedBossPoke =
-                activeBossIdx >= 0 ? bossTeam[activeBossIdx] : null;
-              const inspectedTypes = inspectedBossPoke
-                ? normalizeTypeList(inspectedBossPoke.types)
-                : [];
-              const inspectedDef =
-                inspectedTypes.length > 0
-                  ? analyzeDefensiveMatchups(inspectedTypes, { isGen1: isRby })
-                  : null;
 
               return (
                 <div className={`overflow-hidden ${tokens.surfaces.card}`}>
@@ -2366,25 +2338,130 @@ export default function WalkthroughView({
 
                         {chapter.gymStrategy.teamPokemon &&
                           chapter.gymStrategy.teamPokemon.length > 0 && (
-                            <div className="pb-3 border-b border-slate-100 space-y-3">
+                            <div className="pb-3 border-b border-slate-100">
                               <PokemonInlinePreviewList
                                 key={`gym-team-${chapter.id}-${activeGameId}`}
                                 label="Equipe do Ginásio:"
-                                items={chapter.gymStrategy.teamPokemon.map(
-                                  (poke, idx): PokemonPreviewItem => ({
-                                    key: `${chapter.id}-${poke.pokemonId}-${idx}`,
-                                    pokemonId: poke.pokemonId,
-                                    name: poke.name,
-                                    inlineSuffix: `(Nv. ${poke.level})`,
-                                    subtitle: `Nv. ${poke.level} · ${poke.types.join(
-                                      ' / '
-                                    )}`,
-                                    summary: expertMode ? '' : poke.tip,
-                                    extraLabel: poke.moves
-                                      ? 'Golpes de destaque'
-                                      : undefined,
-                                    extraValue: poke.moves,
-                                  })
+                                items={bossTeam.map(
+                                  (poke, idx): PokemonPreviewItem => {
+                                    const pokeTypes = normalizeTypeList(
+                                      poke.types
+                                    );
+                                    const pokeDef =
+                                      pokeTypes.length > 0
+                                        ? analyzeDefensiveMatchups(pokeTypes, {
+                                            isGen1: isRby,
+                                          })
+                                        : null;
+
+                                    return {
+                                      key: `${chapter.id}-${poke.pokemonId}-${idx}`,
+                                      pokemonId: poke.pokemonId,
+                                      name: poke.name,
+                                      inlineSuffix: `(Nv. ${poke.level})`,
+                                      subtitle:
+                                        pokeTypes.length > 0
+                                          ? `Nv. ${poke.level}`
+                                          : `Nv. ${poke.level} · ${poke.types.join(
+                                              ' / '
+                                            )}`,
+                                      subtitleBadges:
+                                        pokeTypes.length > 0 ? (
+                                          <>
+                                            {pokeTypes.map((t) => (
+                                              <PokemonTypeBadge
+                                                key={`self-${t}`}
+                                                type={t}
+                                                size="xs"
+                                              />
+                                            ))}
+                                          </>
+                                        ) : undefined,
+                                      summary: expertMode ? '' : poke.tip,
+                                      extraLabel: poke.moves
+                                        ? 'Golpes de destaque'
+                                        : undefined,
+                                      extraValue: poke.moves,
+                                      detailContent: pokeDef ? (
+                                        <div className="space-y-1.5 text-[11px]">
+                                          {pokeDef.quadWeak.length > 0 && (
+                                            <div className="flex flex-wrap items-center gap-1.5">
+                                              <span className="w-20 shrink-0 font-mono font-bold text-red-700">
+                                                4× Fraco
+                                              </span>
+                                              {pokeDef.quadWeak.map((t) => (
+                                                <PokemonTypeBadge
+                                                  key={`qw-${t}`}
+                                                  type={t}
+                                                  size="xs"
+                                                />
+                                              ))}
+                                            </div>
+                                          )}
+
+                                          {pokeDef.weak.length > 0 && (
+                                            <div className="flex flex-wrap items-center gap-1.5">
+                                              <span className="w-20 shrink-0 font-mono font-semibold text-orange-800">
+                                                2× Fraco
+                                              </span>
+                                              {pokeDef.weak.map((t) => (
+                                                <PokemonTypeBadge
+                                                  key={`w-${t}`}
+                                                  type={t}
+                                                  size="xs"
+                                                />
+                                              ))}
+                                            </div>
+                                          )}
+
+                                          {pokeDef.resist.length > 0 && (
+                                            <div className="flex flex-wrap items-center gap-1.5">
+                                              <span className="w-20 shrink-0 font-mono font-semibold text-emerald-700">
+                                                ½× Resiste
+                                              </span>
+                                              {pokeDef.resist.map((t) => (
+                                                <PokemonTypeBadge
+                                                  key={`r-${t}`}
+                                                  type={t}
+                                                  size="xs"
+                                                />
+                                              ))}
+                                            </div>
+                                          )}
+
+                                          {pokeDef.quadResist.length > 0 && (
+                                            <div className="flex flex-wrap items-center gap-1.5">
+                                              <span className="w-20 shrink-0 font-mono font-semibold text-emerald-800">
+                                                ¼× Resiste
+                                              </span>
+                                              {pokeDef.quadResist.map((t) => (
+                                                <PokemonTypeBadge
+                                                  key={`qr-${t}`}
+                                                  type={t}
+                                                  size="xs"
+                                                />
+                                              ))}
+                                            </div>
+                                          )}
+
+                                          {pokeDef.immune.length > 0 && (
+                                            <div className="flex flex-wrap items-center gap-1.5">
+                                              <span className="w-20 shrink-0 font-mono font-semibold text-slate-600">
+                                                0× Imune
+                                              </span>
+                                              {pokeDef.immune.map((t) => (
+                                                <PokemonTypeBadge
+                                                  key={`im-${t}`}
+                                                  type={t}
+                                                  size="xs"
+                                                />
+                                              ))}
+                                            </div>
+                                          )}
+                                        </div>
+                                      ) : undefined,
+                                    };
+                                  }
                                 )}
                                 showPokemonSprites={showPokemonSprites}
                                 spriteStyle={spriteStyle}
@@ -2392,103 +2469,10 @@ export default function WalkthroughView({
                                 chipTone="red"
                                 hintText={
                                   expertMode
-                                    ? 'Passe o mouse ou toque em um Pokémon do líder para ver sprite e golpes'
-                                    : 'Passe o mouse ou toque em um Pokémon do líder para ver sprite, golpes e dica de batalha'
+                                    ? 'Toque em um Pokémon para ver sprite, golpes e fraquezas'
+                                    : 'Toque em um Pokémon para ver sprite, golpes, dica e fraquezas'
                                 }
                               />
-
-                              {inspectedBossPoke && inspectedDef && (
-                                <div className="rounded-xl border border-slate-200/80 bg-slate-50/70 p-3 space-y-2.5 text-xs">
-                                  <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                                    <span className="font-semibold text-slate-900">
-                                      Inspetor de fraquezas do chefe:
-                                    </span>
-                                    <div
-                                      role="group"
-                                      aria-label="Selecionar Pokémon do chefe para inspecionar fraquezas"
-                                      className="flex flex-wrap items-center gap-1.5"
-                                    >
-                                      {bossTeam.map((poke, idx) => {
-                                        const selected = idx === activeBossIdx;
-                                        return (
-                                          <button
-                                            key={`boss-inspect-${chapter.id}-${idx}-${poke.pokemonId}`}
-                                            type="button"
-                                            aria-pressed={selected}
-                                            onClick={() =>
-                                              setInspectedBossEnemyByChapter(
-                                                (prev) => ({
-                                                  ...prev,
-                                                  [chapter.id]: idx,
-                                                })
-                                              )
-                                            }
-                                            className={`rounded-md px-2 py-1 text-[11px] font-semibold transition-colors whitespace-nowrap shrink-0 ${
-                                              selected
-                                                ? 'bg-slate-900 text-white'
-                                                : 'border border-slate-200 bg-white text-slate-700 hover:border-slate-400'
-                                            }`}
-                                          >
-                                            {poke.name} · Nv.{poke.level}
-                                          </button>
-                                        );
-                                      })}
-                                    </div>
-                                  </div>
-
-                                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[11px]">
-                                    <span className="inline-flex flex-wrap items-center gap-1.5 font-semibold text-slate-800">
-                                      <span>{inspectedBossPoke.name}</span>
-                                      {inspectedTypes.map((t) => (
-                                        <PokemonTypeBadge
-                                          key={`insp-${t}`}
-                                          type={t}
-                                          size="xs"
-                                        />
-                                      ))}
-                                      <span className="text-slate-400">·</span>
-                                    </span>
-                                    {inspectedDef.quadWeak.length > 0 && (
-                                      <span className="font-mono font-bold text-red-700">
-                                        4×:{' '}
-                                        {inspectedDef.quadWeak
-                                          .map((t) => TYPE_LABEL_PT[t])
-                                          .join(', ')}
-                                      </span>
-                                    )}
-                                    {inspectedDef.weak.length > 0 && (
-                                      <span className="font-mono font-semibold text-orange-800">
-                                        2×:{' '}
-                                        {inspectedDef.weak
-                                          .map((t) => TYPE_LABEL_PT[t])
-                                          .join(', ')}
-                                      </span>
-                                    )}
-                                    {inspectedDef.immune.length > 0 && (
-                                      <span className="font-mono text-slate-600">
-                                        0×:{' '}
-                                        {inspectedDef.immune
-                                          .map((t) => TYPE_LABEL_PT[t])
-                                          .join(', ')}
-                                      </span>
-                                    )}
-                                    {(inspectedDef.resist.length > 0 ||
-                                      inspectedDef.quadResist.length > 0) && (
-                                      <span className="font-mono text-emerald-700">
-                                        Resiste:{' '}
-                                        {[
-                                          ...inspectedDef.quadResist.map(
-                                            (t) => `${TYPE_LABEL_PT[t]} (¼×)`
-                                          ),
-                                          ...inspectedDef.resist.map(
-                                            (t) => `${TYPE_LABEL_PT[t]} (½×)`
-                                          ),
-                                        ].join(', ')}
-                                      </span>
-                                    )}
-                                  </div>
-                                </div>
-                              )}
                             </div>
                           )}
 
