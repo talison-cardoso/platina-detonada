@@ -17,6 +17,9 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
   const exclusiveCave = isAs
     ? { id: 302, name: 'Sableye', types: ['Dark', 'Ghost'] }
     : { id: 303, name: 'Mawile', types: ['Steel', 'Fairy'] };
+  const exclusiveSwablu = isAs
+    ? { id: 336, name: 'Seviper', types: ['Poison'] }
+    : { id: 335, name: 'Zangoose', types: ['Normal'] };
 
   return [
     {
@@ -36,7 +39,7 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
           id: 'oras-01-starter',
           title: 'Escolher seu inicial com o Prof. Birch na Rota 101',
           description:
-            'Escolha Treecko (Planta), Torchic (Fogo) ou Mudkip (Água) e depois vença Brendan/May na Rota 103.',
+            'Acerte o relógio do quarto, conheça Brendan/May, escolha Treecko, Torchic ou Mudkip e vença a primeira luta contra o rival na Rota 103.',
         },
         {
           id: 'oras-01-dexnav',
@@ -48,7 +51,13 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
           id: 'oras-01-woods',
           title: `Atravessar Petalburg Woods e espantar a ${team}`,
           description:
-            'Salve o pesquisador da Devon Corp e ganhe o Exp. Share logo no início da campanha!',
+            'Salve o pesquisador da Devon Corp e ganhe o Exp. Share logo no início da campanha! Capture Shroomish ou Taillow.',
+        },
+        {
+          id: 'oras-01-rustboro-setup',
+          title: 'Pegar HM01 (Cut) e Quick Claw em Rustboro City',
+          description:
+            'Visite a casa ao lado do Centro Pokémon pelo HM01 (Cut) e a Trainer School para receber a Quick Claw.',
         },
         {
           id: 'oras-01-roxanne',
@@ -56,10 +65,20 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
           description:
             'Conquiste a Stone Badge e o TM39 (Rock Tomb) e depois recupere os Devon Goods no Rusturf Tunnel.',
         },
+        {
+          id: 'oras-01-briney',
+          title: 'Salvar Peeko no Rusturf Tunnel e zarpar com Mr. Briney',
+          description:
+            'Receba o PokéNav BuzzNav do presidente da Devon Corp, a Letter para Steven e navegue da Rota 104 até Dewford Town!',
+        },
       ],
       keyEncounters: [
         { pokemonId: 280, name: 'Ralts', types: ['Psychic', 'Fairy'], location: 'Rota 102', method: 'Grama Alta', levelRange: 'Nv. 3–4', rate: '4%–10%', beginnerTip: 'Mega Gardevoir e Mega Gallade brilham em ORAS.', priority: 'essencial' },
         { pokemonId: exclusiveEarly.id, name: exclusiveEarly.name, types: exclusiveEarly.types, location: 'Rota 102', method: 'Grama Alta', levelRange: 'Nv. 3–4', rate: '20%', beginnerTip: isAs ? 'Exclusivo de Alpha Sapphire.' : 'Exclusivo de Omega Ruby.', priority: 'raro' },
+        { pokemonId: 285, name: 'Shroomish', types: ['Grass'], location: 'Petalburg Woods', method: 'Grama Alta', levelRange: 'Nv. 5–6', rate: '15%', beginnerTip: 'Evolui para Breloom (Planta/Lutador) — ótimo contra Roxanne e Norman!', priority: 'essencial' },
+        { pokemonId: 276, name: 'Taillow', types: ['Normal', 'Flying'], location: 'Rota 104', method: 'Grama Alta', levelRange: 'Nv. 4–5', rate: '20%', beginnerTip: 'Velocidade excelente e Guts; domina Brawly!', priority: 'recomendado' },
+        { pokemonId: 263, name: 'Zigzagoon', types: ['Normal'], location: 'Rotas 101–103', method: 'Grama Alta', levelRange: 'Nv. 2–4', rate: '30%', beginnerTip: 'Excelente HM user e habilidade Pickup!', priority: 'recomendado' },
+        { pokemonId: 287, name: 'Slakoth', types: ['Normal'], location: 'Petalburg Woods', method: 'Grama Alta', levelRange: 'Nv. 5–6', rate: '5%', beginnerTip: 'Evolui para Vigoroth e Slaking.', priority: 'raro' },
       ],
       gymStrategy: {
         leader: 'Roxanne',
@@ -85,29 +104,42 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       summary:
         'Navegue com Mr. Briney até Dewford Town, entregue a carta a Steven na Granite Cave, vença Brawly e enfrente os recrutas da equipe vilã no Oceanic Museum de Slateport.',
       beginnerNote:
-        'Em Slateport City você já pode participar dos primeiros Pokémon Contest Spectacular e conhecer Lisia!',
+        'Pegue a Old Rod com o pescador ao lado do ginásio de Dewford e visite os primeiros Pokémon Contest Spectacular em Slateport!',
       missableAlerts: [],
       relatedAchievementIds: [],
       steps: [
         {
+          id: 'oras-02-oldrod',
+          title: 'Pegar a Old Rod e Silk Scarf em Dewford Town',
+          description: 'Visite o pescador perto do ginásio pela Old Rod e uma casa a noroeste pelo Silk Scarf.',
+        },
+        {
           id: 'oras-02-brawly',
           title: 'Derrotar Brawly no Dewford Gym',
-          description: 'Conquiste a Knuckle Badge usando golpes Voador ou Fada/Psíquico (Ralts/Taillow).',
+          description: 'Conquiste a Knuckle Badge usando golpes Voador ou Fada/Psíquico (Ralts/Taillow/Beautifly) e receba o TM08 (Bulk Up).',
         },
         {
           id: 'oras-02-granite',
           title: 'Entregar a carta a Steven na Granite Cave',
-          description: 'Desça até o mural onde Steven examina o passado das Mega Evoluções e receba o TM51 (Steel Wing).',
+          description: 'Desça até o mural onde Steven examina o passado das Mega Evoluções e receba o TM51 (Steel Wing). Capture Aron e Zubat!',
         },
         {
           id: 'oras-02-slateport',
           title: `Expulsar a ${team} do Oceanic Museum`,
-          description: 'Entregue as Devon Parts ao Capt. Stern após derrotar os recrutas no museu.',
+          description: `Entregue as Devon Parts ao Capt. Stern após derrotar os recrutas e conhecer ${leader} no museu.`,
+        },
+        {
+          id: 'oras-02-contest',
+          title: 'Conhecer Lisia no Contest Hall e pegar Cosplay Pikachu',
+          description: 'Após assistir ao evento de Lisia, você recebe uma Cosplay Pikachu exclusiva com golpes especiais!',
         },
       ],
       keyEncounters: [
         { pokemonId: 304, name: 'Aron', types: ['Steel', 'Rock'], location: 'Granite Cave', method: 'Grama Alta', levelRange: 'Nv. 10–12', rate: '20%', beginnerTip: 'Evolui para Aggron com Mega Evolução.', priority: 'essencial' },
         { pokemonId: exclusiveCave.id, name: exclusiveCave.name, types: exclusiveCave.types, location: 'Granite Cave', method: 'Grama Alta', levelRange: 'Nv. 10–12', rate: '10%', beginnerTip: isAs ? 'Exclusivo de Alpha Sapphire.' : 'Exclusivo de Omega Ruby.', priority: 'raro' },
+        { pokemonId: 296, name: 'Makuhita', types: ['Fighting'], location: 'Granite Cave', method: 'Grama Alta', levelRange: 'Nv. 9–11', rate: '20%', beginnerTip: 'Excelente contra Wattson e Norman.', priority: 'recomendado' },
+        { pokemonId: 63, name: 'Abra', types: ['Psychic'], location: 'Granite Cave', method: 'Grama Alta', levelRange: 'Nv. 9–11', rate: '10%', beginnerTip: 'Mega Alakazam disponível no pós-game.', priority: 'recomendado' },
+        { pokemonId: 25, name: 'Cosplay Pikachu', types: ['Electric'], location: 'Slateport Contest Hall', method: 'Presente / Fóssil', levelRange: 'Nv. 20', rate: '1x', beginnerTip: 'Pode trocar de traje (Rock Star, Belle, Pop Star, Ph.D., Libre).', priority: 'raro' },
       ],
       gymStrategy: {
         leader: 'Brawly',
@@ -133,23 +165,41 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       summary:
         'Enfrente Brendan/May na Rota 110, chegue à nova Mauville City em formato de shopping gigante, vença Wally, derrote Wattson e quebre as rochas no Rusturf Tunnel.',
       beginnerNote:
-        'No Rusturf Tunnel, após quebrar a rocha com Rock Smash, você já recebe a Aggronite!',
+        'No Rusturf Tunnel, após quebrar a rocha com Rock Smash (pego em Mauville!), você já recebe a Aggronite!',
       missableAlerts: [],
       relatedAchievementIds: [],
       steps: [
         {
+          id: 'oras-03-rival110',
+          title: 'Vencer Brendan/May na Rota 110 e pegar o Dowsing Machine',
+          description: 'O rival entrega o Itemfinder após a batalha debaixo da Cycling Road.',
+        },
+        {
+          id: 'oras-03-rocksmash',
+          title: 'Pegar HM06 (Rock Smash) e Coin Case em Mauville',
+          description: 'Explore os corredores de Mauville City e pegue o HM06 perto do ginásio.',
+        },
+        {
           id: 'oras-03-wattson',
           title: 'Derrotar Wally e Wattson em Mauville City',
-          description: 'Conquiste a Dynamo Badge e o TM72 (Volt Switch).',
+          description: 'Vença Wally na porta do ginásio, resolva os portões elétricos e derrote Wattson para conquistar a Dynamo Badge e o TM72 (Volt Switch).',
         },
         {
           id: 'oras-03-bike',
           title: 'Escolher sua bicicleta em Rydel’s Cycles',
           description: 'Pegue a Mach Bike ou Acro Bike — você pode trocar quando quiser (no pós-game dá para ter as duas!).',
         },
+        {
+          id: 'oras-03-tunnel-aggronite',
+          title: 'Liberar o Rusturf Tunnel e pegar a Aggronite',
+          description: 'Quebre a rocha na Rota 117/Verdanturf para reunir Wanda com o namorado e ganhar a Aggronite.',
+        },
       ],
       keyEncounters: [
         { pokemonId: 309, name: 'Electrike', types: ['Electric'], location: 'Rota 110', method: 'Grama Alta', levelRange: 'Nv. 12–13', rate: '30%', beginnerTip: 'Ótimo tipo Elétrico rápido com Mega Evolução.', priority: 'essencial' },
+        { pokemonId: 81, name: 'Magnemite', types: ['Electric', 'Steel'], location: 'Rota 110 / New Mauville', method: 'Grama Alta', levelRange: 'Nv. 12–14', rate: '15%', beginnerTip: 'Magnezone tem excelente Sp. Atk e muitas resistências.', priority: 'essencial' },
+        { pokemonId: 315, name: 'Roselia', types: ['Grass', 'Poison'], location: 'Rota 117', method: 'Grama Alta', levelRange: 'Nv. 14', rate: '20%', beginnerTip: 'Evolui para Roserade (Shiny Stone).', priority: 'recomendado' },
+        { pokemonId: 311, name: 'Plusle / Minun', types: ['Electric'], location: 'Rota 110', method: 'Grama Alta', levelRange: 'Nv. 12–13', rate: '15%', beginnerTip: 'Alternativa rápida se não capturar Electrike.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Wattson',
@@ -176,28 +226,37 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       summary:
         `Explore a rota de Fallarbor Town, enfrente ${team} e ${leader} no topo do Mt. Chimney, desça o Jagged Pass até Lavaridge Town e conquiste a Heat Badge.`,
       beginnerNote:
-        'Em Lavaridge Town você também ganha o ovo de Wynaut conversando com a senhora próxima às fontes termais!',
+        'Em Lavaridge Town você ganha o ovo de Wynaut conversando com a senhora próxima às fontes termais! Pegue também a Garchompite apenas no pós-game.',
       missableAlerts: [],
       relatedAchievementIds: [],
       steps: [
         {
+          id: 'oras-04-route112-113',
+          title: 'Passar pelo Fiery Path e Rota 113 até Fallarbor Town',
+          description: 'Pegue o HM04 (Strength) mais tarde, capture Torkoal/Numel no Fiery Path e Skarmory/Spinda na cinza da Rota 113!',
+        },
+        {
           id: 'oras-04-meteor',
           title: `Encontrar a ${team} em Meteor Falls`,
-          description: 'Após o evento com o Prof. Cozmo, pegue o teleférico para o topo do Mt. Chimney.',
+          description: `Após o evento com o Prof. Cozmo, capture ${exclusiveSwablu.name}/Swablu na Rota 114 e pegue o teleférico na Rota 112 para o topo do Mt. Chimney.`,
         },
         {
           id: 'oras-04-chimney',
           title: `Derrotar ${leader} no topo do Mt. Chimney`,
-          description: 'Impeça a erupção do vulcão e recupere o Meteorite para devolvê-lo a Cozmo depois.',
+          description: 'Impeça a erupção do vulcão e recupere o Meteorite (devolva a Cozmo em Fallarbor depois para ganhar TM23 Smack Down e a Mega Stone do inicial em alguns eventos).',
         },
         {
           id: 'oras-04-flannery',
-          title: 'Derrotar Flannery no Lavaridge Gym',
-          description: 'Conquiste a Heat Badge e receba os Go-Goggles para explorar o deserto da Rota 111!',
+          title: 'Descer Jagged Pass e derrotar Flannery no Lavaridge Gym',
+          description: 'Conquiste a Heat Badge e receba os Go-Goggles com o rival para explorar o deserto da Rota 111 (onde ficam os fósseis Root/Claw)!',
         },
       ],
       keyEncounters: [
         { pokemonId: 328, name: 'Trapinch', types: ['Ground'], location: 'Rota 111 (Deserto)', method: 'Grama Alta', levelRange: 'Nv. 21–23', rate: '20%', beginnerTip: 'Ótimo tipo Terra contra Flannery.', priority: 'essencial' },
+        { pokemonId: 227, name: 'Skarmory', types: ['Steel', 'Flying'], location: 'Rota 113', method: 'Grama Alta', levelRange: 'Nv. 16–18', rate: '10%', beginnerTip: 'Excelente muralha física Aço/Voador.', priority: 'essencial' },
+        { pokemonId: 333, name: 'Swablu', types: ['Normal', 'Flying'], location: 'Rota 114', method: 'Grama Alta', levelRange: 'Nv. 17–19', rate: '30%', beginnerTip: 'Evolui para Altaria (Mega Dragão/Fada!).', priority: 'essencial' },
+        { pokemonId: 322, name: 'Numel', types: ['Fire', 'Ground'], location: 'Fiery Path / Rota 112', method: 'Grama Alta', levelRange: 'Nv. 15–16', rate: '30%', beginnerTip: 'Mega Camerupt disponível no pós-game.', priority: 'recomendado' },
+        { pokemonId: exclusiveSwablu.id, name: exclusiveSwablu.name, types: exclusiveSwablu.types, location: 'Rota 114', method: 'Grama Alta', levelRange: 'Nv. 17–19', rate: '15%', beginnerTip: isAs ? 'Exclusivo de Alpha Sapphire.' : 'Exclusivo de Omega Ruby.', priority: 'raro' },
       ],
       gymStrategy: {
         leader: 'Flannery',
@@ -219,15 +278,20 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       id: 'oras-cap-05',
       number: '05',
       title: '5º Ginásio: Petalburg City (Norman) & HM Surf',
-      regionArea: 'Petalburg City',
+      regionArea: 'Rota 111 Deserto → Petalburg City',
       recommendedLevelRange: 'Nv. 28–32',
       summary:
-        'Retorne ao ginásio do seu pai Norman em Petalburg City para uma batalha intensa contra seus dois Slaking, conquiste a Balance Badge e receba o HM03 (Surf).',
+        'Opcionalmente explore a Mirage Tower/Deserto da Rota 111 para pegar o Root Fossil (Lileep) ou Claw Fossil (Anorith), depois retorne ao ginásio do seu pai Norman em Petalburg City para conquistar a Balance Badge e o HM03 (Surf).',
       beginnerNote:
         'Aproveite a habilidade Truant de Slaking: ataque no turno em que ele age e use Protect/Detect ou troque se necessário!',
       missableAlerts: [],
       relatedAchievementIds: [],
       steps: [
+        {
+          id: 'oras-05-fossil',
+          title: 'Recolher Root ou Claw Fossil no deserto (opcional)',
+          description: 'Com os Go-Goggles, vá ao norte do deserto da Rota 111 para escolher seu fóssil e revivê-lo na Devon Corp em Rustboro.',
+        },
         {
           id: 'oras-05-norman',
           title: 'Derrotar Norman no Petalburg Gym',
@@ -236,10 +300,12 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'oras-05-surf',
           title: 'Receber o HM03 (Surf) com o pai de Wally',
-          description: 'Agora você pode navegar pela Rota 118 rumo ao leste de Hoenn!',
+          description: 'Agora você pode navegar pela Rota 118 rumo ao leste de Hoenn (e visitar Mauville para ganhar a Good Rod)!',
         },
       ],
-      keyEncounters: [],
+      keyEncounters: [
+        { pokemonId: 345, name: 'Lileep / Anorith', types: ['Rock', 'Grass'], location: 'Rota 111 (Fóssil)', method: 'Presente / Fóssil', levelRange: 'Nv. 20', rate: 'Escolha 1', beginnerTip: 'Reviva na Devon Corp em Rustboro.', priority: 'recomendado' },
+      ],
       gymStrategy: {
         leader: 'Norman',
         city: 'Petalburg City',
@@ -265,7 +331,7 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       summary:
         `Encontre Steven na Rota 118, voe para a Southern Island para resgatar ${storyLati} e receber seu Mega Bracelet, libere o Weather Institute e vença Winona em Fortree City.`,
       beginnerNote:
-        `A partir daqui você já pode Mega Evoluir ${storyLati} e o seu inicial de Hoenn!`,
+        `A partir daqui você já pode Mega Evoluir ${storyLati} e o seu inicial de Hoenn! Pegue também a Good Rod na margem leste da Rota 118!`,
       missableAlerts: [],
       relatedAchievementIds: [],
       steps: [
@@ -277,7 +343,12 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'oras-06-weather',
           title: `Expulsar a ${team} do Weather Institute (Rota 119)`,
-          description: 'Receba Castform (Nv. 30) e depois pegue o Devon Scope com Steven na Rota 120.',
+          description: 'Receba Castform (Nv. 30), enfrente Brendan/May na ponte pela HM02 (Fly) e pegue o Devon Scope com Steven na Rota 120.',
+        },
+        {
+          id: 'oras-06-kecleon',
+          title: 'Revelar os Kecleon invisíveis e pegar a Absol/Mawilite',
+          description: 'Use o Devon Scope perto de Fortree City para entrar na cidade nas copas das árvores.',
         },
         {
           id: 'oras-06-winona',
@@ -288,6 +359,8 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       keyEncounters: [
         { pokemonId: storyLatiId, name: storyLati, types: ['Dragon', 'Psychic'], location: 'Southern Island', method: 'Estático / Lendário', levelRange: 'Nv. 30', rate: '1x (história)', beginnerTip: `Já vem segurando a Mega Stone exclusiva em ${isAs ? 'Alpha Sapphire' : 'Omega Ruby'}.`, priority: 'lendario' },
         { pokemonId: 351, name: 'Castform', types: ['Normal'], location: 'Weather Institute', method: 'Presente / Fóssil', levelRange: 'Nv. 30', rate: '1x', beginnerTip: 'Essencial para liberar Tornadus/Thundurus no pós-game!', priority: 'essencial' },
+        { pokemonId: 349, name: 'Feebas', types: ['Water'], location: 'Rota 119 (rio sob a ponte)', method: 'Good Rod', levelRange: 'Nv. 15–20', rate: '100% sob a ponte de dia!', beginnerTip: 'Em ORAS basta pescar sob a ponte durante o dia para pegar Feebas facilmente!', priority: 'essencial' },
+        { pokemonId: 359, name: 'Absol', types: ['Dark'], location: 'Rota 120', method: 'Grama Alta', levelRange: 'Nv. 27–29', rate: '8%', beginnerTip: 'Ótimo atacante Noturno com Mega Evolução.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Winona',
@@ -315,27 +388,42 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       summary:
         `Acompanhe o roubo da ${orb} no topo do Mt. Pyre, invada o esconderijo da ${team} em Lilycove City (onde há uma Master Ball!) e derrote os gêmeos Tate & Liza em batalha dupla.`,
       beginnerNote:
-        'Não deixe de pegar a Master Ball dentro do esconderijo em Lilycove antes de ele ficar fechado!',
+        'Não deixe de pegar a Master Ball dentro do esconderijo em Lilycove antes de ele ficar fechado! Na Rota 121 fica a Safari Zone.',
       missableAlerts: [],
       relatedAchievementIds: [],
       steps: [
         {
+          id: 'oras-07-lilycove-rival',
+          title: 'Vencer Brendan/May na porta do shopping em Lilycove',
+          description: 'Derrote a equipe do rival e aproveite a loja de departamentos para comprar TMs úteis.',
+        },
+        {
           id: 'oras-07-pyre',
           title: 'Subir o Mt. Pyre até o altar das Orbs',
-          description: `Enfrente os recrutas e receba a ${isAs ? 'Red Orb' : 'Blue Orb'} para proteger Hoenn.`,
+          description: `Enfrente os recrutas e receba a ${isAs ? 'Red Orb' : 'Blue Orb'} para proteger Hoenn. Capture Vulpix/Duskull/Shuppet!`,
+        },
+        {
+          id: 'oras-07-slateport-sub',
+          title: 'Ir a Slateport Harbor e testemunhar o roubo do submarino',
+          description: 'Fale com Capt. Stern no píer para destravar o acesso ao esconderijo em Lilycove.',
         },
         {
           id: 'oras-07-hideout',
           title: `Invadir o ${team} Hideout em Lilycove`,
-          description: 'Pegue a Master Ball e derrote o Admin antes que o submarino parta para a rota 128.',
+          description: 'Pegue a Master Ball e o Nugget, derrote o Admin e siga nadando até Mossdeep City.',
         },
         {
           id: 'oras-07-tateliza',
           title: 'Derrotar Tate & Liza no Mossdeep Gym',
-          description: 'Vença a batalha dupla psíquica e depois receba o HM07 (Dive) na casa de Steven!',
+          description: 'Vença a batalha dupla psíquica (Mind Badge + TM04 Calm Mind) e receba o HM07 (Dive) na casa de Steven!',
         },
       ],
-      keyEncounters: [],
+      keyEncounters: [
+        { pokemonId: 37, name: 'Vulpix', types: ['Fire'], location: 'Mt. Pyre (exterior)', method: 'Grama Alta', levelRange: 'Nv. 29–31', rate: '15%', beginnerTip: 'Evolui para Ninetales (Fire Stone) com ótima cobertura.', priority: 'recomendado' },
+        { pokemonId: 355, name: 'Duskull', types: ['Ghost'], location: 'Mt. Pyre', method: 'Grama Alta', levelRange: 'Nv. 29–31', rate: '20%', beginnerTip: 'Excelente muralha Fantasma.', priority: 'recomendado' },
+        { pokemonId: 353, name: 'Shuppet', types: ['Ghost'], location: 'Mt. Pyre', method: 'Grama Alta', levelRange: 'Nv. 29–31', rate: '20%', beginnerTip: 'Banette ganha Mega Evolução!', priority: 'recomendado' },
+        { pokemonId: 318, name: 'Carvanha', types: ['Water', 'Dark'], location: 'Rota 119 / 118 (Good Rod)', method: 'Good Rod', levelRange: 'Nv. 25', rate: '40%', beginnerTip: 'Sharpedo surfa em DOBRO de velocidade em ORAS!', priority: 'essencial' },
+      ],
       gymStrategy: {
         leader: 'Tate & Liza',
         city: 'Mossdeep City',
@@ -365,30 +453,37 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       relatedAchievementIds: [],
       steps: [
         {
+          id: 'oras-08-dive',
+          title: 'Mergulhar na Rota 128 e encontrar o submarino',
+          description: 'Use HM07 (Dive) na fenda escura da Rota 128 e suba dentro da Seafloor Cavern.',
+        },
+        {
           id: 'oras-08-seafloor',
           title: `Derrotar ${leader} na Seafloor Cavern`,
-          description: `Resolva os puzzles de Strength/Rock Smash e testemunhe o despertar de ${mascotName}.`,
+          description: `Resolva os puzzles de Strength/Rock Smash, vença ${leader} e testemunhe o despertar de ${mascotName}.`,
         },
         {
           id: 'oras-08-primal',
           title: `Enfrentar e capturar ${primalName} na Cave of Origin`,
-          description: `Monte em ${mascotName} com o ${isAs ? 'Aqua Suit' : 'Magma Suit'}, enfrente a forma Primal e depois receba a Eon Flute!`,
+          description: `Monte em ${mascotName} com o ${isAs ? 'Aqua Suit' : 'Magma Suit'}, enfrente a forma Primal e receba a Eon Flute!`,
         },
       ],
       keyEncounters: [
         { pokemonId: mascotId, name: mascotName, types: mascotTypes, location: 'Cave of Origin', method: 'Estático / Lendário', levelRange: 'Nv. 45', rate: '1x (história)', beginnerTip: `Assume forma ${primalName} com a ${orb}.`, priority: 'lendario' },
+        { pokemonId: 369, name: 'Relicanth', types: ['Water', 'Rock'], location: 'Rota 124 / 126 (Submerso)', method: 'Mergulho (Dive)', levelRange: 'Nv. 30–35', rate: '5%', beginnerTip: 'Necessário para destravar as câmaras dos Regis!', priority: 'raro' },
+        { pokemonId: 170, name: 'Chinchou', types: ['Water', 'Electric'], location: 'Rota 124 / 126 (Submerso)', method: 'Mergulho (Dive)', levelRange: 'Nv. 25–30', rate: '25%', beginnerTip: 'Lanturn é excelente contra Wallace!', priority: 'recomendado' },
       ],
     },
     {
       id: 'oras-cap-09',
       number: '09',
       title: '8º Ginásio: Sootopolis City (Wallace)',
-      regionArea: 'Sootopolis City',
+      regionArea: 'Sootopolis City → Shoal Cave (opcional)',
       recommendedLevelRange: 'Nv. 46–50',
       summary:
         'Com o clima de Hoenn restaurado, entre no ginásio de gelo de Sootopolis City, vença o artista Wallace e conquiste a Rain Badge e o HM05 (Waterfall).',
       beginnerNote:
-        'O Milotic de Wallace tem Recover e Ice Beam — um Elétrico forte ou Planta especial acelera muito a batalha!',
+        'Visite também a Shoal Cave (ao norte de Mossdeep) para capturar Spheal e Snorunt (com Glalitite no pós-game)!',
       missableAlerts: [],
       relatedAchievementIds: [],
       steps: [
@@ -402,8 +497,16 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
           title: 'Derrotar Wallace e obter a Rain Badge',
           description: 'Receba também o HM05 (Waterfall) para escalar a cachoeira até Ever Grande City.',
         },
+        {
+          id: 'oras-09-newmauville',
+          title: 'Explorar New Mauville / Sea Mauville (opcional)',
+          description: 'Conclua a missão de Wattson para pegar TM24 (Thunderbolt) e vasculhe Sea Mauville na Rota 108.',
+        },
       ],
-      keyEncounters: [],
+      keyEncounters: [
+        { pokemonId: 361, name: 'Snorunt', types: ['Ice'], location: 'Shoal Cave (maré baixa)', method: 'Grama Alta', levelRange: 'Nv. 30–32', rate: '10%', beginnerTip: 'Evolui para Glalie (Mega) ou Froslass (Dawn Stone em fêmea).', priority: 'recomendado' },
+        { pokemonId: 363, name: 'Spheal', types: ['Ice', 'Water'], location: 'Shoal Cave', method: 'Grama Alta', levelRange: 'Nv. 30–32', rate: '30%', beginnerTip: 'Walrein ajuda contra Drake na Liga!', priority: 'recomendado' },
+      ],
       gymStrategy: {
         leader: 'Wallace',
         city: 'Sootopolis City',
@@ -431,19 +534,24 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       summary:
         'Atravesse a Victory Road (vencendo a revanche emocionante contra Wally e seu Mega Gallade!), derrote a Elite Four e supere o Campeão Steven e seu Mega Metagross.',
       beginnerNote:
-        'Na saída da Victory Road você enfrenta Wally — cure sua equipe com ele antes de seguir para a Liga!',
+        'Na saída da Victory Road você enfrenta Wally — cure sua equipe com ele antes de seguir para a Liga! Você também pode capturar Bagon em Meteor Falls (Waterfall)!',
       missableAlerts: [],
       relatedAchievementIds: [],
       steps: [
         {
+          id: 'oras-10-bagon',
+          title: 'Voltar a Meteor Falls para pegar Bagon (opcional)',
+          description: 'Suba a cachoeira no fundo da caverna com Waterfall para capturar Bagon e pegar o TM02 (Dragon Claw).',
+        },
+        {
           id: 'oras-10-vr',
           title: 'Atravessar a Victory Road e vencer Wally',
-          description: 'Leve Surf, Waterfall, Strength e Rock Smash.',
+          description: 'Leve Surf, Waterfall, Strength e Rock Smash. No final, Wally desafia você com Mega Gallade (Nv. 47) e entrega Dawn Stone.',
         },
         {
           id: 'oras-10-e4',
           title: 'Derrotar Sidney, Phoebe, Glacia e Drake',
-          description: 'Tipos Noturno, Fantasma, Gelo e Dragão — prepare golpes Fada, Lutador, Elétrico e Fogo.',
+          description: 'Tipos Noturno (use Lutador/Fada), Fantasma (Noturno/Fantasma), Gelo (Fogo/Lutador/Elétrico) e Dragão (Gelo/Fada).',
         },
         {
           id: 'oras-10-steven',
@@ -451,7 +559,10 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
           description: 'Supere Skarmory, Claydol, Aggron, Cradily, Armaldo e Mega Metagross (Nv. 59)!',
         },
       ],
-      keyEncounters: [],
+      keyEncounters: [
+        { pokemonId: 371, name: 'Bagon', types: ['Dragon'], location: 'Meteor Falls (Waterfall)', method: 'Grama Alta', levelRange: 'Nv. 35–40', rate: '25%', beginnerTip: 'Evolui para Salamence (Mega disponível no pós-game!).', priority: 'essencial' },
+        { pokemonId: 303, name: 'Mawile / Sableye', types: ['Steel', 'Fairy'], location: 'Victory Road', method: 'Grama Alta', levelRange: 'Nv. 36–38', rate: '15%', beginnerTip: 'Excelentes opções defensivas.', priority: 'recomendado' },
+      ],
     },
     {
       id: 'oras-cap-11',
@@ -462,7 +573,7 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       summary:
         'No inédito arco pós-game de ORAS, impeça a colisão de um meteoro com o planeta, invoque e capture Rayquaza (Nv. 70), ative sua Mega Evolução no espaço e capture Deoxys (Nv. 80)!',
       beginnerNote:
-        'Ao final do Delta Episode, você também recebe um inicial de Johto (Chikorita/Cyndaquil/Totodile) saindo de casa em Littleroot Town!',
+        'Ao final do Delta Episode, você recebe um inicial de Johto (Chikorita/Cyndaquil/Totodile) saindo de casa em Littleroot Town e o S.S. Ticket para o Battle Resort!',
       missableAlerts: [],
       relatedAchievementIds: [],
       steps: [
@@ -479,12 +590,18 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'oras-11-deoxys',
           title: 'Enfrentar e capturar Deoxys (Nv. 80) no espaço',
-          description: 'Ótimo momento para usar a Master Ball se desejar!',
+          description: 'Ótimo momento para usar a Master Ball se desejar! Se desmaiar, ele reaparece no Sky Pillar após vencer a Elite Four.',
+        },
+        {
+          id: 'oras-11-johto-starter',
+          title: 'Receber um inicial de Johto em Littleroot Town',
+          description: 'Saia de casa após os créditos do Delta Episode para salvar o Prof. Birch novamente e escolher Chikorita, Cyndaquil ou Totodile.',
         },
       ],
       keyEncounters: [
         { pokemonId: 384, name: 'Rayquaza', types: ['Dragon', 'Flying'], location: 'Sky Pillar', method: 'Estático / Lendário', levelRange: 'Nv. 70', rate: '1x', beginnerTip: 'Lendário central do Delta Episode; pode Mega Evoluir sem segurar Mega Stone!', priority: 'lendario' },
         { pokemonId: 386, name: 'Deoxys', types: ['Psychic'], location: 'Espaço / Sky Pillar', method: 'Estático / Lendário', levelRange: 'Nv. 80', rate: '1x', beginnerTip: 'Se derrotado, retorna ao Sky Pillar após vencer a Elite Four.', priority: 'lendario' },
+        { pokemonId: 155, name: 'Chikorita / Cyndaquil / Totodile', types: ['Fire'], location: 'Littleroot Town (Rota 101)', method: 'Presente / Fóssil', levelRange: 'Nv. 5', rate: 'Escolha 1', beginnerTip: 'Presente do Prof. Birch após o Delta Episode!', priority: 'recomendado' },
       ],
     },
     {
@@ -501,6 +618,11 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       relatedAchievementIds: [],
       steps: [
         {
+          id: 'oras-12-resort',
+          title: 'Explorar o Battle Resort e pegar os Mega/Tutors',
+          description: 'Fale com Looker na praia (sem memória!) para ganhar a Audinite e visite a casa de Steven/Wally.',
+        },
+        {
           id: 'oras-12-hoenn',
           title: 'Completar os 211 registros da Pokédex de Hoenn',
           description: 'Fale com o Prof. Birch em Littleroot Town para receber o Oval Charm.',
@@ -508,10 +630,12 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'oras-12-national',
           title: 'Completar a Nacional (Shiny Charm) e Mega Evoluções',
-          description: 'Use os Mirage Spots, Soaring e trocas para preencher todas as gerações.',
+          description: 'Use os Mirage Spots, Soaring e trocas para preencher todas as gerações (e capture Unova/Sinnoh starters com Birch após vencer a Liga!).',
         },
       ],
-      keyEncounters: [],
+      keyEncounters: [
+        { pokemonId: 495, name: 'Unova / Sinnoh Starters', types: ['Grass'], location: 'Littleroot Town (Prof. Birch)', method: 'Presente / Fóssil', levelRange: 'Nv. 5', rate: 'Pós-Liga', beginnerTip: 'Após vencer a Elite Four novamente, ganhe Snivy/Tepig/Oshawott e depois Turtwig/Chimchar/Piplup!', priority: 'recomendado' },
+      ],
     },
     {
       id: 'oras-cap-13',
@@ -529,15 +653,25 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'oras-13-regis',
           title: 'Capturar Regirock, Regice, Registeel e Regigigas',
-          description: 'Leve Wailord e Relicanth até a Sealed Chamber (Rota 134) para destravar as três câmaras.',
+          description: 'Leve Wailord e Relicanth até a Sealed Chamber (Rota 134) para destravar as três câmaras. Para Regigigas, leve os 3 Regis (com Regice apelidado e segurando item de Gelo!) na Island Cave.',
+        },
+        {
+          id: 'oras-13-seamauville',
+          title: 'Concluir Sea Mauville e capturar Spiritomb + Ho-Oh/Lugia',
+          description: 'Encontre o Scanner submerso, troque com Capt. Stern pela Clear Bell / Tidal Bell e capture Ho-Oh ou Lugia em Sea Mauville!',
         },
         {
           id: 'oras-13-mirage',
           title: 'Caçar os lendários dos portais Mirage e Cresselia',
-          description: `Capture ${isAs ? 'Lugia, Dialga, Thundurus e Zekrom' : 'Ho-Oh, Palkia, Tornadus e Reshiram'}, além de Cresselia na Crescent Isle.`,
+          description: `Capture ${isAs ? 'Lugia, Dialga, Thundurus e Zekrom' : 'Ho-Oh, Palkia, Tornadus e Reshiram'}, além de Raikou/Entei/Suicune, Uxie/Mesprit/Azelf, Heatran (Scorched Slab) e Cresselia na Crescent Isle.`,
         },
       ],
-      keyEncounters: [],
+      keyEncounters: [
+        { pokemonId: 377, name: 'Regirock / Regice / Registeel', types: ['Rock'], location: 'Rota 111 / 105 / 120', method: 'Estático / Lendário', levelRange: 'Nv. 40', rate: '1x cada', beginnerTip: 'Necessários para despertar Regigigas na Island Cave!', priority: 'lendario' },
+        { pokemonId: 486, name: 'Regigigas', types: ['Normal'], location: 'Island Cave (Rota 105)', method: 'Estático / Lendário', levelRange: 'Nv. 50', rate: '1x', beginnerTip: 'Apenas durante o dia!', priority: 'lendario' },
+        { pokemonId: isAs ? 249 : 250, name: isAs ? 'Lugia' : 'Ho-Oh', types: isAs ? ['Psychic', 'Flying'] : ['Fire', 'Flying'], location: 'Sea Mauville', method: 'Estático / Lendário', levelRange: 'Nv. 50', rate: '1x', beginnerTip: `Exclusivo de ${isAs ? 'Alpha Sapphire' : 'Omega Ruby'}!`, priority: 'lendario' },
+        { pokemonId: 488, name: 'Cresselia', types: ['Psychic'], location: 'Crescent Isle (Soaring)', method: 'Estático / Lendário', levelRange: 'Nv. 50', rate: '1x', beginnerTip: 'Aparece aleatoriamente ao sul de Ever Grande City via Soaring.', priority: 'lendario' },
+      ],
     },
     {
       id: 'oras-cap-14',
