@@ -21,7 +21,7 @@ import {
   X,
 } from 'lucide-react';
 import { useCollapsibleSections } from '@/hooks/useCollapsibleSections';
-import coverFireRed from '@/src/assets/images/covers/fire-red.jpg';
+import coverFireRed from '@/src/assets/images/covers/fire-red.png';
 import coverLeafGreen from '@/src/assets/images/covers/leaf-green.png';
 import coverHeartGold from '@/src/assets/images/covers/heart-gold.jpg';
 import coverSoulSilver from '@/src/assets/images/covers/soul-silver.jpg';
@@ -41,6 +41,24 @@ import coverBlack from '@/src/assets/images/covers/black.png';
 import coverWhite from '@/src/assets/images/covers/white.png';
 import coverBlack2 from '@/src/assets/images/covers/black-2.png';
 import coverWhite2 from '@/src/assets/images/covers/white-2.png';
+import coverX from '@/src/assets/images/covers/x.png';
+import coverY from '@/src/assets/images/covers/y.png';
+import coverOmegaRuby from '@/src/assets/images/covers/omega-ruby.png';
+import coverAlphaSapphire from '@/src/assets/images/covers/alpha-sapphire.png';
+import coverSun from '@/src/assets/images/covers/sun.png';
+import coverMoon from '@/src/assets/images/covers/moon.png';
+import coverUltraSun from '@/src/assets/images/covers/ultra-sun.png';
+import coverUltraMoon from '@/src/assets/images/covers/ultra-moon.png';
+import coverLetsGoPikachu from '@/src/assets/images/covers/lets-go-pikachu.png';
+import coverLetsGoEevee from '@/src/assets/images/covers/lets-go-eevee.png';
+import coverSword from '@/src/assets/images/covers/sword.png';
+import coverShield from '@/src/assets/images/covers/shield.png';
+import coverBrilliantDiamond from '@/src/assets/images/covers/brilliant-diamond.png';
+import coverShiningPearl from '@/src/assets/images/covers/shining-pearl.png';
+import coverLegendsArceus from '@/src/assets/images/covers/legends-arceus.png';
+import coverScarlet from '@/src/assets/images/covers/scarlet.png';
+import coverViolet from '@/src/assets/images/covers/violet.png';
+import coverLegendsZa from '@/src/assets/images/covers/legends-za.png';
 import PokemonSprite from '@/components/PokemonSprite';
 import { GAME_INFO_BY_ID } from '@/data/game-info';
 import { getChaptersForGame, getObjectivesForGame } from '@/data/game-registry';
@@ -115,6 +133,24 @@ const COVER_MAP: Record<string, StaticImageData> = {
   white: coverWhite,
   black2: coverBlack2,
   white2: coverWhite2,
+  x: coverX,
+  y: coverY,
+  omegaruby: coverOmegaRuby,
+  alphasapphire: coverAlphaSapphire,
+  sun: coverSun,
+  moon: coverMoon,
+  ultrasun: coverUltraSun,
+  ultramoon: coverUltraMoon,
+  letsgopikachu: coverLetsGoPikachu,
+  letsgoeevee: coverLetsGoEevee,
+  sword: coverSword,
+  shield: coverShield,
+  brilliantdiamond: coverBrilliantDiamond,
+  shiningpearl: coverShiningPearl,
+  legendsarceus: coverLegendsArceus,
+  scarlet: coverScarlet,
+  violet: coverViolet,
+  legendsza: coverLegendsZa,
 };
 
 function getPendingCoverMeta(gameId: string, platform: string) {
