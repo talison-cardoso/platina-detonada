@@ -32,6 +32,7 @@ import {
   isCrystalGame,
   isDiamondPearlGame,
   isEmeraldGame,
+  isGen6PlusGame,
   isGoldSilverGame,
   isHgssGame,
   isPlatinumGame,
@@ -69,8 +70,8 @@ import { PLATINUM_DP_DIFFERENCES } from '@/data/gen4-platinum/version-difference
 import { BW_VERSION_DIFFERENCES } from '@/data/gen5-bw/version-differences';
 import { B2W2_VERSION_DIFFERENCES } from '@/data/gen5-b2w2/version-differences';
 import {
-  ALL_POKEMON_TYPES,
   analyzeDefensiveMatchups,
+  getAvailableTypes,
   normalizeTypeList,
   PokemonType,
   TYPE_LABEL_PT,
@@ -312,6 +313,15 @@ export default function RoutesPokedexView({
   const isSv = isScarletVioletGame(activeGameId);
   const isZa = isLegendsZaGame(activeGameId);
   const isRby = isRbyGame(activeGameId);
+  const isGen6 = isGen6PlusGame(activeGameId);
+  const availableTypes = useMemo(
+    () => getAvailableTypes({ isGen1: isRby, isGen6 }),
+    [isRby, isGen6]
+  );
+  const effectiveDexTypeFilter: PokemonType | 'todos' =
+    dexTypeFilter === 'todos' || availableTypes.includes(dexTypeFilter)
+      ? dexTypeFilter
+      : 'todos';
   const isSilver = activeGameId === 'silver';
   const isPearl = activeGameId === 'pearl';
   const isWhite = activeGameId === 'white';
@@ -695,8 +705,8 @@ export default function RoutesPokedexView({
       }
 
       if (
-        dexTypeFilter !== 'todos' &&
-        !fam.nodes.some((n) => n.types.includes(dexTypeFilter))
+        effectiveDexTypeFilter !== 'todos' &&
+        !fam.nodes.some((n) => n.types.includes(effectiveDexTypeFilter))
       ) {
         return false;
       }
@@ -724,7 +734,7 @@ export default function RoutesPokedexView({
     pokedexFamilies,
     effectiveDexEraFilter,
     dexStatusFilter,
-    dexTypeFilter,
+    effectiveDexTypeFilter,
     dexSearch,
     caughtPokemonIds,
     isGs,
@@ -1361,7 +1371,7 @@ export default function RoutesPokedexView({
                   </div>
 
                   <select
-                    value={dexTypeFilter}
+                    value={effectiveDexTypeFilter}
                     onChange={(e) =>
                       setDexTypeFilter(e.target.value as PokemonType | 'todos')
                     }
@@ -1369,7 +1379,7 @@ export default function RoutesPokedexView({
                     className="rounded-full border-2 border-slate-900 bg-white px-3.5 py-1.5 text-xs font-bold text-slate-900 focus:border-blue-600 focus:outline-none shrink-0"
                   >
                     <option value="todos">Tipo: Todos</option>
-                    {ALL_POKEMON_TYPES.map((t) => (
+                    {availableTypes.map((t) => (
                       <option key={`dex-type-${t}`} value={t}>
                         Tipo: {TYPE_LABEL_PT[t]}
                       </option>
@@ -1458,7 +1468,7 @@ export default function RoutesPokedexView({
                   </div>
 
                   <select
-                    value={dexTypeFilter}
+                    value={effectiveDexTypeFilter}
                     onChange={(e) =>
                       setDexTypeFilter(e.target.value as PokemonType | 'todos')
                     }
@@ -1466,7 +1476,7 @@ export default function RoutesPokedexView({
                     className="rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs font-semibold text-slate-800 focus:border-red-600 focus:outline-none shrink-0"
                   >
                     <option value="todos">Todos os tipos</option>
-                    {ALL_POKEMON_TYPES.map((t) => (
+                    {availableTypes.map((t) => (
                       <option key={`dex-type-min-${t}`} value={t}>
                         Tipo: {TYPE_LABEL_PT[t]}
                       </option>
@@ -2379,6 +2389,7 @@ export default function RoutesPokedexView({
                         const defBreakdown = weaknessExpanded
                           ? analyzeDefensiveMatchups(node.types, {
                               isGen1: isRby,
+                              isGen6,
                             })
                           : null;
 
@@ -2863,6 +2874,7 @@ export default function RoutesPokedexView({
                       const defBreakdown = weaknessExpanded
                         ? analyzeDefensiveMatchups(node.types, {
                             isGen1: isRby,
+                            isGen6,
                           })
                         : null;
 

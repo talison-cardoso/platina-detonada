@@ -8,6 +8,7 @@ import {
   isCrystalGame,
   isDiamondPearlGame,
   isEmeraldGame,
+  isGen6PlusGame,
   isGoldSilverGame,
   isHgssGame,
   isRbyGame,
@@ -24,12 +25,12 @@ import {
   getTeamSpeciesCatalogForGame,
 } from '@/data/team-catalog';
 import {
-  ALL_POKEMON_TYPES,
   GymMatchupAnalysis,
   PokemonType,
   TYPE_LABEL_PT,
   TeamSpeciesEntry,
   analyzeTeamAgainstGym,
+  getAvailableTypes,
   getTypeEffectiveness,
   parseSpecialtyTypes,
 } from '@/lib/pokemon-types';
@@ -257,6 +258,11 @@ export function buildGlobalGymOverview(
     activeGameId
   ).filter((ch) => Boolean(ch.gymStrategy));
 
+  const matchupOptions = {
+    isGen1: isRbyGame(activeGameId),
+    isGen6: isGen6PlusGame(activeGameId),
+  };
+
   return gymChapters.map((ch) => {
     const gym = ch.gymStrategy!;
     return {
@@ -269,7 +275,7 @@ export function buildGlobalGymOverview(
       isCompleted:
         ch.steps.length > 0 &&
         ch.steps.every((s) => completedStepIds.includes(s.id)),
-      analysis: analyzeTeamAgainstGym(teamSpecies, gym),
+      analysis: analyzeTeamAgainstGym(teamSpecies, gym, matchupOptions),
     };
   });
 }
@@ -390,6 +396,11 @@ export function analyzeTeamGaps(
   completedStepIds: string[],
   evolvedPokemonIds: number[] = []
 ): TeamGapAnalysis {
+  const matchupOptions = {
+    isGen1: isRbyGame(activeGameId),
+    isGen6: isGen6PlusGame(activeGameId),
+  };
+  const availableTypes = getAvailableTypes(matchupOptions);
   const remainingSlots = Math.max(0, 6 - teamSpecies.length);
   const gymOverview = buildGlobalGymOverview(
     activeGameId,
@@ -416,8 +427,8 @@ export function analyzeTeamGaps(
   for (const g of activeGyms) {
     for (const enemy of g.analysis.enemyMatchups) {
       if (enemy.coveringMembers.length > 0) continue;
-      for (const atkType of ALL_POKEMON_TYPES) {
-        const mult = getTypeEffectiveness(atkType, enemy.types);
+      for (const atkType of availableTypes) {
+        const mult = getTypeEffectiveness(atkType, enemy.types, matchupOptions);
         if (mult >= 2) {
           offensiveNeedScore.set(
             atkType,
@@ -432,11 +443,11 @@ export function analyzeTeamGaps(
   const sharedWeaknesses: PokemonType[] = [];
   if (teamSpecies.length > 0) {
     const threshold = teamSpecies.length === 1 ? 1 : 2;
-    for (const atkType of ALL_POKEMON_TYPES) {
+    for (const atkType of availableTypes) {
       let weakCount = 0;
       let resistCount = 0;
       for (const member of teamSpecies) {
-        const mult = getTypeEffectiveness(atkType, member.types);
+        const mult = getTypeEffectiveness(atkType, member.types, matchupOptions);
         if (mult >= 2) weakCount += 1;
         else if (mult < 1) resistCount += 1;
       }
@@ -454,8 +465,8 @@ export function analyzeTeamGaps(
   // Recommend composite priority types (offensive gap + defensive resistances)
   const typePriority = new Map<PokemonType, number>(offensiveNeedScore);
   for (const weakAtk of sharedWeaknesses) {
-    for (const defType of ALL_POKEMON_TYPES) {
-      if (getTypeEffectiveness(weakAtk, [defType]) < 1) {
+    for (const defType of availableTypes) {
+      if (getTypeEffectiveness(weakAtk, [defType], matchupOptions) < 1) {
         typePriority.set(defType, (typePriority.get(defType) ?? 0) + 1.5);
       }
     }
@@ -564,7 +575,9 @@ export function analyzeTeamGaps(
       for (const enemy of g.analysis.enemyMatchups) {
         if (enemy.coveringMembers.length > 0) continue;
         const bestMult = Math.max(
-          ...entry.types.map((t) => getTypeEffectiveness(t, enemy.types))
+          ...entry.types.map((t) =>
+            getTypeEffectiveness(t, enemy.types, matchupOptions)
+          )
         );
         if (bestMult >= 2) {
           coversEnemiesCount += 1;
@@ -580,7 +593,7 @@ export function analyzeTeamGaps(
     // Score resistances to the team's shared weaknesses
     const resistsWeaknessTypes: PokemonType[] = [];
     for (const weakAtk of sharedWeaknesses) {
-      const mult = getTypeEffectiveness(weakAtk, entry.types);
+      const mult = getTypeEffectiveness(weakAtk, entry.types, matchupOptions);
       if (mult < 1) {
         resistsWeaknessTypes.push(weakAtk);
         score += mult === 0 ? 3.2 : 2.0;
@@ -640,7 +653,9 @@ export function analyzeTeamGaps(
       const earlyTypes = parseSpecialtyTypes(activeGyms[0].specialty);
       if (
         earlyTypes.some((def) =>
-          entry.types.some((atk) => getTypeEffectiveness(atk, [def]) >= 2)
+          entry.types.some(
+            (atk) => getTypeEffectiveness(atk, [def], matchupOptions) >= 2
+          )
         )
       ) {
         score += 3;

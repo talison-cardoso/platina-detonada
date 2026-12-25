@@ -26,7 +26,7 @@ export interface TeamSpeciesEntry {
   types: PokemonType[];
 }
 
-export const ALL_POKEMON_TYPES: PokemonType[] = [
+export const GEN1_POKEMON_TYPES: PokemonType[] = [
   'Normal',
   'Fire',
   'Water',
@@ -42,6 +42,10 @@ export const ALL_POKEMON_TYPES: PokemonType[] = [
   'Rock',
   'Ghost',
   'Dragon',
+];
+
+export const ALL_POKEMON_TYPES: PokemonType[] = [
+  ...GEN1_POKEMON_TYPES,
   'Dark',
   'Steel',
 ];
@@ -71,6 +75,21 @@ export const TYPE_LABEL_PT: Record<PokemonType, string> = {
   Steel: 'Metal',
   Fairy: 'Fada',
 };
+
+const sortTypesPt = (list: PokemonType[]): PokemonType[] =>
+  [...list].sort((a, b) =>
+    TYPE_LABEL_PT[a].localeCompare(TYPE_LABEL_PT[b], 'pt-BR')
+  );
+
+const SORTED_GEN1_TYPES = sortTypesPt(GEN1_POKEMON_TYPES);
+const SORTED_DEFAULT_TYPES = sortTypesPt(ALL_POKEMON_TYPES);
+const SORTED_GEN6_TYPES = sortTypesPt(GEN6_POKEMON_TYPES);
+
+export function getAvailableTypes(options?: TypeMatchupOptions): PokemonType[] {
+  if (options?.isGen1) return SORTED_GEN1_TYPES;
+  if (options?.isGen6) return SORTED_GEN6_TYPES;
+  return SORTED_DEFAULT_TYPES;
+}
 
 export const TYPE_BADGE_CLASSES: Record<PokemonType, string> = {
   Normal: 'bg-stone-100 text-stone-700 border-stone-200',
@@ -333,6 +352,18 @@ const GEN1_TYPE_OVERRIDES: Partial<
   Ice: { Fire: 1 },
 };
 
+// Gen 6+ changes: Fairy interactions added; Steel no longer resists Ghost or Dark
+const GEN6_TYPE_OVERRIDES: Partial<
+  Record<PokemonType, Partial<Record<PokemonType, number>>>
+> = {
+  Fighting: { Fairy: 0.5 },
+  Poison: { Fairy: 2 },
+  Bug: { Fairy: 0.5 },
+  Ghost: { Steel: 1 },
+  Dragon: { Fairy: 0 },
+  Dark: { Steel: 1, Fairy: 0.5 },
+};
+
 export function getTypeEffectiveness(
   attackType: PokemonType,
   defenderTypes: PokemonType[],
@@ -341,10 +372,14 @@ export function getTypeEffectiveness(
   const uniqueDefs = Array.from(new Set(defenderTypes));
   let mult = 1;
   const chartRow = TYPE_CHART[attackType] ?? {};
-  const gen1Row = options?.isGen1 ? GEN1_TYPE_OVERRIDES[attackType] : undefined;
+  const overrideRow = options?.isGen1
+    ? GEN1_TYPE_OVERRIDES[attackType]
+    : options?.isGen6
+      ? GEN6_TYPE_OVERRIDES[attackType]
+      : undefined;
   for (const def of uniqueDefs) {
-    const gen1Mod = gen1Row?.[def];
-    const mod = typeof gen1Mod === 'number' ? gen1Mod : chartRow[def];
+    const genMod = overrideRow?.[def];
+    const mod = typeof genMod === 'number' ? genMod : chartRow[def];
     if (typeof mod === 'number') {
       mult *= mod;
     }
@@ -384,7 +419,7 @@ export function analyzeDefensiveMatchups(
   const quadResist: PokemonType[] = [];
   const immune: PokemonType[] = [];
 
-  for (const atk of ALL_POKEMON_TYPES) {
+  for (const atk of getAvailableTypes(options)) {
     if (cleanDefs.length === 0) {
       multipliers[atk] = 1;
       continue;
@@ -436,7 +471,7 @@ export function analyzeOffensiveCoverage(
   const notVeryEffective: PokemonType[] = [];
   const immune: PokemonType[] = [];
 
-  for (const def of ALL_POKEMON_TYPES) {
+  for (const def of getAvailableTypes(options)) {
     if (cleanAtks.length === 0) {
       multipliers[def] = 1;
       continue;

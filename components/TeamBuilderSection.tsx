@@ -22,7 +22,7 @@ import TypeCalculatorSection, {
 } from '@/components/TypeCalculatorSection';
 import { useAppTheme } from '@/hooks/useAppTheme';
 import { useCollapsibleSections } from '@/hooks/useCollapsibleSections';
-import { isRbyGame } from '@/data/games';
+import { isGen6PlusGame, isRbyGame } from '@/data/games';
 import { getChaptersForGame } from '@/data/game-registry';
 import {
   getTeamSpeciesCatalogForGame,
@@ -96,11 +96,12 @@ export default function TeamBuilderSection({
   const { themeId, tokens } = useAppTheme();
   const isVibrant = themeId === 'vibrant';
   const isGen1 = isRbyGame(activeGameId);
+  const isGen6 = isGen6PlusGame(activeGameId);
   const { isOpen, setOpen, toggle } = useCollapsibleSections(
     !compactMode,
     `pokeplatina:ui-collapse:guide:${activeGameId}`
   );
-  const typeCalcRef = useRef<HTMLDivElement | null>(null);
+  const typeCalcRef = useRef<HTMLElement | null>(null);
   const [calcTarget, setCalcTarget] = useState<TypeCalculatorTarget | null>(null);
   const spriteFrameClass = isVibrant
     ? 'border-2 border-slate-900/80 bg-white'
@@ -201,8 +202,9 @@ export default function TeamBuilderSection({
     if (!resolvedGymChapter?.gymStrategy) return null;
     return analyzeTeamAgainstGym(teamSpecies, resolvedGymChapter.gymStrategy, {
       isGen1,
+      isGen6,
     });
-  }, [teamSpecies, resolvedGymChapter, isGen1]);
+  }, [teamSpecies, resolvedGymChapter, isGen1, isGen6]);
 
   const gapAnalysis = useMemo(
     () =>
@@ -274,48 +276,51 @@ export default function TeamBuilderSection({
   const slots = Array.from({ length: 6 }, (_, idx) => teamSpecies[idx] ?? null);
 
   return (
-    <section
-      aria-label="Construtor de Equipe e Análise contra Ginásios"
-      className={`${tokens.surfaces.card} overflow-hidden`}
-    >
-      {/* Header */}
-      <div
-        className={`${tokens.surfaces.headerBand} flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between ${
-          compactMode ? 'px-4 py-3.5' : 'px-5 py-4 sm:px-6'
-        }`}
+    <div className={compactMode ? 'space-y-4' : 'space-y-6'}>
+      {/* Card 1: Construtor de Time (6 Slots) + Assistente de Vagas */}
+      <section
+        id="team-slots"
+        aria-label="Construtor de Equipe"
+        className={`scroll-mt-24 ${tokens.surfaces.card} overflow-hidden`}
       >
-        <button
-          type="button"
-          onClick={() => toggle('team-slots')}
-          aria-expanded={isOpen('team-slots')}
-          className="flex items-start gap-3 min-w-0 text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 rounded-lg"
+        {/* Header */}
+        <div
+          className={`${tokens.surfaces.headerBand} flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between ${
+            compactMode ? 'px-4 py-3.5' : 'px-5 py-4 sm:px-6'
+          }`}
         >
-          <div
-            className={
-              isVibrant
-                ? tokens.badges.iconWrapPrimary
-                : 'mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-red-50 text-red-600'
-            }
+          <button
+            type="button"
+            onClick={() => toggle('team-slots')}
+            aria-expanded={isOpen('team-slots')}
+            className="flex items-start gap-3 min-w-0 text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 rounded-lg"
           >
-            <Disc className="h-4 w-4" aria-hidden="true" />
-          </div>
-          <div className="min-w-0">
-            <div className="flex items-center gap-1.5">
-              <h2 className="font-display text-base sm:text-lg font-bold tracking-tight text-slate-900 group-hover:text-red-700 transition-colors">
-                Construtor de Time (6 Slots) &amp; Análise de Ginásios
-              </h2>
-              <ChevronDown
-                className={`h-4 w-4 shrink-0 text-slate-400 transition-transform duration-200 ${
-                  isOpen('team-slots') ? 'rotate-180' : ''
-                }`}
-                aria-hidden="true"
-              />
+            <div
+              className={
+                isVibrant
+                  ? tokens.badges.iconWrapPrimary
+                  : 'mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-red-50 text-red-600'
+              }
+            >
+              <Disc className="h-4 w-4" aria-hidden="true" />
             </div>
-            <p className={`mt-0.5 ${tokens.typography.metaText}`}>
-              Monte sua equipe atual do save para conferir cobertura ofensiva STAB e fraquezas contra os líderes.
-            </p>
-          </div>
-        </button>
+            <div className="min-w-0">
+              <div className="flex items-center gap-1.5">
+                <h2 className="font-display text-base sm:text-lg font-bold tracking-tight text-slate-900 group-hover:text-red-700 transition-colors">
+                  Meu Time
+                </h2>
+                <ChevronDown
+                  className={`h-4 w-4 shrink-0 text-slate-400 transition-transform duration-200 ${
+                    isOpen('team-slots') ? 'rotate-180' : ''
+                  }`}
+                  aria-hidden="true"
+                />
+              </div>
+              <p className={`mt-0.5 ${tokens.typography.metaText}`}>
+                Monte até 6 Pokémon do seu save para analisar cobertura e fraquezas.
+              </p>
+            </div>
+          </button>
 
         <div className="flex flex-wrap items-center gap-3 shrink-0">
           <span
@@ -591,18 +596,21 @@ export default function TeamBuilderSection({
             )}
         </div>
       )}
+      </section>
 
-      {/* Gym & Boss Type Matchup Matrix */}
+      {/* Card 2: Comparação contra Ginásio / Chefe */}
       {resolvedGymChapter?.gymStrategy && matchup && (
-        <div
-          className={`border-t ${tokens.surfaces.divider} bg-white`}
+        <section
+          id="team-gym-matchup"
+          aria-label="Comparação contra Ginásio ou Chefe"
+          className={`scroll-mt-24 ${tokens.surfaces.card} overflow-hidden`}
         >
           <div
-            className={`flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between ${
+            className={`${tokens.surfaces.headerBand} flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between ${
               isOpen('team-gym-matchup')
-                ? `border-b ${tokens.surfaces.divider}`
-                : ''
-            } ${compactMode ? 'px-3.5 py-3 sm:px-4' : 'px-3.5 py-3.5 sm:px-6'}`}
+                ? ''
+                : '!border-b-0'
+            } ${compactMode ? 'px-4 py-3.5' : 'px-5 py-4 sm:px-6'}`}
           >
             <button
               type="button"
@@ -610,28 +618,35 @@ export default function TeamBuilderSection({
               aria-expanded={isOpen('team-gym-matchup')}
               className="flex w-full sm:w-auto sm:flex-1 items-center justify-between gap-3 min-w-0 text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 rounded-lg"
             >
-              <div className="flex items-start gap-2.5 min-w-0">
-                <Swords
-                  className="mt-0.5 h-4 w-4 text-red-600 shrink-0"
-                  aria-hidden="true"
-                />
+              <div className="flex items-start gap-3 min-w-0">
+                <div
+                  className={
+                    isVibrant
+                      ? tokens.badges.iconWrapPrimary
+                      : 'mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-red-50 text-red-600'
+                  }
+                >
+                  <Swords className="h-4 w-4" aria-hidden="true" />
+                </div>
                 <div className="min-w-0">
-                  <p className="text-xs font-semibold text-slate-900 group-hover:text-red-700 transition-colors">
-                    Comparação contra Ginásio / Chefe
-                  </p>
-                  <p className="text-xs text-slate-500 font-mono tabular-nums truncate">
+                  <div className="flex items-center gap-1.5">
+                    <h2 className="font-display text-base sm:text-lg font-bold tracking-tight text-slate-900 group-hover:text-red-700 transition-colors">
+                      Comparação contra Ginásio / Chefe
+                    </h2>
+                    <ChevronDown
+                      className={`h-4 w-4 shrink-0 text-slate-400 transition-transform duration-200 ${
+                        isOpen('team-gym-matchup') ? 'rotate-180' : ''
+                      }`}
+                      aria-hidden="true"
+                    />
+                  </div>
+                  <p className="mt-0.5 text-xs text-slate-500 font-mono tabular-nums truncate">
                     {resolvedGymChapter.gymStrategy.leader} ·{' '}
                     {resolvedGymChapter.gymStrategy.specialty} · Cap Nv.{' '}
                     {resolvedGymChapter.gymStrategy.recommendedLevel}
                   </p>
                 </div>
               </div>
-              <ChevronDown
-                className={`h-4 w-4 shrink-0 text-slate-400 transition-transform duration-200 ${
-                  isOpen('team-gym-matchup') ? 'rotate-180' : ''
-                }`}
-                aria-hidden="true"
-              />
             </button>
 
             <div className="flex items-center gap-2 w-full sm:w-auto shrink-0">
@@ -684,8 +699,8 @@ export default function TeamBuilderSection({
               </div>
             ) : (
               <div
-                className={`grid grid-cols-1 lg:grid-cols-2 gap-5 ${
-                  compactMode ? 'p-3.5 sm:p-4' : 'p-3.5 sm:p-5'
+                className={`grid grid-cols-1 lg:grid-cols-2 gap-6 ${
+                  compactMode ? 'p-4' : 'p-5 sm:p-6'
                 }`}
               >
                 {/* Offensive STAB Coverage */}
@@ -882,10 +897,10 @@ export default function TeamBuilderSection({
                 </div>
               </div>
             ))}
-        </div>
+        </section>
       )}
 
-      {/* Interactive Type Calculator */}
+      {/* Card 3: Calculadora de Tipos */}
       <TypeCalculatorSection
         activeGameId={activeGameId}
         isOpen={isOpen('team-type-calc')}
@@ -896,6 +911,7 @@ export default function TeamBuilderSection({
         externalTarget={calcTarget}
         compactMode={compactMode}
         containerRef={typeCalcRef}
+        standalone
       />
 
       {/* Centered Modal: Pokémon Slot Picker */}
@@ -1075,6 +1091,6 @@ export default function TeamBuilderSection({
           </div>
         </div>
       )}
-    </section>
+    </div>
   );
 }

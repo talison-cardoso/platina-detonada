@@ -10,13 +10,12 @@ import {
   X,
 } from 'lucide-react';
 import { useAppTheme } from '@/hooks/useAppTheme';
-import { isRbyGame } from '@/data/games';
+import { isGen6PlusGame, isRbyGame } from '@/data/games';
 import PokemonTypeIcon from '@/components/PokemonTypeIcon';
 import PokemonTypeBadge, {
   TYPE_FRAME_STYLES,
 } from '@/components/PokemonTypeBadge';
 import {
-  ALL_POKEMON_TYPES,
   PokemonType,
   TYPE_LABEL_PT,
   TeamSpeciesEntry,
@@ -24,6 +23,7 @@ import {
   analyzeOffensiveAgainstBosses,
   analyzeOffensiveCoverage,
   formatMultiplier,
+  getAvailableTypes,
   getTypeEffectiveness,
   normalizeTypeList,
 } from '@/lib/pokemon-types';
@@ -45,7 +45,8 @@ interface TypeCalculatorSectionProps {
   gymChapters: WalkthroughChapter[];
   externalTarget?: TypeCalculatorTarget | null;
   compactMode?: boolean;
-  containerRef?: RefObject<HTMLDivElement | null>;
+  containerRef?: RefObject<HTMLElement | null>;
+  standalone?: boolean;
 }
 
 const DEFENSE_ROW_CONFIG = {
@@ -104,10 +105,20 @@ export default function TypeCalculatorSection({
   externalTarget = null,
   compactMode = false,
   containerRef,
+  standalone = false,
 }: TypeCalculatorSectionProps) {
   const { themeId, tokens } = useAppTheme();
   const isVibrant = themeId === 'vibrant';
   const isGen1 = isRbyGame(activeGameId);
+  const isGen6 = isGen6PlusGame(activeGameId);
+  const matchupOptions = useMemo(
+    () => ({ isGen1, isGen6 }),
+    [isGen1, isGen6]
+  );
+  const availableTypes = useMemo(
+    () => getAvailableTypes(matchupOptions),
+    [matchupOptions]
+  );
 
   const [mode, setMode] = useState<'defense' | 'offense'>('defense');
   const [selectedTypes, setSelectedTypes] = useState<PokemonType[]>([
@@ -115,13 +126,25 @@ export default function TypeCalculatorSection({
     'Ground',
   ]);
   const [selectionLabel, setSelectionLabel] = useState<string | null>(null);
+  const [prevGameId, setPrevGameId] = useState(activeGameId);
   const [prevTargetRequestId, setPrevTargetRequestId] = useState<number | null>(
     externalTarget?.requestId ?? null
   );
 
+  if (activeGameId !== prevGameId) {
+    setPrevGameId(activeGameId);
+    const filtered = selectedTypes.filter((t) => availableTypes.includes(t));
+    if (filtered.length !== selectedTypes.length) {
+      setSelectedTypes(filtered);
+      setSelectionLabel(null);
+    }
+  }
+
   if (externalTarget && externalTarget.requestId !== prevTargetRequestId) {
     setPrevTargetRequestId(externalTarget.requestId);
-    const clean = Array.from(new Set(externalTarget.types)).slice(0, 2);
+    const clean = Array.from(new Set(externalTarget.types))
+      .filter((t) => availableTypes.includes(t))
+      .slice(0, 2);
     if (clean.length > 0) {
       setMode(externalTarget.mode);
       setSelectedTypes(clean);
@@ -160,21 +183,23 @@ export default function TypeCalculatorSection({
   };
 
   const defensiveAnalysis = useMemo(
-    () => analyzeDefensiveMatchups(selectedTypes, { isGen1 }),
-    [selectedTypes, isGen1]
+    () => analyzeDefensiveMatchups(selectedTypes, matchupOptions),
+    [selectedTypes, matchupOptions]
   );
 
   const offensiveAnalysis = useMemo(
-    () => analyzeOffensiveCoverage(selectedTypes, { isGen1 }),
-    [selectedTypes, isGen1]
+    () => analyzeOffensiveCoverage(selectedTypes, matchupOptions),
+    [selectedTypes, matchupOptions]
   );
 
   const bossMatches = useMemo(() => {
     if (mode !== 'offense' || selectedTypes.length === 0) return [];
-    return analyzeOffensiveAgainstBosses(selectedTypes, gymChapters, {
-      isGen1,
-    });
-  }, [mode, selectedTypes, gymChapters, isGen1]);
+    return analyzeOffensiveAgainstBosses(
+      selectedTypes,
+      gymChapters,
+      matchupOptions
+    );
+  }, [mode, selectedTypes, gymChapters, matchupOptions]);
 
   const teamAttackers = useMemo(() => {
     if (
@@ -195,7 +220,7 @@ export default function TypeCalculatorSection({
       let bestType: PokemonType | null = null;
       let bestMult = 1;
       for (const atk of member.types) {
-        const mult = getTypeEffectiveness(atk, selectedTypes, { isGen1 });
+        const mult = getTypeEffectiveness(atk, selectedTypes, matchupOptions);
         if (mult > bestMult) {
           bestMult = mult;
           bestType = atk;
@@ -211,7 +236,7 @@ export default function TypeCalculatorSection({
       }
     }
     return list.sort((a, b) => b.multiplier - a.multiplier);
-  }, [mode, selectedTypes, teamSpecies, isGen1]);
+  }, [mode, selectedTypes, teamSpecies, matchupOptions]);
 
   const bossQuickTargets = useMemo(() => {
     const team = focusedBossChapter?.gymStrategy?.teamPokemon ?? [];
@@ -265,7 +290,7 @@ export default function TypeCalculatorSection({
     (b) => b.items.length > 0
   );
 
-  const totalOffenseTypes = ALL_POKEMON_TYPES.length;
+  const totalOffenseTypes = availableTypes.length;
   const offSeCount = offensiveAnalysis.superEffective.length;
   const offNeutralCount = offensiveAnalysis.neutral.length;
   const offResistCount = offensiveAnalysis.notVeryEffective.length;
@@ -282,37 +307,64 @@ export default function TypeCalculatorSection({
   };
 
   return (
-    <div
+    <section
       ref={containerRef}
       id="team-type-calc"
-      className={`border-t ${tokens.surfaces.divider} bg-white`}
+      aria-label="Calculadora de Tipos"
+      className={
+        standalone
+          ? `scroll-mt-24 ${tokens.surfaces.card} overflow-hidden`
+          : `scroll-mt-24 border-t ${tokens.surfaces.divider} bg-white`
+      }
     >
       {/* Header */}
       <div
         className={`flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between ${
-          isOpen ? `border-b ${tokens.surfaces.divider}` : ''
-        } ${compactMode ? 'px-4 py-3' : 'px-5 py-3.5 sm:px-6'}`}
+          standalone
+            ? `${tokens.surfaces.headerBand} ${isOpen ? '' : '!border-b-0'}`
+            : isOpen
+              ? `border-b ${tokens.surfaces.divider}`
+              : ''
+        } ${
+          standalone
+            ? compactMode
+              ? 'px-4 py-3.5'
+              : 'px-5 py-4 sm:px-6'
+            : compactMode
+              ? 'px-4 py-3'
+              : 'px-5 py-3.5 sm:px-6'
+        }`}
       >
         <button
           type="button"
           onClick={onToggle}
           aria-expanded={isOpen}
-          className={`flex items-start gap-2.5 min-w-0 text-left group rounded-lg ${FOCUS_RING}`}
+          className={`flex items-start gap-3 min-w-0 text-left group rounded-lg ${FOCUS_RING}`}
         >
           <span
-            className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg transition-colors duration-150 ${
-              isVibrant
-                ? 'border border-slate-900 bg-red-600 text-white'
-                : 'bg-red-50 text-red-600'
-            }`}
+            className={
+              standalone && isVibrant
+                ? tokens.badges.iconWrapPrimary
+                : standalone
+                  ? 'mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-red-50 text-red-600'
+                  : `mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg transition-colors duration-150 ${
+                      isVibrant
+                        ? 'border border-slate-900 bg-red-600 text-white'
+                        : 'bg-red-50 text-red-600'
+                    }`
+            }
           >
-            <Calculator className="h-3.5 w-3.5" aria-hidden="true" />
+            <Calculator className={standalone ? 'h-4 w-4' : 'h-3.5 w-3.5'} aria-hidden="true" />
           </span>
           <div className="min-w-0">
             <div className="flex items-center gap-1.5">
-              <p className="font-display text-sm font-bold text-slate-900 group-hover:text-red-700 transition-colors duration-150">
+              <h2
+                className={`font-display font-bold tracking-tight text-slate-900 group-hover:text-red-700 transition-colors duration-150 ${
+                  standalone ? 'text-base sm:text-lg' : 'text-sm'
+                }`}
+              >
                 Calculadora de Tipos
-              </p>
+              </h2>
               <ChevronDown
                 className={`h-4 w-4 shrink-0 text-slate-400 transition-transform duration-150 ${
                   isOpen ? 'rotate-180' : ''
@@ -320,7 +372,7 @@ export default function TypeCalculatorSection({
                 aria-hidden="true"
               />
             </div>
-            <p className="text-xs text-slate-500">
+            <p className="mt-0.5 text-xs text-slate-500">
               {mode === 'defense' ? 'Defesa' : 'Ataque'} ·{' '}
               <span className="font-semibold text-slate-700">
                 {summaryTypesText}
@@ -385,15 +437,24 @@ export default function TypeCalculatorSection({
 
       {isOpen && (
         <div className={compactMode ? 'p-4 space-y-5' : 'p-5 sm:p-6 space-y-5'}>
-          {/* Gen 1 subtle rule notice */}
+          {/* Generation subtle rule notice */}
           {isGen1 && (
             <p className="border-b border-amber-200/80 pb-2.5 text-xs text-amber-900">
-              <span className="font-semibold">Regra Gen 1 ativa:</span>{' '}
-              Fantasma causa <span className="font-mono font-semibold">0×</span>{' '}
-              em Psíquico, Venenoso e Inseto causam{' '}
+              <span className="font-semibold">Regra Gen 1 ativa:</span> 15 tipos
+              (sem Noturno, Metal e Fada). Fantasma causa{' '}
+              <span className="font-mono font-semibold">0×</span> em Psíquico,
+              Venenoso e Inseto causam{' '}
               <span className="font-mono font-semibold">2×</span> entre si e
               Gelo causa <span className="font-mono font-semibold">1×</span> em
               Fogo.
+            </p>
+          )}
+          {isGen6 && (
+            <p className="border-b border-rose-200/80 pb-2.5 text-xs text-rose-900">
+              <span className="font-semibold">Regra Gen 6+ ativa:</span> 18
+              tipos (com Fada) e Metal recebe{' '}
+              <span className="font-mono font-semibold">1×</span> de Fantasma e
+              Noturno.
             </p>
           )}
 
@@ -447,7 +508,7 @@ export default function TypeCalculatorSection({
             </div>
 
             <div className="grid grid-cols-2 xs:grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-1.5">
-              {ALL_POKEMON_TYPES.map((type) => {
+              {availableTypes.map((type) => {
                 const idx = selectedTypes.indexOf(type);
                 const selected = idx !== -1;
                 const frame = TYPE_FRAME_STYLES[type];
@@ -984,6 +1045,6 @@ export default function TypeCalculatorSection({
           </div>
         </div>
       )}
-    </div>
+    </section>
   );
 }

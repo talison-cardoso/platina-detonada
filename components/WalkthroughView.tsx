@@ -122,6 +122,7 @@ import {
   isCrystalGame,
   isDiamondPearlGame,
   isEmeraldGame,
+  isGen6PlusGame,
   isGoldSilverGame,
   isHgssGame,
   isPlatinumGame,
@@ -1201,6 +1202,7 @@ export default function WalkthroughView({
   const regionMap = isKantoMapAvailable ? null : getRegionMapForGame(activeGameId);
   const isMapAvailable = isKantoMapAvailable || regionMap !== null;
   const isRby = isRbyGame(activeGameId);
+  const isGen6 = isGen6PlusGame(activeGameId);
   const isGs = isGoldSilverGame(activeGameId);
   const isCrystal = isCrystalGame(activeGameId);
   const isHgss = isHgssGame(activeGameId);
@@ -2215,7 +2217,7 @@ export default function WalkthroughView({
               const teamMatchup = analyzeTeamAgainstGym(
                 teamSpecies,
                 chapter.gymStrategy,
-                { isGen1: isRby }
+                { isGen1: isRby, isGen6 }
               );
               const bossTeam = chapter.gymStrategy.teamPokemon ?? [];
 
@@ -2385,6 +2387,7 @@ export default function WalkthroughView({
                                       pokeTypes.length > 0
                                         ? analyzeDefensiveMatchups(pokeTypes, {
                                             isGen1: isRby,
+                                            isGen6,
                                           })
                                         : null;
 

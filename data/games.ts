@@ -521,6 +521,21 @@ export function isLegendsZaGame(gameId: string): boolean {
   return gameId === 'legendsza';
 }
 
+export function isGen6PlusGame(gameId: string): boolean {
+  return (
+    isXyGame(gameId) ||
+    isOrasGame(gameId) ||
+    isSunMoonGame(gameId) ||
+    isUltraSunMoonGame(gameId) ||
+    isLetsGoGame(gameId) ||
+    isSwordShieldGame(gameId) ||
+    isBdspGame(gameId) ||
+    isLegendsArceusGame(gameId) ||
+    isScarletVioletGame(gameId) ||
+    isLegendsZaGame(gameId)
+  );
+}
+
 export function isObjectivesGame(
   gameOrId: PokemonGameModule | string
 ): boolean {
