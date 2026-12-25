@@ -19,14 +19,21 @@ function resolveNextBin() {
   }
 }
 
+const standaloneDir = path.join(root, '.next', 'standalone');
+if (fs.existsSync(standaloneDir)) {
+  fs.rmSync(standaloneDir, { recursive: true, force: true });
+}
+
 const nextBin = resolveNextBin();
+const nodeCmd = process.versions.bun ? 'node' : process.execPath;
 const env = {
   ...process.env,
   NODE_ENV: 'production',
+  NEXT_TELEMETRY_DISABLED: '1',
 };
 
 const buildResult = nextBin
-  ? spawnSync(process.execPath, [nextBin, 'build'], {
+  ? spawnSync(nodeCmd, [nextBin, 'build'], {
       cwd: root,
       stdio: 'inherit',
       env,
@@ -47,7 +54,6 @@ if (buildResult.status !== 0) {
   process.exit(buildResult.status ?? 1);
 }
 
-const standaloneDir = path.join(root, '.next', 'standalone');
 if (!fs.existsSync(standaloneDir)) {
   console.log('[build-prod] .next/standalone not found; skipping asset copy.');
   process.exit(0);
@@ -75,4 +81,10 @@ for (const { label, src, dest } of copies) {
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   fs.cpSync(src, dest, { recursive: true });
   console.log(`[build-prod] Copied ${label} -> ${path.relative(root, dest)}`);
+}
+
+const standaloneServer = path.join(standaloneDir, 'server.js');
+if (!fs.existsSync(standaloneServer)) {
+  console.error('[build-prod] Missing .next/standalone/server.js after build.');
+  process.exit(1);
 }

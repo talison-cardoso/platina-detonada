@@ -1,16 +1,19 @@
-import { defineConfig } from "eslint/config";
-import next from "eslint-config-next";
-import path from "node:path";
+import { FlatCompat } from "@eslint/eslintrc";
+import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+const __dirname = dirname(__filename);
 
-export default defineConfig([
-    {
-        ignores: [".next/**", ".next-dev/**", "out/**", "build/**"],
-    },
-    {
-        extends: [...next],
-    },
-]);
+const compat = new FlatCompat({
+  baseDirectory: __dirname,
+});
+
+const eslintConfig = [
+  {
+    ignores: [".next/**", ".next-dev/**", "out/**", "build/**", "next-env.d.ts"],
+  },
+  ...compat.extends("next"),
+];
+
+export default eslintConfig;

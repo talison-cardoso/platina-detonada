@@ -152,10 +152,10 @@ Este projeto foi construído com base em referências criadas pela comunidade Po
 | Comando | Descrição |
 | --- | --- |
 | `npm run dev` | Inicia o servidor de desenvolvimento (`next dev`) |
-| `npm run build` | Gera o build de produção e copia arquivos estáticos para standalone (`scripts/build-prod.mjs`) |
+| `npm run build` | Executa o build unificado de produção e copia arquivos estáticos para standalone (`scripts/build-prod.mjs`) |
 | `npm run start` | Inicia o build standalone em produção (`node .next/standalone/server.js`) |
-| `npm run lint` | Executa a verificação do ESLint |
-| `npm run clean` | Limpa os caches gerados pelo Next.js |
+| `npm run lint` | Executa a verificação do ESLint (`eslint.config.mjs`) |
+| `npm run clean` | Remove os diretórios de build e cache (`.next` e `.next-dev`) |
 
 ---
 
