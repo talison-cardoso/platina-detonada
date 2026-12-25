@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { AlertTriangle, Check, Cloud, RefreshCw } from 'lucide-react';
 import { usePlatinum } from '@/context/PlatinumContext';
 import { useAppTheme } from '@/hooks/useAppTheme';
+import { formatCloudSyncTimestamp } from '@/lib/cloud-sync-state';
 
 interface CloudSyncIndicatorProps {
   variant?: 'inline' | 'alert';
@@ -16,6 +17,7 @@ export default function CloudSyncIndicator({
     cloudConfigured,
     cloudUser,
     cloudSyncStatus,
+    cloudSyncVersion,
     cloudLastSyncedAt,
   } = usePlatinum();
   const { themeId, tokens } = useAppTheme();
@@ -68,12 +70,7 @@ export default function CloudSyncIndicator({
 
   if (!cloudUser) return null;
 
-  const formattedTime = cloudLastSyncedAt
-    ? new Date(cloudLastSyncedAt).toLocaleTimeString('pt-BR', {
-        hour: '2-digit',
-        minute: '2-digit',
-      })
-    : null;
+  const syncTimeInfo = formatCloudSyncTimestamp(cloudLastSyncedAt);
 
   let label = 'Nuvem ativa';
   let statusClass = 'text-slate-600 hover:text-slate-900';
@@ -88,7 +85,7 @@ export default function CloudSyncIndicator({
     iconClass = 'text-blue-600';
     spin = true;
   } else if (cloudSyncStatus === 'synced') {
-    label = formattedTime ? `Nuvem · ${formattedTime}` : 'Nuvem salva';
+    label = syncTimeInfo ? `Nuvem · ${syncTimeInfo.shortLabel}` : 'Nuvem salva';
     statusClass = 'text-emerald-800 hover:text-emerald-950';
     Icon = Check;
     iconClass = 'text-emerald-700';
@@ -104,9 +101,14 @@ export default function CloudSyncIndicator({
     iconClass = 'text-red-700';
   }
 
+  const tooltip = syncTimeInfo
+    ? `${cloudUser.username} · v${cloudSyncVersion} · Sincronizado em ${syncTimeInfo.fullLabel}`
+    : `${cloudUser.username} · v${cloudSyncVersion}`;
+
   return (
     <Link
       href="/settings#nuvem"
+      title={tooltip}
       aria-label={`Status da sincronização: ${label}. Abrir ajustes de nuvem.`}
       className={`inline-flex items-center justify-center gap-1.5 whitespace-nowrap shrink-0 tabular-nums transition-colors select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1 ${tokens.progressStrip.metricPill} ${statusClass}`}
     >

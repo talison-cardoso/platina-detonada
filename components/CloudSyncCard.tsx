@@ -21,6 +21,7 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
+import { formatCloudSyncTimestamp } from '@/lib/cloud-sync-state';
 import { usePlatinum } from '@/context/PlatinumContext';
 import { useAppTheme } from '@/hooks/useAppTheme';
 import { CloudSessionInfo } from '@/lib/types';
@@ -441,12 +442,14 @@ export default function CloudSyncCard({
     setDeleteOpen(false);
   };
 
-  const formattedSyncTime = cloudLastSyncedAt
-    ? new Date(cloudLastSyncedAt).toLocaleTimeString('pt-BR', {
-        hour: '2-digit',
-        minute: '2-digit',
-      })
-    : null;
+  const syncTimeInfo = formatCloudSyncTimestamp(cloudLastSyncedAt);
+  const startedSavesCount = Object.values(savesByGameId).filter(
+    (s) => s?.journeyStarted
+  ).length;
+  const savesLabel =
+    startedSavesCount > 0
+      ? `${startedSavesCount} ${startedSavesCount === 1 ? 'save' : 'saves'}`
+      : null;
 
   const formatSessionDate = (iso: string) =>
     new Date(iso).toLocaleString('pt-BR', {
@@ -456,12 +459,21 @@ export default function CloudSyncCard({
       minute: '2-digit',
     });
 
+  const versionPart = `v${cloudSyncVersion}`;
+  const connectedParts = [cloudUser?.username, versionPart, savesLabel].filter(
+    Boolean
+  );
+
   const collapsedSummary = cloudUser
     ? cloudSyncStatus === 'conflict'
-      ? `${cloudUser.username} · Conflito detectado — escolha como mesclar`
-      : formattedSyncTime
-      ? `Conectado como ${cloudUser.username} · v${cloudSyncVersion} · Sincronizado às ${formattedSyncTime}`
-      : `Conectado como ${cloudUser.username}`
+      ? `${cloudUser.username} · ${versionPart} · Conflito detectado — escolha como mesclar`
+      : cloudSyncStatus === 'error'
+      ? `${connectedParts.join(' · ')} · Falha na última sincronização`
+      : cloudSyncStatus === 'syncing'
+      ? `${connectedParts.join(' · ')} · Sincronizando...`
+      : syncTimeInfo
+      ? `${connectedParts.join(' · ')} · Sincronizado ${syncTimeInfo.label}`
+      : `${connectedParts.join(' · ')} · Auto-sync ativo`
     : cloudSessionRestoring
     ? 'Verificando sessão salva...'
     : cloudConfigured === false
@@ -902,15 +914,22 @@ export default function CloudSyncCard({
                     <p
                       role="status"
                       aria-live="polite"
+                      title={
+                        syncTimeInfo
+                          ? `Última sincronização em ${syncTimeInfo.fullLabel}`
+                          : undefined
+                      }
                       className="mt-0.5 text-[11px] text-slate-600 tabular-nums"
                     >
                       {cloudSyncStatus === 'syncing'
-                        ? 'Sincronizando alterações com o MongoDB Atlas...'
+                        ? `${[versionPart, savesLabel].filter(Boolean).join(' · ')} · Sincronizando alterações com o MongoDB Atlas...`
                         : cloudSyncStatus === 'conflict'
-                        ? 'Conflito detectado · Auto-sync pausado até sua escolha.'
-                        : formattedSyncTime
-                        ? `Versão v${cloudSyncVersion} · Sincronizado às ${formattedSyncTime}`
-                        : `Versão v${cloudSyncVersion} · Sincronização e mesclagem automática ativas`}
+                        ? `${[versionPart, savesLabel].filter(Boolean).join(' · ')} · Conflito detectado · Auto-sync pausado até sua escolha.`
+                        : cloudSyncStatus === 'error'
+                        ? `${[versionPart, savesLabel].filter(Boolean).join(' · ')} · Falha na última sincronização${syncTimeInfo ? ` (última ${syncTimeInfo.label})` : ''}`
+                        : syncTimeInfo
+                        ? `${[versionPart, savesLabel].filter(Boolean).join(' · ')} · Sincronizado ${syncTimeInfo.label}`
+                        : `${[versionPart, savesLabel].filter(Boolean).join(' · ')} · Sincronização e mesclagem automática ativas`}
                     </p>
                   </div>
 

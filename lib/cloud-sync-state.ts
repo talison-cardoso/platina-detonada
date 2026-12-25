@@ -296,3 +296,70 @@ export async function runWithCloudLock<T>(
   );
   return run;
 }
+
+export interface FormattedCloudSyncTime {
+  /** Ex.: "hoje às 18:57", "ontem às 18:57", "em 22/12 às 18:57" */
+  label: string;
+  /** Compact variant for topbar pill: "18:57", "ontem 18:57", "22/12 18:57" */
+  shortLabel: string;
+  /** Always full date and time for tooltips: "24/12/2026 às 18:57" */
+  fullLabel: string;
+}
+
+export function formatCloudSyncTimestamp(
+  iso: string | null | undefined,
+  now: Date = new Date()
+): FormattedCloudSyncTime | null {
+  if (!iso) return null;
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return null;
+
+  const time = date.toLocaleTimeString('pt-BR', {
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+  const dayMonth = date.toLocaleDateString('pt-BR', {
+    day: '2-digit',
+    month: '2-digit',
+  });
+  const fullDate = date.toLocaleDateString('pt-BR', {
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric',
+  });
+  const fullLabel = `${fullDate} às ${time}`;
+
+  const startOfToday = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const startOfTarget = new Date(
+    date.getFullYear(),
+    date.getMonth(),
+    date.getDate()
+  );
+  const diffDays = Math.round(
+    (startOfToday.getTime() - startOfTarget.getTime()) / (24 * 60 * 60 * 1000)
+  );
+
+  if (diffDays === 0) {
+    return { label: `hoje às ${time}`, shortLabel: time, fullLabel };
+  }
+  if (diffDays === 1) {
+    return {
+      label: `ontem às ${time}`,
+      shortLabel: `ontem ${time}`,
+      fullLabel,
+    };
+  }
+  if (date.getFullYear() === now.getFullYear()) {
+    return {
+      label: `em ${dayMonth} às ${time}`,
+      shortLabel: `${dayMonth} ${time}`,
+      fullLabel,
+    };
+  }
+  return {
+    label: `em ${fullDate} às ${time}`,
+    shortLabel: `${fullDate} ${time}`,
+    fullLabel,
+  };
+}
+
