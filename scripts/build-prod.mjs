@@ -1,18 +1,47 @@
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
+import { createRequire } from 'node:module';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const root = process.cwd();
-const nextBin = path.join(root, 'node_modules', 'next', 'dist', 'bin', 'next');
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const root = path.resolve(__dirname, '..');
+const require = createRequire(import.meta.url);
 
-const buildResult = spawnSync(process.execPath, [nextBin, 'build'], {
-  cwd: root,
-  stdio: 'inherit',
-  env: {
-    ...process.env,
-    NODE_ENV: 'production',
-  },
-});
+function resolveNextBin() {
+  try {
+    return require.resolve('next/dist/bin/next', {
+      paths: [root, process.cwd()],
+    });
+  } catch {
+    return null;
+  }
+}
+
+const nextBin = resolveNextBin();
+const env = {
+  ...process.env,
+  NODE_ENV: 'production',
+};
+
+const buildResult = nextBin
+  ? spawnSync(process.execPath, [nextBin, 'build'], {
+      cwd: root,
+      stdio: 'inherit',
+      env,
+    })
+  : spawnSync('next', ['build'], {
+      cwd: root,
+      stdio: 'inherit',
+      shell: process.platform === 'win32',
+      env,
+    });
+
+if (buildResult.error) {
+  console.error('[build-prod] Failed to launch Next.js build:', buildResult.error);
+  process.exit(1);
+}
 
 if (buildResult.status !== 0) {
   process.exit(buildResult.status ?? 1);
