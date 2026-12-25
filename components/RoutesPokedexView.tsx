@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import PokemonSprite from '@/components/PokemonSprite';
 import KantoMapPanel from '@/components/KantoMapPanel';
+import RegionMapPanel from '@/components/RegionMapPanel';
 import { useAppTheme } from '@/hooks/useAppTheme';
 import { useCollapsibleSections } from '@/hooks/useCollapsibleSections';
 import {
@@ -20,6 +21,11 @@ import {
   getPathToNode,
   isKantoMapGame,
 } from '@/data/kanto-map';
+import {
+  findRegionMapNodeByQuery,
+  getRegionMapForGame,
+  getRegionPathToNode,
+} from '@/data/region-maps';
 import {
   isBlackWhite2Game,
   isBlackWhiteGame,
@@ -182,26 +188,60 @@ export default function RoutesPokedexView({
   const [mapFocusNonce, setMapFocusNonce] = useState(0);
 
   const isKantoMapAvailable = isKantoMapGame(activeGameId);
+  const regionMap = isKantoMapAvailable ? null : getRegionMapForGame(activeGameId);
+  const isMapAvailable = isKantoMapAvailable || regionMap !== null;
+  const activeRegionName = regionMap ? regionMap.shortName : 'Kanto';
+  const activeSampleQueries: [string, string, string] = regionMap
+    ? regionMap.sampleQueries
+    : ['Rota 3', 'Mt. Moon', 'Cerulean'];
+
   const matchedMapNode = useMemo(() => {
-    if (!isKantoMapAvailable || viewTab !== 'rotas') return null;
-    return findKantoNodeByQuery(searchQuery, activeGameId);
-  }, [isKantoMapAvailable, viewTab, searchQuery, activeGameId]);
+    if (!isMapAvailable || viewTab !== 'rotas') return null;
+    if (isKantoMapAvailable) {
+      return findKantoNodeByQuery(searchQuery, activeGameId);
+    }
+    if (regionMap) {
+      return findRegionMapNodeByQuery(regionMap, searchQuery, activeGameId);
+    }
+    return null;
+  }, [isMapAvailable, isKantoMapAvailable, regionMap, viewTab, searchQuery, activeGameId]);
 
   const activeMapPath = useMemo(() => {
-    if (!matchedMapNode) {
+    if (isKantoMapAvailable) {
+      if (!matchedMapNode) {
+        return {
+          nodeId: KANTO_CHAPTER_SEQUENCES['03'].focusNodeId,
+          trail: KANTO_CHAPTER_SEQUENCES['03'].trail,
+          trailLabel: KANTO_CHAPTER_SEQUENCES['03'].trailLabel,
+        };
+      }
+      const found = getPathToNode(matchedMapNode.id, activeGameId);
       return {
-        nodeId: KANTO_CHAPTER_SEQUENCES['03'].focusNodeId,
-        trail: KANTO_CHAPTER_SEQUENCES['03'].trail,
-        trailLabel: KANTO_CHAPTER_SEQUENCES['03'].trailLabel,
+        nodeId: matchedMapNode.id,
+        trail: found.trail,
+        trailLabel: found.trailLabel,
       };
     }
-    const found = getPathToNode(matchedMapNode.id, activeGameId);
-    return {
-      nodeId: matchedMapNode.id,
-      trail: found.trail,
-      trailLabel: found.trailLabel,
-    };
-  }, [matchedMapNode, activeGameId]);
+
+    if (regionMap) {
+      if (!matchedMapNode) {
+        const defaultSeq = regionMap.getChapterSequence(activeGameId, '', '01');
+        return {
+          nodeId: defaultSeq.focusNodeId,
+          trail: defaultSeq.trail,
+          trailLabel: defaultSeq.trailLabel,
+        };
+      }
+      const found = getRegionPathToNode(regionMap, matchedMapNode.id, activeGameId);
+      return {
+        nodeId: matchedMapNode.id,
+        trail: found.trail,
+        trailLabel: found.trailLabel,
+      };
+    }
+
+    return { nodeId: '', trail: [] as string[], trailLabel: '' };
+  }, [isKantoMapAvailable, regionMap, matchedMapNode, activeGameId]);
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
@@ -1496,12 +1536,12 @@ export default function RoutesPokedexView({
         )}
       </div>
 
-      {viewTab === 'rotas' && isKantoMapAvailable && (
+      {viewTab === 'rotas' && isMapAvailable && (
         <div className="space-y-3">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between px-1">
             {matchedMapNode ? (
               <p className="text-xs text-slate-600 min-w-0">
-                Local encontrado em Kanto:{' '}
+                Local encontrado em {activeRegionName}:{' '}
                 <strong className="font-semibold text-slate-900">
                   {matchedMapNode.name}
                 </strong>{' '}
@@ -1511,9 +1551,10 @@ export default function RoutesPokedexView({
               </p>
             ) : (
               <p className="text-xs text-slate-500">
-                Busque um local (ex.: <span className="font-medium text-slate-700">Rota 3</span>,{' '}
-                <span className="font-medium text-slate-700">Mt. Moon</span> ou{' '}
-                <span className="font-medium text-slate-700">Cerulean</span>) para ver o rumo no mapa.
+                Busque um local (ex.:{' '}
+                <span className="font-medium text-slate-700">{activeSampleQueries[0]}</span>,{' '}
+                <span className="font-medium text-slate-700">{activeSampleQueries[1]}</span> ou{' '}
+                <span className="font-medium text-slate-700">{activeSampleQueries[2]}</span>) para ver o rumo no mapa.
               </p>
             )}
 
@@ -1545,14 +1586,28 @@ export default function RoutesPokedexView({
                 {matchedMapNode
                   ? `Mostrar ${matchedMapNode.name} no mapa`
                   : isMapOpen
-                    ? 'Ocultar mapa de Kanto'
-                    : 'Abrir mapa de Kanto'}
+                    ? `Ocultar mapa de ${activeRegionName}`
+                    : `Abrir mapa de ${activeRegionName}`}
               </span>
             </button>
           </div>
 
-          {isMapOpen && (
+          {isMapOpen && isKantoMapAvailable && (
             <KantoMapPanel
+              activeGameId={activeGameId}
+              caughtPokemonIds={caughtPokemonIds}
+              trailNodeIds={activeMapPath.trail}
+              trailLabel={activeMapPath.trailLabel}
+              initialSelectedNodeId={activeMapPath.nodeId}
+              focusKey={`routes-${activeGameId}-${activeMapPath.nodeId}-${mapFocusNonce}`}
+              onClose={() => setIsMapOpen(false)}
+              onNavigateToChapter={onNavigateToChapter}
+            />
+          )}
+
+          {isMapOpen && regionMap && (
+            <RegionMapPanel
+              regionMap={regionMap}
               activeGameId={activeGameId}
               caughtPokemonIds={caughtPokemonIds}
               trailNodeIds={activeMapPath.trail}

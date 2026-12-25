@@ -22,11 +22,16 @@ import {
 import { useCollapsibleSections } from '@/hooks/useCollapsibleSections';
 import { useAppTheme } from '@/hooks/useAppTheme';
 import KantoMapPanel from '@/components/KantoMapPanel';
+import RegionMapPanel from '@/components/RegionMapPanel';
 import {
   KANTO_CHAPTER_SEQUENCES,
   getKantoChapterNumberFromId,
   isKantoMapGame,
 } from '@/data/kanto-map';
+import {
+  extractChapterNum,
+  getRegionMapForGame,
+} from '@/data/region-maps';
 import type { StaticImageData } from 'next/image';
 import badgesImg from '@/src/assets/images/kanto_badges_trophy_1796906128420.jpg';
 import boulderBadgeImg from '@/src/assets/images/badges/kanto/boulder.webp';
@@ -1193,6 +1198,8 @@ export default function WalkthroughView({
   );
 
   const isKantoMapAvailable = isKantoMapGame(activeGameId);
+  const regionMap = isKantoMapAvailable ? null : getRegionMapForGame(activeGameId);
+  const isMapAvailable = isKantoMapAvailable || regionMap !== null;
   const isRby = isRbyGame(activeGameId);
   const isGs = isGoldSilverGame(activeGameId);
   const isCrystal = isCrystalGame(activeGameId);
@@ -1608,7 +1615,7 @@ export default function WalkthroughView({
                       </button>
                     )}
 
-                  {isKantoMapAvailable && (
+                  {isMapAvailable && (
                     <button
                       type="button"
                       onClick={() => setIsMapOpen((prev) => !prev)}
@@ -1772,6 +1779,33 @@ export default function WalkthroughView({
                 KANTO_CHAPTER_SEQUENCES['01'];
               return (
                 <KantoMapPanel
+                  activeGameId={activeGameId}
+                  caughtPokemonIds={caughtPokemonIds}
+                  trailNodeIds={seq.trail}
+                  trailLabel={seq.trailLabel}
+                  initialSelectedNodeId={seq.focusNodeId}
+                  activeChapterId={chapter.id}
+                  focusKey={`walkthrough-${activeGameId}-${chapter.id}`}
+                  onClose={() => setIsMapOpen(false)}
+                  onNavigateToChapter={(targetId) => {
+                    onSelectChapter(targetId);
+                  }}
+                />
+              );
+            })()}
+
+          {regionMap &&
+            isMapOpen &&
+            (() => {
+              const chNum = extractChapterNum(chapter.id);
+              const seq = regionMap.getChapterSequence(
+                activeGameId,
+                chapter.id,
+                chNum
+              );
+              return (
+                <RegionMapPanel
+                  regionMap={regionMap}
                   activeGameId={activeGameId}
                   caughtPokemonIds={caughtPokemonIds}
                   trailNodeIds={seq.trail}
