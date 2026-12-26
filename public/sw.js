@@ -1,4 +1,4 @@
-const SW_VERSION = 'v10';
+const SW_VERSION = 'v11';
 const STATIC_CACHE = `platina-detonada-static-${SW_VERSION}`;
 const PAGE_CACHE = `platina-detonada-pages-${SW_VERSION}`;
 const ASSET_CACHE = `platina-detonada-assets-${SW_VERSION}`;

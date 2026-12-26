@@ -45,6 +45,7 @@ import {
   playEvolveSound,
   playStepCompleteSound,
   playUncheckSound,
+  setSoundEffectsMuted,
 } from '@/lib/sound-effects';
 import {
   AppThemeId,
@@ -181,6 +182,10 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
       document.documentElement.setAttribute('data-theme', progress.theme);
     }
   }, [progress.theme]);
+
+  useEffect(() => {
+    setSoundEffectsMuted(!progress.soundEffectsEnabled);
+  }, [progress.soundEffectsEnabled]);
 
   const [isSyncing, setIsSyncing] = useState(false);
   const [liveData, setLiveData] =
@@ -432,7 +437,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
             : [...prev.completedStepIds, stepId],
         };
       });
-      if (progress.soundEffectsEnabled) {
+      if (getStorageSnapshot().global.soundEffectsEnabled) {
         if (checked) {
           playStepCompleteSound();
         } else {
@@ -440,7 +445,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
         }
       }
     },
-    [progress.activeGameId, progress.soundEffectsEnabled]
+    [progress.activeGameId]
   );
 
   const toggleCaught = useCallback(
@@ -460,7 +465,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
             : prev.evolvedPokemonIds,
         };
       });
-      if (progress.soundEffectsEnabled) {
+      if (getStorageSnapshot().global.soundEffectsEnabled) {
         if (caught) {
           playCatchSound();
         } else {
@@ -468,7 +473,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
         }
       }
     },
-    [progress.activeGameId, progress.soundEffectsEnabled]
+    [progress.activeGameId]
   );
 
   const toggleEvolved = useCallback(
@@ -499,7 +504,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
           evolvedPokemonIds: [...prev.evolvedPokemonIds, pokemonId],
         };
       });
-      if (progress.soundEffectsEnabled) {
+      if (getStorageSnapshot().global.soundEffectsEnabled) {
         if (evolved) {
           playEvolveSound();
         } else {
@@ -507,7 +512,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
         }
       }
     },
-    [progress.activeGameId, progress.soundEffectsEnabled]
+    [progress.activeGameId]
   );
 
   const togglePokedexFamily = useCallback(
@@ -551,7 +556,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
           evolvedPokemonIds: nextEvolved,
         };
       });
-      if (progress.soundEffectsEnabled) {
+      if (getStorageSnapshot().global.soundEffectsEnabled) {
         if (markedComplete) {
           playEvolveSound();
         } else {
@@ -559,7 +564,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
         }
       }
     },
-    [progress.activeGameId, progress.soundEffectsEnabled]
+    [progress.activeGameId]
   );
 
   const toggleManualAchievement = useCallback(
@@ -685,6 +690,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const setSoundEffectsEnabled = useCallback((soundEffectsEnabled: boolean) => {
+    setSoundEffectsMuted(!soundEffectsEnabled);
     updateGlobalPreferences((prev) => ({ ...prev, soundEffectsEnabled }));
   }, []);
 
@@ -701,7 +707,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
           : [...prev.favoriteGameIds, cleanId];
         return { ...prev, favoriteGameIds };
       });
-      if (progress.soundEffectsEnabled) {
+      if (getStorageSnapshot().global.soundEffectsEnabled) {
         if (added) {
           playStepCompleteSound();
         } else {
@@ -709,7 +715,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
         }
       }
     },
-    [progress.soundEffectsEnabled]
+    []
   );
 
   const setTeamPokemonIds = useCallback(

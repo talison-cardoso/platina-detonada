@@ -738,9 +738,16 @@ export default function SettingsView() {
             <button
               type="button"
               onClick={() => {
+                if (!progress.soundEffectsEnabled) return;
                 playCatchSound();
               }}
-              className={tokens.controls.buttonOutline}
+              disabled={!progress.soundEffectsEnabled}
+              title={
+                progress.soundEffectsEnabled
+                  ? 'Reproduzir som de teste'
+                  : 'Ative os sons para testar'
+              }
+              className={`${tokens.controls.buttonOutline} disabled:opacity-45 disabled:cursor-not-allowed`}
             >
               Testar som
             </button>
