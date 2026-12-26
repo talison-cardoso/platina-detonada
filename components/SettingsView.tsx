@@ -12,6 +12,7 @@ import {
   CircleOff,
   Clock,
   Download,
+  Map as MapIcon,
   MonitorSmartphone,
   RefreshCw,
   RotateCcw,
@@ -133,6 +134,7 @@ export default function SettingsView() {
     setTypeBadgeDisplay,
     setCompactMode,
     setExpertMode,
+    setFloatingMapEnabled,
     setSoundEffectsEnabled,
     fetchRetroAchievements,
     isSyncing,
@@ -781,6 +783,45 @@ export default function SettingsView() {
               </span>
             </button>
           </div>
+        </div>
+
+        {/* Floating Map Button */}
+        <div
+          className={`flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between ${rowPad}`}
+        >
+          <div className="min-w-0 max-w-lg">
+            <h3 className={tokens.typography.rowTitle}>
+              Botão de mapa flutuante
+            </h3>
+            <p className={tokens.typography.rowDescription}>
+              Exibe um botão flutuante na aba Detonado para abrir apenas o mapa
+              da região sem precisar voltar ao topo da página.
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() =>
+              setFloatingMapEnabled(!progress.floatingMapEnabled)
+            }
+            aria-pressed={progress.floatingMapEnabled}
+            className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap self-start sm:self-auto shrink-0 ${
+              progress.floatingMapEnabled
+                ? tokens.controls.statusActive
+                : tokens.controls.statusInactive
+            }`}
+          >
+            <MapIcon
+              className={`h-3.5 w-3.5 ${
+                progress.floatingMapEnabled
+                  ? 'text-emerald-600'
+                  : 'text-slate-400'
+              }`}
+              aria-hidden="true"
+            />
+            <span>
+              {progress.floatingMapEnabled ? 'Ativado' : 'Desativado'}
+            </span>
+          </button>
         </div>
 
         {/* PokéAPI Sprite Settings */}

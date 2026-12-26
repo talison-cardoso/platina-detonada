@@ -259,6 +259,7 @@ export interface GlobalPreferencesState {
   compactMode: boolean;
   expertMode: boolean;
   soundEffectsEnabled: boolean;
+  floatingMapEnabled: boolean;
   favoriteGameIds: string[];
 }
 
@@ -299,6 +300,7 @@ export interface UserProgressState {
   compactMode: boolean;
   expertMode: boolean;
   soundEffectsEnabled: boolean;
+  floatingMapEnabled: boolean;
   favoriteGameIds: string[];
   notes: string;
 }

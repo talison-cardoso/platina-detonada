@@ -72,6 +72,7 @@ export function computeCoreSyncHash(
     favoriteGameIds: dedupeAndSortStrings(global.favoriteGameIds ?? []),
     raLivePolling: Boolean(global.raLivePolling),
     raUsername: (global.raUsername ?? '').trim(),
+    floatingMapEnabled: Boolean(global.floatingMapEnabled),
     showPokemonSprites: Boolean(global.showPokemonSprites),
     soundEffectsEnabled: Boolean(global.soundEffectsEnabled),
     spriteStyle: global.spriteStyle,

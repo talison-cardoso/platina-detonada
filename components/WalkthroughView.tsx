@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import { useCollapsibleSections } from '@/hooks/useCollapsibleSections';
 import { useAppTheme } from '@/hooks/useAppTheme';
+import FloatingMapButton from '@/components/FloatingMapButton';
 import KantoMapPanel from '@/components/KantoMapPanel';
 import RegionMapPanel from '@/components/RegionMapPanel';
 import {
@@ -175,6 +176,7 @@ interface WalkthroughViewProps {
   spriteStyle: SpriteStyle;
   compactMode?: boolean;
   expertMode?: boolean;
+  floatingMapEnabled?: boolean;
 }
 
 const STARTER_EXTRA_ADVICE: Record<StarterId, Record<string, string>> = {
@@ -1181,6 +1183,7 @@ export default function WalkthroughView({
   spriteStyle,
   compactMode = false,
   expertMode = false,
+  floatingMapEnabled = false,
 }: WalkthroughViewProps) {
   const { themeId, tokens } = useAppTheme();
   const isVibrant = themeId === 'vibrant';
@@ -1193,6 +1196,7 @@ export default function WalkthroughView({
   >('todos');
   const [isMapOpen, setIsMapOpen] = useState(false);
   const stepsCardRef = useRef<HTMLDivElement | null>(null);
+  const chapterNavRef = useRef<HTMLDivElement | null>(null);
   const { isOpen, setOpen, toggle, setAll } = useCollapsibleSections(
     !compactMode,
     `pokeplatina:ui-collapse:walkthrough:${activeGameId}`
@@ -1222,6 +1226,52 @@ export default function WalkthroughView({
   const prevChapter = chapterIndex > 0 ? chapters[chapterIndex - 1] : null;
   const nextChapter =
     chapterIndex < chapters.length - 1 ? chapters[chapterIndex + 1] : null;
+
+  const renderMapPanel = (minimal: boolean, onClose: () => void) => {
+    const focusKey = `walkthrough-${activeGameId}-${chapter.id}`;
+
+    if (isKantoMapAvailable) {
+      const chNum = getKantoChapterNumberFromId(chapter.id) ?? '01';
+      const seq =
+        KANTO_CHAPTER_SEQUENCES[chNum] ?? KANTO_CHAPTER_SEQUENCES['01'];
+      return (
+        <KantoMapPanel
+          activeGameId={activeGameId}
+          caughtPokemonIds={caughtPokemonIds}
+          trailNodeIds={seq.trail}
+          trailLabel={seq.trailLabel}
+          initialSelectedNodeId={seq.focusNodeId}
+          activeChapterId={chapter.id}
+          focusKey={focusKey}
+          minimal={minimal}
+          onClose={onClose}
+          onNavigateToChapter={onSelectChapter}
+        />
+      );
+    }
+
+    if (regionMap) {
+      const chNum = extractChapterNum(chapter.id);
+      const seq = regionMap.getChapterSequence(activeGameId, chapter.id, chNum);
+      return (
+        <RegionMapPanel
+          regionMap={regionMap}
+          activeGameId={activeGameId}
+          caughtPokemonIds={caughtPokemonIds}
+          trailNodeIds={seq.trail}
+          trailLabel={seq.trailLabel}
+          initialSelectedNodeId={seq.focusNodeId}
+          activeChapterId={chapter.id}
+          focusKey={focusKey}
+          minimal={minimal}
+          onClose={onClose}
+          onNavigateToChapter={onSelectChapter}
+        />
+      );
+    }
+
+    return null;
+  };
 
   const teamSpecies = resolveTeamSpeciesList(activeGameId, teamPokemonIds);
   const starterPokemonId = STARTER_POKEMON_IDS[starter] ?? 1;
@@ -1772,56 +1822,7 @@ export default function WalkthroughView({
             )}
           </div>
 
-          {isKantoMapAvailable &&
-            isMapOpen &&
-            (() => {
-              const chNum = getKantoChapterNumberFromId(chapter.id) ?? '01';
-              const seq =
-                KANTO_CHAPTER_SEQUENCES[chNum] ??
-                KANTO_CHAPTER_SEQUENCES['01'];
-              return (
-                <KantoMapPanel
-                  activeGameId={activeGameId}
-                  caughtPokemonIds={caughtPokemonIds}
-                  trailNodeIds={seq.trail}
-                  trailLabel={seq.trailLabel}
-                  initialSelectedNodeId={seq.focusNodeId}
-                  activeChapterId={chapter.id}
-                  focusKey={`walkthrough-${activeGameId}-${chapter.id}`}
-                  onClose={() => setIsMapOpen(false)}
-                  onNavigateToChapter={(targetId) => {
-                    onSelectChapter(targetId);
-                  }}
-                />
-              );
-            })()}
-
-          {regionMap &&
-            isMapOpen &&
-            (() => {
-              const chNum = extractChapterNum(chapter.id);
-              const seq = regionMap.getChapterSequence(
-                activeGameId,
-                chapter.id,
-                chNum
-              );
-              return (
-                <RegionMapPanel
-                  regionMap={regionMap}
-                  activeGameId={activeGameId}
-                  caughtPokemonIds={caughtPokemonIds}
-                  trailNodeIds={seq.trail}
-                  trailLabel={seq.trailLabel}
-                  initialSelectedNodeId={seq.focusNodeId}
-                  activeChapterId={chapter.id}
-                  focusKey={`walkthrough-${activeGameId}-${chapter.id}`}
-                  onClose={() => setIsMapOpen(false)}
-                  onNavigateToChapter={(targetId) => {
-                    onSelectChapter(targetId);
-                  }}
-                />
-              );
-            })()}
+          {isMapOpen && renderMapPanel(false, () => setIsMapOpen(false))}
 
           {/* Checklist Steps */}
           <div
@@ -3440,7 +3441,10 @@ export default function WalkthroughView({
           )}
 
           {/* Chapter Prev / Next Navigation */}
-          <div className="flex items-center justify-between gap-3 pt-1">
+          <div
+            ref={chapterNavRef}
+            className="flex items-center justify-between gap-3 pt-1"
+          >
             {prevChapter ? (
               <button
                 type="button"
@@ -3480,6 +3484,16 @@ export default function WalkthroughView({
           </div>
         </div>
       </div>
+
+      {floatingMapEnabled && isMapAvailable && (
+        <FloatingMapButton
+          regionName={
+            isKantoMapAvailable ? 'Kanto' : regionMap?.shortName ?? 'região'
+          }
+          avoidRef={chapterNavRef}
+          renderMap={(onClose) => renderMapPanel(true, onClose)}
+        />
+      )}
     </div>
   );
 }

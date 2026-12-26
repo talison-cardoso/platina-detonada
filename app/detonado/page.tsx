@@ -35,6 +35,7 @@ export default function DetonadoPage() {
         spriteStyle={progress.spriteStyle}
         compactMode={progress.compactMode}
         expertMode={progress.expertMode}
+        floatingMapEnabled={progress.floatingMapEnabled}
       />
     </JourneyGate>
   );

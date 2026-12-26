@@ -276,6 +276,7 @@ export const DEFAULT_GLOBAL_PREFERENCES: GlobalPreferencesState = {
   compactMode: false,
   expertMode: false,
   soundEffectsEnabled: true,
+  floatingMapEnabled: false,
   favoriteGameIds: [],
 };
 
@@ -301,6 +302,7 @@ export const DEFAULT_PROGRESS_STATE: UserProgressState = {
   compactMode: false,
   expertMode: false,
   soundEffectsEnabled: true,
+  floatingMapEnabled: false,
   favoriteGameIds: [],
   notes: '',
 };
@@ -359,6 +361,7 @@ export function sanitizeGlobalPreferences(rawObj: unknown): GlobalPreferencesSta
       typeof rawObj.soundEffectsEnabled === 'boolean'
         ? rawObj.soundEffectsEnabled
         : true,
+    floatingMapEnabled: Boolean(rawObj.floatingMapEnabled),
     favoriteGameIds: Array.isArray(rawObj.favoriteGameIds)
       ? Array.from(
           new Set(
@@ -527,6 +530,7 @@ function composeUserProgress(
       compactMode: global.compactMode,
       expertMode: global.expertMode,
       soundEffectsEnabled: global.soundEffectsEnabled,
+      floatingMapEnabled: global.floatingMapEnabled,
       favoriteGameIds: global.favoriteGameIds,
       notes: activeSave.notes,
     },
@@ -909,6 +913,7 @@ const RECOGNIZED_PROGRESS_KEYS = [
   'compactMode',
   'expertMode',
   'soundEffectsEnabled',
+  'floatingMapEnabled',
   'favoriteGameIds',
 ];
 

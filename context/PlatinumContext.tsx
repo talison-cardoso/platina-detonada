@@ -101,6 +101,7 @@ interface PlatinumContextValue {
   setCompactMode: (compact: boolean) => void;
   setExpertMode: (expert: boolean) => void;
   setSoundEffectsEnabled: (enabled: boolean) => void;
+  setFloatingMapEnabled: (enabled: boolean) => void;
   toggleFavoriteGame: (gameId: string) => void;
   setTeamPokemonIds: (teamIds: number[]) => void;
   setTeamSlot: (slotIndex: number, pokemonId: number | null) => void;
@@ -731,6 +732,10 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
   const setSoundEffectsEnabled = useCallback((soundEffectsEnabled: boolean) => {
     setSoundEffectsMuted(!soundEffectsEnabled);
     updateGlobalPreferences((prev) => ({ ...prev, soundEffectsEnabled }));
+  }, []);
+
+  const setFloatingMapEnabled = useCallback((floatingMapEnabled: boolean) => {
+    updateGlobalPreferences((prev) => ({ ...prev, floatingMapEnabled }));
   }, []);
 
   const toggleFavoriteGame = useCallback(
@@ -2710,6 +2715,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
         setCompactMode,
         setExpertMode,
         setSoundEffectsEnabled,
+        setFloatingMapEnabled,
         toggleFavoriteGame,
         setTeamPokemonIds,
         setTeamSlot,

@@ -30,6 +30,7 @@ interface RegionMapPanelProps {
   initialSelectedNodeId?: string;
   activeChapterId?: string;
   focusKey?: string;
+  minimal?: boolean;
   onClose: () => void;
   onNavigateToChapter?: (chapterId: string) => void;
 }
@@ -103,12 +104,13 @@ export default function RegionMapPanel({
   initialSelectedNodeId,
   activeChapterId,
   focusKey = 'default',
+  minimal = false,
   onClose,
   onNavigateToChapter,
 }: RegionMapPanelProps) {
   const { themeId, tokens } = useAppTheme();
   const isVibrant = themeId === 'vibrant';
-  const arrowMarkerId = `region-trail-arrow-${regionMap.id}`;
+  const arrowMarkerId = `region-trail-arrow-${regionMap.id}${minimal ? '-float' : ''}`;
 
   const kindLabels = useMemo(
     () => ({ ...DEFAULT_NODE_KIND_LABEL, ...regionMap.nodeKindLabels }),
@@ -236,22 +238,22 @@ export default function RegionMapPanel({
     visibleNodes[0];
 
   const chapters = useMemo(
-    () => getChaptersForGame(activeGameId),
-    [activeGameId]
+    () => (minimal ? [] : getChaptersForGame(activeGameId)),
+    [minimal, activeGameId]
   );
 
   const routeAreas = useMemo(
-    () => getRouteAreasForGame(activeGameId),
-    [activeGameId]
+    () => (minimal ? [] : getRouteAreasForGame(activeGameId)),
+    [minimal, activeGameId]
   );
 
   const caughtSet = useMemo(
-    () => new Set(caughtPokemonIds),
-    [caughtPokemonIds]
+    () => (minimal ? new Set<number>() : new Set(caughtPokemonIds)),
+    [minimal, caughtPokemonIds]
   );
 
   const selectedChapters = useMemo(() => {
-    if (!selectedNode) return [];
+    if (minimal || !selectedNode) return [];
     const ids = regionMap.getChapterIdsForNode(activeGameId, selectedNode);
     const seen = new Set<string>();
     const out: NonNullable<(typeof chapters)[number]>[] = [];
@@ -264,10 +266,10 @@ export default function RegionMapPanel({
       }
     }
     return out;
-  }, [selectedNode, regionMap, activeGameId, chapters]);
+  }, [minimal, selectedNode, regionMap, activeGameId, chapters]);
 
   const selectedCatches = useMemo(() => {
-    if (!selectedNode) return [];
+    if (minimal || !selectedNode) return [];
     const keywords = (selectedNode.locationKeywords ?? [selectedNode.name]).map(
       normalizeMapText
     );
@@ -331,7 +333,7 @@ export default function RegionMapPanel({
     }
 
     return results.slice(0, 8);
-  }, [selectedNode, routeAreas, selectedChapters, caughtSet]);
+  }, [minimal, selectedNode, routeAreas, selectedChapters, caughtSet]);
 
   const highlightInfo =
     selectedNode && regionMap.getHighlightForNode
@@ -367,25 +369,31 @@ export default function RegionMapPanel({
     >
       {/* Header */}
       <div
-        className={`flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between px-4 py-3.5 sm:px-5 ${tokens.surfaces.headerBand}`}
+        className={`flex ${
+          minimal
+            ? 'items-center justify-between gap-2 px-3.5 py-2.5'
+            : 'flex-col gap-3 sm:flex-row sm:items-center sm:justify-between px-4 py-3.5 sm:px-5'
+        } ${tokens.surfaces.headerBand}`}
       >
         <div className="min-w-0 space-y-0.5">
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 min-w-0">
             <Compass
               className="h-4 w-4 text-red-600 shrink-0"
               aria-hidden="true"
             />
-            <h2 className="font-display text-sm sm:text-base font-bold text-slate-900">
-              {panelTitle}
+            <h2 className="font-display text-sm sm:text-base font-bold text-slate-900 truncate">
+              {minimal ? regionMap.shortName : panelTitle}
             </h2>
           </div>
-          <p className="text-xs text-slate-600 leading-snug">
-            <span className="font-semibold text-slate-800">Rumo em foco:</span>{' '}
-            {trailSummaryText}
-          </p>
+          {!minimal && (
+            <p className="text-xs text-slate-600 leading-snug">
+              <span className="font-semibold text-slate-800">Rumo em foco:</span>{' '}
+              {trailSummaryText}
+            </p>
+          )}
         </div>
 
-        <div className="flex flex-wrap items-center gap-2 shrink-0">
+        <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 shrink-0">
           {trailNodeIds.length > 0 && (
             <div
               role="group"
@@ -396,19 +404,23 @@ export default function RegionMapPanel({
                 type="button"
                 onClick={() => setFocusTrailOnly(false)}
                 aria-pressed={!focusTrailOnly}
-                className={`rounded-full border border-transparent px-3 py-1 text-xs font-semibold transition-colors duration-150 whitespace-nowrap shrink-0 select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1 ${
+                className={`rounded-full border border-transparent ${
+                  minimal ? 'px-2.5 py-1 text-[11px]' : 'px-3 py-1 text-xs'
+                } font-semibold transition-colors duration-150 whitespace-nowrap shrink-0 select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1 ${
                   !focusTrailOnly
                     ? tokens.controls.segmentedActive
                     : tokens.controls.segmentedInactive
                 }`}
               >
-                Região toda
+                {minimal ? 'Todos' : 'Região toda'}
               </button>
               <button
                 type="button"
                 onClick={() => setFocusTrailOnly(true)}
                 aria-pressed={focusTrailOnly}
-                className={`rounded-full border border-transparent px-3 py-1 text-xs font-semibold transition-colors duration-150 whitespace-nowrap shrink-0 select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1 ${
+                className={`rounded-full border border-transparent ${
+                  minimal ? 'px-2.5 py-1 text-[11px]' : 'px-3 py-1 text-xs'
+                } font-semibold transition-colors duration-150 whitespace-nowrap shrink-0 select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1 ${
                   focusTrailOnly
                     ? tokens.controls.segmentedActive
                     : tokens.controls.segmentedInactive
@@ -422,22 +434,32 @@ export default function RegionMapPanel({
           <button
             type="button"
             onClick={onClose}
-            aria-label="Ocultar mapa"
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-950 transition-colors whitespace-nowrap shrink-0"
+            aria-label={minimal ? 'Fechar mapa' : 'Ocultar mapa'}
+            className={`inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white ${
+              minimal ? 'p-1.5' : 'px-3 py-1.5'
+            } text-xs font-semibold text-slate-700 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-950 transition-colors whitespace-nowrap shrink-0`}
           >
             <X className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Ocultar mapa</span>
+            {!minimal && <span>Ocultar mapa</span>}
           </button>
         </div>
       </div>
 
-      {/* Two-zone layout: SVG Canvas (~65%) + Inspector Deck (~35%) */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-        <div className="lg:col-span-8 bg-slate-50/75 p-3 sm:p-4 flex flex-col gap-2.5 lg:border-r lg:border-slate-200/80 border-b lg:border-b-0 border-slate-200/80">
+      {/* Two-zone layout in full mode; full-width SVG canvas in minimal mode */}
+      <div className={minimal ? '' : 'grid grid-cols-1 lg:grid-cols-12 items-stretch'}>
+        <div
+          className={
+            minimal
+              ? 'bg-slate-50/75 p-2.5 sm:p-3 flex flex-col gap-2'
+              : 'lg:col-span-8 bg-slate-50/75 p-3 sm:p-4 flex flex-col gap-2.5 lg:border-r lg:border-slate-200/80 border-b lg:border-b-0 border-slate-200/80'
+          }
+        >
           <div className="w-full overflow-x-auto rounded-xl border border-slate-200/90 bg-white">
             <svg
               viewBox={regionMap.viewBox}
-              className="block w-full min-w-[600px] h-auto select-none"
+              className={`block w-full ${
+                minimal ? 'min-w-[520px] max-h-[68vh]' : 'min-w-[600px]'
+              } h-auto select-none`}
               role="img"
               aria-label={`Diagrama esquemático de rotas da região de ${regionMap.shortName} destacando ${trailSummaryText}`}
             >
@@ -851,51 +873,74 @@ export default function RegionMapPanel({
             </svg>
           </div>
 
-          {/* Shape + line legend */}
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 px-1 text-[11px] text-slate-600">
-            <span className="inline-flex items-center gap-1.5">
-              <span
-                className="inline-block h-2.5 w-2.5 rounded-xs border border-amber-700 bg-amber-100"
-                aria-hidden="true"
-              />
-              {kindLabels.gym}
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span
-                className="inline-block h-2.5 w-2.5 rotate-45 border border-slate-600 bg-white"
-                aria-hidden="true"
-              />
-              Caverna / Especial
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span
-                className="inline-block h-2.5 w-2.5 rounded-full border-2 border-slate-600 bg-white"
-                aria-hidden="true"
-              />
-              Cidade / Rota
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span
-                className="inline-block h-0.5 w-4 bg-red-600"
-                aria-hidden="true"
-              />
-              Trajeto em foco
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span
-                className="inline-block h-0 w-4 border-t-2 border-dashed border-blue-500"
-                aria-hidden="true"
-              />
-              Água / Surf
-            </span>
-            <span className="inline-flex items-center gap-1 font-semibold text-slate-500">
-              N Norte · S Sul · L Leste · O Oeste
-            </span>
-          </div>
+          {minimal ? (
+            <div className="flex flex-wrap items-center justify-between gap-2 px-1 text-[11px] text-slate-600">
+              {selectedNode ? (
+                <span className="inline-flex items-center gap-1.5 min-w-0 truncate font-medium text-slate-800">
+                  <MapPin className="h-3 w-3 text-red-600 shrink-0" aria-hidden="true" />
+                  <span className="truncate">{selectedNode.name}</span>
+                  <span className="text-slate-400">·</span>
+                  <span className="text-slate-500 shrink-0">
+                    {kindLabels[selectedNode.kind]}
+                  </span>
+                </span>
+              ) : (
+                <span />
+              )}
+              <span className="inline-flex items-center gap-3 shrink-0 text-[10px] text-slate-500">
+                <span className="inline-flex items-center gap-1">
+                  <span className="inline-block h-0.5 w-3 bg-red-600" aria-hidden="true" />
+                  Trajeto
+                </span>
+                <span className="font-semibold">N · S · L · O</span>
+              </span>
+            </div>
+          ) : (
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 px-1 text-[11px] text-slate-600">
+              <span className="inline-flex items-center gap-1.5">
+                <span
+                  className="inline-block h-2.5 w-2.5 rounded-xs border border-amber-700 bg-amber-100"
+                  aria-hidden="true"
+                />
+                {kindLabels.gym}
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span
+                  className="inline-block h-2.5 w-2.5 rotate-45 border border-slate-600 bg-white"
+                  aria-hidden="true"
+                />
+                Caverna / Especial
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span
+                  className="inline-block h-2.5 w-2.5 rounded-full border-2 border-slate-600 bg-white"
+                  aria-hidden="true"
+                />
+                Cidade / Rota
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span
+                  className="inline-block h-0.5 w-4 bg-red-600"
+                  aria-hidden="true"
+                />
+                Trajeto em foco
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span
+                  className="inline-block h-0 w-4 border-t-2 border-dashed border-blue-500"
+                  aria-hidden="true"
+                />
+                Água / Surf
+              </span>
+              <span className="inline-flex items-center gap-1 font-semibold text-slate-500">
+                N Norte · S Sul · L Leste · O Oeste
+              </span>
+            </div>
+          )}
         </div>
 
         {/* Inspector Deck */}
-        {selectedNode && (
+        {!minimal && selectedNode && (
           <aside
             aria-label={`Detalhes de ${selectedNode.name}`}
             className="lg:col-span-4 p-4 sm:p-5 bg-white flex flex-col justify-between gap-4"
