@@ -114,6 +114,7 @@ interface PlatinumContextValue {
   liveData: LiveRetroAchievementsResponse | null;
   lastError: string | null;
   newlyUnlockedTitles: string[];
+  isOnline: boolean;
   cloudConfigured: boolean | null;
   cloudSessionRestoring: boolean;
   cloudRestoreIssue: CloudRestoreIssue | null;
@@ -160,6 +161,13 @@ interface PlatinumContextValue {
     confirmUsername: string
   ) => Promise<CloudActionResult>;
   signOutCloud: () => void;
+}
+
+const CLOUD_RETRY_BACKOFF_MS = [5000, 15000, 30000, 60000] as const;
+const CLOUD_MAX_AUTO_RETRIES = CLOUD_RETRY_BACKOFF_MS.length;
+
+function isBrowserOnline(): boolean {
+  return typeof navigator === 'undefined' ? true : navigator.onLine !== false;
 }
 
 const PlatinumContext = createContext<PlatinumContextValue | null>(null);
@@ -221,8 +229,39 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
   const lastKeepaliveFlushKeyRef = useRef<string | null>(null);
   const reconcilingCloudRef = useRef<boolean>(false);
   const cloudRestoreInFlightRef = useRef<boolean>(false);
+  const [isOnline, setIsOnline] = useState(true);
+  const cloudRetryCountRef = useRef<number>(0);
+  const cloudRetryTimerRef = useRef<number | null>(null);
+  const pushSnapshotToCloudRef = useRef<
+    | ((
+        token: string,
+        global: GlobalPreferencesState,
+        saves: Record<string, GameSaveState>,
+        options?: {
+          forceOverwrite?: boolean;
+          keepalive?: boolean;
+          backgroundRetry?: boolean;
+          expectedVersionOverride?: number;
+          preferLocalGlobal?: boolean;
+          usernameOverride?: string;
+        }
+      ) => Promise<boolean>)
+    | null
+  >(null);
   const lastCloudFocusCheckRef = useRef<number>(0);
   const lastBadgePrefChangedAtRef = useRef<number>(0);
+
+  const clearCloudRetryTimer = useCallback(() => {
+    if (cloudRetryTimerRef.current !== null && typeof window !== 'undefined') {
+      window.clearTimeout(cloudRetryTimerRef.current);
+      cloudRetryTimerRef.current = null;
+    }
+  }, []);
+
+  const resetCloudRetryState = useCallback(() => {
+    cloudRetryCountRef.current = 0;
+    clearCloudRetryTimer();
+  }, [clearCloudRetryTimer]);
   const refreshPromiseRef = useRef<
     Promise<
       | {
@@ -1002,11 +1041,53 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
       options?: {
         forceOverwrite?: boolean;
         keepalive?: boolean;
+        backgroundRetry?: boolean;
         expectedVersionOverride?: number;
         preferLocalGlobal?: boolean;
         usernameOverride?: string;
       }
     ): Promise<boolean> => {
+      const scheduleRetryIfAllowed = (selfInvoke: () => void): boolean => {
+        if (!isBrowserOnline()) {
+          setIsOnline(false);
+          clearCloudRetryTimer();
+          return false;
+        }
+        if (cloudRetryCountRef.current >= CLOUD_MAX_AUTO_RETRIES) {
+          clearCloudRetryTimer();
+          return false;
+        }
+        const delayMs = CLOUD_RETRY_BACKOFF_MS[cloudRetryCountRef.current];
+        cloudRetryCountRef.current += 1;
+        clearCloudRetryTimer();
+        if (typeof window !== 'undefined') {
+          cloudRetryTimerRef.current = window.setTimeout(() => {
+            cloudRetryTimerRef.current = null;
+            if (
+              !isBrowserOnline() ||
+              !cloudUserRef.current ||
+              !cloudTokenRef.current ||
+              cloudSyncInFlightRef.current
+            ) {
+              return;
+            }
+            selfInvoke();
+          }, delayMs);
+        }
+        return true;
+      };
+
+      if (!isBrowserOnline()) {
+        setIsOnline(false);
+        clearCloudRetryTimer();
+        if (!options?.keepalive) {
+          setCloudError(
+            'Você está offline. As alterações estão salvas localmente e serão enviadas quando a conexão voltar.'
+          );
+        }
+        return false;
+      }
+
       const forceOverwrite = options?.forceOverwrite === true;
       const activeUsername =
         options?.usernameOverride ?? cloudUserRef.current?.username ?? '';
@@ -1079,8 +1160,11 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
         if (options?.keepalive) {
           lastKeepaliveFlushKeyRef.current = flushKey;
         }
-        setCloudSyncStatus('syncing');
-        setCloudError(null);
+        // Keep the current error alert steady during quiet background retries to avoid UI flicker
+        if (!options?.keepalive && !options?.backgroundRetry) {
+          setCloudSyncStatus('syncing');
+          setCloudError(null);
+        }
 
         let curToken = token;
         let curGlobal = global;
@@ -1136,23 +1220,44 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
               }
             }
 
-            const data = (await res.json()) as {
+            let data: {
               ok?: boolean;
               syncVersion?: number;
               updatedAt?: string;
               code?: string;
               cloudData?: CloudSyncPayload | null;
               error?: string;
-            };
+            } = {};
+            try {
+              data = (await res.json()) as typeof data;
+            } catch {
+              data = {};
+            }
 
             if (res.status === 401) {
               if (transientRefreshFailure) {
+                const retryScheduled = !options?.keepalive
+                  ? scheduleRetryIfAllowed(() => {
+                      const latestToken = cloudTokenRef.current;
+                      if (!latestToken || !pushSnapshotToCloudRef.current) return;
+                      const snap = getStorageSnapshot();
+                      void pushSnapshotToCloudRef.current(
+                        latestToken,
+                        snap.global,
+                        snap.savesByGameId,
+                        { backgroundRetry: true }
+                      );
+                    })
+                  : false;
                 setCloudSyncStatus('error');
                 setCloudError(
-                  'Não foi possível renovar sua sessão agora. Verifique sua conexão e tente novamente.'
+                  retryScheduled
+                    ? 'Falha temporária ao renovar sua sessão. Nova tentativa automática agendada.'
+                    : 'Não foi possível renovar sua sessão agora. Verifique sua conexão e tente novamente.'
                 );
                 return false;
               }
+              resetCloudRetryState();
               cloudTokenRef.current = null;
               cloudUserRef.current = null;
               setCloudUser(null);
@@ -1249,10 +1354,33 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
             }
 
             if (!res.ok || !data.ok) {
-              setCloudSyncStatus('error');
-              setCloudError(
-                data.error ?? 'Não foi possível enviar o progresso para a nuvem.'
-              );
+              const isRetryableStatus = res.status >= 500 || res.status === 429;
+              if (isRetryableStatus && !options?.keepalive) {
+                const retryScheduled = scheduleRetryIfAllowed(() => {
+                  const latestToken = cloudTokenRef.current;
+                  if (!latestToken || !pushSnapshotToCloudRef.current) return;
+                  const snap = getStorageSnapshot();
+                  void pushSnapshotToCloudRef.current(
+                    latestToken,
+                    snap.global,
+                    snap.savesByGameId,
+                    { backgroundRetry: true }
+                  );
+                });
+                setCloudSyncStatus('error');
+                setCloudError(
+                  data.error ??
+                    (retryScheduled
+                      ? 'Não foi possível enviar o progresso agora. Nova tentativa automática agendada.'
+                      : 'Não foi possível conectar à nuvem após várias tentativas. Suas alterações seguem salvas localmente.')
+                );
+              } else {
+                resetCloudRetryState();
+                setCloudSyncStatus('error');
+                setCloudError(
+                  data.error ?? 'Não foi possível enviar o progresso para a nuvem.'
+                );
+              }
               return false;
             }
 
@@ -1269,7 +1397,9 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
             );
             const editedWhileInFlight = afterCoreHash !== curSentCoreHash;
 
+            resetCloudRetryState();
             setCloudConflictData(null);
+            setCloudError(null);
             persistSyncedCloudMeta(
               activeUsername,
               newVersion,
@@ -1283,9 +1413,35 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
           }
           return false;
         } catch {
+          if (!isBrowserOnline()) {
+            setIsOnline(false);
+            clearCloudRetryTimer();
+            if (!options?.keepalive) {
+              setCloudSyncStatus('idle');
+              setCloudError(
+                'Você está offline. As alterações estão salvas localmente e serão enviadas quando a conexão voltar.'
+              );
+            }
+            return false;
+          }
           if (!options?.keepalive) {
+            const retryScheduled = scheduleRetryIfAllowed(() => {
+              const latestToken = cloudTokenRef.current;
+              if (!latestToken || !pushSnapshotToCloudRef.current) return;
+              const snap = getStorageSnapshot();
+              void pushSnapshotToCloudRef.current(
+                latestToken,
+                snap.global,
+                snap.savesByGameId,
+                { backgroundRetry: true }
+              );
+            });
             setCloudSyncStatus('error');
-            setCloudError('Falha de rede ao sincronizar com a nuvem.');
+            setCloudError(
+              retryScheduled
+                ? 'Falha de rede ao sincronizar com a nuvem. Nova tentativa automática agendada.'
+                : 'Não foi possível conectar à nuvem após várias tentativas. Suas alterações seguem salvas localmente.'
+            );
           }
           return false;
         } finally {
@@ -1301,12 +1457,18 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
     },
     [
       applyCloudPayloadLocally,
+      clearCloudRetryTimer,
       persistSyncedCloudMeta,
       requestCloudRefreshDetailed,
+      resetCloudRetryState,
       runAutoMergeLocally,
       setSyncedVersion,
     ]
   );
+
+  useEffect(() => {
+    pushSnapshotToCloudRef.current = pushSnapshotToCloud;
+  }, [pushSnapshotToCloud]);
 
   const reconcileAuthenticatedSession = useCallback(
     async (
@@ -1874,6 +2036,15 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
   );
 
   const syncCloudNow = useCallback(async () => {
+    if (!isBrowserOnline()) {
+      setIsOnline(false);
+      clearCloudRetryTimer();
+      setCloudError(
+        'Você está offline. As alterações estão salvas localmente e serão enviadas quando a conexão voltar.'
+      );
+      return;
+    }
+    resetCloudRetryState();
     let token = cloudTokenRef.current;
     if (!token) {
       token = (await requestCloudRefresh())?.token ?? null;
@@ -1885,9 +2056,18 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
       localSnap.global,
       localSnap.savesByGameId
     );
-  }, [pushSnapshotToCloud, requestCloudRefresh]);
+  }, [clearCloudRetryTimer, pushSnapshotToCloud, requestCloudRefresh, resetCloudRetryState]);
 
   const pullCloudNow = useCallback(async (): Promise<void> => {
+    if (!isBrowserOnline()) {
+      setIsOnline(false);
+      clearCloudRetryTimer();
+      setCloudError(
+        'Você está offline. Conecte-se à internet para baixar da nuvem.'
+      );
+      return;
+    }
+    resetCloudRetryState();
     setCloudSyncStatus('syncing');
     setCloudError(null);
 
@@ -1936,10 +2116,16 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
       setCloudSyncStatus('error');
       setCloudError('Falha de rede ao baixar dados da nuvem.');
     }
-  }, [applyCloudPayloadLocally, callAuthenticatedCloudFetch]);
+  }, [
+    applyCloudPayloadLocally,
+    callAuthenticatedCloudFetch,
+    clearCloudRetryTimer,
+    resetCloudRetryState,
+  ]);
 
   const clearCloudClientState = useCallback(
     (options?: { broadcast?: boolean }) => {
+      resetCloudRetryState();
       cloudTokenRef.current = null;
       cloudUserRef.current = null;
       lastSyncedCoreHashRef.current = null;
@@ -1953,7 +2139,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
       setPendingRecoveryCode(null);
       setCloudSyncStatus('idle');
     },
-    [setSyncedVersion]
+    [resetCloudRetryState, setSyncedVersion]
   );
 
   const listCloudSessions = useCallback(async () => {
@@ -2284,6 +2470,63 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
     });
   }, [clearCloudClientState, setSyncedVersion]);
 
+  // Track browser online/offline status and cleanly resume pending cloud sync once reconnected
+  useEffect(() => {
+    const syncNetworkState = () => {
+      const online = isBrowserOnline();
+      setIsOnline(online);
+      if (!online) {
+        clearCloudRetryTimer();
+      }
+    };
+
+    syncNetworkState();
+
+    const handleOnline = () => {
+      setIsOnline(true);
+      resetCloudRetryState();
+
+      const token = cloudTokenRef.current;
+      const activeUserNorm = cloudUserRef.current?.username.trim().toLowerCase();
+      if (!token || !activeUserNorm) {
+        setCloudError(null);
+        return;
+      }
+
+      const persistedMeta = readCloudSyncMeta();
+      const sameUserMeta =
+        persistedMeta && persistedMeta.usernameNormalized === activeUserNorm
+          ? persistedMeta
+          : null;
+      const snap = getStorageSnapshot();
+      const currentCoreHash = computeCoreSyncHash(snap.global, snap.savesByGameId);
+      const hasPending =
+        Boolean(sameUserMeta?.pendingMutation) ||
+        !sameUserMeta ||
+        currentCoreHash !== sameUserMeta.lastSyncedCoreHash;
+
+      setCloudError(null);
+      if (hasPending) {
+        void pushSnapshotToCloud(token, snap.global, snap.savesByGameId);
+      } else {
+        setCloudSyncStatus((prev) => (prev === 'error' ? 'synced' : prev));
+      }
+    };
+
+    const handleOffline = () => {
+      setIsOnline(false);
+      clearCloudRetryTimer();
+    };
+
+    window.addEventListener('online', handleOnline);
+    window.addEventListener('offline', handleOffline);
+    return () => {
+      window.removeEventListener('online', handleOnline);
+      window.removeEventListener('offline', handleOffline);
+      clearCloudRetryTimer();
+    };
+  }, [clearCloudRetryTimer, pushSnapshotToCloud, resetCloudRetryState]);
+
   // Fast coalesced auto-sync (250ms) + immediate pagehide/visibility-hidden keepalive flush
   useEffect(() => {
     if (
@@ -2292,7 +2535,10 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
       reconcilingCloudRef.current ||
       !cloudUser ||
       !cloudTokenRef.current ||
-      cloudSyncStatus === 'conflict'
+      !isOnline ||
+      cloudSyncStatus === 'conflict' ||
+      cloudSyncStatus === 'error' ||
+      cloudSyncStatus === 'syncing'
     ) {
       return;
     }
@@ -2326,11 +2572,12 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
 
     const timer = window.setTimeout(() => {
       const token = cloudTokenRef.current;
-      if (!token) return;
+      if (!token || !isBrowserOnline()) return;
       void pushSnapshotToCloud(token, globalPreferences, savesByGameId);
     }, delayMs);
 
     const flushOnLeave = () => {
+      if (!isBrowserOnline()) return;
       const token = cloudTokenRef.current;
       if (!token || !cloudUserRef.current) return;
       const latestSnap = getStorageSnapshot();
@@ -2369,6 +2616,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
     };
   }, [
     isHydrated,
+    isOnline,
     cloudSessionRestoring,
     cloudUser,
     cloudSyncStatus,
@@ -2472,6 +2720,7 @@ export function PlatinumProvider({ children }: { children: React.ReactNode }) {
         liveData: activeLiveData,
         lastError,
         newlyUnlockedTitles,
+        isOnline,
         cloudConfigured,
         cloudSessionRestoring,
         cloudRestoreIssue,

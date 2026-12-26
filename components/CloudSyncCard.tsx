@@ -19,6 +19,7 @@ import {
   ShieldCheck,
   Smartphone,
   Trash2,
+  WifiOff,
   X,
 } from 'lucide-react';
 import { formatCloudSyncTimestamp } from '@/lib/cloud-sync-state';
@@ -51,6 +52,7 @@ export default function CloudSyncCard({
   rowPad,
 }: CloudSyncCardProps) {
   const {
+    isOnline,
     savesByGameId,
     cloudConfigured,
     cloudSessionRestoring,
@@ -465,7 +467,9 @@ export default function CloudSyncCard({
   );
 
   const collapsedSummary = cloudUser
-    ? cloudSyncStatus === 'conflict'
+    ? !isOnline
+      ? `${connectedParts.join(' · ')} · Offline${syncTimeInfo ? ` (última ${syncTimeInfo.label})` : ''}`
+      : cloudSyncStatus === 'conflict'
       ? `${cloudUser.username} · ${versionPart} · Conflito detectado — escolha como mesclar`
       : cloudSyncStatus === 'error'
       ? `${connectedParts.join(' · ')} · Falha na última sincronização`
@@ -921,7 +925,19 @@ export default function CloudSyncCard({
                       }
                       className="mt-0.5 text-[11px] text-slate-600 tabular-nums"
                     >
-                      {cloudSyncStatus === 'syncing'
+                      {!isOnline ? (
+                        <>
+                          <span>
+                            {syncTimeInfo
+                              ? `${[versionPart, savesLabel].filter(Boolean).join(' · ')} · Sincronizado ${syncTimeInfo.label}`
+                              : `${[versionPart, savesLabel].filter(Boolean).join(' · ')} · Alterações salvas localmente`}
+                          </span>
+                          <span className="ml-1.5 inline-flex items-center gap-1 rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-amber-900 border border-amber-200 align-middle">
+                            <WifiOff className="h-2.5 w-2.5" aria-hidden="true" />
+                            Offline
+                          </span>
+                        </>
+                      ) : cloudSyncStatus === 'syncing'
                         ? `${[versionPart, savesLabel].filter(Boolean).join(' · ')} · Sincronizando alterações com o MongoDB Atlas...`
                         : cloudSyncStatus === 'conflict'
                         ? `${[versionPart, savesLabel].filter(Boolean).join(' · ')} · Conflito detectado · Auto-sync pausado até sua escolha.`
@@ -1053,7 +1069,11 @@ export default function CloudSyncCard({
                         <CloudUpload className="h-3.5 w-3.5" aria-hidden="true" />
                       )}
                       <span>
-                        {isBusy ? 'Sincronizando...' : 'Enviar para nuvem'}
+                        {isBusy
+                          ? 'Sincronizando...'
+                          : cloudSyncStatus === 'error' && isOnline
+                          ? 'Tentar novamente'
+                          : 'Enviar para nuvem'}
                       </span>
                     </button>
 
@@ -1072,18 +1092,41 @@ export default function CloudSyncCard({
                   </div>
                 )}
 
-                {activeError && cloudSyncStatus !== 'conflict' && (
+                {!isOnline && (
                   <p
-                    role="alert"
-                    className="inline-flex items-start gap-2 text-xs font-medium text-red-700"
+                    role="status"
+                    className={`inline-flex items-start gap-2 rounded-lg px-3 py-2 text-xs font-medium ${
+                      isVibrant
+                        ? 'border-2 border-amber-600 bg-amber-50 text-amber-950'
+                        : 'border border-amber-200 bg-amber-50 text-amber-900'
+                    }`}
                   >
-                    <AlertTriangle
-                      className="h-4 w-4 shrink-0 mt-0.5"
+                    <WifiOff
+                      className="h-4 w-4 shrink-0 mt-0.5 text-amber-700"
                       aria-hidden="true"
                     />
-                    <span>{activeError}</span>
+                    <span>
+                      Você está offline. Suas alterações estão salvas neste
+                      dispositivo e serão sincronizadas quando a conexão voltar.
+                    </span>
                   </p>
                 )}
+
+                {(isOnline ? activeError : localValidationError) &&
+                  cloudSyncStatus !== 'conflict' && (
+                    <p
+                      role="alert"
+                      className="inline-flex items-start gap-2 text-xs font-medium text-red-700"
+                    >
+                      <AlertTriangle
+                        className="h-4 w-4 shrink-0 mt-0.5"
+                        aria-hidden="true"
+                      />
+                      <span>
+                        {isOnline ? activeError : localValidationError}
+                      </span>
+                    </p>
+                  )}
               </div>
             )}
           </div>

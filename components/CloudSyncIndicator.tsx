@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { AlertTriangle, Check, Cloud, RefreshCw } from 'lucide-react';
+import { AlertTriangle, Check, Cloud, RefreshCw, WifiOff } from 'lucide-react';
 import { usePlatinum } from '@/context/PlatinumContext';
 import { useAppTheme } from '@/hooks/useAppTheme';
 import { formatCloudSyncTimestamp } from '@/lib/cloud-sync-state';
@@ -14,11 +14,13 @@ export default function CloudSyncIndicator({
   variant = 'inline',
 }: CloudSyncIndicatorProps) {
   const {
+    isOnline,
     cloudConfigured,
     cloudUser,
     cloudSyncStatus,
     cloudSyncVersion,
     cloudLastSyncedAt,
+    cloudError,
   } = usePlatinum();
   const { themeId, tokens } = useAppTheme();
   const isVibrant = themeId === 'vibrant';
@@ -26,6 +28,8 @@ export default function CloudSyncIndicator({
   if (!cloudConfigured) return null;
 
   if (variant === 'alert') {
+    if (!cloudUser || !isOnline) return null;
+
     if (cloudSyncStatus !== 'conflict' && cloudSyncStatus !== 'error') {
       return null;
     }
@@ -54,7 +58,8 @@ export default function CloudSyncIndicator({
             <span>
               {isConflict
                 ? 'Encontramos uma versão mais recente do seu save na nuvem.'
-                : 'Não foi possível sincronizar com a nuvem no momento.'}
+                : cloudError ??
+                  'Não foi possível sincronizar com a nuvem no momento.'}
             </span>
           </span>
           <Link
@@ -78,7 +83,12 @@ export default function CloudSyncIndicator({
   let iconClass = 'text-slate-500';
   let spin = false;
 
-  if (cloudSyncStatus === 'syncing') {
+  if (!isOnline) {
+    label = syncTimeInfo ? `Nuvem · ${syncTimeInfo.shortLabel}` : 'Nuvem';
+    statusClass = 'text-amber-900 hover:text-amber-950';
+    Icon = WifiOff;
+    iconClass = 'text-amber-700';
+  } else if (cloudSyncStatus === 'syncing') {
     label = 'Sincronizando...';
     statusClass = 'text-blue-700 hover:text-blue-900';
     Icon = RefreshCw;
@@ -101,7 +111,11 @@ export default function CloudSyncIndicator({
     iconClass = 'text-red-700';
   }
 
-  const tooltip = syncTimeInfo
+  const tooltip = !isOnline
+    ? syncTimeInfo
+      ? `${cloudUser.username} · Offline · Última sincronização em ${syncTimeInfo.fullLabel}`
+      : `${cloudUser.username} · Offline · Alterações salvas localmente`
+    : syncTimeInfo
     ? `${cloudUser.username} · v${cloudSyncVersion} · Sincronizado em ${syncTimeInfo.fullLabel}`
     : `${cloudUser.username} · v${cloudSyncVersion}`;
 
@@ -109,7 +123,7 @@ export default function CloudSyncIndicator({
     <Link
       href="/settings#nuvem"
       title={tooltip}
-      aria-label={`Status da sincronização: ${label}. Abrir ajustes de nuvem.`}
+      aria-label={`Status da sincronização: ${label}${!isOnline ? ' (offline)' : ''}. Abrir ajustes de nuvem.`}
       className={`inline-flex items-center justify-center gap-1.5 whitespace-nowrap shrink-0 tabular-nums transition-colors select-none outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600/70 focus-visible:ring-offset-1 ${tokens.progressStrip.metricPill} ${statusClass}`}
     >
       <Icon
@@ -119,6 +133,11 @@ export default function CloudSyncIndicator({
       <span aria-live="polite" className="font-medium">
         {label}
       </span>
+      {!isOnline && (
+        <span className="rounded bg-amber-100 px-1 py-0.5 text-[10px] font-semibold leading-none text-amber-900 border border-amber-200/80">
+          Offline
+        </span>
+      )}
     </Link>
   );
 }
