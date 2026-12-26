@@ -140,12 +140,29 @@ export function usePWAInstall() {
             });
 
             registration.update().catch(() => {});
+
+            if (!isDevHost && navigator.onLine !== false) {
+              swRef?.ready
+                .then((readyReg) => {
+                  readyReg.active?.postMessage({ type: 'WARM_OFFLINE_ROUTES' });
+                })
+                .catch(() => {});
+            }
           })
           .catch((err) => console.warn('Falha ao registrar Service Worker:', err));
       }
     } catch {
       // Ignore Service Worker SecurityError in restricted/sandboxed contexts
     }
+
+    const handleOnlineWarmup = () => {
+      if (isDevHost || !swRef) return;
+      swRef.ready
+        .then((readyReg) => {
+          readyReg.active?.postMessage({ type: 'WARM_OFFLINE_ROUTES' });
+        })
+        .catch(() => {});
+    };
 
     const handleBeforeInstallPrompt = (e: Event) => {
       e.preventDefault();
@@ -157,6 +174,7 @@ export function usePWAInstall() {
       setDeferredPrompt(null);
     };
 
+    window.addEventListener('online', handleOnlineWarmup);
     window.addEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
     window.addEventListener('appinstalled', handleAppInstalled);
 
@@ -168,6 +186,7 @@ export function usePWAInstall() {
           // Ignore teardown errors
         }
       }
+      window.removeEventListener('online', handleOnlineWarmup);
       window.removeEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
       window.removeEventListener('appinstalled', handleAppInstalled);
     };

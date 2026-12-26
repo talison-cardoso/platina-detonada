@@ -54,37 +54,41 @@ if (buildResult.status !== 0) {
   process.exit(buildResult.status ?? 1);
 }
 
-if (!fs.existsSync(standaloneDir)) {
-  console.log('[build-prod] .next/standalone not found; skipping asset copy.');
-  process.exit(0);
+const standaloneServer = path.join(standaloneDir, 'server.js');
+const staticDir = path.join(root, '.next', 'static');
+const publicDir = path.join(root, 'public');
+
+const requiredPaths = [
+  { label: '.next/standalone', target: standaloneDir },
+  { label: '.next/standalone/server.js', target: standaloneServer },
+  { label: '.next/static', target: staticDir },
+  { label: 'public', target: publicDir },
+];
+
+for (const { label, target } of requiredPaths) {
+  if (!fs.existsSync(target)) {
+    console.error(`[build-prod] Missing required build path: ${label}`);
+    process.exit(1);
+  }
 }
 
 const copies = [
   {
     label: '.next/static',
-    src: path.join(root, '.next', 'static'),
+    src: staticDir,
     dest: path.join(standaloneDir, '.next', 'static'),
   },
   {
     label: 'public',
-    src: path.join(root, 'public'),
+    src: publicDir,
     dest: path.join(standaloneDir, 'public'),
   },
 ];
 
 for (const { label, src, dest } of copies) {
-  if (!fs.existsSync(src)) {
-    console.warn(`[build-prod] Source missing, skipped: ${label}`);
-    continue;
-  }
   fs.rmSync(dest, { recursive: true, force: true });
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   fs.cpSync(src, dest, { recursive: true });
   console.log(`[build-prod] Copied ${label} -> ${path.relative(root, dest)}`);
 }
 
-const standaloneServer = path.join(standaloneDir, 'server.js');
-if (!fs.existsSync(standaloneServer)) {
-  console.error('[build-prod] Missing .next/standalone/server.js after build.');
-  process.exit(1);
-}

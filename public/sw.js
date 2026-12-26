@@ -1,4 +1,4 @@
-const SW_VERSION = 'v11';
+const SW_VERSION = 'v12';
 const STATIC_CACHE = `platina-detonada-static-${SW_VERSION}`;
 const PAGE_CACHE = `platina-detonada-pages-${SW_VERSION}`;
 const ASSET_CACHE = `platina-detonada-assets-${SW_VERSION}`;
@@ -9,8 +9,15 @@ const IS_DEV_HOST =
   self.location.hostname === '127.0.0.1' ||
   self.location.hostname.startsWith('ais-dev-');
 
-// Never precache '/' HTML so deployments never serve stale HTML referencing
-// deleted Next.js CSS/JS chunk hashes.
+const APP_ROUTES = [
+  '/',
+  '/detonado',
+  '/rotas',
+  '/conquistas',
+  '/guia',
+  '/settings',
+];
+
 const PRECACHE_ASSETS = [
   '/manifest.webmanifest',
   '/icons/icon.svg',
@@ -20,6 +27,13 @@ const PRECACHE_ASSETS = [
   '/icons/icon-maskable-512x512.png',
   '/icons/apple-touch-icon.png',
 ];
+
+let warmingPromise = null;
+
+function normalizeRoutePath(pathname) {
+  if (!pathname || pathname === '/') return '/';
+  return pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+}
 
 function isValidAssetResponse(url, response) {
   if (!response || !response.ok) return false;
@@ -38,6 +52,119 @@ function isValidAssetResponse(url, response) {
   return true;
 }
 
+function extractStaticAssetUrls(html) {
+  const normalized = html.replace(/\\\//g, '/');
+  const matches = normalized.match(/\/_next\/static\/[A-Za-z0-9._\-/%]+/g) || [];
+  const urls = new Set();
+
+  for (const raw of matches) {
+    const clean = raw.replace(/[),;]+$/, '');
+    if (
+      !clean ||
+      clean.endsWith('/') ||
+      clean.includes('..') ||
+      !/\.(?:js|mjs|css|woff2?|ttf|otf|svg|png|jpg|jpeg|webp)$/i.test(clean)
+    ) {
+      continue;
+    }
+    urls.add(clean);
+  }
+
+  return urls;
+}
+
+async function warmOfflineRoutes() {
+  if (IS_DEV_HOST) return;
+  if (warmingPromise) return warmingPromise;
+
+  warmingPromise = (async () => {
+    try {
+      const [pageCache, staticCache] = await Promise.all([
+        caches.open(PAGE_CACHE),
+        caches.open(STATIC_CACHE),
+      ]);
+      const discoveredAssets = new Set();
+
+      await Promise.all(
+        APP_ROUTES.map(async (route) => {
+          try {
+            const response = await fetch(route, { cache: 'no-cache' });
+            const contentType = response.headers.get('content-type') || '';
+            if (!response.ok || !contentType.includes('text/html')) return;
+
+            const htmlClone = response.clone();
+            await pageCache.put(route, response.clone());
+            const html = await htmlClone.text();
+            for (const assetUrl of extractStaticAssetUrls(html)) {
+              discoveredAssets.add(assetUrl);
+            }
+          } catch {
+            // Skip individual route errors cleanly so remaining routes still warm
+          }
+        })
+      );
+
+      await Promise.all(
+        Array.from(discoveredAssets).map(async (assetPath) => {
+          try {
+            const existing = await staticCache.match(assetPath);
+            if (existing) return;
+
+            const assetRes = await fetch(assetPath);
+            const assetUrl = new URL(assetPath, self.location.origin);
+            if (isValidAssetResponse(assetUrl, assetRes)) {
+              await staticCache.put(assetPath, assetRes);
+            }
+          } catch {
+            // Skip individual asset errors cleanly
+          }
+        })
+      );
+    } finally {
+      warmingPromise = null;
+    }
+  })();
+
+  return warmingPromise;
+}
+
+function buildOfflineFallbackResponse(routeKey) {
+  return new Response(
+    `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Platina Detonada — Offline</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0f172a; margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+    .card { max-width: 420px; width: 100%; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; text-align: center; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06); }
+    h1 { font-size: 18px; margin: 0 0 8px; }
+    p { font-size: 13px; color: #475569; line-height: 1.5; margin: 0 0 20px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+    a, button { font-size: 13px; font-weight: 600; padding: 9px 14px; border-radius: 10px; text-decoration: none; cursor: pointer; border: 1px solid #cbd5e1; background: #fff; color: #0f172a; }
+    .primary { background: #dc2626; border-color: #dc2626; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Página indisponível offline</h1>
+    <p>A rota <strong>${routeKey.replace(/[<>&"']/g, '')}</strong> ainda não foi salva neste dispositivo para uso sem internet. Abra-a uma vez conectado para deixá-la disponível offline.</p>
+    <div class="actions">
+      <a class="primary" href="/detonado">Ir para o Detonado</a>
+      <a href="/">Início</a>
+      <button type="button" onclick="window.location.reload()">Tentar novamente</button>
+    </div>
+  </div>
+</body>
+</html>`,
+    {
+      status: 200,
+      headers: { 'Content-Type': 'text/html; charset=utf-8' },
+    }
+  );
+}
+
 // Install Event - Precache icons/manifest in production only, then activate immediately
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -51,7 +178,7 @@ self.addEventListener('install', (event) => {
   );
 });
 
-// Activate Event - Clean up stale caches and take control immediately
+// Activate Event - Clean up stale caches, take control immediately, and warm all app routes
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
@@ -62,6 +189,9 @@ self.addEventListener('activate', (event) => {
           .map((name) => caches.delete(name))
       );
       await self.clients.claim();
+      if (!IS_DEV_HOST) {
+        await warmOfflineRoutes().catch(() => {});
+      }
     })()
   );
 });
@@ -122,27 +252,26 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 2. Navigation / HTML Documents: Strict Network-First (bypass HTTP cache for HTML)
+  // 2. Navigation / HTML Documents: Strict Network-First, offline lookup by normalized route path
   if (request.mode === 'navigate') {
+    const routeKey = normalizeRoutePath(url.pathname);
     event.respondWith(
       fetch(request, { cache: 'no-cache' })
         .then((networkResponse) => {
           const contentType = networkResponse.headers.get('content-type') || '';
           if (networkResponse.ok && contentType.includes('text/html')) {
             const clone = networkResponse.clone();
-            caches.open(PAGE_CACHE).then((cache) => cache.put(request, clone));
+            caches.open(PAGE_CACHE).then((cache) => cache.put(routeKey, clone));
           }
           return networkResponse;
         })
         .catch(async () => {
-          const cachedResponse = await caches.match(request);
-          if (cachedResponse) return cachedResponse;
-          const fallbackShell = await caches.match('/');
-          if (fallbackShell) return fallbackShell;
-          return new Response(
-            '<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Platina Detonada Offline</title></head><body style="font-family:sans-serif;text-align:center;padding:40px;"><h1>Você está offline</h1><p>Conecte-se à internet para sincronizar dados em tempo real.</p></body></html>',
-            { headers: { 'Content-Type': 'text/html; charset=utf-8' } }
-          );
+          const pageCache = await caches.open(PAGE_CACHE);
+          const cachedByPath = await pageCache.match(routeKey);
+          if (cachedByPath) return cachedByPath;
+          const cachedExact = await caches.match(request);
+          if (cachedExact) return cachedExact;
+          return buildOfflineFallbackResponse(routeKey);
         })
     );
     return;
@@ -159,7 +288,15 @@ self.addEventListener('fetch', (event) => {
           }
           return networkResponse;
         })
-        .catch(async () => (await caches.match(request)) || Response.error())
+        .catch(async () => {
+          const staticCache = await caches.open(STATIC_CACHE);
+          return (
+            (await staticCache.match(request)) ||
+            (await staticCache.match(url.pathname)) ||
+            (await caches.match(request)) ||
+            Response.error()
+          );
+        })
     );
     return;
   }
@@ -206,9 +343,14 @@ self.addEventListener('fetch', (event) => {
   );
 });
 
-// Listen for skipWaiting message from client
+// Listen for client lifecycle messages
 self.addEventListener('message', (event) => {
-  if (event.data && event.data.type === 'SKIP_WAITING') {
+  if (!event.data) return;
+  if (event.data.type === 'SKIP_WAITING') {
     self.skipWaiting();
+    return;
+  }
+  if (event.data.type === 'WARM_OFFLINE_ROUTES' && !IS_DEV_HOST) {
+    event.waitUntil(warmOfflineRoutes().catch(() => {}));
   }
 });
