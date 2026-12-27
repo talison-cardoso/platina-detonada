@@ -10,7 +10,7 @@
  *   - Single-pass offscreen static canvas cache + ultra-fast water/lantern animation overlay
  */
 
-import type { LocalBlueprint, BlueprintBuilding } from '@/data/kanto-blueprints';
+import type { LocalBlueprint, BlueprintBuilding } from '@/data/local-maps';
 import {
   TILE,
   TerrainKind,

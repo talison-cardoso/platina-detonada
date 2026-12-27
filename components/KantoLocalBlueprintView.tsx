@@ -17,7 +17,7 @@ import {
   BlueprintPinKind,
   LocalBlueprint,
   getLocalBlueprint,
-} from '@/data/kanto-blueprints';
+} from '@/data/local-maps';
 import {
   MAP_HEIGHT,
   MAP_WIDTH,

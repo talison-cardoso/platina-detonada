@@ -10,6 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import { useAppTheme } from '@/hooks/useAppTheme';
+import MapZoomViewport from '@/components/MapZoomViewport';
 import {
   getChaptersForGame,
   getRouteAreasForGame,
@@ -454,11 +455,15 @@ export default function RegionMapPanel({
               : 'lg:col-span-8 bg-slate-50/75 p-3 sm:p-4 flex flex-col gap-2.5 lg:border-r lg:border-slate-200/80 border-b lg:border-b-0 border-slate-200/80'
           }
         >
-          <div className="w-full overflow-x-auto rounded-xl border border-slate-200/90 bg-white">
+          <MapZoomViewport
+            resetKey={focusKey}
+            compact={minimal}
+            ariaLabel={`Mapa interativo de ${regionMap.shortName} com zoom`}
+          >
             <svg
               viewBox={regionMap.viewBox}
               className={`block w-full ${
-                minimal ? 'min-w-[520px] max-h-[68vh]' : 'min-w-[600px]'
+                minimal ? 'max-h-[68vh]' : ''
               } h-auto select-none`}
               role="img"
               aria-label={`Diagrama esquemático de rotas da região de ${regionMap.shortName} destacando ${trailSummaryText}`}
@@ -871,7 +876,7 @@ export default function RegionMapPanel({
                 })}
               </g>
             </svg>
-          </div>
+          </MapZoomViewport>
 
           {minimal ? (
             <div className="flex flex-wrap items-center justify-between gap-2 px-1 text-[11px] text-slate-600">
