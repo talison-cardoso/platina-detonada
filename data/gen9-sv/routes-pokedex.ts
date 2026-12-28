@@ -124,7 +124,7 @@ export function getSvRouteAreas(gameId: string): RouteGuideArea[] {
               name: 'Deino',
               types: ['Dark', 'Dragon'],
               location: 'Dalizapa Passage / Cavernas do Norte',
-              method: 'Grama Alta',
+              method: 'Caverna / Subsolo',
               levelRange: 'Nv. 35–42',
               rate: 'Exclusivo Scarlet',
               beginnerTip: 'Exclusivo de Pokémon Scarlet! Hydreigon brilha contra Ryme e Tulip.',
@@ -157,13 +157,13 @@ export function getSvRouteAreas(gameId: string): RouteGuideArea[] {
         ? [
             { pokemonId: 992, name: 'Iron Hands', types: ['Fighting', 'Electric'], location: 'Área Zero (Pesquisa 1–4)', method: 'Grama Alta', levelRange: 'Nv. 55–59', rate: 'Exclusivo Violet', beginnerTip: 'Rei absoluto das Tera Raids solo (Belly Drum + Drain Punch)!', priority: 'essencial' },
             { pokemonId: 991, name: 'Iron Bundle', types: ['Ice', 'Water'], location: 'Área Zero (Área gelada / Inferior)', method: 'Grama Alta', levelRange: 'Nv. 55–59', rate: 'Exclusivo Violet', beginnerTip: 'Exclusivo de Violet com Freeze-Dry + Hydro Pump velocíssimo.', priority: 'essencial' },
-            { pokemonId: 1006, name: 'Iron Valiant', types: ['Fairy', 'Fighting'], location: 'Caverna secreta à esquerda antes da Station 3', method: 'Grama Alta', levelRange: 'Nv. 56–60', rate: 'Exclusivo Violet (Raro)', beginnerTip: 'Procure a fenda oculta nas pedras logo depois do portal da Station 3 para achar Iron Valiant!', priority: 'raro' },
+            { pokemonId: 1006, name: 'Iron Valiant', types: ['Fairy', 'Fighting'], location: 'Caverna secreta à esquerda antes da Station 3', method: 'Caverna / Subsolo', levelRange: 'Nv. 56–60', rate: 'Exclusivo Violet (Raro)', beginnerTip: 'Procure a fenda oculta nas pedras logo depois do portal da Station 3 para achar Iron Valiant!', priority: 'raro' },
             { pokemonId: 1008, name: 'Miraidon (2º)', types: ['Electric', 'Dragon'], location: 'Zero Lab (Rampa traseira — Pós-Créditos)', method: 'Estático / Lendário', levelRange: 'Nv. 72', rate: '1x (Exclusivo Violet)', beginnerTip: 'Após os créditos, volte ao fundo da cratera atrás do laboratório para capturar o 2º Miraidon.', priority: 'lendario' },
           ]
         : [
-            { pokemonId: 987, name: 'Flutter Mane', types: ['Ghost', 'Fairy'], location: 'Área Zero (Cavernas inferiores — Noite)', method: 'Grama Alta', levelRange: 'Nv. 56–60', rate: 'Exclusivo Scarlet', beginnerTip: 'Um dos atacantes especiais mais dominantes da geração! Aparece facilmente à noite nas camadas baixas.', priority: 'essencial' },
+            { pokemonId: 987, name: 'Flutter Mane', types: ['Ghost', 'Fairy'], location: 'Área Zero (Cavernas inferiores — Noite)', method: 'Caverna / Subsolo', levelRange: 'Nv. 56–60', rate: 'Exclusivo Scarlet', beginnerTip: 'Um dos atacantes especiais mais dominantes da geração! Aparece facilmente à noite nas camadas baixas.', priority: 'essencial' },
             { pokemonId: 984, name: 'Great Tusk', types: ['Ground', 'Fighting'], location: 'Área Zero (Platô inferior) & Asado Desert (ex-Titã)', method: 'Grama Alta', levelRange: 'Nv. 45–59', rate: 'Exclusivo Scarlet', beginnerTip: 'Além da Área Zero, o ex-Titã fica estático no Asado Desert!', priority: 'essencial' },
-            { pokemonId: 1005, name: 'Roaring Moon', types: ['Dragon', 'Dark'], location: 'Caverna secreta à esquerda antes da Station 3', method: 'Grama Alta', levelRange: 'Nv. 56–60', rate: 'Exclusivo Scarlet (Raro)', beginnerTip: 'Entre na fenda oculta atrás das pedras saindo da Station 3 para caçar Roaring Moon!', priority: 'raro' },
+            { pokemonId: 1005, name: 'Roaring Moon', types: ['Dragon', 'Dark'], location: 'Caverna secreta à esquerda antes da Station 3', method: 'Caverna / Subsolo', levelRange: 'Nv. 56–60', rate: 'Exclusivo Scarlet (Raro)', beginnerTip: 'Entre na fenda oculta atrás das pedras saindo da Station 3 para caçar Roaring Moon!', priority: 'raro' },
             { pokemonId: 1007, name: 'Koraidon (2º)', types: ['Fighting', 'Dragon'], location: 'Zero Lab (Rampa traseira — Pós-Créditos)', method: 'Estático / Lendário', levelRange: 'Nv. 72', rate: '1x (Exclusivo Scarlet)', beginnerTip: 'Após os créditos, volte ao fundo da cratera atrás do laboratório para capturar o 2º Koraidon.', priority: 'lendario' },
           ],
     },

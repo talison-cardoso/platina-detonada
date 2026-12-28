@@ -125,7 +125,7 @@ export function getSmChapters(gameId: string): WalkthroughChapter[] {
         { id: 'sm-03-aether', title: 'Visitar o Aether Paradise e conhecer Lusamine', description: 'Presencie a primeira aparição de uma Ultra Beast (Nihilego) e pegue o TM29 (Psychic) com Wicke antes de seguir para Ula’ula Island.' },
       ],
       keyEncounters: [
-        { pokemonId: 50, name: 'Diglett (Alola)', types: ['Ground', 'Steel'], location: 'Diglett’s Tunnel', method: 'Grama Alta', levelRange: 'Nv. 19–22', rate: '40%', beginnerTip: 'Ótimo tipo Terra/Aço veloz contra Fadas e Pedras.', priority: 'recomendado' },
+        { pokemonId: 50, name: 'Diglett (Alola)', types: ['Ground', 'Steel'], location: 'Diglett’s Tunnel', method: 'Caverna / Subsolo', levelRange: 'Nv. 19–22', rate: '40%', beginnerTip: 'Ótimo tipo Terra/Aço veloz contra Fadas e Pedras.', priority: 'recomendado' },
         { pokemonId: 767, name: 'Wimpod', types: ['Bug', 'Water'], location: 'Rota 8 (correndo na praia)', method: 'Estático / Lendário', levelRange: 'Nv. 17–20', rate: '1x por entrada', beginnerTip: 'Foge rápido — corte o caminho com Tauros Charge! Evolui para Golisopod.', priority: 'essencial' },
         { pokemonId: 769, name: 'Sandygast', types: ['Ghost', 'Ground'], location: 'Hano Beach', method: 'Grama Alta', levelRange: 'Nv. 21–24', rate: '20%', beginnerTip: 'Ótimo tanque defensivo contra tipos Lutador e Elétrico.', priority: 'recomendado' },
       ],
@@ -163,7 +163,7 @@ export function getSmChapters(gameId: string): WalkthroughChapter[] {
         { id: 'sm-04-acerola', title: 'Concluir a Prova Fantasma de Acerola', description: 'Use o Poké Finder no Thrifty Megamart, fotografe os fantasmas e vença o Totem Mimikyu (Nv. 33) pelo Ghostium Z.' },
       ],
       keyEncounters: [
-        { pokemonId: 778, name: 'Mimikyu', types: ['Ghost', 'Fairy'], location: 'Thrifty Megamart', method: 'Grama Alta', levelRange: 'Nv. 30–33', rate: '5%', beginnerTip: 'Habilidade Disguise dá 1 turno grátis de setup — essencial!', priority: 'essencial' },
+        { pokemonId: 778, name: 'Mimikyu', types: ['Ghost', 'Fairy'], location: 'Thrifty Megamart', method: 'Interior / Prédio', levelRange: 'Nv. 30–33', rate: '5%', beginnerTip: 'Habilidade Disguise dá 1 turno grátis de setup — essencial!', priority: 'essencial' },
         { pokemonId: 374, name: 'Beldum', types: ['Steel', 'Psychic'], location: 'Mount Hokulani', method: 'Grama Alta', levelRange: 'Nv. 25–28', rate: '10%', beginnerTip: 'Taxa de captura baixíssima (3) — leve Dusk/Timer Balls!', priority: 'raro' },
         { pokemonId: 774, name: 'Minior', types: ['Rock', 'Flying'], location: 'Mount Hokulani', method: 'Grama Alta', levelRange: 'Nv. 25–28', rate: '15%', beginnerTip: 'Shell Smash torna Minior muito rápido e letal.', priority: 'recomendado' },
         { pokemonId: 215, name: 'Sneasel', types: ['Dark', 'Ice'], location: 'Mount Lanakila (base)', method: 'Grama Alta', levelRange: 'Nv. 42–45', rate: '15%', beginnerTip: 'Evolui para Weavile (Razor Claw).', priority: 'recomendado' },
@@ -203,7 +203,7 @@ export function getSmChapters(gameId: string): WalkthroughChapter[] {
       keyEncounters: [
         { pokemonId: 760, name: 'Bewear', types: ['Normal', 'Fighting'], location: 'Akala / Poni (Stufful)', method: 'Grama Alta', levelRange: 'Nv. 20–42', rate: '15%', beginnerTip: 'Ótimo tipo Lutador contra Nanu!', priority: 'recomendado' },
         { pokemonId: 767, name: 'Wimpod (evol. Golisopod)', types: ['Bug', 'Water'], location: 'Rota 8', method: 'Estático / Lendário', levelRange: 'Nv. 20', rate: '1x', beginnerTip: 'First Impression ajuda muito contra tipos Noturnos!', priority: 'recomendado' },
-        { pokemonId: 707, name: 'Klefki', types: ['Steel', 'Fairy'], location: 'Thrifty Megamart', method: 'Grama Alta', levelRange: 'Nv. 30–33', rate: '15%', beginnerTip: 'Fada/Aço fantástico contra Nanu.', priority: 'recomendado' },
+        { pokemonId: 707, name: 'Klefki', types: ['Steel', 'Fairy'], location: 'Thrifty Megamart', method: 'Interior / Prédio', levelRange: 'Nv. 30–33', rate: '15%', beginnerTip: 'Fada/Aço fantástico contra Nanu.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Kahuna Nanu',

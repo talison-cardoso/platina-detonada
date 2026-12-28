@@ -208,7 +208,7 @@ export function getPlaRouteAreas(): RouteGuideArea[] {
           name: 'Zorua (Hisui)',
           types: ['Normal', 'Ghost'],
           location: 'Bonechill Wastes (Cavernas subterrâneas)',
-          method: 'Grama Alta',
+          method: 'Caverna / Subsolo',
           levelRange: 'Nv. 26–30',
           rate: '100% nas cavernas de gelo',
           beginnerTip: 'Combinação de tipos única em toda a franquia (3 imunidades e apenas 1 fraqueza a Noturno)!',

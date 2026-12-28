@@ -75,7 +75,7 @@ export function getUsumRouteAreas(gameId: string): RouteGuideArea[] {
       catchAdvice:
         'Aproveite a presença de Larvitar (Diglett’s Tunnel), Beldum (Mount Hokulani) e Mimikyu (Thrifty Megamart)!',
       encounters: [
-        { pokemonId: 778, name: 'Mimikyu', types: ['Ghost', 'Fairy'], location: 'Thrifty Megamart', method: 'Grama Alta', levelRange: 'Nv. 30–33', rate: '5%', beginnerTip: 'Um dos Pokémon mais fortes de toda a 7ª Geração.', priority: 'essencial' },
+        { pokemonId: 778, name: 'Mimikyu', types: ['Ghost', 'Fairy'], location: 'Thrifty Megamart', method: 'Interior / Prédio', levelRange: 'Nv. 30–33', rate: '5%', beginnerTip: 'Um dos Pokémon mais fortes de toda a 7ª Geração.', priority: 'essencial' },
         { pokemonId: exclusiveUla.id, name: exclusiveUla.name, types: exclusiveUla.types, location: exclusiveUla.location, method: 'Grama Alta', levelRange: 'Nv. 29–44', rate: exclusiveUla.rate, beginnerTip: exclusiveUla.tip, priority: 'raro' },
         { pokemonId: 374, name: 'Beldum', types: ['Steel', 'Psychic'], location: 'Mount Hokulani', method: 'Grama Alta', levelRange: 'Nv. 25–28', rate: '10%', beginnerTip: 'Metagross é excelente na Elite Four e Rainbow Rocket.', priority: 'raro' },
       ],
@@ -91,7 +91,7 @@ export function getUsumRouteAreas(gameId: string): RouteGuideArea[] {
         'Em Poni Grove no pós-game você pode capturar exatamente 2 cópias de Blacephalon (US) ou Stakataka (UM)!',
       encounters: [
         { pokemonId: 782, name: 'Jangmo-o', types: ['Dragon'], location: 'Vast Poni Canyon', method: 'Grama Alta', levelRange: 'Nv. 41–44', rate: '5%', beginnerTip: 'Pseudo-lendário de Alola com Kommonium Z.', priority: 'essencial' },
-        { pokemonId: 636, name: 'Larvesta', types: ['Bug', 'Fire'], location: 'Lush Jungle (cave)', method: 'Grama Alta', levelRange: 'Nv. 35', rate: '1%', beginnerTip: 'Exclusivo de área oculta; evolui para Volcarona no Nv. 59.', priority: 'raro' },
+        { pokemonId: 636, name: 'Larvesta', types: ['Bug', 'Fire'], location: 'Lush Jungle (cave)', method: 'Caverna / Subsolo', levelRange: 'Nv. 35', rate: '1%', beginnerTip: 'Exclusivo de área oculta; evolui para Volcarona no Nv. 59.', priority: 'raro' },
       ],
     },
     {

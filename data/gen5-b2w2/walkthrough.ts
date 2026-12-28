@@ -136,8 +136,8 @@ export function getB2w2Chapters(gameId: string): WalkthroughChapter[] {
       ],
       keyEncounters: [
         { pokemonId: 133, name: 'Eevee', types: ['Normal'], location: 'Castelia Park (grama escura)', method: 'Grama Alta', levelRange: 'Nv. 18–19', rate: '5%', beginnerTip: 'Ótima base para Vaporeon, Jolteon ou Espeon.', priority: 'essencial' },
-        { pokemonId: 529, name: 'Drilbur', types: ['Ground'], location: 'Relic Passage (poeira)', method: 'Grama Alta', levelRange: 'Nv. 17–19', rate: '50% (poeira)', beginnerTip: 'Um dos melhores atacantes de Unova.', priority: 'essencial' },
-        { pokemonId: 41, name: 'Zubat', types: ['Poison', 'Flying'], location: 'Castelia Sewers', method: 'Grama Alta', levelRange: 'Nv. 14–17', rate: '40%', beginnerTip: 'Evolui para Crobat; excelente contra Burgh.', priority: 'recomendado' },
+        { pokemonId: 529, name: 'Drilbur', types: ['Ground'], location: 'Relic Passage (poeira)', method: 'Caverna / Subsolo', levelRange: 'Nv. 17–19', rate: '50% (poeira)', beginnerTip: 'Um dos melhores atacantes de Unova.', priority: 'essencial' },
+        { pokemonId: 41, name: 'Zubat', types: ['Poison', 'Flying'], location: 'Castelia Sewers', method: 'Caverna / Subsolo', levelRange: 'Nv. 14–17', rate: '40%', beginnerTip: 'Evolui para Crobat; excelente contra Burgh.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Burgh',
@@ -275,8 +275,8 @@ export function getB2w2Chapters(gameId: string): WalkthroughChapter[] {
         { id: 'b2w2-08-06', title: 'Derrotar a Líder Skyla e conquistar a Jet Badge', description: 'Receba o TM62 Acrobatics após a vitória.', achievementIds: ['b2w2-ach-015'], },
       ],
       keyEncounters: [
-        { pokemonId: 595, name: 'Joltik', types: ['Bug', 'Electric'], location: 'Chargestone Cave', method: 'Grama Alta', levelRange: 'Nv. 24–28', rate: '29%', beginnerTip: 'Ótimo contra Skyla e Marlon.', priority: 'essencial' },
-        { pokemonId: 607, name: 'Litwick', types: ['Ghost', 'Fire'], location: 'Celestial Tower', method: 'Grama Alta', levelRange: 'Nv. 26–29', rate: '100% (1º andar)', beginnerTip: 'Evolui para Chandelure com Dusk Stone.', priority: 'essencial' },
+        { pokemonId: 595, name: 'Joltik', types: ['Bug', 'Electric'], location: 'Chargestone Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 24–28', rate: '29%', beginnerTip: 'Ótimo contra Skyla e Marlon.', priority: 'essencial' },
+        { pokemonId: 607, name: 'Litwick', types: ['Ghost', 'Fire'], location: 'Celestial Tower', method: 'Interior / Prédio', levelRange: 'Nv. 26–29', rate: '100% (1º andar)', beginnerTip: 'Evolui para Chandelure com Dusk Stone.', priority: 'essencial' },
       ],
       gymStrategy: {
         leader: 'Skyla',
@@ -314,7 +314,7 @@ export function getB2w2Chapters(gameId: string): WalkthroughChapter[] {
       ],
       keyEncounters: [
         { pokemonId: 638, name: 'Cobalion', types: ['Steel', 'Fighting'], location: 'Rota 13', method: 'Estático / Lendário', levelRange: 'Nv. 45', rate: '1x', beginnerTip: 'Salve antes e use Timer/Dusk Balls.', priority: 'lendario' },
-        { pokemonId: 227, name: 'Skarmory', types: ['Steel', 'Flying'], location: 'Reversal Mountain', method: 'Grama Alta', levelRange: 'Nv. 34–37', rate: '10%', beginnerTip: 'Excelente tanque físico.', priority: 'raro' },
+        { pokemonId: 227, name: 'Skarmory', types: ['Steel', 'Flying'], location: 'Reversal Mountain', method: 'Caverna / Subsolo', levelRange: 'Nv. 34–37', rate: '10%', beginnerTip: 'Excelente tanque físico.', priority: 'raro' },
       ],
       relatedAchievementIds: ['b2w2-ach-016', 'b2w2-ach-017'],
     },
@@ -431,8 +431,8 @@ export function getB2w2Chapters(gameId: string): WalkthroughChapter[] {
         { id: 'b2w2-13-05', title: 'Sair pela esquerda da caverna rumo à Rota 23', description: 'Aproveite para pegar itens antes da Victory Road.' },
       ],
       keyEncounters: [
-        { pokemonId: 220, name: 'Swinub', types: ['Ice', 'Ground'], location: 'Giant Chasm', method: 'Grama Alta', levelRange: 'Nv. 45–48', rate: '20%', beginnerTip: 'Mamoswine é perfeito contra Iris!', priority: 'essencial' },
-        { pokemonId: 374, name: 'Beldum', types: ['Steel', 'Psychic'], location: 'Giant Chasm', method: 'Grama Alta', levelRange: 'Nv. 45–48', rate: '5%', beginnerTip: 'Raro e poderosíssimo após evoluir.', priority: 'raro' },
+        { pokemonId: 220, name: 'Swinub', types: ['Ice', 'Ground'], location: 'Giant Chasm', method: 'Caverna / Subsolo', levelRange: 'Nv. 45–48', rate: '20%', beginnerTip: 'Mamoswine é perfeito contra Iris!', priority: 'essencial' },
+        { pokemonId: 374, name: 'Beldum', types: ['Steel', 'Psychic'], location: 'Giant Chasm', method: 'Caverna / Subsolo', levelRange: 'Nv. 45–48', rate: '5%', beginnerTip: 'Raro e poderosíssimo após evoluir.', priority: 'raro' },
       ],
       relatedAchievementIds: ['b2w2-ach-024', 'b2w2-ach-025'],
     },
@@ -454,7 +454,7 @@ export function getB2w2Chapters(gameId: string): WalkthroughChapter[] {
         { id: 'b2w2-14-06', title: 'Curar no Pokémon Center da Liga e estocar Full Restores', description: 'Você também pode usar Waterfall no Abundant Shrine antes de entrar.' },
       ],
       keyEncounters: [
-        { pokemonId: 633, name: 'Deino', types: ['Dark', 'Dragon'], location: 'Victory Road', method: 'Grama Alta', levelRange: 'Nv. 42–46', rate: '15%', beginnerTip: 'Evolui para Hydreigon (Nv. 64).', priority: 'raro' },
+        { pokemonId: 633, name: 'Deino', types: ['Dark', 'Dragon'], location: 'Victory Road', method: 'Caverna / Subsolo', levelRange: 'Nv. 42–46', rate: '15%', beginnerTip: 'Evolui para Hydreigon (Nv. 64).', priority: 'raro' },
         { pokemonId: 619, name: 'Mienfoo', types: ['Fighting'], location: 'Rota 23', method: 'Grama Alta', levelRange: 'Nv. 48–52', rate: '20%', beginnerTip: 'Mienshao brilha contra Grimsley e Aggron.', priority: 'recomendado' },
       ],
       relatedAchievementIds: ['b2w2-ach-026'],

@@ -90,9 +90,9 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
         isShield
           ? { pokemonId: 58, name: 'Growlithe', types: ['Fire'], location: 'Rota 3', method: 'Grama Alta', levelRange: 'Nv. 11–14', rate: 'Exclusivo Shield', beginnerTip: 'Exclusivo de Pokémon Shield (Arcanine com Fire Stone)!', priority: 'recomendado' }
           : { pokemonId: 37, name: 'Vulpix', types: ['Fire'], location: 'Rota 3', method: 'Grama Alta', levelRange: 'Nv. 11–14', rate: 'Exclusivo Sword', beginnerTip: 'Exclusivo de Pokémon Sword (Ninetales com Fire Stone)!', priority: 'recomendado' },
-        { pokemonId: 837, name: 'Rolycoly', types: ['Rock'], location: 'Rota 3 / Galar Mine', method: 'Grama Alta', levelRange: 'Nv. 10–15', rate: 'Comum', beginnerTip: 'Evolui para Coalossal (Pedra/Fogo).', priority: 'recomendado' },
-        { pokemonId: 529, name: 'Drilbur', types: ['Ground'], location: 'Galar Mine', method: 'Grama Alta', levelRange: 'Nv. 14–16', rate: 'Incomum', beginnerTip: 'Excadrill é um dos melhores atacantes de Galar!', priority: 'essencial' },
-        { pokemonId: isShield ? 524 : 532, name: isShield ? 'Roggenrola' : 'Timburr', types: isShield ? ['Rock'] : ['Fighting'], location: 'Galar Mine', method: 'Grama Alta', levelRange: 'Nv. 14–16', rate: 'Comum', beginnerTip: 'Ótimo reforço físico.', priority: 'recomendado' },
+        { pokemonId: 837, name: 'Rolycoly', types: ['Rock'], location: 'Rota 3 / Galar Mine', method: 'Caverna / Subsolo', levelRange: 'Nv. 10–15', rate: 'Comum', beginnerTip: 'Evolui para Coalossal (Pedra/Fogo).', priority: 'recomendado' },
+        { pokemonId: 529, name: 'Drilbur', types: ['Ground'], location: 'Galar Mine', method: 'Caverna / Subsolo', levelRange: 'Nv. 14–16', rate: 'Incomum', beginnerTip: 'Excadrill é um dos melhores atacantes de Galar!', priority: 'essencial' },
+        { pokemonId: isShield ? 524 : 532, name: isShield ? 'Roggenrola' : 'Timburr', types: isShield ? ['Rock'] : ['Fighting'], location: 'Galar Mine', method: 'Caverna / Subsolo', levelRange: 'Nv. 14–16', rate: 'Comum', beginnerTip: 'Ótimo reforço físico.', priority: 'recomendado' },
         { pokemonId: 868, name: 'Milcery', types: ['Fairy'], location: 'Rota 4', method: 'Grama Alta', levelRange: 'Nv. 14–16', rate: 'Incomum', beginnerTip: 'Evolui para Alcremie girando o analógico com um Sweet!', priority: 'recomendado' },
         { pokemonId: 133, name: 'Eevee', types: ['Normal'], location: 'Rota 4', method: 'Grama Alta', levelRange: 'Nv. 13–15', rate: 'Raro', beginnerTip: 'Muito versátil para qualquer evolução.', priority: 'recomendado' },
       ],
@@ -197,13 +197,13 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 422, name: 'Shellos', types: ['Water'], location: 'Galar Mine No. 2', method: 'Grama Alta', levelRange: 'Nv. 20–24', rate: 'Comum', beginnerTip: 'Gastrodon (Água/Terra) bloqueia bem Kabu e Raihan!', priority: 'essencial' },
+        { pokemonId: 422, name: 'Shellos', types: ['Water'], location: 'Galar Mine No. 2', method: 'Caverna / Subsolo', levelRange: 'Nv. 20–24', rate: 'Comum', beginnerTip: 'Gastrodon (Água/Terra) bloqueia bem Kabu e Raihan!', priority: 'essencial' },
         isShield
-          ? { pokemonId: 453, name: 'Croagunk', types: ['Poison', 'Fighting'], location: 'Galar Mine No. 2', method: 'Grama Alta', levelRange: 'Nv. 20–24', rate: 'Exclusivo Shield', beginnerTip: 'Exclusivo de Shield; bom contra Piers.', priority: 'recomendado' }
+          ? { pokemonId: 453, name: 'Croagunk', types: ['Poison', 'Fighting'], location: 'Galar Mine No. 2', method: 'Caverna / Subsolo', levelRange: 'Nv. 20–24', rate: 'Exclusivo Shield', beginnerTip: 'Exclusivo de Shield; bom contra Piers.', priority: 'recomendado' }
           : { pokemonId: 559, name: 'Scraggy', types: ['Dark', 'Fighting'], location: 'Motostoke Outskirts', method: 'Grama Alta', levelRange: 'Nv. 22–25', rate: 'Exclusivo Sword', beginnerTip: 'Exclusivo de Sword.', priority: 'recomendado' },
         { pokemonId: 607, name: 'Litwick', types: ['Ghost', 'Fire'], location: 'Motostoke Stadium (Desafio)', method: 'Estático / Lendário', levelRange: 'Nv. 25', rate: 'Desafio Kabu', beginnerTip: 'Chandelure é um atacante especial fantástico!', priority: 'recomendado' },
         { pokemonId: 856, name: 'Hatenna', types: ['Psychic'], location: 'Motostoke Outskirts', method: 'Grama Alta', levelRange: 'Nv. 21–24', rate: 'Incomum', beginnerTip: 'Evolui para Hatterene (Psíquico/Fada).', priority: 'recomendado' },
-        { pokemonId: 714, name: 'Noibat', types: ['Flying', 'Dragon'], location: 'Galar Mine No. 2', method: 'Grama Alta', levelRange: 'Nv. 21–24', rate: 'Raro', beginnerTip: 'Evolui para Noivern no Nv. 48.', priority: 'raro' },
+        { pokemonId: 714, name: 'Noibat', types: ['Flying', 'Dragon'], location: 'Galar Mine No. 2', method: 'Caverna / Subsolo', levelRange: 'Nv. 21–24', rate: 'Raro', beginnerTip: 'Evolui para Noivern no Nv. 48.', priority: 'raro' },
       ],
       gymStrategy: {
         leader: 'Kabu',
@@ -734,8 +734,8 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
         { pokemonId: 146, name: 'Moltres (Galar)', types: ['Dark', 'Flying'], location: 'Isle of Armor', method: 'Estático / Lendário', levelRange: 'Nv. 70', rate: '1x', beginnerTip: 'Intercepte seu voo na entrada de Armor Station.', priority: 'lendario' },
         { pokemonId: 374, name: 'Beldum', types: ['Steel', 'Psychic'], location: 'Snowslide Slope', method: 'Grama Alta', levelRange: 'Nv. 60–65', rate: 'Raro', beginnerTip: 'Taxa de captura baixa — leve Timer Balls!', priority: 'raro' },
         isShield
-          ? { pokemonId: 443, name: 'Gible', types: ['Dragon', 'Ground'], location: 'Tunnel to the Top', method: 'Grama Alta', levelRange: 'Nv. 60–65', rate: 'Exclusivo Shield', beginnerTip: 'Exclusivo da Crown Tundra em Shield!', priority: 'raro' }
-          : { pokemonId: 371, name: 'Bagon', types: ['Dragon'], location: 'Tunnel to the Top', method: 'Grama Alta', levelRange: 'Nv. 60–65', rate: 'Exclusivo Sword', beginnerTip: 'Exclusivo da Crown Tundra em Sword!', priority: 'raro' },
+          ? { pokemonId: 443, name: 'Gible', types: ['Dragon', 'Ground'], location: 'Tunnel to the Top', method: 'Caverna / Subsolo', levelRange: 'Nv. 60–65', rate: 'Exclusivo Shield', beginnerTip: 'Exclusivo da Crown Tundra em Shield!', priority: 'raro' }
+          : { pokemonId: 371, name: 'Bagon', types: ['Dragon'], location: 'Tunnel to the Top', method: 'Caverna / Subsolo', levelRange: 'Nv. 60–65', rate: 'Exclusivo Sword', beginnerTip: 'Exclusivo da Crown Tundra em Sword!', priority: 'raro' },
       ],
     },
   ];

@@ -82,6 +82,8 @@ export type StarterId =
 
 export type EncounterMethod =
   | 'Grama Alta'
+  | 'Caverna / Subsolo'
+  | 'Interior / Prédio'
   | 'Surf'
   | 'Mergulho (Dive)'
   | 'Old Rod'

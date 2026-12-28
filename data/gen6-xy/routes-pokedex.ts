@@ -181,8 +181,8 @@ export function getXyRouteAreas(gameId: string): RouteGuideArea[] {
         { pokemonId: 677, name: 'Espurr', types: ['Psychic'], location: 'Rota 6', method: 'Grama Alta', levelRange: 'Nv. 11–12', rate: '15%', beginnerTip: 'Meowstic muda o moveset conforme o gênero.', priority: 'recomendado' },
         { pokemonId: 143, name: 'Snorlax', types: ['Normal'], location: 'Ponte da Rota 7', method: 'Estático / Lendário', levelRange: 'Nv. 15', rate: '1x', beginnerTip: 'Use a Poké Flute recebida no Parfum Palace para acordá-lo.', priority: 'essencial' },
         { pokemonId: exclusiveFairy.id, name: exclusiveFairy.name, types: exclusiveFairy.types, location: exclusiveFairy.location, method: 'Grama Alta', levelRange: 'Nv. 14', rate: exclusiveFairy.rate, beginnerTip: exclusiveFairy.tip, priority: 'raro' },
-        { pokemonId: 610, name: 'Axew', types: ['Dragon'], location: 'Connecting Cave', method: 'Grama Alta', levelRange: 'Nv. 13–15', rate: '10%', beginnerTip: 'Excelente Dragão de ataque físico para o meio/fim do jogo.', priority: 'raro' },
-        { pokemonId: 293, name: 'Whismur', types: ['Normal'], location: 'Connecting Cave', method: 'Grama Alta', levelRange: 'Nv. 13–15', rate: '30%', beginnerTip: 'Hordas na Connecting Cave são ótimas para treinar EV de HP.', priority: 'recomendado' },
+        { pokemonId: 610, name: 'Axew', types: ['Dragon'], location: 'Connecting Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 13–15', rate: '10%', beginnerTip: 'Excelente Dragão de ataque físico para o meio/fim do jogo.', priority: 'raro' },
+        { pokemonId: 293, name: 'Whismur', types: ['Normal'], location: 'Connecting Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 13–15', rate: '30%', beginnerTip: 'Hordas na Connecting Cave são ótimas para treinar EV de HP.', priority: 'recomendado' },
       ],
     },
     {
@@ -217,7 +217,7 @@ export function getXyRouteAreas(gameId: string): RouteGuideArea[] {
         'Em Shalour City você ganha um Lucario com Lucarionite; na Rota 12 você recebe um Lapras gratuito após a batalha com Korrina.',
       encounters: [
         { pokemonId: exclusiveFighter.id, name: exclusiveFighter.name, types: exclusiveFighter.types, location: exclusiveFighter.location, method: 'Grama Alta', levelRange: 'Nv. 21–24', rate: exclusiveFighter.rate, beginnerTip: exclusiveFighter.tip, priority: 'raro' },
-        { pokemonId: 703, name: 'Carbink', types: ['Rock', 'Fairy'], location: 'Reflection Cave', method: 'Grama Alta', levelRange: 'Nv. 21–23', rate: '10%', beginnerTip: 'Tanque defensivo Pedra/Fada.', priority: 'recomendado' },
+        { pokemonId: 703, name: 'Carbink', types: ['Rock', 'Fairy'], location: 'Reflection Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 21–23', rate: '10%', beginnerTip: 'Tanque defensivo Pedra/Fada.', priority: 'recomendado' },
         { pokemonId: 448, name: 'Lucario', types: ['Fighting', 'Steel'], location: 'Tower of Mastery (Shalour)', method: 'Presente / Fóssil', levelRange: 'Nv. 32', rate: '1x (história)', beginnerTip: 'Vem segurando Lucarionite e já com alta amizade!', priority: 'essencial' },
         { pokemonId: 131, name: 'Lapras', types: ['Water', 'Ice'], location: 'Rota 12 (presente)', method: 'Presente / Fóssil', levelRange: 'Nv. 30', rate: '1x', beginnerTip: 'Excelente surfista com Ice Beam e Thunderbolt.', priority: 'essencial' },
         { pokemonId: exclusiveBug.id, name: exclusiveBug.name, types: exclusiveBug.types, location: exclusiveBug.location, method: 'Grama Alta', levelRange: 'Nv. 25–27', rate: exclusiveBug.rate, beginnerTip: exclusiveBug.tip, priority: 'raro' },
@@ -239,9 +239,9 @@ export function getXyRouteAreas(gameId: string): RouteGuideArea[] {
         { pokemonId: 708, name: 'Phantump', types: ['Ghost', 'Grass'], location: 'Rota 16', method: 'Grama Alta', levelRange: 'Nv. 34–36', rate: '15%', beginnerTip: 'Evolui para Trevenant via troca.', priority: 'recomendado' },
         { pokemonId: 710, name: 'Pumpkaboo', types: ['Ghost', 'Grass'], location: 'Rota 16', method: 'Grama Alta', levelRange: 'Nv. 34–36', rate: '25%', beginnerTip: 'Aparece em 4 tamanhos diferentes; evolui por troca.', priority: 'recomendado' },
         { pokemonId: 707, name: 'Klefki', types: ['Steel', 'Fairy'], location: 'Rotas 15–16 / Lost Hotel', method: 'Grama Alta', levelRange: 'Nv. 35–37', rate: '15%', beginnerTip: 'Tipagem defensiva incrível com Prankster.', priority: 'essencial' },
-        { pokemonId: 712, name: 'Bergmite', types: ['Ice'], location: 'Frost Cavern', method: 'Grama Alta', levelRange: 'Nv. 38–40', rate: '20%', beginnerTip: 'Evolui para Avalugg (defesa física colossal).', priority: 'recomendado' },
+        { pokemonId: 712, name: 'Bergmite', types: ['Ice'], location: 'Frost Cavern', method: 'Caverna / Subsolo', levelRange: 'Nv. 38–40', rate: '20%', beginnerTip: 'Evolui para Avalugg (defesa física colossal).', priority: 'recomendado' },
         { pokemonId: 215, name: 'Sneasel', types: ['Dark', 'Ice'], location: 'Rota 17', method: 'Grama Alta', levelRange: 'Nv. 39–41', rate: '20%', beginnerTip: 'Evolui para Weavile subindo de nível à noite com Razor Claw.', priority: 'recomendado' },
-        { pokemonId: 459, name: 'Snover', types: ['Grass', 'Ice'], location: 'Rota 17 / Frost Cavern', method: 'Grama Alta', levelRange: 'Nv. 39–41', rate: '25%', beginnerTip: 'Em Snowbelle/Frost Cavern você também ganha a Abomasite!', priority: 'recomendado' },
+        { pokemonId: 459, name: 'Snover', types: ['Grass', 'Ice'], location: 'Rota 17 / Frost Cavern', method: 'Caverna / Subsolo', levelRange: 'Nv. 39–41', rate: '25%', beginnerTip: 'Em Snowbelle/Frost Cavern você também ganha a Abomasite!', priority: 'recomendado' },
       ],
     },
     {
@@ -254,11 +254,11 @@ export function getXyRouteAreas(gameId: string): RouteGuideArea[] {
       catchAdvice:
         'Zoroark e Ditto aparecem na Pokémon Village; Noibat surge na Terminus Cave e na Victory Road!',
       encounters: [
-        { pokemonId: 714, name: 'Noibat', types: ['Flying', 'Dragon'], location: 'Terminus Cave / Victory Road', method: 'Grama Alta', levelRange: 'Nv. 44–59', rate: '20%', beginnerTip: 'Evolui para Noivern no Nv. 48.', priority: 'recomendado' },
-        { pokemonId: exclusiveCave.id, name: exclusiveCave.name, types: exclusiveCave.types, location: exclusiveCave.location, method: 'Grama Alta', levelRange: 'Nv. 44–46', rate: exclusiveCave.rate, beginnerTip: exclusiveCave.tip, priority: 'raro' },
+        { pokemonId: 714, name: 'Noibat', types: ['Flying', 'Dragon'], location: 'Terminus Cave / Victory Road', method: 'Caverna / Subsolo', levelRange: 'Nv. 44–59', rate: '20%', beginnerTip: 'Evolui para Noivern no Nv. 48.', priority: 'recomendado' },
+        { pokemonId: exclusiveCave.id, name: exclusiveCave.name, types: exclusiveCave.types, location: exclusiveCave.location, method: 'Caverna / Subsolo', levelRange: 'Nv. 44–46', rate: exclusiveCave.rate, beginnerTip: exclusiveCave.tip, priority: 'raro' },
         { pokemonId: 132, name: 'Ditto', types: ['Normal'], location: 'Pokémon Village', method: 'Grama Alta', levelRange: 'Nv. 48–50', rate: '15%', beginnerTip: 'Essencial para breeding competitivo em Kalos.', priority: 'essencial' },
         { pokemonId: 571, name: 'Zoroark', types: ['Dark'], location: 'Pokémon Village', method: 'Grama Alta', levelRange: 'Nv. 48–50', rate: '15%', beginnerTip: 'Ótimo atacante especial com Illusion.', priority: 'recomendado' },
-        { pokemonId: 635, name: 'Hydreigon', types: ['Dark', 'Dragon'], location: 'Victory Road (árvores/sombras)', method: 'Grama Alta', levelRange: 'Nv. 59', rate: '5%–10%', beginnerTip: 'Evolução final direta em Victory Road!', priority: 'raro' },
+        { pokemonId: 635, name: 'Hydreigon', types: ['Dark', 'Dragon'], location: 'Victory Road (árvores/sombras)', method: 'Caverna / Subsolo', levelRange: 'Nv. 59', rate: '5%–10%', beginnerTip: 'Evolução final direta em Victory Road!', priority: 'raro' },
         { pokemonId: 625, name: 'Bisharp', types: ['Dark', 'Steel'], location: 'Rota 15 / Victory Road', method: 'Grama Alta', levelRange: 'Nv. 52+', rate: '5%', beginnerTip: 'Forte contra a Campeã Diantha (Fada/Psíquico).', priority: 'recomendado' },
       ],
     },

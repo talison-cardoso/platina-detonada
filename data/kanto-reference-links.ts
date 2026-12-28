@@ -1,0 +1,28 @@
+// Referencia externa por local de Kanto: pagina da Bulbapedia, abre em aba nova.
+// Nao embute imagem oficial no projeto; e apenas um link para a fonte.
+export const kantoReferenceLinks: Record<string, { name: string; url: string }> = {
+  'pallet-town': { name: 'Pallet Town', url: 'https://bulbapedia.bulbagarden.net/wiki/Pallet_Town' },
+  'viridian-city': { name: 'Viridian City', url: 'https://bulbapedia.bulbagarden.net/wiki/Viridian_City' },
+  'viridian-forest': { name: 'Viridian Forest', url: 'https://bulbapedia.bulbagarden.net/wiki/Viridian_Forest' },
+  'pewter-city': { name: 'Pewter City', url: 'https://bulbapedia.bulbagarden.net/wiki/Pewter_City' },
+  'mt-moon': { name: 'Mt. Moon', url: 'https://bulbapedia.bulbagarden.net/wiki/Mt._Moon' },
+  'cerulean-city': { name: 'Cerulean City', url: 'https://bulbapedia.bulbagarden.net/wiki/Cerulean_City' },
+  'cerulean-cave': { name: 'Cerulean Cave', url: 'https://bulbapedia.bulbagarden.net/wiki/Cerulean_Cave' },
+  'vermilion-city': { name: 'Vermilion City', url: 'https://bulbapedia.bulbagarden.net/wiki/Vermilion_City' },
+  'ss-anne': { name: 'S.S. Anne', url: 'https://bulbapedia.bulbagarden.net/wiki/S.S._Anne' },
+  'digletts-cave': { name: "Diglett's Cave", url: 'https://bulbapedia.bulbagarden.net/wiki/Diglett%27s_Cave' },
+  'rock-tunnel': { name: 'Rock Tunnel', url: 'https://bulbapedia.bulbagarden.net/wiki/Rock_Tunnel' },
+  'power-plant': { name: 'Power Plant', url: 'https://bulbapedia.bulbagarden.net/wiki/Power_Plant' },
+  'lavender-town': { name: 'Lavender Town', url: 'https://bulbapedia.bulbagarden.net/wiki/Lavender_Town' },
+  'pokemon-tower': { name: 'Pokémon Tower', url: 'https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Tower' },
+  'celadon-city': { name: 'Celadon City', url: 'https://bulbapedia.bulbagarden.net/wiki/Celadon_City' },
+  'saffron-city': { name: 'Saffron City', url: 'https://bulbapedia.bulbagarden.net/wiki/Saffron_City' },
+  'silph-co': { name: 'Silph Co.', url: 'https://bulbapedia.bulbagarden.net/wiki/Silph_Co.' },
+  'fuchsia-city': { name: 'Fuchsia City', url: 'https://bulbapedia.bulbagarden.net/wiki/Fuchsia_City' },
+  'safari-zone': { name: 'Safari Zone', url: 'https://bulbapedia.bulbagarden.net/wiki/Kanto_Safari_Zone' },
+  'cinnabar-island': { name: 'Cinnabar Island', url: 'https://bulbapedia.bulbagarden.net/wiki/Cinnabar_Island' },
+  'pokemon-mansion': { name: 'Pokémon Mansion', url: 'https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mansion' },
+  'seafoam-islands': { name: 'Seafoam Islands', url: 'https://bulbapedia.bulbagarden.net/wiki/Seafoam_Islands' },
+  'victory-road': { name: 'Victory Road', url: 'https://bulbapedia.bulbagarden.net/wiki/Victory_Road_(Kanto)' },
+  'indigo-plateau': { name: 'Indigo Plateau', url: 'https://bulbapedia.bulbagarden.net/wiki/Indigo_Plateau' },
+};

@@ -174,10 +174,10 @@ export const KANTO_MAP_NODES: RegionMapNode[] = [
     description: 'Cidade rochosa com o Museu de Ciências e o 1º Ginásio (Brock).',
     aliases: ['pewter', 'pewter city', 'brock', 'museu'],
     chapterNumbers: { frlg: ['02'], rby: ['02'] },
-    locationKeywords: ['pewter', 'aerodactyl'],
+    locationKeywords: ['pewter'],
     highlights: {
-      frlg: '1º Ginásio (Pedra). Na saída leste você recebe os Running Shoes.',
-      rby: '1º Ginásio (Pedra) e o Museu onde o Old Amber é obtido com Cut.',
+      frlg: '1º Ginásio (Pedra). Na saída leste você recebe os Running Shoes. Depois de pegar HM01 Cut, volte aos fundos do Museu para pegar o Old Amber e revivê-lo como Aerodactyl em Cinnabar Island.',
+      rby: '1º Ginásio (Pedra). Depois de pegar HM01 Cut, volte aos fundos do Museu para pegar o Old Amber e revivê-lo como Aerodactyl em Cinnabar Island.',
     },
   },
   {

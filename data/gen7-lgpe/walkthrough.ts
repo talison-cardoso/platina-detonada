@@ -126,7 +126,7 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         { pokemonId: route3Exclusive.id, name: route3Exclusive.name, types: route3Exclusive.types, location: 'Rotas 3 e 4', method: 'Grama Alta', levelRange: 'Nv. 6–10', rate: 'Comum', beginnerTip: isEevee ? 'Exclusivo de Let’s Go, Eevee!' : 'Exclusivo de Let’s Go, Pikachu! Bom contra Lt. Surge.', priority: 'recomendado' },
         { pokemonId: normalExclusive.id, name: normalExclusive.name, types: normalExclusive.types, location: 'Rotas 3–4 (Pikachu) / Rota 24–25 (Eevee)', method: 'Grama Alta', levelRange: 'Nv. 7–11', rate: 'Exclusivo', beginnerTip: isEevee ? 'Meowth é exclusivo de Eevee.' : 'Mankey é exclusivo de Pikachu e aprende Low Kick cedo.', priority: 'recomendado' },
         { pokemonId: 4, name: 'Charmander (Selvagem)', types: ['Fire'], location: 'Rotas 3 e 4', method: 'Grama Alta', levelRange: 'Nv. 7–11', rate: 'Spawn Raro', beginnerTip: 'Ótimo atacante especial e pode Mega Evoluir depois.', priority: 'raro' },
-        { pokemonId: 35, name: 'Clefairy', types: ['Fairy'], location: 'Mt. Moon', method: 'Grama Alta', levelRange: 'Nv. 8–12', rate: 'Incomum', beginnerTip: 'Evolui com Moon Stone para Clefable (tipo Fada excelente).', priority: 'recomendado' },
+        { pokemonId: 35, name: 'Clefairy', types: ['Fairy'], location: 'Mt. Moon', method: 'Caverna / Subsolo', levelRange: 'Nv. 8–12', rate: 'Incomum', beginnerTip: 'Evolui com Moon Stone para Clefable (tipo Fada excelente).', priority: 'recomendado' },
         { pokemonId: 129, name: 'Magikarp', types: ['Water'], location: 'Centro Pokémon Rota 4', method: 'Presente / Fóssil', levelRange: 'Nv. 5', rate: '500₽', beginnerTip: 'Evolui para Gyarados no Nv. 20!', priority: 'recomendado' },
         { pokemonId: 1, name: 'Bulbasaur', types: ['Grass', 'Poison'], location: 'Cerulean City (presente)', method: 'Presente / Fóssil', levelRange: 'Nv. 12', rate: '30 capturas', beginnerTip: 'Ótimo contra Misty e Surge.', priority: 'essencial' },
         { pokemonId: 63, name: 'Abra', types: ['Psychic'], location: 'Rotas 5, 6, 7 e 24–25', method: 'Grama Alta', levelRange: 'Nv. 9–14', rate: 'Incomum', beginnerTip: 'Teleporta se demorar; chegue por trás no overworld!', priority: 'recomendado' },
@@ -183,7 +183,7 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         { pokemonId: fireExclusive.id, name: fireExclusive.name, types: fireExclusive.types, location: 'Rotas 5–8', method: 'Grama Alta', levelRange: 'Nv. 12–18', rate: 'Comum', beginnerTip: isEevee ? 'Exclusivo de Eevee; evolui para Ninetales com Fire Stone.' : 'Exclusivo de Pikachu; evolui para Arcanine com Fire Stone.', priority: 'essencial' },
         { pokemonId: 4, name: 'Charmander (Presente)', types: ['Fire'], location: 'Rota 24', method: 'Presente / Fóssil', levelRange: 'Nv. 14', rate: '50 capturas', beginnerTip: 'Ótima opção garantida com bons IVs.', priority: 'recomendado' },
         { pokemonId: 7, name: 'Squirtle', types: ['Water'], location: 'Vermilion City', method: 'Presente / Fóssil', levelRange: 'Nv. 16', rate: '60 capturas', beginnerTip: 'Ótimo tanque de Água para a equipe.', priority: 'essencial' },
-        { pokemonId: 50, name: 'Diglett', types: ['Ground'], location: "Diglett's Cave", method: 'Grama Alta', levelRange: 'Nv. 17–22', rate: 'Comum', beginnerTip: 'Imune a Elétrico; vence facilmente o ginásio de Vermilion.', priority: 'essencial' },
+        { pokemonId: 50, name: 'Diglett', types: ['Ground'], location: "Diglett's Cave", method: 'Caverna / Subsolo', levelRange: 'Nv. 17–22', rate: 'Comum', beginnerTip: 'Imune a Elétrico; vence facilmente o ginásio de Vermilion.', priority: 'essencial' },
         { pokemonId: 39, name: 'Jigglypuff', types: ['Normal', 'Fairy'], location: 'Rotas 5–8', method: 'Grama Alta', levelRange: 'Nv. 12–16', rate: 'Comum', beginnerTip: 'Evolui com Moon Stone.', priority: 'recomendado' },
         { pokemonId: 74, name: 'Alolan Geodude', types: ['Rock', 'Electric'], location: 'Centro Pokémon Vermilion', method: 'Troca no Jogo', levelRange: 'Nv. 16', rate: 'Troca por Geodude', beginnerTip: 'Tipo Pedra/Elétrico exclusivo via troca.', priority: 'recomendado' },
       ],
@@ -237,9 +237,9 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 115, name: 'Kangaskhan', types: ['Normal'], location: 'Rock Tunnel', method: 'Grama Alta', levelRange: 'Nv. 18–22', rate: 'Raro', beginnerTip: 'Mega Kangaskhan é um dos Pokémon mais fortes do jogo!', priority: 'raro' },
-        { pokemonId: 66, name: 'Machop', types: ['Fighting'], location: 'Rock Tunnel', method: 'Grama Alta', levelRange: 'Nv. 16–20', rate: 'Comum', beginnerTip: 'Excelente tipo Lutador físico.', priority: 'recomendado' },
-        { pokemonId: 111, name: 'Rhyhorn', types: ['Ground', 'Rock'], location: 'Rock Tunnel', method: 'Grama Alta', levelRange: 'Nv. 17–21', rate: 'Comum', beginnerTip: 'Evolui para Rhydon e aprende Earthquake.', priority: 'recomendado' },
+        { pokemonId: 115, name: 'Kangaskhan', types: ['Normal'], location: 'Rock Tunnel', method: 'Caverna / Subsolo', levelRange: 'Nv. 18–22', rate: 'Raro', beginnerTip: 'Mega Kangaskhan é um dos Pokémon mais fortes do jogo!', priority: 'raro' },
+        { pokemonId: 66, name: 'Machop', types: ['Fighting'], location: 'Rock Tunnel', method: 'Caverna / Subsolo', levelRange: 'Nv. 16–20', rate: 'Comum', beginnerTip: 'Excelente tipo Lutador físico.', priority: 'recomendado' },
+        { pokemonId: 111, name: 'Rhyhorn', types: ['Ground', 'Rock'], location: 'Rock Tunnel', method: 'Caverna / Subsolo', levelRange: 'Nv. 17–21', rate: 'Comum', beginnerTip: 'Evolui para Rhydon e aprende Earthquake.', priority: 'recomendado' },
         { pokemonId: 133, name: 'Eevee (Selvagem)', types: ['Normal'], location: 'Rota 17', method: 'Grama Alta', levelRange: 'Nv. 30–35', rate: 'Raro', beginnerTip: 'Um Eevee selvagem pode evoluir com Water/Thunder/Fire Stone.', priority: 'recomendado' },
         { pokemonId: 137, name: 'Porygon', types: ['Normal'], location: 'Saffron City (depois da Silph)', method: 'Presente / Fóssil', levelRange: 'Nv. 34', rate: '1x', beginnerTip: 'Dica: já planeje pegar Porygon grátis em Saffron mais tarde.', priority: 'recomendado' },
         { pokemonId: isEevee ? 37 : 27, name: isEevee ? 'Alolan Vulpix' : 'Alolan Sandshrew', types: isEevee ? ['Ice'] : ['Ice', 'Steel'], location: 'Centro Pokémon Celadon', method: 'Troca no Jogo', levelRange: 'Nv. 27', rate: 'Troca ilimitada', beginnerTip: 'Ótimo tipo Gelo contra os Dragões de Lance!', priority: 'essencial' },
@@ -290,8 +290,8 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 92, name: 'Gastly', types: ['Ghost', 'Poison'], location: 'Pokémon Tower', method: 'Grama Alta', levelRange: 'Nv. 22–28', rate: 'Comum', beginnerTip: 'Gengar possui Mega Evolução em Let’s Go!', priority: 'essencial' },
-        { pokemonId: 104, name: 'Cubone', types: ['Ground'], location: 'Pokémon Tower', method: 'Grama Alta', levelRange: 'Nv. 22–28', rate: 'Comum', beginnerTip: 'Em Lavender um NPC troca por Alolan Marowak!', priority: 'recomendado' },
+        { pokemonId: 92, name: 'Gastly', types: ['Ghost', 'Poison'], location: 'Pokémon Tower', method: 'Interior / Prédio', levelRange: 'Nv. 22–28', rate: 'Comum', beginnerTip: 'Gengar possui Mega Evolução em Let’s Go!', priority: 'essencial' },
+        { pokemonId: 104, name: 'Cubone', types: ['Ground'], location: 'Pokémon Tower', method: 'Interior / Prédio', levelRange: 'Nv. 22–28', rate: 'Comum', beginnerTip: 'Em Lavender um NPC troca por Alolan Marowak!', priority: 'recomendado' },
         { pokemonId: 105, name: 'Alolan Marowak', types: ['Fire', 'Ghost'], location: 'Centro Pokémon Lavender', method: 'Troca no Jogo', levelRange: 'Nv. 38', rate: 'Troca por Marowak', beginnerTip: 'Tipo Fogo/Fantasma raro e excelente.', priority: 'recomendado' },
         { pokemonId: 113, name: 'Chansey', types: ['Normal'], location: 'Rotas 5–11 / Pokémon Tower', method: 'Grama Alta', levelRange: 'Nv. 22–30', rate: 'Spawn Raro', beginnerTip: 'Ótima fonte de XP ao capturar em combo!', priority: 'raro' },
       ],
@@ -440,7 +440,7 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
       keyEncounters: [
         { pokemonId: 144, name: 'Articuno', types: ['Ice', 'Flying'], location: 'Seafoam Islands', method: 'Estático / Lendário', levelRange: 'Nv. 50', rate: '1x', beginnerTip: 'Salve antes de interagir; vença usando Pedra/Fogo/Elétrico.', priority: 'lendario' },
         { pokemonId: 145, name: 'Zapdos', types: ['Electric', 'Flying'], location: 'Power Plant', method: 'Estático / Lendário', levelRange: 'Nv. 50', rate: '1x', beginnerTip: 'Golpes de Gelo e Pedra são excelentes para derrotá-lo rápido.', priority: 'lendario' },
-        { pokemonId: poisonExclusive.id, name: poisonExclusive.name, types: poisonExclusive.types, location: 'Pokémon Mansion', method: 'Grama Alta', levelRange: 'Nv. 35–42', rate: 'Exclusivo', beginnerTip: isEevee ? 'Koffing é exclusivo de Eevee.' : 'Grimer é exclusivo de Pikachu.', priority: 'recomendado' },
+        { pokemonId: poisonExclusive.id, name: poisonExclusive.name, types: poisonExclusive.types, location: 'Pokémon Mansion', method: 'Interior / Prédio', levelRange: 'Nv. 35–42', rate: 'Exclusivo', beginnerTip: isEevee ? 'Koffing é exclusivo de Eevee.' : 'Grimer é exclusivo de Pikachu.', priority: 'recomendado' },
         { pokemonId: 142, name: 'Aerodactyl', types: ['Rock', 'Flying'], location: 'Cinnabar Lab (Old Amber)', method: 'Presente / Fóssil', levelRange: 'Nv. 44', rate: '1x', beginnerTip: 'Muito rápido e com Mega Evolução!', priority: 'essencial' },
         { pokemonId: 138, name: 'Omanyte / Kabuto', types: ['Rock', 'Water'], location: 'Cinnabar Lab (Fóssil Mt. Moon)', method: 'Presente / Fóssil', levelRange: 'Nv. 44', rate: 'Escolha 1', beginnerTip: 'O outro fóssil pode ser achado depois em Cerulean Cave!', priority: 'recomendado' },
         { pokemonId: 147, name: 'Dratini', types: ['Dragon'], location: 'Rota 10 (Surf / Sea Skim)', method: 'Surf', levelRange: 'Nv. 30–36', rate: 'Raro', beginnerTip: 'Evolui para Dragonite no Nv. 55!', priority: 'raro' },
@@ -492,7 +492,7 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 111, name: 'Rhyhorn', types: ['Ground', 'Rock'], location: 'Rock Tunnel / Victory Road', method: 'Grama Alta', levelRange: 'Nv. 42', rate: 'Comum', beginnerTip: 'Rhydon aprende Earthquake por TM!', priority: 'recomendado' },
+        { pokemonId: 111, name: 'Rhyhorn', types: ['Ground', 'Rock'], location: 'Rock Tunnel / Victory Road', method: 'Caverna / Subsolo', levelRange: 'Nv. 42', rate: 'Comum', beginnerTip: 'Rhydon aprende Earthquake por TM!', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Giovanni',
@@ -545,8 +545,8 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
       ],
       keyEncounters: [
         { pokemonId: 146, name: 'Moltres', types: ['Fire', 'Flying'], location: 'Victory Road (2F)', method: 'Estático / Lendário', levelRange: 'Nv. 50', rate: '1x', beginnerTip: 'Salve antes de iniciar o desafio de 5 minutos!', priority: 'lendario' },
-        { pokemonId: 106, name: 'Hitmonlee / Hitmonchan', types: ['Fighting'], location: 'Victory Road (Spawn Raro)', method: 'Grama Alta', levelRange: 'Nv. 42–46', rate: 'Spawn Raro', beginnerTip: 'Você pode capturar ambos na caverna para a Pokédex!', priority: 'raro' },
-        { pokemonId: 95, name: 'Onix', types: ['Rock', 'Ground'], location: 'Victory Road', method: 'Grama Alta', levelRange: 'Nv. 42–46', rate: 'Comum', beginnerTip: 'Rápido e útil para preencher a Dex.', priority: 'recomendado' },
+        { pokemonId: 106, name: 'Hitmonlee / Hitmonchan', types: ['Fighting'], location: 'Victory Road (Spawn Raro)', method: 'Caverna / Subsolo', levelRange: 'Nv. 42–46', rate: 'Spawn Raro', beginnerTip: 'Você pode capturar ambos na caverna para a Pokédex!', priority: 'raro' },
+        { pokemonId: 95, name: 'Onix', types: ['Rock', 'Ground'], location: 'Victory Road', method: 'Caverna / Subsolo', levelRange: 'Nv. 42–46', rate: 'Comum', beginnerTip: 'Rápido e útil para preencher a Dex.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Campeão Trace',
@@ -606,8 +606,8 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
       ],
       keyEncounters: [
         { pokemonId: 150, name: 'Mewtwo', types: ['Psychic'], location: 'Cerulean Cave (B1F)', method: 'Estático / Lendário', levelRange: 'Nv. 70', rate: '1x', beginnerTip: 'Use a Master Ball ou leve Noturno/Fantasma forte para derrubá-lo em até 5 minutos.', priority: 'lendario' },
-        { pokemonId: 113, name: 'Chansey (Farm XP)', types: ['Normal'], location: 'Cerulean Cave (2F)', method: 'Grama Alta', levelRange: 'Nv. 55–57', rate: 'Comum em combo', beginnerTip: 'Melhor local do jogo para subir todo o time até o Nv. 100!', priority: 'essencial' },
-        { pokemonId: 132, name: 'Ditto', types: ['Normal'], location: 'Cerulean Cave', method: 'Grama Alta', levelRange: 'Nv. 54–56', rate: 'Comum', beginnerTip: 'Ótimo para caçar Ditto com IVs perfeitos.', priority: 'recomendado' },
+        { pokemonId: 113, name: 'Chansey (Farm XP)', types: ['Normal'], location: 'Cerulean Cave (2F)', method: 'Caverna / Subsolo', levelRange: 'Nv. 55–57', rate: 'Comum em combo', beginnerTip: 'Melhor local do jogo para subir todo o time até o Nv. 100!', priority: 'essencial' },
+        { pokemonId: 132, name: 'Ditto', types: ['Normal'], location: 'Cerulean Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 54–56', rate: 'Comum', beginnerTip: 'Ótimo para caçar Ditto com IVs perfeitos.', priority: 'recomendado' },
       ],
     },
     {

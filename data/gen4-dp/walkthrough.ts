@@ -1066,7 +1066,7 @@ export function getDpChapters(gameId: string): WalkthroughChapter[] {
           name: 'Gible',
           types: ['Dragon', 'Ground'],
           location: 'Wayward Cave Secreta (requer Strength)',
-          method: 'Grama Alta',
+          method: 'Caverna / Subsolo',
           levelRange: 'Nv. 15–17',
           rate: '20%',
           beginnerTip:

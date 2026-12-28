@@ -113,7 +113,7 @@ export function getUsumChapters(gameId: string): WalkthroughChapter[] {
         { id: 'usum-03-aether', title: 'Primeira visita ao Aether Paradise', description: 'Conheça Lusamine e enfrente a primeira Ultra Beast (Nihilego).' },
       ],
       keyEncounters: [
-        { pokemonId: 246, name: 'Larvitar', types: ['Rock', 'Ground'], location: 'Diglett’s Tunnel', method: 'Grama Alta', levelRange: 'Nv. 19–22', rate: '15%', beginnerTip: 'Disponível na campanha principal em Ultra Sun/Ultra Moon!', priority: 'essencial' },
+        { pokemonId: 246, name: 'Larvitar', types: ['Rock', 'Ground'], location: 'Diglett’s Tunnel', method: 'Caverna / Subsolo', levelRange: 'Nv. 19–22', rate: '15%', beginnerTip: 'Disponível na campanha principal em Ultra Sun/Ultra Moon!', priority: 'essencial' },
         { pokemonId: 767, name: 'Wimpod', types: ['Bug', 'Water'], location: 'Rota 8', method: 'Estático / Lendário', levelRange: 'Nv. 17–20', rate: '1x por entrada', beginnerTip: 'Golisopod é muito forte no mid-game.', priority: 'recomendado' },
       ],
       gymStrategy: {
@@ -148,7 +148,7 @@ export function getUsumChapters(gameId: string): WalkthroughChapter[] {
         { id: 'usum-04-acerola', title: 'Prova de Acerola (Totem Mimikyu)', description: 'Use o Poké Finder no Thrifty Megamart e vença Mimikyu (Nv. 35) pelo Ghostium Z.' },
       ],
       keyEncounters: [
-        { pokemonId: 778, name: 'Mimikyu', types: ['Ghost', 'Fairy'], location: 'Thrifty Megamart', method: 'Grama Alta', levelRange: 'Nv. 30–33', rate: '5%', beginnerTip: 'Essencial na campanha!', priority: 'essencial' },
+        { pokemonId: 778, name: 'Mimikyu', types: ['Ghost', 'Fairy'], location: 'Thrifty Megamart', method: 'Interior / Prédio', levelRange: 'Nv. 30–33', rate: '5%', beginnerTip: 'Essencial na campanha!', priority: 'essencial' },
         { pokemonId: 374, name: 'Beldum', types: ['Steel', 'Psychic'], location: 'Mount Hokulani', method: 'Grama Alta', levelRange: 'Nv. 25–28', rate: '10%', beginnerTip: 'Metagross é excelente na Liga e Rainbow Rocket.', priority: 'raro' },
         { pokemonId: 702, name: 'Dedenne / Togedemaru', types: ['Electric', 'Steel'], location: 'Blush Mountain', method: 'Grama Alta', levelRange: 'Nv. 27–30', rate: '15%', beginnerTip: 'Blush Mountain é ótimo para evoluir Charjabug/Magnemite.', priority: 'recomendado' },
       ],
@@ -220,7 +220,7 @@ export function getUsumChapters(gameId: string): WalkthroughChapter[] {
       keyEncounters: [
         { pokemonId: 782, name: 'Jangmo-o', types: ['Dragon'], location: 'Vast Poni Canyon', method: 'Grama Alta', levelRange: 'Nv. 41–44', rate: '5%', beginnerTip: 'Pseudo-lendário de Alola.', priority: 'essencial' },
         { pokemonId: 103, name: 'Exeggutor (Alola)', types: ['Grass', 'Dragon'], location: 'Exeggutor Island', method: 'Grama Alta', levelRange: 'Nv. 40–43', rate: '20%', beginnerTip: 'Ótimo tipo Planta/Dragão.', priority: 'recomendado' },
-        { pokemonId: 714, name: 'Noibat', types: ['Flying', 'Dragon'], location: 'Verdant Cavern (USUM)', method: 'Grama Alta', levelRange: 'Nv. 11–13', rate: '20%', beginnerTip: 'Evolui para Noivern no Nv. 48.', priority: 'recomendado' },
+        { pokemonId: 714, name: 'Noibat', types: ['Flying', 'Dragon'], location: 'Verdant Cavern (USUM)', method: 'Caverna / Subsolo', levelRange: 'Nv. 11–13', rate: '20%', beginnerTip: 'Evolui para Noivern no Nv. 48.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Totem Ribombee (Mina)',

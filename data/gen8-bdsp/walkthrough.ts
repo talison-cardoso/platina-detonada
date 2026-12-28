@@ -149,12 +149,12 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 443, name: 'Gible', types: ['Dragon', 'Ground'], location: 'Wayward Cave (Sala secreta sob Cycling Road)', method: 'Grama Alta', levelRange: 'Nv. 15–19', rate: '15%', beginnerTip: 'Excelente escolha para evoluir em Garchomp!', priority: 'essencial' },
-        { pokemonId: 228, name: 'Houndour', types: ['Dark', 'Fire'], location: 'Grand Underground (Hideaways)', method: 'Grama Alta', levelRange: 'Nv. 16–22', rate: 'Incomum', beginnerTip: 'Uma das melhores opções de Fogo/Noturno para quem não escolheu Chimchar!', priority: 'essencial' },
-        { pokemonId: 280, name: 'Ralts', types: ['Psychic', 'Fairy'], location: 'Grand Underground (Hideaways)', method: 'Grama Alta', levelRange: 'Nv. 16–22', rate: 'Incomum', beginnerTip: 'Gardevoir brilha contra Spiritomb e Garchomp de Cynthia!', priority: 'essencial' },
-        { pokemonId: 175, name: 'Togepi', types: ['Fairy'], location: 'Grand Underground (Fountainspring Cave)', method: 'Grama Alta', levelRange: 'Nv. 16–22', rate: 'Raro', beginnerTip: 'Evolui para Togekiss com Shiny Stone!', priority: 'recomendado' },
-        { pokemonId: 446, name: 'Munchlax', types: ['Normal'], location: 'Grand Underground (Hideaways)', method: 'Grama Alta', levelRange: 'Nv. 16–22', rate: 'Raro', beginnerTip: 'Bem mais fácil que esperar Honey Trees!', priority: 'raro' },
-        { pokemonId: 92, name: 'Gastly', types: ['Ghost', 'Poison'], location: 'Old Chateau (Eterna Forest)', method: 'Grama Alta', levelRange: 'Nv. 12–16', rate: 'Comum', beginnerTip: 'Aproveite para pegar Rotom no pós-jogo na TV às 20h!', priority: 'recomendado' },
+        { pokemonId: 443, name: 'Gible', types: ['Dragon', 'Ground'], location: 'Wayward Cave (Sala secreta sob Cycling Road)', method: 'Caverna / Subsolo', levelRange: 'Nv. 15–19', rate: '15%', beginnerTip: 'Excelente escolha para evoluir em Garchomp!', priority: 'essencial' },
+        { pokemonId: 228, name: 'Houndour', types: ['Dark', 'Fire'], location: 'Grand Underground (Hideaways)', method: 'Caverna / Subsolo', levelRange: 'Nv. 16–22', rate: 'Incomum', beginnerTip: 'Uma das melhores opções de Fogo/Noturno para quem não escolheu Chimchar!', priority: 'essencial' },
+        { pokemonId: 280, name: 'Ralts', types: ['Psychic', 'Fairy'], location: 'Grand Underground (Hideaways)', method: 'Caverna / Subsolo', levelRange: 'Nv. 16–22', rate: 'Incomum', beginnerTip: 'Gardevoir brilha contra Spiritomb e Garchomp de Cynthia!', priority: 'essencial' },
+        { pokemonId: 175, name: 'Togepi', types: ['Fairy'], location: 'Grand Underground (Fountainspring Cave)', method: 'Caverna / Subsolo', levelRange: 'Nv. 16–22', rate: 'Raro', beginnerTip: 'Evolui para Togekiss com Shiny Stone!', priority: 'recomendado' },
+        { pokemonId: 446, name: 'Munchlax', types: ['Normal'], location: 'Grand Underground (Hideaways)', method: 'Caverna / Subsolo', levelRange: 'Nv. 16–22', rate: 'Raro', beginnerTip: 'Bem mais fácil que esperar Honey Trees!', priority: 'raro' },
+        { pokemonId: 92, name: 'Gastly', types: ['Ghost', 'Poison'], location: 'Old Chateau (Eterna Forest)', method: 'Interior / Prédio', levelRange: 'Nv. 12–16', rate: 'Comum', beginnerTip: 'Aproveite para pegar Rotom no pós-jogo na TV às 20h!', priority: 'recomendado' },
         isSp
           ? { pokemonId: 431, name: 'Glameow', types: ['Normal'], location: 'Rota 218 / Grand Underground', method: 'Grama Alta', levelRange: 'Nv. 20–28', rate: 'Exclusivo SP', beginnerTip: 'Exclusivo de Shining Pearl.', priority: 'recomendado' }
           : { pokemonId: 434, name: 'Stunky', types: ['Poison', 'Dark'], location: 'Rota 206 / Grand Underground', method: 'Grama Alta', levelRange: 'Nv. 14–18', rate: 'Exclusivo BD', beginnerTip: 'Exclusivo de Brilliant Diamond.', priority: 'recomendado' },
@@ -193,7 +193,7 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
         isSp
           ? { pokemonId: 410, name: 'Shieldon', types: ['Rock', 'Steel'], location: 'Armor Fossil (Underground)', method: 'Presente / Fóssil', levelRange: 'Nv. 20', rate: 'Exclusivo SP', beginnerTip: 'Reviva em Oreburgh Museum.', priority: 'recomendado' }
           : { pokemonId: 408, name: 'Cranidos', types: ['Rock'], location: 'Skull Fossil (Underground)', method: 'Presente / Fóssil', levelRange: 'Nv. 20', rate: 'Exclusivo BD', beginnerTip: 'Reviva em Oreburgh Museum.', priority: 'recomendado' },
-        { pokemonId: 123, name: 'Scyther', types: ['Bug', 'Flying'], location: 'Grand Underground (BD)', method: 'Grama Alta', levelRange: 'Nv. 20–26', rate: 'Exclusivo BD', beginnerTip: 'No SP aparece Pinsir no lugar!', priority: 'raro' },
+        { pokemonId: 123, name: 'Scyther', types: ['Bug', 'Flying'], location: 'Grand Underground (BD)', method: 'Caverna / Subsolo', levelRange: 'Nv. 20–26', rate: 'Exclusivo BD', beginnerTip: 'No SP aparece Pinsir no lugar!', priority: 'raro' },
       ],
       gymStrategy: {
         leader: 'Maylene',
@@ -241,7 +241,7 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 449, name: 'Hippopotas', types: ['Ground'], location: 'Ruin Maniac Cave (Rota 214)', method: 'Grama Alta', levelRange: 'Nv. 22–24', rate: 'Comum', beginnerTip: 'Hippowdon é excelente tanque de Terra contra Volkner!', priority: 'recomendado' },
+        { pokemonId: 449, name: 'Hippopotas', types: ['Ground'], location: 'Ruin Maniac Cave (Rota 214)', method: 'Caverna / Subsolo', levelRange: 'Nv. 22–24', rate: 'Comum', beginnerTip: 'Hippowdon é excelente tanque de Terra contra Volkner!', priority: 'recomendado' },
         { pokemonId: 451, name: 'Skorupi', types: ['Poison', 'Bug'], location: 'Great Marsh', method: 'Safari Zone', levelRange: 'Nv. 22–26', rate: 'Diário', beginnerTip: 'Drapion (Venenoso/Noturno) tem só fraqueza a Terra!', priority: 'recomendado' },
         { pokemonId: 453, name: 'Croagunk', types: ['Poison', 'Fighting'], location: 'Great Marsh', method: 'Safari Zone', levelRange: 'Nv. 22–26', rate: 'Diário', beginnerTip: 'Toxicroak é ótimo contra Lutador e Fada.', priority: 'recomendado' },
         { pokemonId: 214, name: 'Heracross', types: ['Bug', 'Fighting'], location: 'Árvores de Mel / Underground', method: 'Headbutt / Árvore', levelRange: 'Nv. 10–15', rate: 'Raro', beginnerTip: 'Um dos melhores atacantes físicos de Sinnoh!', priority: 'raro' },
@@ -292,8 +292,8 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 220, name: 'Swinub', types: ['Ice', 'Ground'], location: 'Grand Underground (Glacial Cavern)', method: 'Grama Alta', levelRange: 'Nv. 28–34', rate: 'Comum', beginnerTip: 'Mamoswine é uma das melhores armas contra Garchomp de Cynthia!', priority: 'essencial' },
-        { pokemonId: 359, name: 'Absol', types: ['Dark'], location: 'Grand Underground', method: 'Grama Alta', levelRange: 'Nv. 28–34', rate: 'Raro', beginnerTip: 'Muito útil contra Fantina e Lucian.', priority: 'recomendado' },
+        { pokemonId: 220, name: 'Swinub', types: ['Ice', 'Ground'], location: 'Grand Underground (Glacial Cavern)', method: 'Caverna / Subsolo', levelRange: 'Nv. 28–34', rate: 'Comum', beginnerTip: 'Mamoswine é uma das melhores armas contra Garchomp de Cynthia!', priority: 'essencial' },
+        { pokemonId: 359, name: 'Absol', types: ['Dark'], location: 'Grand Underground', method: 'Caverna / Subsolo', levelRange: 'Nv. 28–34', rate: 'Raro', beginnerTip: 'Muito útil contra Fantina e Lucian.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Fantina',
@@ -343,7 +343,7 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
       keyEncounters: [
         { pokemonId: 447, name: 'Riolu', types: ['Fighting'], location: 'Iron Island (Ovo de Riley)', method: 'Presente / Fóssil', levelRange: 'Nv. 1', rate: '1x Ovo', beginnerTip: 'Evolui para Lucario com amizade durante o Dia!', priority: 'essencial' },
         { pokemonId: 456, name: 'Finneon', types: ['Water'], location: 'Rota 218 (Good Rod)', method: 'Good Rod', levelRange: 'Nv. 15–20', rate: 'Comum', beginnerTip: 'Importante para a Sinnoh Dex.', priority: 'recomendado' },
-        { pokemonId: 436, name: 'Bronzor', types: ['Steel', 'Psychic'], location: 'Mt. Coronet', method: 'Grama Alta', levelRange: 'Nv. 28–32', rate: 'Comum', beginnerTip: 'Ótimo tanque defensivo com Levitate.', priority: 'recomendado' },
+        { pokemonId: 436, name: 'Bronzor', types: ['Steel', 'Psychic'], location: 'Mt. Coronet', method: 'Caverna / Subsolo', levelRange: 'Nv. 28–32', rate: 'Comum', beginnerTip: 'Ótimo tanque defensivo com Levitate.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Byron',
@@ -451,8 +451,8 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
         { pokemonId: 480, name: 'Uxie', types: ['Psychic'], location: 'Lake Acuity', method: 'Estático / Lendário', levelRange: 'Nv. 50', rate: '1x', beginnerTip: 'Ótimo tanque defensivo; salve antes!', priority: 'lendario' },
         { pokemonId: 482, name: 'Azelf', types: ['Psychic'], location: 'Lake Valor', method: 'Estático / Lendário', levelRange: 'Nv. 50', rate: '1x', beginnerTip: 'Atacante rápido e muito forte.', priority: 'lendario' },
         { pokemonId: 481, name: 'Mesprit', types: ['Psychic'], location: 'Lake Verity (Errante)', method: 'Estático / Lendário', levelRange: 'Nv. 50', rate: 'Errante', beginnerTip: 'Use Mean Look ou Quick Ball ao encontrá-lo no mapa!', priority: 'lendario' },
-        { pokemonId: 444, name: 'Gabite', types: ['Dragon', 'Ground'], location: 'Victory Road / Underground', method: 'Grama Alta', levelRange: 'Nv. 44–48', rate: 'Incomum', beginnerTip: 'Evolui para Garchomp no Nv. 48!', priority: 'recomendado' },
-        { pokemonId: 112, name: 'Rhydon', types: ['Ground', 'Rock'], location: 'Victory Road', method: 'Grama Alta', levelRange: 'Nv. 43–47', rate: 'Comum', beginnerTip: 'Forte tanque físico de Terra.', priority: 'recomendado' },
+        { pokemonId: 444, name: 'Gabite', types: ['Dragon', 'Ground'], location: 'Victory Road / Underground', method: 'Caverna / Subsolo', levelRange: 'Nv. 44–48', rate: 'Incomum', beginnerTip: 'Evolui para Garchomp no Nv. 48!', priority: 'recomendado' },
+        { pokemonId: 112, name: 'Rhydon', types: ['Ground', 'Rock'], location: 'Victory Road', method: 'Caverna / Subsolo', levelRange: 'Nv. 43–47', rate: 'Comum', beginnerTip: 'Forte tanque físico de Terra.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Volkner',

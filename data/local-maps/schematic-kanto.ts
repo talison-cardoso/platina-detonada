@@ -1,0 +1,56 @@
+import type { SchematicMap } from './schematic-types';
+
+export const schematicKanto: Record<string, SchematicMap> = {
+  cerulean: {
+    id: 'cerulean', name: 'Cerulean City', cols: 20, rows: 16,
+    referenceUrl: 'https://bulbapedia.bulbagarden.net/wiki/Cerulean_City',
+    water: [{ x: 0, y: 0, w: 1, h: 16 }, { x: 0, y: 0, w: 10, h: 1 }],
+    roads: [
+      { points: [[1, 4], [17, 4]] }, { points: [[1, 8.5], [19, 8.5]] },
+      { points: [[3, 4], [3, 14]] }, { points: [[10, 1], [10, 14]] },
+      { points: [[17, 1], [17, 8.5]] }, { points: [[1, 14], [17, 14]] },
+      { points: [[16, 2.5], [17, 2.5], [17, 4]], focus: true },
+      { points: [[10, 1], [10, 0.2]], focus: true },
+      { points: [[17, 4], [19.5, 4]], focus: true },
+    ],
+    nodes: [
+      { id: 'casa-noroeste', label: 'Casa noroeste', sub: 'Rare Candy', kind: 'house', x: 1.5, y: 1.5, w: 3, h: 2, description: 'Homem que explica as insígnias; Rare Candy escondido no quintal.' },
+      { id: 'casa-norte', label: 'Casa norte', sub: 'Powder Jar', kind: 'house', x: 4.5, y: 1.5, w: 3, h: 2 },
+      { id: 'casa-assaltada', label: 'Casa assaltada', sub: 'TM28 Dig', kind: 'special', x: 13, y: 1.5, w: 3, h: 2, description: 'Saída pelos fundos contorna pelo leste; Rocket entrega o TM28 Dig.' },
+      { id: 'casa-troca', label: 'Casa', sub: 'troca Jynx', kind: 'house', x: 4, y: 5.5, w: 3.5, h: 2 },
+      { id: 'center', label: 'Center', kind: 'center', x: 8, y: 6, w: 2.5, h: 2 },
+      { id: 'gym', label: 'Gym', sub: 'Misty', kind: 'gym', x: 13, y: 6.5, w: 3.5, h: 2 },
+      { id: 'bike-shop', label: 'Bike Shop', kind: 'mart', x: 3.5, y: 11, w: 2.5, h: 3 },
+      { id: 'casa-sul-1', label: 'Casa', kind: 'house', x: 10.5, y: 12, w: 3, h: 2 },
+      { id: 'mart', label: 'Mart', kind: 'mart', x: 13.5, y: 12, w: 2, h: 2 },
+      { id: 'casa-sul-2', label: 'Casa', kind: 'house', x: 15.5, y: 12, w: 3, h: 2 },
+      { id: 'route24', label: 'Route 24', kind: 'exit', x: 9.7, y: -0.1, w: 0.6, h: 0.6 },
+      { id: 'route9', label: 'Route 9', kind: 'exit', x: 19.2, y: 3.7, w: 0.6, h: 0.6 },
+      { id: 'route5', label: 'Route 5', kind: 'exit', x: 9.7, y: 15.4, w: 0.6, h: 0.6 },
+      { id: 'route4', label: 'Route 4', kind: 'exit', x: 0.2, y: 8.2, w: 0.6, h: 0.6 },
+    ],
+  },
+  pewter: {
+    id: 'pewter', name: 'Pewter City', cols: 24, rows: 20,
+    referenceUrl: 'https://bulbapedia.bulbagarden.net/wiki/Pewter_City',
+    roads: [
+      { points: [[2, 3], [21, 3]] }, { points: [[2, 3], [2, 18]] },
+      { points: [[20, 3], [20, 18]] }, { points: [[2, 18], [21, 18]] },
+      { points: [[11, 3], [11, 18]] }, { points: [[2, 10], [24, 10]] },
+      { points: [[20, 10], [24, 10]], focus: true },
+      { points: [[10, 18], [10, 20]], focus: true },
+    ],
+    nodes: [
+      { id: 'museum', label: 'Pewter Museum', kind: 'place', x: 5, y: 0.5, w: 7, h: 2.5, description: 'Entrada principal paga; fundos só com Cut (Old Amber).' },
+      { id: 'museum-ala', label: 'Ala funcionários', sub: 'Cut', kind: 'special', x: 12, y: 0.5, w: 4, h: 2 },
+      { id: 'casa-nordeste', label: 'Casa', kind: 'house', x: 16.5, y: 4, w: 3, h: 1.5 },
+      { id: 'gym', label: 'Pewter Gym', sub: 'Brock', kind: 'gym', x: 3.5, y: 6, w: 4, h: 2.5 },
+      { id: 'mart', label: 'Poké Mart', kind: 'mart', x: 13, y: 7, w: 2.5, h: 2 },
+      { id: 'center', label: 'Center', kind: 'center', x: 6, y: 11, w: 3, h: 2.5 },
+      { id: 'casa-sudoeste', label: 'Casa', kind: 'house', x: 3, y: 15.5, w: 3, h: 1.8 },
+      { id: 'jardim', label: 'Jardim cercado', kind: 'place', x: 13, y: 11.5, w: 6, h: 5 },
+      { id: 'route3', label: 'Route 3', kind: 'exit', x: 23.2, y: 9.7, w: 0.6, h: 0.6 },
+      { id: 'route2', label: 'Route 2', kind: 'exit', x: 9.7, y: 19.4, w: 0.6, h: 0.6 },
+    ],
+  },
+};

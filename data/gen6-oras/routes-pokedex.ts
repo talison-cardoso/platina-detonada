@@ -150,8 +150,8 @@ export function getOrasRouteAreas(gameId: string): RouteGuideArea[] {
       catchAdvice:
         'Na Granite Cave você encontra Aron, Makuhita e o exclusivo da versão (Mawile no OR / Sableye no AS)!',
       encounters: [
-        { pokemonId: 296, name: 'Makuhita', types: ['Fighting'], location: 'Granite Cave', method: 'Grama Alta', levelRange: 'Nv. 9–11', rate: '20%', beginnerTip: 'Ótimo tanque Lutador contra Norman e Sidney.', priority: 'recomendado' },
-        { pokemonId: 304, name: 'Aron', types: ['Steel', 'Rock'], location: 'Granite Cave', method: 'Grama Alta', levelRange: 'Nv. 10–12', rate: '20%', beginnerTip: 'Aggron ganha Mega Evolução em ORAS (Aggronite no Rusturf Tunnel!).', priority: 'essencial' },
+        { pokemonId: 296, name: 'Makuhita', types: ['Fighting'], location: 'Granite Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 9–11', rate: '20%', beginnerTip: 'Ótimo tanque Lutador contra Norman e Sidney.', priority: 'recomendado' },
+        { pokemonId: 304, name: 'Aron', types: ['Steel', 'Rock'], location: 'Granite Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 10–12', rate: '20%', beginnerTip: 'Aggron ganha Mega Evolução em ORAS (Aggronite no Rusturf Tunnel!).', priority: 'essencial' },
         { pokemonId: exclusiveCave.id, name: exclusiveCave.name, types: exclusiveCave.types, location: exclusiveCave.location, method: 'Grama Alta', levelRange: 'Nv. 10–12', rate: exclusiveCave.rate, beginnerTip: exclusiveCave.tip, priority: 'raro' },
         { pokemonId: 309, name: 'Electrike', types: ['Electric'], location: 'Rota 110', method: 'Grama Alta', levelRange: 'Nv. 12–13', rate: '30%', beginnerTip: 'Manectric tem Mega Stone na própria Cycling Road!', priority: 'essencial' },
         { pokemonId: 81, name: 'Magnemite', types: ['Electric', 'Steel'], location: 'Rota 110 / New Mauville', method: 'Grama Alta', levelRange: 'Nv. 12–14', rate: '10%', beginnerTip: 'Evolui para Magnezone subindo de nível em New Mauville!', priority: 'recomendado' },
@@ -171,8 +171,8 @@ export function getOrasRouteAreas(gameId: string): RouteGuideArea[] {
         { pokemonId: 333, name: 'Swablu', types: ['Normal', 'Flying'], location: 'Rotas 114 e 115', method: 'Grama Alta', levelRange: 'Nv. 15–17', rate: '30%', beginnerTip: 'Mega Altaria ganha o tipo Dragão/Fada!', priority: 'essencial' },
         { pokemonId: exclusiveR114.id, name: exclusiveR114.name, types: exclusiveR114.types, location: exclusiveR114.location, method: 'Grama Alta', levelRange: 'Nv. 17', rate: exclusiveR114.rate, beginnerTip: exclusiveR114.tip, priority: 'raro' },
         { pokemonId: exclusiveMeteor.id, name: exclusiveMeteor.name, types: exclusiveMeteor.types, location: exclusiveMeteor.location, method: 'Grama Alta', levelRange: 'Nv. 16–18', rate: exclusiveMeteor.rate, beginnerTip: exclusiveMeteor.tip, priority: 'raro' },
-        { pokemonId: 322, name: 'Numel', types: ['Fire', 'Ground'], location: 'Rota 112 / Fiery Path', method: 'Grama Alta', levelRange: 'Nv. 14–16', rate: '25%', beginnerTip: 'Camerupt ganha Mega Evolução em ORAS.', priority: 'recomendado' },
-        { pokemonId: 371, name: 'Bagon', types: ['Dragon'], location: 'Meteor Falls (fundos, pós-Waterfall)', method: 'Grama Alta', levelRange: 'Nv. 25–35', rate: '5%–25%', beginnerTip: 'Mega Salamence é um dos Dragões mais fortes da 6ª Geração!', priority: 'raro' },
+        { pokemonId: 322, name: 'Numel', types: ['Fire', 'Ground'], location: 'Rota 112 / Fiery Path', method: 'Caverna / Subsolo', levelRange: 'Nv. 14–16', rate: '25%', beginnerTip: 'Camerupt ganha Mega Evolução em ORAS.', priority: 'recomendado' },
+        { pokemonId: 371, name: 'Bagon', types: ['Dragon'], location: 'Meteor Falls (fundos, pós-Waterfall)', method: 'Caverna / Subsolo', levelRange: 'Nv. 25–35', rate: '5%–25%', beginnerTip: 'Mega Salamence é um dos Dragões mais fortes da 6ª Geração!', priority: 'raro' },
       ],
     },
     {
@@ -188,7 +188,7 @@ export function getOrasRouteAreas(gameId: string): RouteGuideArea[] {
         { pokemonId: 349, name: 'Feebas', types: ['Water'], location: 'Rota 119 (embaixo da ponte, dia)', method: 'Old Rod', levelRange: 'Nv. 10–15', rate: '100% (dia)', beginnerTip: 'Dica de ouro de ORAS: pesque exatamente sob a ponte de dia ou nas pedras à noite!', priority: 'essencial' },
         { pokemonId: 359, name: 'Absol', types: ['Dark'], location: 'Rota 120', method: 'Grama Alta', levelRange: 'Nv. 27', rate: '8%', beginnerTip: 'Absolite fica na Safari Zone (com Acro Bike).', priority: 'recomendado' },
         { pokemonId: 351, name: 'Castform', types: ['Normal'], location: 'Weather Institute (presente)', method: 'Presente / Fóssil', levelRange: 'Nv. 30', rate: '1x', beginnerTip: 'Guarde-o! Ele é obrigatório na equipe para liberar Tornadus/Thundurus no pós-game.', priority: 'essencial' },
-        { pokemonId: 355, name: 'Duskull', types: ['Ghost'], location: 'Mt. Pyre', method: 'Grama Alta', levelRange: 'Nv. 28–30', rate: '25%', beginnerTip: 'Bom suporte Fantasma contra Tate & Liza e Phoebe.', priority: 'recomendado' },
+        { pokemonId: 355, name: 'Duskull', types: ['Ghost'], location: 'Mt. Pyre', method: 'Interior / Prédio', levelRange: 'Nv. 28–30', rate: '25%', beginnerTip: 'Bom suporte Fantasma contra Tate & Liza e Phoebe.', priority: 'recomendado' },
         { pokemonId: 37, name: 'Vulpix', types: ['Fire'], location: 'Mt. Pyre (externo)', method: 'Grama Alta', levelRange: 'Nv. 30', rate: '10%', beginnerTip: 'Boa alternativa de Fogo se você não escolheu Torchic.', priority: 'recomendado' },
       ],
     },
@@ -202,8 +202,8 @@ export function getOrasRouteAreas(gameId: string): RouteGuideArea[] {
       catchAdvice:
         'A Shoal Cave é o único local onde Snorunt aparece na campanha (maré baixa, sala de gelo) — Mega Glalie!',
       encounters: [
-        { pokemonId: 361, name: 'Snorunt', types: ['Ice'], location: 'Shoal Cave (sala de gelo, maré baixa)', method: 'Grama Alta', levelRange: 'Nv. 30–32', rate: '10%', beginnerTip: 'Evolui para Glalie (Nv. 42) ou Froslass (fêmea + Dawn Stone).', priority: 'recomendado' },
-        { pokemonId: 363, name: 'Spheal', types: ['Ice', 'Water'], location: 'Shoal Cave', method: 'Grama Alta', levelRange: 'Nv. 28–32', rate: '30%', beginnerTip: 'Walrein aguenta Drake na Liga Pokémon com tranquilidade.', priority: 'recomendado' },
+        { pokemonId: 361, name: 'Snorunt', types: ['Ice'], location: 'Shoal Cave (sala de gelo, maré baixa)', method: 'Caverna / Subsolo', levelRange: 'Nv. 30–32', rate: '10%', beginnerTip: 'Evolui para Glalie (Nv. 42) ou Froslass (fêmea + Dawn Stone).', priority: 'recomendado' },
+        { pokemonId: 363, name: 'Spheal', types: ['Ice', 'Water'], location: 'Shoal Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 28–32', rate: '30%', beginnerTip: 'Walrein aguenta Drake na Liga Pokémon com tranquilidade.', priority: 'recomendado' },
         { pokemonId: 320, name: 'Wailmer', types: ['Water'], location: 'Rotas 124–129', method: 'Good Rod', levelRange: 'Nv. 25', rate: '40%', beginnerTip: 'Evolua para Wailord (Nv. 40) para abrir a Sealed Chamber dos Regis!', priority: 'essencial' },
         { pokemonId: 369, name: 'Relicanth', types: ['Water', 'Rock'], location: 'Submerso (Rotas 124/126)', method: 'Mergulho (Dive)', levelRange: 'Nv. 30–35', rate: '5%', beginnerTip: 'Obrigatório junto com Wailord para o enigma dos Regis na Sealed Chamber!', priority: 'essencial' },
       ],

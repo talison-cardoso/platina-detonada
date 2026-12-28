@@ -66,7 +66,7 @@ export function getSwshRouteAreas(gameId: string): RouteGuideArea[] {
               name: 'Croagunk',
               types: ['Poison', 'Fighting'],
               location: 'Galar Mine No. 2 / Motostoke Riverbank',
-              method: 'Grama Alta',
+              method: 'Caverna / Subsolo',
               levelRange: 'Nv. 20–24',
               rate: 'Exclusivo Shield (15%)',
               beginnerTip: 'Exclusivo de Shield! Toxicroak (Nv. 37) ajuda muito contra Fada e Pedra.',

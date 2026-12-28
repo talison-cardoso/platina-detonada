@@ -227,7 +227,7 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
       keyEncounters: [
         { pokemonId: 679, name: 'Honedge', types: ['Steel', 'Ghost'], location: 'Rota 6', method: 'Grama Alta', levelRange: 'Nv. 11–12', rate: '20%', beginnerTip: 'Aegislash é um dos Pokémon mais fortes de toda a geração.', priority: 'essencial' },
         { pokemonId: 143, name: 'Snorlax', types: ['Normal'], location: 'Ponte da Rota 7', method: 'Estático / Lendário', levelRange: 'Nv. 15', rate: '1x', beginnerTip: 'Tanque fantástico com Yawn e Body Slam.', priority: 'essencial' },
-        { pokemonId: 610, name: 'Axew', types: ['Dragon'], location: 'Connecting Cave', method: 'Grama Alta', levelRange: 'Nv. 14–15', rate: '10%', beginnerTip: 'Haxorus tem Attack físico altíssimo!', priority: 'recomendado' },
+        { pokemonId: 610, name: 'Axew', types: ['Dragon'], location: 'Connecting Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 14–15', rate: '10%', beginnerTip: 'Haxorus tem Attack físico altíssimo!', priority: 'recomendado' },
         { pokemonId: 371, name: 'Bagon', types: ['Dragon'], location: 'Rota 8 (grama superior)', method: 'Grama Alta', levelRange: 'Nv. 13–15', rate: '5%', beginnerTip: 'Raro, mas vira o pseudo-lendário Salamence.', priority: 'raro' },
         { pokemonId: 686, name: 'Inkay', types: ['Dark', 'Psychic'], location: 'Rota 8', method: 'Grama Alta', levelRange: 'Nv. 14–16', rate: '20%', beginnerTip: 'Evolui para Malamar virando o console de cabeça para baixo no Nv. 30!', priority: 'recomendado' },
         { pokemonId: exclusiveFairy.id, name: exclusiveFairy.name, types: exclusiveFairy.types, location: 'Rota 7', method: 'Grama Alta', levelRange: 'Nv. 14', rate: '14%', beginnerTip: isY ? 'Exclusivo de Y.' : 'Exclusivo de X.', priority: 'raro' },
@@ -303,7 +303,7 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
         { pokemonId: 133, name: 'Eevee', types: ['Normal'], location: 'Rota 10 (flores)', method: 'Grama Alta', levelRange: 'Nv. 19–21', rate: '5%–20%', beginnerTip: 'Evolua para Sylveon (golpe Fada + amizade no Pokémon-Amie)!', priority: 'essencial' },
         { pokemonId: 448, name: 'Lucario', types: ['Fighting', 'Steel'], location: 'Tower of Mastery', method: 'Presente / Fóssil', levelRange: 'Nv. 32', rate: '1x', beginnerTip: 'Já vem com Lucarionite pronta para Mega Evoluir!', priority: 'essencial' },
         { pokemonId: exclusiveR10.id, name: exclusiveR10.name, types: exclusiveR10.types, location: 'Rota 10', method: 'Grama Alta', levelRange: 'Nv. 19–21', rate: '10%', beginnerTip: isY ? 'Exclusivo de Y.' : 'Exclusivo de X.', priority: 'raro' },
-        { pokemonId: exclusiveStone.id, name: exclusiveStone.name, types: exclusiveStone.types, location: 'Reflection Cave', method: 'Grama Alta', levelRange: 'Nv. 21–23', rate: '10%', beginnerTip: isY ? 'Sableye/Mawile — ótimo contra Korrina!' : 'Imune a Lutador!', priority: 'recomendado' },
+        { pokemonId: exclusiveStone.id, name: exclusiveStone.name, types: exclusiveStone.types, location: 'Reflection Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 21–23', rate: '10%', beginnerTip: isY ? 'Sableye/Mawile — ótimo contra Korrina!' : 'Imune a Lutador!', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Korrina',
@@ -556,8 +556,8 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
         { pokemonId: mascotId, name: mascotName, types: mascotTypes, location: 'Team Flare Secret HQ', method: 'Estático / Lendário', levelRange: 'Nv. 50', rate: '1x (história)', beginnerTip: `Lendário exclusivo da capa de Pokémon ${isY ? 'Y' : 'X'}.`, priority: 'lendario' },
         { pokemonId: 707, name: 'Klefki', types: ['Steel', 'Fairy'], location: 'Rotas 15–16 / Lost Hotel', method: 'Grama Alta', levelRange: 'Nv. 35–37', rate: '15%', beginnerTip: 'Ótimo suporte defensivo com Prankster.', priority: 'essencial' },
         { pokemonId: 607, name: 'Litwick', types: ['Ghost', 'Fire'], location: 'Lost Hotel', method: 'Grama Alta', levelRange: 'Nv. 35–36', rate: '15%', beginnerTip: 'Evolui para Chandelure (Dusk Stone).', priority: 'essencial' },
-        { pokemonId: 215, name: 'Sneasel', types: ['Dark', 'Ice'], location: 'Frost Cavern / Rota 17', method: 'Grama Alta', levelRange: 'Nv. 39–41', rate: '20%', beginnerTip: 'Weavile é ótimo contra Drasna e Diantha!', priority: 'essencial' },
-        { pokemonId: 712, name: 'Bergmite', types: ['Ice'], location: 'Frost Cavern', method: 'Grama Alta', levelRange: 'Nv. 38–40', rate: '20%', beginnerTip: 'Evolui para Avalugg.', priority: 'recomendado' },
+        { pokemonId: 215, name: 'Sneasel', types: ['Dark', 'Ice'], location: 'Frost Cavern / Rota 17', method: 'Caverna / Subsolo', levelRange: 'Nv. 39–41', rate: '20%', beginnerTip: 'Weavile é ótimo contra Drasna e Diantha!', priority: 'essencial' },
+        { pokemonId: 712, name: 'Bergmite', types: ['Ice'], location: 'Frost Cavern', method: 'Caverna / Subsolo', levelRange: 'Nv. 38–40', rate: '20%', beginnerTip: 'Evolui para Avalugg.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Olympia',
@@ -617,8 +617,8 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
         { pokemonId: 132, name: 'Ditto', types: ['Normal'], location: 'Pokémon Village', method: 'Grama Alta', levelRange: 'Nv. 48–50', rate: '15%', beginnerTip: 'Essencial para breeding em Kalos.', priority: 'essencial' },
         { pokemonId: 571, name: 'Zoroark', types: ['Dark'], location: 'Pokémon Village', method: 'Grama Alta', levelRange: 'Nv. 48–50', rate: '15%', beginnerTip: 'Excelente ilusionista Sombrio contra Olympia/Diantha.', priority: 'recomendado' },
         { pokemonId: 709, name: 'Trevenant', types: ['Ghost', 'Grass'], location: 'Rota 20 (Winding Woods)', method: 'Grama Alta', levelRange: 'Nv. 47–49', rate: '10%', beginnerTip: 'Ótimo tipo Planta/Fantasma.', priority: 'recomendado' },
-        { pokemonId: 28, name: 'Sandslash', types: ['Ground'], location: 'Rota 18 / Terminus Cave', method: 'Grama Alta', levelRange: 'Nv. 44–46', rate: '20%', beginnerTip: 'Bom atacante físico de Terra.', priority: 'recomendado' },
-        { pokemonId: 306, name: exclusiveBird === 'Staryu' ? 'Lairon' : 'Pupitar', types: exclusiveBird === 'Staryu' ? ['Steel', 'Rock'] : ['Rock', 'Ground'], location: 'Terminus Cave', method: 'Grama Alta', levelRange: 'Nv. 45–47', rate: '10%', beginnerTip: 'Evolui para Aggron (X) ou Tyranitar (Y)!', priority: 'raro' },
+        { pokemonId: 28, name: 'Sandslash', types: ['Ground'], location: 'Rota 18 / Terminus Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 44–46', rate: '20%', beginnerTip: 'Bom atacante físico de Terra.', priority: 'recomendado' },
+        { pokemonId: 306, name: exclusiveBird === 'Staryu' ? 'Lairon' : 'Pupitar', types: exclusiveBird === 'Staryu' ? ['Steel', 'Rock'] : ['Rock', 'Ground'], location: 'Terminus Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 45–47', rate: '10%', beginnerTip: 'Evolui para Aggron (X) ou Tyranitar (Y)!', priority: 'raro' },
       ],
     },
     {
@@ -655,8 +655,8 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
       ],
       keyEncounters: [
         { pokemonId: 459, name: 'Snover', types: ['Grass', 'Ice'], location: 'Rota 17', method: 'Grama Alta', levelRange: 'Nv. 39–41', rate: '25%', beginnerTip: 'Combina bem com a Abomasite obtida na Frost Cavern.', priority: 'recomendado' },
-        { pokemonId: 221, name: 'Piloswine', types: ['Ice', 'Ground'], location: 'Frost Cavern', method: 'Grama Alta', levelRange: 'Nv. 39–41', rate: '15%', beginnerTip: 'Evolui para Mamoswine aprendendo Ancient Power!', priority: 'essencial' },
-        { pokemonId: 615, name: 'Cryogonal', types: ['Ice'], location: 'Frost Cavern', method: 'Grama Alta', levelRange: 'Nv. 39–41', rate: '10%', beginnerTip: 'Muito rápido com Freeze-Dry.', priority: 'recomendado' },
+        { pokemonId: 221, name: 'Piloswine', types: ['Ice', 'Ground'], location: 'Frost Cavern', method: 'Caverna / Subsolo', levelRange: 'Nv. 39–41', rate: '15%', beginnerTip: 'Evolui para Mamoswine aprendendo Ancient Power!', priority: 'essencial' },
+        { pokemonId: 615, name: 'Cryogonal', types: ['Ice'], location: 'Frost Cavern', method: 'Caverna / Subsolo', levelRange: 'Nv. 39–41', rate: '10%', beginnerTip: 'Muito rápido com Freeze-Dry.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Wulfric',
@@ -713,8 +713,8 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 714, name: 'Noibat', types: ['Flying', 'Dragon'], location: 'Victory Road', method: 'Grama Alta', levelRange: 'Nv. 44–59', rate: '20%', beginnerTip: 'Evolui para o veloz Noivern no Nv. 48.', priority: 'recomendado' },
-        { pokemonId: 635, name: 'Hydreigon', types: ['Dark', 'Dragon'], location: 'Victory Road (sombras)', method: 'Grama Alta', levelRange: 'Nv. 59', rate: '5%', beginnerTip: 'Excelente contra Drasna e Diantha (cuidado com Fada!).', priority: 'raro' },
+        { pokemonId: 714, name: 'Noibat', types: ['Flying', 'Dragon'], location: 'Victory Road', method: 'Caverna / Subsolo', levelRange: 'Nv. 44–59', rate: '20%', beginnerTip: 'Evolui para o veloz Noivern no Nv. 48.', priority: 'recomendado' },
+        { pokemonId: 635, name: 'Hydreigon', types: ['Dark', 'Dragon'], location: 'Victory Road (sombras)', method: 'Caverna / Subsolo', levelRange: 'Nv. 59', rate: '5%', beginnerTip: 'Excelente contra Drasna e Diantha (cuidado com Fada!).', priority: 'raro' },
         { pokemonId: 147, name: 'Dratini', types: ['Dragon'], location: 'Rota 21', method: 'Good Rod', levelRange: 'Nv. 40', rate: '15%', beginnerTip: 'Dragonite é fortíssimo no pós-game.', priority: 'raro' },
         { pokemonId: 123, name: 'Scyther', types: ['Bug', 'Flying'], location: 'Rota 21', method: 'Grama Alta', levelRange: 'Nv. 50–52', rate: '10%', beginnerTip: 'Evolui para Scizor (com Mega Stone pós-game!).', priority: 'recomendado' },
       ],

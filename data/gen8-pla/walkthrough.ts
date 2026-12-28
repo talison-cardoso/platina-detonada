@@ -265,7 +265,7 @@ export function getPlaChapters(): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 570, name: 'Zorua (Hisui)', types: ['Normal', 'Ghost'], location: 'Bonechill Wastes (Subsolo)', method: 'Grama Alta', levelRange: 'Nv. 26–30', rate: 'Comum', beginnerTip: 'Zoroark de Hisui tem apenas 1 fraqueza (Noturno)!', priority: 'essencial' },
+        { pokemonId: 570, name: 'Zorua (Hisui)', types: ['Normal', 'Ghost'], location: 'Bonechill Wastes (Subsolo)', method: 'Caverna / Subsolo', levelRange: 'Nv. 26–30', rate: 'Comum', beginnerTip: 'Zoroark de Hisui tem apenas 1 fraqueza (Noturno)!', priority: 'essencial' },
         { pokemonId: 628, name: 'Braviary (Hisui)', types: ['Psychic', 'Flying'], location: 'Heart’s Crag (Rufflet Nv. 54)', method: 'Grama Alta', levelRange: 'Nv. 54+', rate: 'Comum', beginnerTip: 'Atacante especial excelente!', priority: 'recomendado' },
         { pokemonId: 447, name: 'Riolu', types: ['Fighting'], location: 'Icebound Falls', method: 'Grama Alta', levelRange: 'Nv. 30–35', rate: 'Incomum', beginnerTip: 'Evolui para Lucario com amizade de dia.', priority: 'recomendado' },
         { pokemonId: 713, name: 'Avalugg (Hisui)', types: ['Ice', 'Rock'], location: 'Icepeak Arena (Bergmite)', method: 'Grama Alta', levelRange: 'Nv. 37+', rate: 'Evolução', beginnerTip: 'Bergmite evolui no Nv. 37 em Hisui.', priority: 'recomendado' },

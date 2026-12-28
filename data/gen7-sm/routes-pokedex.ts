@@ -116,7 +116,7 @@ export function getSmRouteAreas(gameId: string): RouteGuideArea[] {
       catchAdvice:
         'Na praia de Hano/Rota 14 aparece Mimikyu (Thrifty Megamart) e em Mount Lanakila/Blush Mountain fica o exclusivo Drampa/Turtonator!',
       encounters: [
-        { pokemonId: 778, name: 'Mimikyu', types: ['Ghost', 'Fairy'], location: 'Thrifty Megamart (Ula’ula)', method: 'Grama Alta', levelRange: 'Nv. 30–33', rate: '5%', beginnerTip: 'Disguise garante 1 turno grátis de setup — um dos melhores da Gen 7!', priority: 'essencial' },
+        { pokemonId: 778, name: 'Mimikyu', types: ['Ghost', 'Fairy'], location: 'Thrifty Megamart (Ula’ula)', method: 'Interior / Prédio', levelRange: 'Nv. 30–33', rate: '5%', beginnerTip: 'Disguise garante 1 turno grátis de setup — um dos melhores da Gen 7!', priority: 'essencial' },
         { pokemonId: exclusiveUla.id, name: exclusiveUla.name, types: exclusiveUla.types, location: exclusiveUla.location, method: 'Grama Alta', levelRange: 'Nv. 29–44', rate: exclusiveUla.rate, beginnerTip: exclusiveUla.tip, priority: 'raro' },
         { pokemonId: 37, name: 'Vulpix (Alola)', types: ['Ice'], location: 'Mount Lanakila (Sun)', method: 'Grama Alta', levelRange: 'Nv. 42–44', rate: '30%', beginnerTip: 'Forma regional de Alola: vira Alolan Ninetales (Gelo/Fada) com Ice Stone.', priority: 'recomendado' },
         { pokemonId: 27, name: 'Sandshrew (Alola)', types: ['Ice', 'Steel'], location: 'Mount Lanakila (Moon)', method: 'Grama Alta', levelRange: 'Nv. 42–44', rate: '30%', beginnerTip: 'Forma regional de Alola: vira Alolan Sandslash (Gelo/Aço) com Ice Stone.', priority: 'recomendado' },

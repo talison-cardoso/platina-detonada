@@ -407,7 +407,7 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       keyEncounters: [
         { pokemonId: 955, name: 'Flittle', types: ['Psychic'], location: 'Asado Desert / West Area 2', method: 'Grama Alta', levelRange: 'Nv. 22–28', rate: 'Comum', beginnerTip: 'Espathra com Speed Boost + Lumina Crash é absurda!', priority: 'recomendado' },
         { pokemonId: 953, name: 'Rellor', types: ['Bug'], location: 'Asado Desert', method: 'Grama Alta', levelRange: 'Nv. 22–26', rate: 'Incomum', beginnerTip: 'Dê 1000 passos no Let’s Go para evoluir em Rabsca.', priority: 'recomendado' },
-        { pokemonId: 443, name: 'Gible', types: ['Dragon', 'Ground'], location: 'West Province Area 2 (Cavernas)', method: 'Grama Alta', levelRange: 'Nv. 25–30', rate: 'Raro', beginnerTip: 'Garchomp é excelente para toda a metade final!', priority: 'essencial' },
+        { pokemonId: 443, name: 'Gible', types: ['Dragon', 'Ground'], location: 'West Province Area 2 (Cavernas)', method: 'Caverna / Subsolo', levelRange: 'Nv. 25–30', rate: 'Raro', beginnerTip: 'Garchomp é excelente para toda a metade final!', priority: 'essencial' },
         { pokemonId: 636, name: 'Larvesta', types: ['Bug', 'Fire'], location: 'Asado Desert', method: 'Grama Alta', levelRange: 'Nv. 24–28', rate: 'Raro', beginnerTip: 'Evolui para Volcarona no Nv. 59.', priority: 'raro' },
       ],
       gymStrategy: {
@@ -542,7 +542,7 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       keyEncounters: [
         { pokemonId: 971, name: 'Greavard', types: ['Ghost'], location: 'Dalizapa Passage / Glaseado', method: 'Grama Alta', levelRange: 'Nv. 34–40', rate: 'Comum (Noite)', beginnerTip: 'Evolui para Houndstone no Nv. 30+ à noite!', priority: 'recomendado' },
         { pokemonId: 447, name: 'Riolu', types: ['Fighting'], location: 'South Area 4 / Dalizapa', method: 'Grama Alta', levelRange: 'Nv. 20–36', rate: 'Incomum', beginnerTip: 'Evolui para Lucario com amizade de dia.', priority: 'recomendado' },
-        { pokemonId: 969, name: 'Glimmet', types: ['Rock', 'Poison'], location: 'Dalizapa Passage / Cavernas', method: 'Grama Alta', levelRange: 'Nv. 34–40', rate: 'Incomum', beginnerTip: 'Glimmora é ótimo para hazards e Tera Raids.', priority: 'recomendado' },
+        { pokemonId: 969, name: 'Glimmet', types: ['Rock', 'Poison'], location: 'Dalizapa Passage / Cavernas', method: 'Caverna / Subsolo', levelRange: 'Nv. 34–40', rate: 'Incomum', beginnerTip: 'Glimmora é ótimo para hazards e Tera Raids.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Ryme',
@@ -638,9 +638,9 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: exclusivePseudo.id, name: exclusivePseudo.name, types: exclusivePseudo.types, location: exclusivePseudo.loc, method: 'Grama Alta', levelRange: 'Nv. 35–42', rate: `Exclusivo ${isViolet ? 'Violet' : 'Scarlet'}`, beginnerTip: 'Pseudo-lendário exclusivo da versão!', priority: 'raro' },
-        { pokemonId: exclusiveDragon.id, name: exclusiveDragon.name, types: exclusiveDragon.types, location: exclusiveDragon.loc, method: 'Grama Alta', levelRange: 'Nv. 38–48', rate: `Exclusivo ${isViolet ? 'Violet' : 'Scarlet'}`, beginnerTip: 'Excelente Dragão para fechar a Dex!', priority: 'raro' },
-        { pokemonId: 302, name: 'Sableye', types: ['Dark', 'Ghost'], location: 'Alfornada Cavern', method: 'Grama Alta', levelRange: 'Nv. 36–42', rate: 'Incomum', beginnerTip: 'Única fraqueza é Fada.', priority: 'recomendado' },
+        { pokemonId: exclusivePseudo.id, name: exclusivePseudo.name, types: exclusivePseudo.types, location: exclusivePseudo.loc, method: 'Caverna / Subsolo', levelRange: 'Nv. 35–42', rate: `Exclusivo ${isViolet ? 'Violet' : 'Scarlet'}`, beginnerTip: 'Pseudo-lendário exclusivo da versão!', priority: 'raro' },
+        { pokemonId: exclusiveDragon.id, name: exclusiveDragon.name, types: exclusiveDragon.types, location: exclusiveDragon.loc, method: isViolet ? 'Grama Alta' : 'Caverna / Subsolo', levelRange: 'Nv. 38–48', rate: `Exclusivo ${isViolet ? 'Violet' : 'Scarlet'}`, beginnerTip: 'Excelente Dragão para fechar a Dex!', priority: 'raro' },
+        { pokemonId: 302, name: 'Sableye', types: ['Dark', 'Ghost'], location: 'Alfornada Cavern', method: 'Caverna / Subsolo', levelRange: 'Nv. 36–42', rate: 'Incomum', beginnerTip: 'Única fraqueza é Fada.', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Tulip',
@@ -906,8 +906,8 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       keyEncounters: [
         { pokemonId: coverId, name: `${coverName} (2º)`, types: isViolet ? ['Electric', 'Dragon'] : ['Fighting', 'Dragon'], location: 'Zero Lab (Rampa Traseira)', method: 'Estático / Lendário', levelRange: 'Nv. 72', rate: '1x', beginnerTip: 'Ótimo para usar em Raids ou trocar pela outra versão!', priority: 'lendario' },
         isViolet
-          ? { pokemonId: 1006, name: 'Iron Valiant', types: ['Fairy', 'Fighting'], location: 'Caverna Secreta (Station 3)', method: 'Grama Alta', levelRange: 'Nv. 55–59', rate: 'Exclusivo Violet', beginnerTip: 'Paradox mais forte de Violet!', priority: 'essencial' }
-          : { pokemonId: 1005, name: 'Roaring Moon', types: ['Dragon', 'Dark'], location: 'Caverna Secreta (Station 3)', method: 'Grama Alta', levelRange: 'Nv. 55–59', rate: 'Exclusivo Scarlet', beginnerTip: 'Paradox mais forte de Scarlet!', priority: 'essencial' },
+          ? { pokemonId: 1006, name: 'Iron Valiant', types: ['Fairy', 'Fighting'], location: 'Caverna Secreta (Station 3)', method: 'Caverna / Subsolo', levelRange: 'Nv. 55–59', rate: 'Exclusivo Violet', beginnerTip: 'Paradox mais forte de Violet!', priority: 'essencial' }
+          : { pokemonId: 1005, name: 'Roaring Moon', types: ['Dragon', 'Dark'], location: 'Caverna Secreta (Station 3)', method: 'Caverna / Subsolo', levelRange: 'Nv. 55–59', rate: 'Exclusivo Scarlet', beginnerTip: 'Paradox mais forte de Scarlet!', priority: 'essencial' },
         isViolet
           ? { pokemonId: 992, name: 'Iron Hands', types: ['Fighting', 'Electric'], location: 'Área Zero', method: 'Grama Alta', levelRange: 'Nv. 54–58', rate: 'Exclusivo Violet', beginnerTip: 'Rei absoluto das Tera Raids (Belly Drum + Drain Punch)!', priority: 'essencial' }
           : { pokemonId: 987, name: 'Flutter Mane', types: ['Ghost', 'Fairy'], location: 'Área Zero (Noite)', method: 'Grama Alta', levelRange: 'Nv. 54–58', rate: 'Exclusivo Scarlet', beginnerTip: 'Um dos melhores atacantes especiais de todo o jogo!', priority: 'essencial' },

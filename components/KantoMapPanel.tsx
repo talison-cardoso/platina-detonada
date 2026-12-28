@@ -2,22 +2,18 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import {
-  ArrowLeft,
   ArrowRight,
   CheckCircle2,
   Compass,
-  Map as MapIcon,
+  ExternalLink,
   MapPin,
   Shield,
   X,
 } from 'lucide-react';
-// Piloto da planta local clean ("Ver planta do local" / LocalMapView / data/local-maps):
-// liberado por enquanto apenas para Celadon City enquanto as demais cidades são revisadas.
 import { useAppTheme } from '@/hooks/useAppTheme';
-import LocalMapView from '@/components/LocalMapView';
 import MapZoomViewport from '@/components/MapZoomViewport';
 import { isFrlgGame } from '@/data/games';
-import { getLocalBlueprint } from '@/data/local-maps';
+import { kantoReferenceLinks } from '@/data/kanto-reference-links';
 import {
   getChaptersForGame,
   getRouteAreasForGame,
@@ -61,6 +57,30 @@ const NODE_KIND_LABEL: Record<MapNodeKind, string> = {
   league: 'Liga Pokémon',
   island: 'Ilha Sevii',
 };
+
+const KANTO_REF_ID_ALIAS: Record<string, string> = {
+  pallet: 'pallet-town',
+  viridian: 'viridian-city',
+  pewter: 'pewter-city',
+  cerulean: 'cerulean-city',
+  vermilion: 'vermilion-city',
+  lavender: 'lavender-town',
+  celadon: 'celadon-city',
+  saffron: 'saffron-city',
+  fuchsia: 'fuchsia-city',
+  cinnabar: 'cinnabar-island',
+  seafoam: 'seafoam-islands',
+};
+
+function getKantoReferenceLink(
+  nodeId: string
+): { name: string; url: string } | null {
+  return (
+    kantoReferenceLinks[nodeId] ??
+    kantoReferenceLinks[KANTO_REF_ID_ALIAS[nodeId] ?? ''] ??
+    null
+  );
+}
 
 function buildPolylinePoints(
   from: RegionMapNode,
@@ -132,7 +152,6 @@ export default function KantoMapPanel({
   const arrowMarkerId = minimal ? 'kanto-trail-arrow-float' : 'kanto-trail-arrow';
 
   const [focusTrailOnly, setFocusTrailOnly] = useState(false);
-  const [showLocalMap, setShowLocalMap] = useState(false);
   const [selectedNodeId, setSelectedNodeId] = useState<string>(
     initialSelectedNodeId || trailNodeIds[trailNodeIds.length - 1] || 'pallet'
   );
@@ -143,12 +162,10 @@ export default function KantoMapPanel({
     const nextNode =
       initialSelectedNodeId || trailNodeIds[trailNodeIds.length - 1] || 'pallet';
     setSelectedNodeId(nextNode);
-    setShowLocalMap(false);
   }
 
   const handleSelectNode = (nodeId: string) => {
     setSelectedNodeId(nodeId);
-    setShowLocalMap(false);
   };
 
   useEffect(() => {
@@ -358,11 +375,9 @@ export default function KantoMapPanel({
       : KANTO_CHAPTER_SEQUENCES['01'].trailLabel);
 
   const viewBox = isFrlg ? KANTO_MAP_VIEWBOX.frlg : KANTO_MAP_VIEWBOX.rby;
-  const localBlueprint =
-    selectedNode && ['pallet', 'viridian', 'celadon'].includes(selectedNode.id)
-      ? getLocalBlueprint(selectedNode.id)
-      : null;
-  const isShowingLocalMap = !minimal && showLocalMap && localBlueprint !== null;
+  const referenceLink = selectedNode
+    ? getKantoReferenceLink(selectedNode.id)
+    : null;
 
   return (
     <section
@@ -398,7 +413,7 @@ export default function KantoMapPanel({
         </div>
 
         <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 shrink-0">
-          {!isShowingLocalMap && trailNodeIds.length > 0 && (
+          {trailNodeIds.length > 0 && (
             <div
               role="group"
               aria-label="Modo de exibição do mapa"
@@ -459,25 +474,6 @@ export default function KantoMapPanel({
               : 'lg:col-span-8 bg-slate-50/75 p-3 sm:p-4 flex flex-col gap-2.5 lg:border-r lg:border-slate-200/80 border-b lg:border-b-0 border-slate-200/80'
           }
         >
-          {isShowingLocalMap && localBlueprint ? (
-            <>
-              <div className="flex items-center justify-between gap-2">
-                <button
-                  type="button"
-                  onClick={() => setShowLocalMap(false)}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-950 transition-colors whitespace-nowrap shrink-0"
-                >
-                  <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Voltar ao mapa de Kanto</span>
-                </button>
-              </div>
-              <LocalMapView
-                blueprint={localBlueprint}
-                activeGameId={activeGameId}
-              />
-            </>
-          ) : (
-          <>
           <MapZoomViewport
             resetKey={focusKey}
             compact={minimal}
@@ -971,8 +967,6 @@ export default function KantoMapPanel({
               </span>
             </div>
           )}
-          </>
-          )}
         </div>
 
         {/* Inspector Deck */}
@@ -1006,29 +1000,23 @@ export default function KantoMapPanel({
                 <p className="text-xs leading-relaxed text-slate-600">
                   {selectedNode.description}
                 </p>
-                {localBlueprint && (
-                  <div className="pt-1.5">
-                    <button
-                      type="button"
-                      onClick={() => setShowLocalMap((prev) => !prev)}
-                      className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap ${
-                        isShowingLocalMap
-                          ? 'border-slate-300 bg-slate-100 text-slate-800 hover:bg-slate-200/70'
-                          : 'border-red-200 bg-red-50/70 text-red-700 hover:border-red-300 hover:bg-red-100/70'
-                      }`}
+                {referenceLink && referenceLink.url.startsWith('https://') && (
+                  <div className="pt-1.5 space-y-1">
+                    <a
+                      href={referenceLink.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-red-200 bg-red-50/70 px-3 py-1.5 text-xs font-semibold text-red-700 hover:border-red-300 hover:bg-red-100/70 transition-colors whitespace-nowrap"
                     >
-                      {isShowingLocalMap ? (
-                        <>
-                          <ArrowLeft className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                          <span>Voltar ao mapa de Kanto</span>
-                        </>
-                      ) : (
-                        <>
-                          <MapIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                          <span>Ver planta do local</span>
-                        </>
-                      )}
-                    </button>
+                      <ExternalLink
+                        className="h-3.5 w-3.5 shrink-0"
+                        aria-hidden="true"
+                      />
+                      <span>Ver detalhes de {referenceLink.name}</span>
+                    </a>
+                    <p className="text-[10.5px] text-slate-400">
+                      Mapa completo: Bulbapedia
+                    </p>
                   </div>
                 )}
               </div>

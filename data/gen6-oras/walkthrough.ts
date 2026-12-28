@@ -135,10 +135,10 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 304, name: 'Aron', types: ['Steel', 'Rock'], location: 'Granite Cave', method: 'Grama Alta', levelRange: 'Nv. 10–12', rate: '20%', beginnerTip: 'Evolui para Aggron com Mega Evolução.', priority: 'essencial' },
-        { pokemonId: exclusiveCave.id, name: exclusiveCave.name, types: exclusiveCave.types, location: 'Granite Cave', method: 'Grama Alta', levelRange: 'Nv. 10–12', rate: '10%', beginnerTip: isAs ? 'Exclusivo de Alpha Sapphire.' : 'Exclusivo de Omega Ruby.', priority: 'raro' },
-        { pokemonId: 296, name: 'Makuhita', types: ['Fighting'], location: 'Granite Cave', method: 'Grama Alta', levelRange: 'Nv. 9–11', rate: '20%', beginnerTip: 'Excelente contra Wattson e Norman.', priority: 'recomendado' },
-        { pokemonId: 63, name: 'Abra', types: ['Psychic'], location: 'Granite Cave', method: 'Grama Alta', levelRange: 'Nv. 9–11', rate: '10%', beginnerTip: 'Mega Alakazam disponível no pós-game.', priority: 'recomendado' },
+        { pokemonId: 304, name: 'Aron', types: ['Steel', 'Rock'], location: 'Granite Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 10–12', rate: '20%', beginnerTip: 'Evolui para Aggron com Mega Evolução.', priority: 'essencial' },
+        { pokemonId: exclusiveCave.id, name: exclusiveCave.name, types: exclusiveCave.types, location: 'Granite Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 10–12', rate: '10%', beginnerTip: isAs ? 'Exclusivo de Alpha Sapphire.' : 'Exclusivo de Omega Ruby.', priority: 'raro' },
+        { pokemonId: 296, name: 'Makuhita', types: ['Fighting'], location: 'Granite Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 9–11', rate: '20%', beginnerTip: 'Excelente contra Wattson e Norman.', priority: 'recomendado' },
+        { pokemonId: 63, name: 'Abra', types: ['Psychic'], location: 'Granite Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 9–11', rate: '10%', beginnerTip: 'Mega Alakazam disponível no pós-game.', priority: 'recomendado' },
         { pokemonId: 25, name: 'Cosplay Pikachu', types: ['Electric'], location: 'Slateport Contest Hall', method: 'Presente / Fóssil', levelRange: 'Nv. 20', rate: '1x', beginnerTip: 'Pode trocar de traje (Rock Star, Belle, Pop Star, Ph.D., Libre).', priority: 'raro' },
       ],
       gymStrategy: {
@@ -255,7 +255,7 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         { pokemonId: 328, name: 'Trapinch', types: ['Ground'], location: 'Rota 111 (Deserto)', method: 'Grama Alta', levelRange: 'Nv. 21–23', rate: '20%', beginnerTip: 'Ótimo tipo Terra contra Flannery.', priority: 'essencial' },
         { pokemonId: 227, name: 'Skarmory', types: ['Steel', 'Flying'], location: 'Rota 113', method: 'Grama Alta', levelRange: 'Nv. 16–18', rate: '10%', beginnerTip: 'Excelente muralha física Aço/Voador.', priority: 'essencial' },
         { pokemonId: 333, name: 'Swablu', types: ['Normal', 'Flying'], location: 'Rota 114', method: 'Grama Alta', levelRange: 'Nv. 17–19', rate: '30%', beginnerTip: 'Evolui para Altaria (Mega Dragão/Fada!).', priority: 'essencial' },
-        { pokemonId: 322, name: 'Numel', types: ['Fire', 'Ground'], location: 'Fiery Path / Rota 112', method: 'Grama Alta', levelRange: 'Nv. 15–16', rate: '30%', beginnerTip: 'Mega Camerupt disponível no pós-game.', priority: 'recomendado' },
+        { pokemonId: 322, name: 'Numel', types: ['Fire', 'Ground'], location: 'Fiery Path / Rota 112', method: 'Caverna / Subsolo', levelRange: 'Nv. 15–16', rate: '30%', beginnerTip: 'Mega Camerupt disponível no pós-game.', priority: 'recomendado' },
         { pokemonId: exclusiveSwablu.id, name: exclusiveSwablu.name, types: exclusiveSwablu.types, location: 'Rota 114', method: 'Grama Alta', levelRange: 'Nv. 17–19', rate: '15%', beginnerTip: isAs ? 'Exclusivo de Alpha Sapphire.' : 'Exclusivo de Omega Ruby.', priority: 'raro' },
       ],
       gymStrategy: {
@@ -420,8 +420,8 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       ],
       keyEncounters: [
         { pokemonId: 37, name: 'Vulpix', types: ['Fire'], location: 'Mt. Pyre (exterior)', method: 'Grama Alta', levelRange: 'Nv. 29–31', rate: '15%', beginnerTip: 'Evolui para Ninetales (Fire Stone) com ótima cobertura.', priority: 'recomendado' },
-        { pokemonId: 355, name: 'Duskull', types: ['Ghost'], location: 'Mt. Pyre', method: 'Grama Alta', levelRange: 'Nv. 29–31', rate: '20%', beginnerTip: 'Excelente muralha Fantasma.', priority: 'recomendado' },
-        { pokemonId: 353, name: 'Shuppet', types: ['Ghost'], location: 'Mt. Pyre', method: 'Grama Alta', levelRange: 'Nv. 29–31', rate: '20%', beginnerTip: 'Banette ganha Mega Evolução!', priority: 'recomendado' },
+        { pokemonId: 355, name: 'Duskull', types: ['Ghost'], location: 'Mt. Pyre', method: 'Interior / Prédio', levelRange: 'Nv. 29–31', rate: '20%', beginnerTip: 'Excelente muralha Fantasma.', priority: 'recomendado' },
+        { pokemonId: 353, name: 'Shuppet', types: ['Ghost'], location: 'Mt. Pyre', method: 'Interior / Prédio', levelRange: 'Nv. 29–31', rate: '20%', beginnerTip: 'Banette ganha Mega Evolução!', priority: 'recomendado' },
         { pokemonId: 318, name: 'Carvanha', types: ['Water', 'Dark'], location: 'Rota 119 / 118 (Good Rod)', method: 'Good Rod', levelRange: 'Nv. 25', rate: '40%', beginnerTip: 'Sharpedo surfa em DOBRO de velocidade em ORAS!', priority: 'essencial' },
       ],
       gymStrategy: {
@@ -504,8 +504,8 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 361, name: 'Snorunt', types: ['Ice'], location: 'Shoal Cave (maré baixa)', method: 'Grama Alta', levelRange: 'Nv. 30–32', rate: '10%', beginnerTip: 'Evolui para Glalie (Mega) ou Froslass (Dawn Stone em fêmea).', priority: 'recomendado' },
-        { pokemonId: 363, name: 'Spheal', types: ['Ice', 'Water'], location: 'Shoal Cave', method: 'Grama Alta', levelRange: 'Nv. 30–32', rate: '30%', beginnerTip: 'Walrein ajuda contra Drake na Liga!', priority: 'recomendado' },
+        { pokemonId: 361, name: 'Snorunt', types: ['Ice'], location: 'Shoal Cave (maré baixa)', method: 'Caverna / Subsolo', levelRange: 'Nv. 30–32', rate: '10%', beginnerTip: 'Evolui para Glalie (Mega) ou Froslass (Dawn Stone em fêmea).', priority: 'recomendado' },
+        { pokemonId: 363, name: 'Spheal', types: ['Ice', 'Water'], location: 'Shoal Cave', method: 'Caverna / Subsolo', levelRange: 'Nv. 30–32', rate: '30%', beginnerTip: 'Walrein ajuda contra Drake na Liga!', priority: 'recomendado' },
       ],
       gymStrategy: {
         leader: 'Wallace',
@@ -560,8 +560,8 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         },
       ],
       keyEncounters: [
-        { pokemonId: 371, name: 'Bagon', types: ['Dragon'], location: 'Meteor Falls (Waterfall)', method: 'Grama Alta', levelRange: 'Nv. 35–40', rate: '25%', beginnerTip: 'Evolui para Salamence (Mega disponível no pós-game!).', priority: 'essencial' },
-        { pokemonId: 303, name: 'Mawile / Sableye', types: ['Steel', 'Fairy'], location: 'Victory Road', method: 'Grama Alta', levelRange: 'Nv. 36–38', rate: '15%', beginnerTip: 'Excelentes opções defensivas.', priority: 'recomendado' },
+        { pokemonId: 371, name: 'Bagon', types: ['Dragon'], location: 'Meteor Falls (Waterfall)', method: 'Caverna / Subsolo', levelRange: 'Nv. 35–40', rate: '25%', beginnerTip: 'Evolui para Salamence (Mega disponível no pós-game!).', priority: 'essencial' },
+        { pokemonId: 303, name: 'Mawile / Sableye', types: ['Steel', 'Fairy'], location: 'Victory Road', method: 'Caverna / Subsolo', levelRange: 'Nv. 36–38', rate: '15%', beginnerTip: 'Excelentes opções defensivas.', priority: 'recomendado' },
       ],
     },
     {
