@@ -5,12 +5,14 @@ import {
   ArrowRight,
   CheckCircle2,
   Compass,
+  ExternalLink,
   MapPin,
   Shield,
   X,
 } from 'lucide-react';
 import { useAppTheme } from '@/hooks/useAppTheme';
 import MapZoomViewport from '@/components/MapZoomViewport';
+import { referenceLinks } from '@/data/reference-links-regioes';
 import {
   getChaptersForGame,
   getRouteAreasForGame,
@@ -44,6 +46,30 @@ const DEFAULT_NODE_KIND_LABEL: Record<MapNodeKind, string> = {
   league: 'Liga Pokémon',
   island: 'Área / Ilha',
 };
+
+const REGION_LEAGUE_ALIAS: Record<string, string> = {
+  'sinnoh-league': 'pokemon-league-sinnoh',
+  'unova-league': 'pokemon-league-unova',
+  'kalos-league': 'pokemon-league-kalos',
+  'mount-lanakila': 'pokemon-league-alola',
+  'paldea-league': 'pokemon-league-paldea',
+};
+
+function getRegionReferenceLink(
+  regionId: string,
+  nodeId: string
+): { name: string; url: string } | null {
+  const table = referenceLinks[regionId];
+  if (!table) return null;
+  return (
+    table[nodeId] ??
+    table[`${nodeId}-city`] ??
+    table[`${nodeId}-town`] ??
+    table[`${nodeId}-village`] ??
+    table[REGION_LEAGUE_ALIAS[nodeId] ?? ''] ??
+    null
+  );
+}
 
 function buildPolylinePoints(
   from: GenericMapNode,
@@ -346,6 +372,9 @@ export default function RegionMapPanel({
   const primaryChapter = selectedChapters[0] ?? null;
   const gymInfo = primaryChapter?.gymStrategy ?? null;
   const caughtMatchCount = selectedCatches.filter((c) => c.caught).length;
+  const referenceLink = selectedNode
+    ? getRegionReferenceLink(regionMap.id, selectedNode.id)
+    : null;
 
   const trailSummaryText =
     trailLabel ||
@@ -975,6 +1004,25 @@ export default function RegionMapPanel({
                 <p className="text-xs leading-relaxed text-slate-600">
                   {selectedNode.description}
                 </p>
+                {referenceLink && referenceLink.url.startsWith('https://') && (
+                  <div className="pt-1.5 space-y-1">
+                    <a
+                      href={referenceLink.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-red-200 bg-red-50/70 px-3 py-1.5 text-xs font-semibold text-red-700 hover:border-red-300 hover:bg-red-100/70 transition-colors whitespace-nowrap"
+                    >
+                      <ExternalLink
+                        className="h-3.5 w-3.5 shrink-0"
+                        aria-hidden="true"
+                      />
+                      <span>Ver detalhes de {referenceLink.name}</span>
+                    </a>
+                    <p className="text-[10.5px] text-slate-400">
+                      Mapa completo: Bulbapedia
+                    </p>
+                  </div>
+                )}
               </div>
 
               {highlightInfo && (
