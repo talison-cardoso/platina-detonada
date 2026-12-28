@@ -14,6 +14,10 @@ import { useAppTheme } from '@/hooks/useAppTheme';
 import MapZoomViewport from '@/components/MapZoomViewport';
 import { referenceLinks } from '@/data/reference-links-regioes';
 import {
+  routeReferenceLinks,
+  specialReferenceLinks,
+} from '@/data/reference-links-completo';
+import {
   getChaptersForGame,
   getRouteAreasForGame,
 } from '@/data/game-registry';
@@ -59,6 +63,10 @@ function getRegionReferenceLink(
   regionId: string,
   nodeId: string
 ): { name: string; url: string } | null {
+  const special = specialReferenceLinks[regionId]?.[nodeId];
+  if (special) return special;
+  const route = routeReferenceLinks[regionId]?.[nodeId];
+  if (route) return route;
   const table = referenceLinks[regionId];
   if (!table) return null;
   return (
