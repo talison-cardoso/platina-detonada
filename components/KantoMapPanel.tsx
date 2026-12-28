@@ -15,6 +15,10 @@ import MapZoomViewport from '@/components/MapZoomViewport';
 import { isFrlgGame } from '@/data/games';
 import { kantoReferenceLinks } from '@/data/kanto-reference-links';
 import {
+  kantoRouteReferenceLinks,
+  seviiReferenceLinks,
+} from '@/data/reference-links-sevii-rotas';
+import {
   getChaptersForGame,
   getRouteAreasForGame,
 } from '@/data/game-registry';
@@ -72,12 +76,34 @@ const KANTO_REF_ID_ALIAS: Record<string, string> = {
   seafoam: 'seafoam-islands',
 };
 
+const SEVII_REF_ID_ALIAS: Record<string, string> = {
+  'sevii-1': 'one-island',
+  'sevii-2': 'two-island',
+  'sevii-3': 'three-island',
+  'sevii-4': 'four-island',
+  'sevii-5': 'five-island',
+  'sevii-6': 'six-island',
+  'sevii-7': 'seven-island',
+};
+
+const KANTO_ROUTE_REF_ID_ALIAS: Record<string, string> = {
+  'route-24-25': 'route-24',
+  'route-12-13': 'route-12',
+  'route-14-15': 'route-14',
+  'route-19-20': 'route-19',
+  'cycling-road': 'route-17',
+};
+
 function getKantoReferenceLink(
   nodeId: string
 ): { name: string; url: string } | null {
   return (
     kantoReferenceLinks[nodeId] ??
     kantoReferenceLinks[KANTO_REF_ID_ALIAS[nodeId] ?? ''] ??
+    seviiReferenceLinks[nodeId] ??
+    seviiReferenceLinks[SEVII_REF_ID_ALIAS[nodeId] ?? ''] ??
+    kantoRouteReferenceLinks[nodeId] ??
+    kantoRouteReferenceLinks[KANTO_ROUTE_REF_ID_ALIAS[nodeId] ?? ''] ??
     null
   );
 }
