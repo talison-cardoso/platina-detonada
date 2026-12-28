@@ -1,5 +1,4 @@
 /**
- * [DESATIVADO / NÃO UTILIZADO NO MOMENTO]
  * Barrel de reexportação das plantas locais (`@/data/local-maps`),
  * espelhando a organização de `data/region-maps/`.
  */
@@ -12,6 +11,7 @@ export type {
   BlueprintRoad,
   BlueprintFence,
   BlueprintTreeCluster,
+  BlueprintPath,
   BlueprintPin,
   LocalBlueprint,
 } from './types';

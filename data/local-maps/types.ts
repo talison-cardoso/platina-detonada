@@ -1,8 +1,8 @@
 /**
- * [DESATIVADO / NÃO UTILIZADO NO MOMENTO]
  * Tipos e constantes declarativas das plantas locais (`data/local-maps/`).
- * Desconectado de `components/KantoMapPanel.tsx` para manter ativo apenas o mapa
- * esquemático com a rota do capítulo no detonado. Mantido para eventual uso futuro.
+ * Desenho esquemático original renderizado por `components/LocalMapView.tsx`
+ * (SVG leve, sem imagens); os nomes reais dos lugares servem só para
+ * identificação no guia.
  */
 
 export type BlueprintPinKind =
@@ -52,11 +52,27 @@ export interface BlueprintBuilding {
   tag?: string;
   /** Optional linked pin id so clicking the building selects the pin too */
   pinId?: string;
+  /** Optional roof color override (hex); defaults come from the style */
+  roof?: string;
+}
+
+/** Caminho especial tracejado (fundos de prédio, acesso com Cut/Surf etc.) */
+export interface BlueprintPath {
+  points: [number, number][];
+  label?: string;
+  /** Posição do rótulo; sem isso, usa o ponto médio do caminho */
+  labelAt?: [number, number];
+  kind?: 'backdoor' | 'cut' | 'surf' | 'trail';
+  /** Optional stroke color override (hex) */
+  color?: string;
 }
 
 export interface BlueprintRoad {
   points: [number, number][];
   width?: number;
+  /** Nome da rua desenhado sobre ela (ex.: "avenida principal") */
+  label?: string;
+  labelAt?: [number, number];
   dashed?: boolean;
   kind?: 'paved' | 'dirt' | 'water_path' | 'tunnel' | 'bridge';
 }
@@ -105,6 +121,7 @@ export interface LocalBlueprint {
   fences?: BlueprintFence[];
   buildings: BlueprintBuilding[];
   trees?: BlueprintTreeCluster[];
+  paths?: BlueprintPath[];
   pins: BlueprintPin[];
 }
 

@@ -2,19 +2,22 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import {
+  ArrowLeft,
   ArrowRight,
   CheckCircle2,
   Compass,
+  Map as MapIcon,
   MapPin,
   Shield,
   X,
 } from 'lucide-react';
-// Nota: A planta local ("Ver planta do local" / KantoLocalBlueprintView / data/local-maps)
-// foi desativada temporariamente e desconectada deste painel para manter apenas o mapa esquemático.
-// Os arquivos permanecem no repositório para eventual reativação futura.
+// Piloto da planta local clean ("Ver planta do local" / LocalMapView / data/local-maps):
+// liberado por enquanto apenas para Celadon City enquanto as demais cidades são revisadas.
 import { useAppTheme } from '@/hooks/useAppTheme';
+import LocalMapView from '@/components/LocalMapView';
 import MapZoomViewport from '@/components/MapZoomViewport';
 import { isFrlgGame } from '@/data/games';
+import { getLocalBlueprint } from '@/data/local-maps';
 import {
   getChaptersForGame,
   getRouteAreasForGame,
@@ -129,6 +132,7 @@ export default function KantoMapPanel({
   const arrowMarkerId = minimal ? 'kanto-trail-arrow-float' : 'kanto-trail-arrow';
 
   const [focusTrailOnly, setFocusTrailOnly] = useState(false);
+  const [showLocalMap, setShowLocalMap] = useState(false);
   const [selectedNodeId, setSelectedNodeId] = useState<string>(
     initialSelectedNodeId || trailNodeIds[trailNodeIds.length - 1] || 'pallet'
   );
@@ -139,7 +143,13 @@ export default function KantoMapPanel({
     const nextNode =
       initialSelectedNodeId || trailNodeIds[trailNodeIds.length - 1] || 'pallet';
     setSelectedNodeId(nextNode);
+    setShowLocalMap(false);
   }
+
+  const handleSelectNode = (nodeId: string) => {
+    setSelectedNodeId(nodeId);
+    setShowLocalMap(false);
+  };
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -348,6 +358,11 @@ export default function KantoMapPanel({
       : KANTO_CHAPTER_SEQUENCES['01'].trailLabel);
 
   const viewBox = isFrlg ? KANTO_MAP_VIEWBOX.frlg : KANTO_MAP_VIEWBOX.rby;
+  const localBlueprint =
+    selectedNode && ['pallet', 'viridian', 'celadon'].includes(selectedNode.id)
+      ? getLocalBlueprint(selectedNode.id)
+      : null;
+  const isShowingLocalMap = !minimal && showLocalMap && localBlueprint !== null;
 
   return (
     <section
@@ -383,7 +398,7 @@ export default function KantoMapPanel({
         </div>
 
         <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 shrink-0">
-          {trailNodeIds.length > 0 && (
+          {!isShowingLocalMap && trailNodeIds.length > 0 && (
             <div
               role="group"
               aria-label="Modo de exibição do mapa"
@@ -444,6 +459,25 @@ export default function KantoMapPanel({
               : 'lg:col-span-8 bg-slate-50/75 p-3 sm:p-4 flex flex-col gap-2.5 lg:border-r lg:border-slate-200/80 border-b lg:border-b-0 border-slate-200/80'
           }
         >
+          {isShowingLocalMap && localBlueprint ? (
+            <>
+              <div className="flex items-center justify-between gap-2">
+                <button
+                  type="button"
+                  onClick={() => setShowLocalMap(false)}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-950 transition-colors whitespace-nowrap shrink-0"
+                >
+                  <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>Voltar ao mapa de Kanto</span>
+                </button>
+              </div>
+              <LocalMapView
+                blueprint={localBlueprint}
+                activeGameId={activeGameId}
+              />
+            </>
+          ) : (
+          <>
           <MapZoomViewport
             resetKey={focusKey}
             compact={minimal}
@@ -768,11 +802,11 @@ export default function KantoMapPanel({
                       role="button"
                       tabIndex={0}
                       aria-label={`${node.name} (${NODE_KIND_LABEL[node.kind]})${onTrail ? ', no trajeto atual' : ''}`}
-                      onClick={() => setSelectedNodeId(node.id)}
+                      onClick={() => handleSelectNode(node.id)}
                       onKeyDown={(e) => {
                         if (e.key === 'Enter' || e.key === ' ') {
                           e.preventDefault();
-                          setSelectedNodeId(node.id);
+                          handleSelectNode(node.id);
                         }
                       }}
                       className="cursor-pointer focus:outline-none focus-visible:opacity-100"
@@ -937,6 +971,8 @@ export default function KantoMapPanel({
               </span>
             </div>
           )}
+          </>
+          )}
         </div>
 
         {/* Inspector Deck */}
@@ -970,6 +1006,31 @@ export default function KantoMapPanel({
                 <p className="text-xs leading-relaxed text-slate-600">
                   {selectedNode.description}
                 </p>
+                {localBlueprint && (
+                  <div className="pt-1.5">
+                    <button
+                      type="button"
+                      onClick={() => setShowLocalMap((prev) => !prev)}
+                      className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap ${
+                        isShowingLocalMap
+                          ? 'border-slate-300 bg-slate-100 text-slate-800 hover:bg-slate-200/70'
+                          : 'border-red-200 bg-red-50/70 text-red-700 hover:border-red-300 hover:bg-red-100/70'
+                      }`}
+                    >
+                      {isShowingLocalMap ? (
+                        <>
+                          <ArrowLeft className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                          <span>Voltar ao mapa de Kanto</span>
+                        </>
+                      ) : (
+                        <>
+                          <MapIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                          <span>Ver planta do local</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+                )}
               </div>
 
               {(selectedNode.highlights?.frlg || selectedNode.highlights?.rby) && (
