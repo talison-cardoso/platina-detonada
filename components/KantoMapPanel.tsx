@@ -17,7 +17,7 @@ import { kantoReferenceLinks } from '@/data/kanto-reference-links';
 import {
   kantoRouteReferenceLinks,
   seviiReferenceLinks,
-} from '@/data/reference-links-sevii-rotas';
+} from '@/data/reference-links-sevii-routes';
 import {
   getChaptersForGame,
   getRouteAreasForGame,

@@ -12,11 +12,11 @@ import {
 } from 'lucide-react';
 import { useAppTheme } from '@/hooks/useAppTheme';
 import MapZoomViewport from '@/components/MapZoomViewport';
-import { referenceLinks } from '@/data/reference-links-regioes';
+import { referenceLinks } from '@/data/reference-links-regions';
 import {
   routeReferenceLinks,
   specialReferenceLinks,
-} from '@/data/reference-links-completo';
+} from '@/data/reference-links-complete';
 import {
   getChaptersForGame,
   getRouteAreasForGame,
