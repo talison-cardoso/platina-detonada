@@ -45,30 +45,7 @@ import {
   UserProgressState,
 } from '@/lib/types';
 import { getChaptersForGame } from '@/data/game-registry';
-import {
-  POKEMON_GAMES,
-  isBlackWhite2Game,
-  isBlackWhiteGame,
-  isCrystalGame,
-  isDiamondPearlGame,
-  isEmeraldGame,
-  isGoldSilverGame,
-  isHgssGame,
-  isPlatinumGame,
-  isRedBlueGame,
-  isRubySapphireGame,
-  isYellowGame,
-  isXyGame,
-  isOrasGame,
-  isSunMoonGame,
-  isUltraSunMoonGame,
-  isLetsGoGame,
-  isSwordShieldGame,
-  isBdspGame,
-  isLegendsArceusGame,
-  isScarletVioletGame,
-  isLegendsZaGame,
-} from '@/data/games';
+import { POKEMON_GAMES } from '@/data/games';
 import { playCatchSound } from '@/lib/sound-effects';
 
 interface PokeApiTestResult {
@@ -1529,73 +1506,6 @@ export default function SettingsView() {
           {localAppCard}
         </>
       )}
-
-      {/* Discreet Reference Credit */}
-      <footer className="pt-2 text-center text-xs text-slate-400">
-        Inspirado na ideia de guias do{' '}
-        <a
-          href={
-            progress.journeyStarted && isRedBlueGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-red-blue/'
-              : progress.journeyStarted && isYellowGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-yellow/'
-              : progress.journeyStarted && isCrystalGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-crystal/'
-              : progress.journeyStarted && isGoldSilverGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-gold-silver/'
-              : progress.journeyStarted && isHgssGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-heartgold-soulsilver/'
-              : progress.journeyStarted && isRubySapphireGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-ruby-sapphire/'
-              : progress.journeyStarted && isEmeraldGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-emerald/'
-              : progress.journeyStarted && isDiamondPearlGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-diamond-pearl/'
-              : progress.journeyStarted && isPlatinumGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-platinum/'
-              : progress.journeyStarted && isBlackWhiteGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-black-white/'
-              : progress.journeyStarted && isBlackWhite2Game(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-black-2-white-2/'
-              : progress.journeyStarted && isXyGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-x-y/'
-              : progress.journeyStarted && isOrasGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-omegaruby-alphasapphire/'
-              : progress.journeyStarted && isSunMoonGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-sun-moon/'
-              : progress.journeyStarted && isUltraSunMoonGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/conteudo/detonados/detonado_usum.htm'
-              : progress.journeyStarted && isLetsGoGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-lets-go-pikachu-lets-go-eevee/'
-              : progress.journeyStarted && isSwordShieldGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-sword-shield/'
-              : progress.journeyStarted && isBdspGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-brilliantdiamond-shiningpearl/'
-              : progress.journeyStarted && isLegendsArceusGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-legends-arceus/'
-              : progress.journeyStarted && isScarletVioletGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-scarlet-violet/'
-              : progress.journeyStarted && isLegendsZaGame(progress.activeGameId)
-              ? 'https://www.pokemythology.net/detonados/detonado-legends-z-a/'
-              : 'https://www.pokemythology.net/detonados/detonado-firered-leafgreen/'
-          }
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-slate-500 underline underline-offset-2 hover:text-slate-700"
-        >
-          Pokémon Mythology
-        </a>
-        . Sprites fornecidos pela{' '}
-        <a
-          href="https://pokeapi.co/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-slate-500 underline underline-offset-2 hover:text-slate-700"
-        >
-          PokéAPI
-        </a>
-        .
-      </footer>
     </div>
   );
 }
