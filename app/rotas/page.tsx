@@ -11,6 +11,7 @@ function RotasPageContent() {
   const searchParams = useSearchParams();
   const {
     progress,
+    liveData,
     setActiveChapterId,
     toggleCaught,
     toggleEvolved,
@@ -21,6 +22,8 @@ function RotasPageContent() {
     <JourneyGate>
       <RoutesPokedexView
         activeGameId={progress.activeGameId}
+        raGameId={progress.raGameId}
+        liveData={liveData}
         tabParam={searchParams.get('aba')}
         caughtPokemonIds={progress.caughtPokemonIds}
         evolvedPokemonIds={progress.evolvedPokemonIds}

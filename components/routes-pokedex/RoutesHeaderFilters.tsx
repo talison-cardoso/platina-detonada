@@ -1,8 +1,15 @@
 'use client';
 
+import { useEffect, useRef, useState } from 'react';
 import { Search } from 'lucide-react';
 import { useAppTheme } from '@/hooks/useAppTheme';
+import {
+  GameSearchResults,
+  RoutePokedexSearchResult,
+  SEARCH_MIN_LENGTH,
+} from '@/lib/game-search';
 import { PokemonType, TYPE_LABEL_PT } from '@/lib/pokemon-types';
+import GameSearchDropdown from './GameSearchDropdown';
 import {
   PokedexEraFilter,
   PokedexStats,
@@ -43,6 +50,13 @@ interface RoutesHeaderFiltersProps {
   setDexEraFilter: (era: PokedexEraFilter) => void;
   dexStatusFilter: PokedexStatusFilter;
   setDexStatusFilter: (st: PokedexStatusFilter) => void;
+  isObjectivesGame: boolean;
+  onActivateSearchIndex: () => void;
+  activeSearchQuery: string;
+  searchResults: GameSearchResults | null;
+  onSelectChapterResult: (chapterId: string) => void;
+  onSelectAchievementResult: (title: string) => void;
+  onSelectRoutePokedexResult: (item: RoutePokedexSearchResult) => void;
 }
 
 export default function RoutesHeaderFilters({
@@ -77,7 +91,69 @@ export default function RoutesHeaderFilters({
   setDexEraFilter,
   dexStatusFilter,
   setDexStatusFilter,
+  isObjectivesGame,
+  onActivateSearchIndex,
+  activeSearchQuery,
+  searchResults,
+  onSelectChapterResult,
+  onSelectAchievementResult,
+  onSelectRoutePokedexResult,
 }: RoutesHeaderFiltersProps) {
+  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+  const searchContainerRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!isDropdownOpen) return;
+    const handlePointerDown = (event: MouseEvent) => {
+      if (
+        searchContainerRef.current &&
+        !searchContainerRef.current.contains(event.target as Node)
+      ) {
+        setIsDropdownOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handlePointerDown);
+    return () => document.removeEventListener('mousedown', handlePointerDown);
+  }, [isDropdownOpen]);
+
+  const showDropdown =
+    isDropdownOpen &&
+    activeSearchQuery.trim().length >= SEARCH_MIN_LENGTH &&
+    searchResults !== null;
+
+  const handleSearchFocus = () => {
+    onActivateSearchIndex();
+    setIsDropdownOpen(true);
+  };
+
+  const handleSearchKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === 'Escape') {
+      setIsDropdownOpen(false);
+    }
+  };
+
+  const renderDropdown = () =>
+    showDropdown ? (
+      <GameSearchDropdown
+        isVibrant={isVibrant}
+        isObjectivesGame={isObjectivesGame}
+        query={activeSearchQuery.trim()}
+        results={searchResults}
+        onSelectChapter={(chapterId) => {
+          setIsDropdownOpen(false);
+          onSelectChapterResult(chapterId);
+        }}
+        onSelectAchievement={(title) => {
+          setIsDropdownOpen(false);
+          onSelectAchievementResult(title);
+        }}
+        onSelectRoutePokedex={(item) => {
+          setIsDropdownOpen(false);
+          onSelectRoutePokedexResult(item);
+        }}
+      />
+    ) : null;
+
   return (
     <div
       className={`${tokens.surfaces.card} space-y-4 ${
@@ -164,13 +240,22 @@ export default function RoutesHeaderFilters({
       {viewTab === 'rotas' &&
         (isVibrant ? (
           <div className="flex flex-col gap-2.5 xl:flex-row xl:items-center xl:justify-between">
-            <div className="relative w-full xl:w-72 2xl:w-80 shrink-0">
+            <div
+              ref={searchContainerRef}
+              className="relative w-full xl:w-72 2xl:w-80 shrink-0"
+            >
               <input
                 type="search"
                 value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Buscar Pokémon, rota ou método..."
-                aria-label="Buscar Pokémon, rota ou método"
+                onFocus={handleSearchFocus}
+                onKeyDown={handleSearchKeyDown}
+                onChange={(e) => {
+                  onActivateSearchIndex();
+                  setIsDropdownOpen(true);
+                  setSearchQuery(e.target.value);
+                }}
+                placeholder="Buscar Pokémon, rota, cap. ou TM..."
+                aria-label="Buscar Pokémon, rota, capítulo, TM ou conquista"
                 className="w-full rounded-full border-2 border-slate-900 bg-white py-1.5 pl-4 pr-10 text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15 focus:outline-none transition-colors"
               />
               <span
@@ -179,6 +264,7 @@ export default function RoutesHeaderFilters({
               >
                 <Search className="h-3.5 w-3.5" />
               </span>
+              {renderDropdown()}
             </div>
 
             <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
@@ -245,7 +331,7 @@ export default function RoutesHeaderFilters({
           </div>
         ) : (
           <div className="space-y-3">
-            <div className="relative w-full sm:max-w-md">
+            <div ref={searchContainerRef} className="relative w-full sm:max-w-md">
               <Search
                 className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400"
                 aria-hidden="true"
@@ -253,11 +339,18 @@ export default function RoutesHeaderFilters({
               <input
                 type="search"
                 value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Buscar Pokémon, rota ou método..."
-                aria-label="Buscar Pokémon, rota ou método"
+                onFocus={handleSearchFocus}
+                onKeyDown={handleSearchKeyDown}
+                onChange={(e) => {
+                  onActivateSearchIndex();
+                  setIsDropdownOpen(true);
+                  setSearchQuery(e.target.value);
+                }}
+                placeholder="Buscar Pokémon, rota, capítulo ou TM..."
+                aria-label="Buscar Pokémon, rota, capítulo, TM ou conquista"
                 className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-3.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-red-600 focus:ring-2 focus:ring-red-600/10 focus:outline-none transition-colors"
               />
+              {renderDropdown()}
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-2.5">
@@ -379,13 +472,22 @@ export default function RoutesHeaderFilters({
           {isVibrant ? (
             <div className="flex flex-col gap-2.5 xl:flex-row xl:items-center xl:justify-between">
               <div className="flex flex-col sm:flex-row gap-2 w-full xl:w-auto shrink-0">
-                <div className="relative w-full sm:w-64 xl:w-72 shrink-0">
+                <div
+                  ref={searchContainerRef}
+                  className="relative w-full sm:w-64 xl:w-72 shrink-0"
+                >
                   <input
                     type="search"
                     value={dexSearch}
-                    onChange={(e) => setDexSearch(e.target.value)}
-                    placeholder="Buscar #ID, Pokémon, tipo ou método..."
-                    aria-label="Buscar na Pokédex por número, nome, tipo ou evolução"
+                    onFocus={handleSearchFocus}
+                    onKeyDown={handleSearchKeyDown}
+                    onChange={(e) => {
+                      onActivateSearchIndex();
+                      setIsDropdownOpen(true);
+                      setDexSearch(e.target.value);
+                    }}
+                    placeholder="Buscar #ID, Pokémon, cap. ou TM..."
+                    aria-label="Buscar na Pokédex, capítulos, TMs ou conquistas"
                     className="w-full rounded-full border-2 border-slate-900 bg-white py-1.5 pl-4 pr-10 text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15 focus:outline-none transition-colors"
                   />
                   <span
@@ -394,6 +496,7 @@ export default function RoutesHeaderFilters({
                   >
                     <Search className="h-3.5 w-3.5" />
                   </span>
+                  {renderDropdown()}
                 </div>
 
                 <select
@@ -478,7 +581,10 @@ export default function RoutesHeaderFilters({
           ) : (
             <>
               <div className="flex flex-col sm:flex-row sm:items-center gap-2.5">
-                <div className="relative w-full sm:max-w-md">
+                <div
+                  ref={searchContainerRef}
+                  className="relative w-full sm:max-w-md"
+                >
                   <Search
                     className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400"
                     aria-hidden="true"
@@ -486,11 +592,18 @@ export default function RoutesHeaderFilters({
                   <input
                     type="search"
                     value={dexSearch}
-                    onChange={(e) => setDexSearch(e.target.value)}
-                    placeholder="Buscar #ID, Pokémon, tipo ou método de evolução..."
-                    aria-label="Buscar na Pokédex por número, nome, tipo ou evolução"
+                    onFocus={handleSearchFocus}
+                    onKeyDown={handleSearchKeyDown}
+                    onChange={(e) => {
+                      onActivateSearchIndex();
+                      setIsDropdownOpen(true);
+                      setDexSearch(e.target.value);
+                    }}
+                    placeholder="Buscar #ID, Pokémon, capítulo ou conquista..."
+                    aria-label="Buscar na Pokédex, capítulos, TMs ou conquistas"
                     className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-3.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-red-600 focus:ring-2 focus:ring-red-600/10 focus:outline-none transition-colors"
                   />
+                  {renderDropdown()}
                 </div>
 
                 <select

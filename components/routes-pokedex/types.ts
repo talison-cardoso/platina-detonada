@@ -1,7 +1,9 @@
-import { SpriteStyle } from '@/lib/types';
+import { LiveRetroAchievementsResponse, SpriteStyle } from '@/lib/types';
 
 export interface RoutesPokedexViewProps {
   activeGameId: string;
+  raGameId?: number;
+  liveData?: LiveRetroAchievementsResponse | null;
   tabParam?: string | null;
   caughtPokemonIds: number[];
   evolvedPokemonIds: number[];

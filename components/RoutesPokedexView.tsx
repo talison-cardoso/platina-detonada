@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { useAppTheme } from '@/hooks/useAppTheme';
 import { useCollapsibleSections } from '@/hooks/useCollapsibleSections';
 import {
@@ -36,6 +37,7 @@ import {
   isLegendsArceusGame,
   isScarletVioletGame,
   isLegendsZaGame,
+  isObjectivesGame,
 } from '@/data/games';
 import { getRouteAreasForGame } from '@/data/game-registry';
 import {
@@ -64,6 +66,12 @@ import {
 } from '@/lib/pokemon-types';
 import { adaptEncounterForGame } from '@/lib/version-adapter';
 import {
+  buildGameSearchIndex,
+  queryGameSearchIndex,
+  RoutePokedexSearchResult,
+  SEARCH_MIN_LENGTH,
+} from '@/lib/game-search';
+import {
   NormalizedDiffItem,
   PokedexEraFilter,
   PokedexStatusFilter,
@@ -84,6 +92,8 @@ import RoutesTab from './routes-pokedex/RoutesTab';
 
 export default function RoutesPokedexView({
   activeGameId,
+  raGameId = 0,
+  liveData = null,
   tabParam = null,
   caughtPokemonIds,
   evolvedPokemonIds,
@@ -96,10 +106,13 @@ export default function RoutesPokedexView({
   compactMode = false,
   expertMode = false,
 }: RoutesPokedexViewProps) {
+  const router = useRouter();
   const { themeId, tokens } = useAppTheme();
   const isVibrant = themeId === 'vibrant';
   const viewTab: ViewTab = parseViewTabParam(tabParam) ?? 'rotas';
   const [searchQuery, setSearchQuery] = useState('');
+  const [indexedGameId, setIndexedGameId] = useState<string | null>(null);
+  const [debouncedSearchQuery, setDebouncedSearchQuery] = useState('');
   const [regionFilter, setRegionFilter] = useState<string>('Todas');
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('todos');
   const [diffCategoryFilter, setDiffCategoryFilter] = useState<string>('Todas');
@@ -602,6 +615,141 @@ export default function RoutesPokedexView({
         )
       : 0;
 
+  const isObjectives = isObjectivesGame(activeGameId);
+  const liveSearchInput = viewTab === 'pokedex' ? dexSearch : searchQuery;
+
+  // Short debounce (150ms) strictly for the unified dropdown results;
+  // table filtering right below stays instantaneous.
+  useEffect(() => {
+    const trimmed = liveSearchInput.trim();
+    if (trimmed.length < SEARCH_MIN_LENGTH) {
+      const clearTimer = window.setTimeout(() => {
+        setDebouncedSearchQuery('');
+      }, 0);
+      return () => window.clearTimeout(clearTimer);
+    }
+    const timer = window.setTimeout(() => {
+      setDebouncedSearchQuery(trimmed);
+    }, 150);
+    return () => window.clearTimeout(timer);
+  }, [liveSearchInput]);
+
+  // Lazy per-game search index: built ONLY when the user opens/focuses search
+  // for the currently active game, never eagerly across all 38 games.
+  const gameSearchIndex = useMemo(() => {
+    if (indexedGameId !== activeGameId) return null;
+    return buildGameSearchIndex(activeGameId, { raGameId, liveData });
+  }, [indexedGameId, activeGameId, raGameId, liveData]);
+
+  // Reuse already-filtered route/Pokédex results to avoid duplicate scanning.
+  const routePokedexCandidates = useMemo<RoutePokedexSearchResult[]>(() => {
+    if (
+      !gameSearchIndex ||
+      debouncedSearchQuery.trim().length < SEARCH_MIN_LENGTH
+    ) {
+      return [];
+    }
+
+    const candidates: RoutePokedexSearchResult[] = [];
+    const seen = new Set<string>();
+
+    if (viewTab === 'pokedex') {
+      for (const fam of filteredPokedexFamilies) {
+        if (candidates.length >= 20) break;
+        const firstNode = fam.nodes[0];
+        if (!firstNode) continue;
+        const key = `dex-${fam.familyId}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        candidates.push({
+          id: key,
+          label: fam.title,
+          subtitle: `Pokédex · #${String(firstNode.pokemonId).padStart(3, '0')} ${firstNode.name}`,
+          query: firstNode.name,
+          targetTab: 'pokedex',
+        });
+      }
+      return candidates;
+    }
+
+    for (const area of filteredAreas) {
+      if (candidates.length >= 20) break;
+      const areaKey = `area-${area.id}`;
+      if (!seen.has(areaKey)) {
+        seen.add(areaKey);
+        candidates.push({
+          id: areaKey,
+          label: area.name,
+          subtitle: `Rota · ${area.encounters.length} ${
+            area.encounters.length === 1 ? 'encontro' : 'encontros'
+          }`,
+          query: area.name,
+          targetTab: 'rotas',
+        });
+      }
+      for (const enc of area.encounters) {
+        if (candidates.length >= 20) break;
+        const encKey = `enc-${enc.pokemonId}`;
+        if (seen.has(encKey)) continue;
+        seen.add(encKey);
+        candidates.push({
+          id: encKey,
+          label: `${enc.name} (#${String(enc.pokemonId).padStart(3, '0')})`,
+          subtitle: `${area.name} · ${enc.method}`,
+          query: enc.name,
+          targetTab: 'rotas',
+        });
+      }
+    }
+
+    return candidates;
+  }, [
+    gameSearchIndex,
+    debouncedSearchQuery,
+    viewTab,
+    filteredAreas,
+    filteredPokedexFamilies,
+  ]);
+
+  const unifiedSearchResults = useMemo(() => {
+    if (
+      !gameSearchIndex ||
+      debouncedSearchQuery.trim().length < SEARCH_MIN_LENGTH
+    ) {
+      return null;
+    }
+    return queryGameSearchIndex(
+      gameSearchIndex,
+      debouncedSearchQuery,
+      routePokedexCandidates
+    );
+  }, [gameSearchIndex, debouncedSearchQuery, routePokedexCandidates]);
+
+  const handleActivateSearchIndex = () => {
+    if (indexedGameId !== activeGameId) {
+      setIndexedGameId(activeGameId);
+    }
+  };
+
+  const handleSelectChapterResult = (chapterId: string) => {
+    onNavigateToChapter?.(chapterId);
+  };
+
+  const handleSelectAchievementResult = (title: string) => {
+    router.push(`/conquistas?busca=${encodeURIComponent(title)}`);
+  };
+
+  const handleSelectRoutePokedexResult = (item: RoutePokedexSearchResult) => {
+    if (item.targetTab !== viewTab) {
+      handleSelectTab(item.targetTab);
+    }
+    if (item.targetTab === 'pokedex') {
+      setDexSearch(item.query);
+    } else {
+      setSearchQuery(item.query);
+    }
+  };
+
   const versionDiffList = isRby
     ? RBY_VERSION_DIFFERENCES
     : isCrystal
@@ -927,6 +1075,13 @@ export default function RoutesPokedexView({
         setDexEraFilter={setDexEraFilter}
         dexStatusFilter={dexStatusFilter}
         setDexStatusFilter={setDexStatusFilter}
+        isObjectivesGame={isObjectives}
+        onActivateSearchIndex={handleActivateSearchIndex}
+        activeSearchQuery={debouncedSearchQuery}
+        searchResults={unifiedSearchResults}
+        onSelectChapterResult={handleSelectChapterResult}
+        onSelectAchievementResult={handleSelectAchievementResult}
+        onSelectRoutePokedexResult={handleSelectRoutePokedexResult}
       />
 
       {viewTab === 'rotas' && isMapAvailable && (

@@ -36,6 +36,7 @@ interface ObjectivesViewProps {
   onToggleObjective: (id: string) => void;
   compactMode?: boolean;
   expertMode?: boolean;
+  initialSearchQuery?: string;
   onNavigateToChapter: (chapterId: string) => void;
 }
 
@@ -76,13 +77,19 @@ export default function ObjectivesView({
   onToggleObjective,
   compactMode = false,
   expertMode = false,
+  initialSearchQuery = '',
   onNavigateToChapter,
 }: ObjectivesViewProps) {
   const { themeId, tokens } = useAppTheme();
   const isVibrant = themeId === 'vibrant';
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('todos');
   const [categoryFilter, setCategoryFilter] = useState<'Todas' | GameObjectiveCategory>('Todas');
-  const [searchQuery, setSearchQuery] = useState('');
+  const [prevInitialQuery, setPrevInitialQuery] = useState(initialSearchQuery);
+  const [searchQuery, setSearchQuery] = useState(initialSearchQuery);
+  if (initialSearchQuery !== prevInitialQuery) {
+    setPrevInitialQuery(initialSearchQuery);
+    setSearchQuery(initialSearchQuery);
+  }
   const { isOpen, toggle, setAll } = useCollapsibleSections(
     !compactMode,
     `pokeplatina:ui-collapse:objectives:${activeGameId}`

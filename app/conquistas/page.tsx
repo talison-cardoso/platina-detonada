@@ -1,13 +1,16 @@
 'use client';
 
-import { useRouter } from 'next/navigation';
+import { Suspense } from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
 import JourneyGate from '@/components/JourneyGate';
 import ObjectivesView from '@/components/ObjectivesView';
 import RetroAchievementsView from '@/components/RetroAchievementsView';
 import { usePlatinum } from '@/context/PlatinumContext';
 
-export default function ConquistasPage() {
+function ConquistasPageContent() {
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const initialSearchQuery = searchParams.get('busca') ?? '';
   const {
     progress,
     activeGame,
@@ -31,6 +34,7 @@ export default function ConquistasPage() {
           onToggleObjective={toggleManualAchievement}
           compactMode={progress.compactMode}
           expertMode={progress.expertMode}
+          initialSearchQuery={initialSearchQuery}
           onNavigateToChapter={(chapterId) => {
             setActiveChapterId(chapterId);
             router.push('/detonado');
@@ -53,6 +57,7 @@ export default function ConquistasPage() {
           onToggleManualAchievement={toggleManualAchievement}
           compactMode={progress.compactMode}
           expertMode={progress.expertMode}
+          initialSearchQuery={initialSearchQuery}
           onNavigateToChapter={(chapterId) => {
             setActiveChapterId(chapterId);
             router.push('/detonado');
@@ -60,5 +65,13 @@ export default function ConquistasPage() {
         />
       )}
     </JourneyGate>
+  );
+}
+
+export default function ConquistasPage() {
+  return (
+    <Suspense fallback={null}>
+      <ConquistasPageContent />
+    </Suspense>
   );
 }

@@ -45,6 +45,7 @@ interface RetroAchievementsViewProps {
   onToggleManualAchievement: (id: string) => void;
   compactMode?: boolean;
   expertMode?: boolean;
+  initialSearchQuery?: string;
   onNavigateToChapter: (chapterId: string) => void;
 }
 
@@ -75,6 +76,7 @@ export default function RetroAchievementsView({
   onToggleManualAchievement,
   compactMode = false,
   expertMode = false,
+  initialSearchQuery = '',
   onNavigateToChapter,
 }: RetroAchievementsViewProps) {
   const { themeId, tokens } = useAppTheme();
@@ -83,7 +85,12 @@ export default function RetroAchievementsView({
   const [categoryFilter, setCategoryFilter] = useState<
     'Todas' | AchievementCategory
   >('Todas');
-  const [searchQuery, setSearchQuery] = useState('');
+  const [prevInitialQuery, setPrevInitialQuery] = useState(initialSearchQuery);
+  const [searchQuery, setSearchQuery] = useState(initialSearchQuery);
+  if (initialSearchQuery !== prevInitialQuery) {
+    setPrevInitialQuery(initialSearchQuery);
+    setSearchQuery(initialSearchQuery);
+  }
   const [langMode, setLangMode] = useState<'pt' | 'en'>('pt');
   const { isOpen, toggle, setAll } = useCollapsibleSections(
     !compactMode,

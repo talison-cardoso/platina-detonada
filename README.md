@@ -122,7 +122,7 @@ As rotas em `/api/cloud/*` habilitam sincronização entre dispositivos usando M
 Este projeto foi construído com base em referências criadas pela comunidade Pokémon. Todos os direitos das obras e imagens pertencem aos seus respectivos autores e detentores:
 
 - **Inspirações para os detonados e estrutura de guia:**
-  - [Pokémon Mythology — Detonado FireRed / LeafGreen](https://www.pokemythology.net/detonados)
+  - [Pokémon Mythology — Detonados](https://www.pokemythology.net/detonados)
   - [Bulbapedia — Walkthroughs](https://bulbapedia.bulbagarden.net/wiki/Browse:Walkthroughs)
 - **Capas dos jogos:**
   - [Bulbagarden Archives — Category:Game covers](https://archives.bulbagarden.net/wiki/Category:Game_covers)
