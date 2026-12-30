@@ -993,6 +993,188 @@ const EXTRA_KNOWN_TRANSLATIONS: Record<
     titlePt: 'S.S. Tidal & Battle Frontier — Treinadores',
     descriptionPt: 'Derrote todos os treinadores no S.S. Tidal e na Battle Frontier.',
   },
+
+  // Gen 4 Pokémon Platinum (#11732) — curated verified RA entries
+  'mine diamonds': {
+    titlePt: 'Minerando Diamantes (Roark)',
+    descriptionPt: 'Derrote Roark em Oreburgh City e conquiste a Coal Badge.',
+  },
+  'like clockwork': {
+    titlePt: 'Como um Relógio (Gardenia)',
+    descriptionPt: 'Derrote Gardenia em Eterna City e conquiste a Forest Badge.',
+  },
+  'gone to the gym': {
+    titlePt: 'Direto para a Academia (Maylene)',
+    descriptionPt: 'Derrote Maylene em Veilstone City e conquiste a Cobble Badge.',
+  },
+  'wrangling with wake': {
+    titlePt: 'Emboscada com Wake (Crasher Wake)',
+    descriptionPt: 'Derrote Crasher Wake em Pastoria City e conquiste a Fen Badge.',
+  },
+  'fear of the dark': {
+    titlePt: 'Medo do Escuro (Fantina)',
+    descriptionPt: 'Derrote Fantina em Hearthome City e conquiste a Relic Badge.',
+  },
+  'mine all day': {
+    titlePt: 'Minerando o Dia Todo (Byron)',
+    descriptionPt: 'Derrote Byron em Canalave City e conquiste a Mine Badge.',
+  },
+  'candice what?!': {
+    titlePt: 'Candice o Quê?! (Candice)',
+    descriptionPt: 'Derrote Candice em Snowpoint City e conquiste a Icicle Badge.',
+  },
+  'high voltage': {
+    titlePt: 'Alta Voltagem (Volkner)',
+    descriptionPt: 'Derrote Volkner em Sunyshore City e conquiste a Beacon Badge.',
+  },
+  'and the winner is...': {
+    titlePt: 'E o Vencedor É... (Campeão de Sinnoh)',
+    descriptionPt: 'Derrote a Elite Four e Cynthia na Liga Pokémon e torne-se o novo Campeão.',
+  },
+  'rematch of the century': {
+    titlePt: 'Revanche do Século (Liga Pokémon)',
+    descriptionPt: 'Torne-se Campeão da Liga Pokémon mais uma vez na revanche.',
+  },
+  'evolution methods not included!': {
+    titlePt: 'Métodos de Evolução Não Inclusos!',
+    descriptionPt: 'Obtenha um Eevee com Bebe em Hearthome City.',
+  },
+  'no gambling required': {
+    titlePt: 'Sem Precisar Apostar (Porygon)',
+    descriptionPt: 'Obtenha o Porygon gratuito em Veilstone City.',
+  },
+  'swamp advertising': {
+    titlePt: 'Propaganda do Pântano (Croagunk)',
+    descriptionPt: 'Faça um Croagunk rir de você no recorte de fotos em Pastoria City.',
+  },
+  'totally_not_a_virus.exe': {
+    titlePt: 'Totally_not_a_virus.exe (Rotom)',
+    descriptionPt: 'Capture Rotom interagindo com a TV assombrada na Old Chateau.',
+  },
+  'glutton for honey': {
+    titlePt: 'Guloso por Mel (Munchlax)',
+    descriptionPt: 'Capture um Munchlax em uma árvore de mel.',
+  },
+  'the embodiment of antimatter': {
+    titlePt: 'A Personificação da Antimatéria (Giratina)',
+    descriptionPt: 'Capture Giratina no fim do Distortion World após derrotar Cyrus ou na Turnback Cave.',
+  },
+  'time lord': {
+    titlePt: 'Senhor do Tempo (Dialga)',
+    descriptionPt: 'Capture Dialga interagindo com seu portal no topo do Spear Pillar.',
+  },
+  'infinite space': {
+    titlePt: 'Espaço Infinito (Palkia)',
+    descriptionPt: 'Capture Palkia interagindo com seu portal no topo do Spear Pillar.',
+  },
+  'knowledge is power': {
+    titlePt: 'Conhecimento é Poder (Uxie)',
+    descriptionPt: 'Capture Uxie na caverna do Lake Acuity.',
+  },
+  'emotional support': {
+    titlePt: 'Apoio Emocional (Mesprit)',
+    descriptionPt: 'Capture Mesprit após rastreá-lo pelo mapa de Sinnoh.',
+  },
+  'filled with determination': {
+    titlePt: 'Cheio de Determinação (Azelf)',
+    descriptionPt: 'Capture Azelf na caverna do Lake Valor.',
+  },
+  'throwdown with the lava dome!': {
+    titlePt: 'Confronto no Domo de Lava! (Heatran)',
+    descriptionPt: 'Capture Heatran na câmara mais profunda da Stark Mountain.',
+  },
+  'sweet dreams': {
+    titlePt: 'Bons Sonhos (Cresselia)',
+    descriptionPt: 'Capture Cresselia após rastreá-la pelo mapa de Sinnoh.',
+  },
+  'cold turkey': {
+    titlePt: 'Peru Congelado (Articuno)',
+    descriptionPt: 'Capture Articuno após rastreá-lo pelo mapa de Sinnoh.',
+  },
+  'an electrifying encounter': {
+    titlePt: 'Um Encontro Eletrizante (Zapdos)',
+    descriptionPt: 'Capture Zapdos após rastreá-lo pelo mapa de Sinnoh.',
+  },
+  'kanto fried chicken': {
+    titlePt: 'Frango Frito de Kanto (Moltres)',
+    descriptionPt: 'Capture Moltres após rastreá-lo pelo mapa de Sinnoh.',
+  },
+  'memory of registeel': {
+    titlePt: 'Memória de Registeel',
+    descriptionPt: 'Resolva o enigma de Registeel na caverna especial em Iron Island.',
+  },
+  'memory of regice': {
+    titlePt: 'Memória de Regice',
+    descriptionPt: 'Resolva o enigma de Regice na caverna especial em Mt. Coronet.',
+  },
+  'memory of regirock': {
+    titlePt: 'Memória de Regirock',
+    descriptionPt: 'Resolva o enigma de Regirock na caverna especial na Rota 228.',
+  },
+  'memory of regigigas': {
+    titlePt: 'Memória de Regigigas',
+    descriptionPt: 'Examine a estátua onde Regigigas dorme no Snowpoint Temple.',
+  },
+  'memory of spiritomb': {
+    titlePt: 'Memória de Spiritomb',
+    descriptionPt: 'Coloque a Odd Keystone na torre em ruínas (Hallowed Tower).',
+  },
+  'king for a day': {
+    titlePt: 'Rei por um Dia (Battle Castle Ouro)',
+    descriptionPt: 'Vença a revanche contra Castle Valet Darach e conquiste a Gold Print da Battle Castle.',
+  },
+  'gold rush': {
+    titlePt: 'Corrida do Ouro (Battle Castle)',
+    descriptionPt: 'Acumule pelo menos 1.500 C.P. de uma só vez na Battle Castle.',
+  },
+  'jack of all trades': {
+    titlePt: 'Pau para Toda Obra (Battle Tower)',
+    descriptionPt: 'Conquiste todas as Ribbons possíveis da Battle Tower em um único Pokémon e veja no Summary.',
+  },
+  'mysterious plates': {
+    titlePt: 'Placas Misteriosas (Arceus)',
+    descriptionPt: 'Obtenha todas as 16 Plates de Arceus pelo menos uma vez.',
+  },
+  'app enthusiast': {
+    titlePt: 'Entusiasta de Apps (Pokétch)',
+    descriptionPt: 'Obtenha todos os aplicativos possíveis do Pokétch.',
+  },
+  'secret squares': {
+    titlePt: 'Quadrados Secretos (Subsolo)',
+    descriptionPt: 'Colete pelo menos uma armadilha de cada tipo no inventário do Underground (exceto multiplayer e Digger Drill).',
+  },
+  'millions well spent': {
+    titlePt: 'Milhões Bem Gastos (Villa)',
+    descriptionPt: 'Compre todos os móveis para sua Villa na Resort Area.',
+  },
+  'footprints in the sand': {
+    titlePt: 'Pegadas na Areia (Footprint Ribbon)',
+    descriptionPt: 'Obtenha a Footprint Ribbon com o Mr. Footstep.',
+  },
+  'smogon approved': {
+    titlePt: 'Aprovado pela Smogon (Effort Ribbon)',
+    descriptionPt: 'Obtenha a Effort Ribbon na loja de selos em Sunyshore City.',
+  },
+  "sinnoh's got talent": {
+    titlePt: 'Sinnoh Tem Talento (Contest Ribbons)',
+    descriptionPt: 'Conquiste todas as Contest Ribbons em um único Pokémon e veja no Summary.',
+  },
+  'beauty queen': {
+    titlePt: 'Rainha da Beleza (Acessórios)',
+    descriptionPt: 'Obtenha pelo menos um de cada acessório possível baseado no seu Pokémon inicial.',
+  },
+  "gotta customize 'em all!": {
+    titlePt: 'Temos que Personalizar Todos! (Selos)',
+    descriptionPt: 'Obtenha um de cada Seal (exceto Liquid, Burst e Twinkle Seals).',
+  },
+  'shiny hunter': {
+    titlePt: 'Caçador de Shinies',
+    descriptionPt: 'Encontre e capture um Pokémon Shiny.',
+  },
+  "gotta catch 'em all - platinum": {
+    titlePt: 'Temos que Pegar! (Platinum)',
+    descriptionPt: 'Capture todos os 374 Pokémon obtíveis nativamente em Pokémon Platinum sem dispositivos externos.',
+  },
 };
 
 export function getCuratedAchievementTranslation(
@@ -1031,8 +1213,10 @@ export function translateByPattern(
     return curated;
   }
 
+  const cleanDesc = description.trim();
+
   // Only match clean trade patterns with zero untranslated English clauses
-  const tradeMatch = description.match(
+  const tradeMatch = cleanDesc.match(
     /^Trade a ([A-Z][a-zA-Z0-9 .'-]+) for a ([A-Z][a-zA-Z0-9 .'-]+) (?:in|on) ([A-Z][a-zA-Z0-9 .'-]+)\.?$/
   );
   if (tradeMatch) {
@@ -1040,6 +1224,116 @@ export function translateByPattern(
     return {
       titlePt: `Troca: ${giveMon} por ${getMon}`,
       descriptionPt: `Troque um ${giveMon} por um ${getMon} em ${place}.`,
+      source: 'pattern',
+    };
+  }
+
+  // Gym Leader badges (e.g. "Defeat Roark in Oreburgh City and earn the Coal Badge.")
+  const gymBadgeMatch = cleanDesc.match(
+    /^Defeat ([A-Z][a-zA-Z .'-]+) in ([A-Z][a-zA-Z0-9 .'-]+) and earn the ([A-Z][a-zA-Z -]+ Badge)\.?$/
+  );
+  if (gymBadgeMatch) {
+    const [, leader, city, badge] = gymBadgeMatch;
+    return {
+      titlePt: `${title} (${leader})`,
+      descriptionPt: `Derrote ${leader} em ${city} e conquiste a ${badge}.`,
+      source: 'pattern',
+    };
+  }
+
+  // Battle Frontier Silver / Gold Prints
+  const goldPrintMatch = cleanDesc.match(
+    /^Rematch and defeat (?:[A-Za-z]+ ){0,2}([A-Z][a-zA-Z'-]+) and earn the (Battle [A-Z][a-zA-Z]+) Gold Print\.?$/
+  );
+  if (goldPrintMatch) {
+    const [, brain, facility] = goldPrintMatch;
+    return {
+      titlePt: `${title} (${facility} — Ouro)`,
+      descriptionPt: `Vença a revanche contra ${brain} e conquiste a Gold Print da ${facility}.`,
+      source: 'pattern',
+    };
+  }
+
+  const silverPrintMatch = cleanDesc.match(
+    /^Defeat (?:[A-Za-z]+ ){0,2}([A-Z][a-zA-Z'-]+) and earn the (Battle [A-Z][a-zA-Z]+) Silver Print\.?$/
+  );
+  if (silverPrintMatch) {
+    const [, brain, facility] = silverPrintMatch;
+    return {
+      titlePt: `${title} (${facility} — Prata)`,
+      descriptionPt: `Derrote ${brain} e conquiste a Silver Print da ${facility}.`,
+      source: 'pattern',
+    };
+  }
+
+  // Roaming / cave legendary captures
+  const trackCaptureMatch = cleanDesc.match(
+    /^Capture ([A-Z][a-zA-Z0-9 .'-]+) after tracking it down\.?$/
+  );
+  if (trackCaptureMatch) {
+    const [, pokemon] = trackCaptureMatch;
+    return {
+      titlePt: title,
+      descriptionPt: `Capture ${pokemon} após rastreá-lo pelo mapa.`,
+      source: 'pattern',
+    };
+  }
+
+  const caveCaptureMatch = cleanDesc.match(
+    /^Capture ([A-Z][a-zA-Z0-9 .'-]+) in the cave at ([A-Z][a-zA-Z0-9 .'-]+)\.?$/
+  );
+  if (caveCaptureMatch) {
+    const [, pokemon, place] = caveCaptureMatch;
+    return {
+      titlePt: title,
+      descriptionPt: `Capture ${pokemon} na caverna em ${place}.`,
+      source: 'pattern',
+    };
+  }
+
+  // Clean gift Pokémon pattern
+  const giftFromMatch = cleanDesc.match(
+    /^Obtain (?:a|an) ([A-Z][a-zA-Z0-9 .'-]+) from ([A-Z][a-zA-Z .'-]+) in ([A-Z][a-zA-Z0-9 .'-]+)\.?$/
+  );
+  if (giftFromMatch) {
+    const [, target, person, place] = giftFromMatch;
+    return {
+      titlePt: title,
+      descriptionPt: `Obtenha ${target} com ${person} em ${place}.`,
+      source: 'pattern',
+    };
+  }
+
+  // Clean Ribbon pattern
+  const ribbonMatch = cleanDesc.match(
+    /^Obtain (?:a|an) ([A-Z][a-zA-Z -]+ Ribbon) from ([A-Z][a-zA-Z0-9 .'-]+)\.?$/
+  );
+  if (ribbonMatch) {
+    const [, ribbon, source] = ribbonMatch;
+    return {
+      titlePt: title,
+      descriptionPt: `Obtenha a ${ribbon} com ${source}.`,
+      source: 'pattern',
+    };
+  }
+
+  // Regi puzzle pattern
+  const puzzleMatch = cleanDesc.match(
+    /^"?Solve"? ([A-Z][a-zA-Z]+)'s puzzle in a special cave (?:on|in) ([A-Z][a-zA-Z0-9 .'-]+)\.?$/
+  );
+  if (puzzleMatch) {
+    const [, pokemon, place] = puzzleMatch;
+    return {
+      titlePt: title,
+      descriptionPt: `Resolva o enigma de ${pokemon} em uma caverna especial em ${place}.`,
+      source: 'pattern',
+    };
+  }
+
+  if (/^Find and capture a Shiny Pok[eé]mon\.?$/i.test(cleanDesc)) {
+    return {
+      titlePt: 'Caçador de Shinies',
+      descriptionPt: 'Encontre e capture um Pokémon Shiny.',
       source: 'pattern',
     };
   }
