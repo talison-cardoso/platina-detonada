@@ -10,7 +10,7 @@
 
 > **Aviso Legal (Disclaimer):** Este é um guia não oficial feito por fãs, sem afiliação, patrocínio ou endosso da Nintendo, Game Freak ou The Pokémon Company. Pokémon e todos os nomes relacionados são marcas registradas de seus respectivos proprietários.
 
-Aplicação web progressiva (PWA) feita em português para acompanhar e platinar **20 jogos clássicos de Pokémon** (do Game Boy ao Nintendo DS), reunindo detonado passo a passo para iniciantes, rotas de captura, estratégias de ginásio, Pokédex com evoluções e acompanhamento de conquistas em tempo real do **RetroAchievements**.
+Aplicação web progressiva (PWA) feita em português para acompanhar e platinar **38 jogos principais de Pokémon** (do Game Boy ao Nintendo Switch): os **20 jogos com RetroAchievements** (Game Boy, Game Boy Color, Game Boy Advance e Nintendo DS) acompanham conquistas, enquanto os **18 jogos de Nintendo 3DS e Nintendo Switch** usam **Objetivos & Marcos** (metas reais de progressão, Pokédex, batalhas e conteúdo extra de cada jogo, sem conquistas inventadas). Tudo reunido com detonado passo a passo para iniciantes, rotas de captura, mapa geral/regional, estratégias de ginásio e Pokédex com evoluções.
 
 ---
 
@@ -30,13 +30,15 @@ Aplicação web progressiva (PWA) feita em português para acompanhar e platinar
 
 ## Funcionalidades
 
-- **Galeria com saves independentes (`/`):** seleção entre 20 jogos (com favoritos e capas dedicadas), onde cada título mantém seu próprio save (inicial, etapas, capturas, evoluções, time, notas e conquistas manuais).
-- **Detonado passo a passo (`/detonado`):** capítulos organizados em ordem de progressão, alertas de itens e eventos perdíveis, recomendações de nível, filtros rápidos e análise de vantagem de tipos do time contra cada ginásio.
-- **Rotas e Pokédex (`/rotas`):** encontros por localidade, método de captura (grama alta, Surf, varas, trocas, fósseis, estáticos etc.), prioridade e marcação rápida de capturas e evoluções.
-- **Conquistas RetroAchievements (`/conquistas`):** acompanhamento ao vivo (com atualização automática opcional a cada 30 segundos) ou marcação manual no modo offline/sem chave. As traduções em PT-BR usam exclusivamente o dicionário curado no código e regras determinísticas por padrão, sem dependência de geração por IA em tempo de execução.
-- **Guia para iniciantes (`/guia`):** página de referência com dicas práticas e conceitos essenciais para quem está começando ou buscando o 100%.
+- **Galeria com saves independentes (`/`):** seleção entre 38 jogos (com favoritos, filtros por plataforma e por modo **Com RA** / **Sem RA**, capas dedicadas e modal de informações de cada título), onde cada jogo mantém seu próprio save (inicial, etapas, capturas, evoluções, time, notas e conquistas/marcos manuais).
+- **Detonado passo a passo (`/detonado`):** capítulos organizados em ordem de progressão, alertas de itens e eventos perdíveis, recomendações de nível, filtros rápidos, análise de vantagem de tipos do time contra cada ginásio e acesso rápido ao mapa da região.
+- **Rotas e Pokédex (`/rotas`):** encontros por localidade, método de captura (grama alta, Surf, varas, trocas, fósseis, estáticos etc.), prioridade, aba de diferenças entre versões e marcação rápida de capturas e evoluções.
+- **Mapa geral/regional interativo:** disponível para Kanto, Johto, Hoenn, Sinnoh, Unova, Kalos, Alola, Galar, Hisui, Paldea e Lumiose (no detonado, nas rotas e via botão flutuante opcional). Exibe a rota do capítulo/área, progresso de captura e um botão que abre a página de referência externa do local em aba nova (sem imagem oficial embutida).
+- **Conquistas RetroAchievements (`/conquistas`):** nos jogos de GB, GBC, GBA e NDS, acompanhamento ao vivo (com atualização automática opcional a cada 30 segundos) ou marcação manual no modo offline/sem chave. As traduções em PT-BR usam exclusivamente o dicionário curado no código e regras determinísticas por padrão, sem dependência de geração por IA em tempo de execução.
+- **Objetivos & Marcos (`/conquistas`):** nos 18 jogos sem RetroAchievements (3DS e Switch), checklist de metas reais do próprio jogo organizadas por categoria (História, Pokédex, Lendários, Batalha, Coleção e extras, Conteúdo extra), com filtros, busca e atalho para o capítulo correspondente no detonado.
+- **Guia para iniciantes (`/guia`):** página de referência com dicas práticas, conceitos essenciais, montador de equipe, arquétipos, calculadora de tipos e bloco de notas para quem está começando ou buscando o 100%.
 - **Ajustes e dados (`/settings`):**
-  - Preferências de exibição: modo **Padrão** ou **Compacto**, **Com dicas** ou **Sem dicas**, tema **Minimalista** ou **Vibrante**, fonte **Moderna** ou **Retrô (Pixelify)** e efeitos sonoros 8-bit.
+  - Preferências de exibição: modo **Padrão** ou **Compacto**, **Com dicas** ou **Sem dicas**, tema **Minimalista** ou **Vibrante**, fonte **Moderna** ou **Retrô (Pixelify)**, efeitos sonoros 8-bit e **botão de mapa flutuante**.
   - Controle de sprites: ativar/desativar e alternar entre **Pixel Art (Clássico)** e **Arte Oficial**.
   - **Backup local (JSON):** exportação e importação completa dos saves e preferências globais.
   - **Sincronização em nuvem opcional (MongoDB Atlas):** conta com senha protegida por `bcrypt`, código de recuperação, gerenciamento de dispositivos conectados, tokens de acesso de 15 minutos e refresh tokens rotativos (`HttpOnly`) com validade deslizante de 10 dias.
@@ -45,6 +47,8 @@ Aplicação web progressiva (PWA) feita em português para acompanhar e platinar
 ---
 
 ## Jogos Suportados
+
+### Jogos com RetroAchievements (20 jogos — GB a NDS)
 
 | Região / Geração | Jogo | Plataforma | ID RetroAchievements | Conquistas (ref.) | Meta Pokédex |
 | --- | --- | :---: | :---: | :---: | :---: |
@@ -68,6 +72,31 @@ Aplicação web progressiva (PWA) feita em português para acompanhar e platinar
 | Unova (Gen V) | Pokémon White | NDS | `16211` | 73 | 156 |
 | Unova (Gen V) | Pokémon Black 2 | NDS | `5853` | 45 | 301 |
 | Unova (Gen V) | Pokémon White 2 | NDS | `16197` | 45 | 301 |
+
+### Jogos com Objetivos & Marcos (18 jogos — 3DS e Switch)
+
+Estes títulos não possuem set no RetroAchievements; no lugar das conquistas, o app acompanha metas reais de cada jogo na seção **Objetivos & Marcos**.
+
+| Região / Geração | Jogo | Plataforma | Acompanhamento | Marcos (ref.) | Meta Pokédex |
+| --- | --- | :---: | :---: | :---: | :---: |
+| Kalos (Gen VI) | Pokémon X | 3DS | Objetivos & Marcos | 22 | 457 |
+| Kalos (Gen VI) | Pokémon Y | 3DS | Objetivos & Marcos | 22 | 457 |
+| Hoenn (Gen VI) | Pokémon Omega Ruby | 3DS | Objetivos & Marcos | 18 | 211 |
+| Hoenn (Gen VI) | Pokémon Alpha Sapphire | 3DS | Objetivos & Marcos | 18 | 211 |
+| Alola (Gen VII) | Pokémon Sun | 3DS | Objetivos & Marcos | 19 | 302 |
+| Alola (Gen VII) | Pokémon Moon | 3DS | Objetivos & Marcos | 19 | 302 |
+| Alola (Gen VII) | Pokémon Ultra Sun | 3DS | Objetivos & Marcos | 23 | 403 |
+| Alola (Gen VII) | Pokémon Ultra Moon | 3DS | Objetivos & Marcos | 23 | 403 |
+| Kanto (Gen VII) | Pokémon Let's Go, Pikachu! | Switch | Objetivos & Marcos | 17 | 153 |
+| Kanto (Gen VII) | Pokémon Let's Go, Eevee! | Switch | Objetivos & Marcos | 17 | 153 |
+| Galar (Gen VIII) | Pokémon Sword | Switch | Objetivos & Marcos | 20 | 400 |
+| Galar (Gen VIII) | Pokémon Shield | Switch | Objetivos & Marcos | 20 | 400 |
+| Sinnoh (Gen VIII) | Pokémon Brilliant Diamond | Switch | Objetivos & Marcos | 19 | 493 |
+| Sinnoh (Gen VIII) | Pokémon Shining Pearl | Switch | Objetivos & Marcos | 19 | 493 |
+| Hisui (Gen VIII) | Pokémon Legends: Arceus | Switch | Objetivos & Marcos | 19 | 242 |
+| Paldea (Gen IX) | Pokémon Scarlet | Switch | Objetivos & Marcos | 19 | 400 |
+| Paldea (Gen IX) | Pokémon Violet | Switch | Objetivos & Marcos | 19 | 400 |
+| Lumiose / Kalos (Gen IX) | Pokémon Legends: Z-A | Switch | Objetivos & Marcos | 15 | 232 |
 
 ---
 
@@ -93,7 +122,7 @@ As rotas em `/api/cloud/*` habilitam sincronização entre dispositivos usando M
 Este projeto foi construído com base em referências criadas pela comunidade Pokémon. Todos os direitos das obras e imagens pertencem aos seus respectivos autores e detentores:
 
 - **Inspirações para os detonados e estrutura de guia:**
-  - [Pokémon Mythology — Detonado FireRed / LeafGreen](https://www.pokemythology.net/detonados/detonado-firered-leafgreen/)
+  - [Pokémon Mythology — Detonado FireRed / LeafGreen](https://www.pokemythology.net/detonados)
   - [Bulbapedia — Walkthroughs](https://bulbapedia.bulbagarden.net/wiki/Browse:Walkthroughs)
 - **Capas dos jogos:**
   - [Bulbagarden Archives — Category:Game covers](https://archives.bulbagarden.net/wiki/Category:Game_covers)
@@ -126,8 +155,8 @@ Este projeto foi construído com base em referências criadas pela comunidade Po
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
-   cd SEU_REPOSITORIO
+   git clone https://github.com/talison-cardoso/platina-detonada.git
+   cd platina-detonada
    ```
 
 2. Instale as dependências:
@@ -182,22 +211,27 @@ Todas as variáveis abaixo são opcionais — sem elas, o aplicativo funciona lo
 │   │   ├── cloud/              # Autenticação, refresh token (10 dias), sessões e sync (MongoDB)
 │   │   ├── pokeapi/            # Consulta proxy à PokéAPI
 │   │   ├── retroachievements/  # Proxy seguro para a Web API do RetroAchievements
-│   │   └── sprite/             # Cache e recorte de sprites clássicos da PokéAPI
-│   ├── conquistas/             # Página de conquistas do RetroAchievements
+│   │   ├── sprite/             # Cache e recorte de sprites clássicos da PokéAPI
+│   │   └── type-icon/          # Cache/proxy de ícones de tipos Pokémon
+│   ├── conquistas/             # Página de conquistas (RetroAchievements) ou Objetivos & Marcos
 │   ├── detonado/               # Página do detonado passo a passo
-│   ├── guia/                   # Página do guia de iniciantes
-│   ├── rotas/                  # Página de rotas e Pokédex
+│   ├── guia/                   # Página do guia de iniciantes, time e calculadora de tipos
+│   ├── rotas/                  # Página de rotas, mapa regional e Pokédex
 │   ├── settings/               # Ajustes globais, backup JSON e nuvem
 │   ├── layout.tsx
 │   ├── manifest.ts             # Manifesto PWA
 │   └── page.tsx                # Galeria inicial de jogos
-├── components/                 # Componentes de interface e visualização
+├── components/                 # Componentes de interface e visualização (inclui subpastas)
+│   ├── game-gallery/           # Módulos da galeria inicial e modais
+│   ├── routes-pokedex/         # Módulos de rotas, Pokédex e diferenças de versão
+│   └── walkthrough/            # Módulos do detonado, insígnias e dicas por inicial
 ├── context/                    # Estado global da aplicação (PlatinumContext)
-├── data/                       # Dados dos 20 jogos, capítulos, rotas, Pokédex e conquistas
-├── hooks/                      # Hooks customizados (tema, colapso de seções, montagem)
-├── lib/                        # Storage local, traduções hardcode, auth e utilitários
-├── public/                     # Capas, insígnias, ícones PWA e service worker
+├── data/                       # Catálogo dos 38 jogos (gen1-rby a gen9-za), capítulos, rotas, Pokédex, conquistas/marcos, times, mapas regionais (`region-maps/`, `kanto-map.ts`) e links de referência externa
+├── hooks/                      # Hooks customizados (tema, colapso de seções, status online, PWA)
+├── lib/                        # Storage local, traduções curadas, auth, tipos e utilitários
+├── public/                     # Ícones PWA, splash screens, assets estáticos e service worker
 ├── scripts/                    # Script de build para produção standalone
+├── src/assets/images/          # Capas dos jogos, insígnias e artes locais importadas no bundle
 └── .env.example                # Modelo de variáveis de ambiente
 ```
 
