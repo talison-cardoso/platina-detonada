@@ -6,6 +6,7 @@ import {
 } from '@/data/game-registry';
 import {
   inferChapterForLiveAchievement,
+  preloadGameTranslations,
   resolveAchievementTranslation,
 } from '@/lib/ra-translations';
 import { LiveRetroAchievementsResponse } from '@/lib/types';
@@ -260,12 +261,17 @@ export function buildGameSearchIndex(
       Array.isArray(liveData?.achievements) &&
       (liveData?.achievements?.length ?? 0) > 0;
 
+    if (raGameId > 0) {
+      void preloadGameTranslations(raGameId || activeGameId);
+    }
+
     if (hasLive && liveData?.achievements) {
       for (const ach of liveData.achievements) {
         const translated = resolveAchievementTranslation(
           ach.title,
           ach.description,
-          raGameId
+          raGameId,
+          ach.id
         );
         const displayTitle = translated?.titlePt ?? ach.title;
         const displayDesc = truncateShort(

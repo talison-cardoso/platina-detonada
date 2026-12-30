@@ -1,6 +1,6 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useCollapsibleSections } from '@/hooks/useCollapsibleSections';
 import { useAppTheme } from '@/hooks/useAppTheme';
@@ -34,7 +34,12 @@ import {
   getChaptersForGame,
 } from '@/data/game-registry';
 import { resolveTeamSpeciesList } from '@/data/team-catalog';
-import { inferChapterForLiveAchievement } from '@/lib/ra-translations';
+import {
+  getTranslationsCacheVersion,
+  inferChapterForLiveAchievement,
+  preloadGameTranslations,
+  subscribeGameTranslations,
+} from '@/lib/ra-translations';
 import { adaptEncounterForGame } from '@/lib/version-adapter';
 import { WalkthroughViewProps } from './walkthrough/types';
 import {
@@ -83,6 +88,18 @@ export default function WalkthroughView({
   const [isMapOpen, setIsMapOpen] = useState(false);
   const stepsCardRef = useRef<HTMLDivElement | null>(null);
   const chapterNavRef = useRef<HTMLDivElement | null>(null);
+  useSyncExternalStore(
+    subscribeGameTranslations,
+    getTranslationsCacheVersion,
+    getTranslationsCacheVersion
+  );
+
+  useEffect(() => {
+    if (raGameId > 0) {
+      void preloadGameTranslations(raGameId || activeGameId);
+    }
+  }, [raGameId, activeGameId]);
+
   const { isOpen, setOpen, toggle, setAll } = useCollapsibleSections(
     !compactMode,
     `pokeplatina:ui-collapse:walkthrough:${activeGameId}`

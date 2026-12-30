@@ -1,11 +1,15 @@
 'use client';
 
+import { useEffect, useSyncExternalStore } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ChevronDown, Trophy } from 'lucide-react';
 import {
+  getTranslationsCacheVersion,
   isChallengeAchievement,
+  preloadGameTranslations,
   resolveAchievementTranslation,
+  subscribeGameTranslations,
 } from '@/lib/ra-translations';
 import type { LiveRetroAchievementsResponse } from '@/lib/types';
 import type { useAppTheme } from '@/hooks/useAppTheme';
@@ -58,6 +62,18 @@ export default function ChapterAchievements({
   isVibrant,
   tokens,
 }: ChapterAchievementsProps) {
+  useSyncExternalStore(
+    subscribeGameTranslations,
+    getTranslationsCacheVersion,
+    getTranslationsCacheVersion
+  );
+
+  useEffect(() => {
+    if (hasLiveAchievements && (raGameId > 0 || activeGameId)) {
+      void preloadGameTranslations(raGameId || activeGameId);
+    }
+  }, [hasLiveAchievements, raGameId, activeGameId]);
+
   if (
     chapterLiveAchievements.length === 0 &&
     chapterAchievements.length === 0
@@ -190,12 +206,14 @@ export default function ChapterAchievements({
                   (ach.type ?? '').toLowerCase() === 'missable';
                 const isChallenge = isChallengeAchievement(
                   ach.title,
-                  ach.description
+                  ach.description,
+                  raGameId
                 );
                 const translated = resolveAchievementTranslation(
                   ach.title,
                   ach.description,
-                  raGameId
+                  raGameId,
+                  ach.id
                 );
 
                 const displayTitle =

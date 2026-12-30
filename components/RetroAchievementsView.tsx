@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -21,8 +21,11 @@ import { useAppTheme } from '@/hooks/useAppTheme';
 import { useCollapsibleSections } from '@/hooks/useCollapsibleSections';
 import { getBuiltinAchievementsByGame } from '@/data/game-registry';
 import {
+  getTranslationsCacheVersion,
   isChallengeAchievement,
+  preloadGameTranslations,
   resolveAchievementTranslation,
+  subscribeGameTranslations,
 } from '@/lib/ra-translations';
 import {
   AchievementCategory,
@@ -102,6 +105,18 @@ export default function RetroAchievementsView({
     [activeGameId, raGameId]
   );
 
+  const translationsVersion = useSyncExternalStore(
+    subscribeGameTranslations,
+    getTranslationsCacheVersion,
+    getTranslationsCacheVersion
+  );
+
+  useEffect(() => {
+    if (raGameId > 0 || activeGameId) {
+      void preloadGameTranslations(raGameId || activeGameId);
+    }
+  }, [raGameId, activeGameId]);
+
   const hasLiveAchievements =
     Boolean(liveData?.configured) &&
     liveData?.gameId === raGameId &&
@@ -111,6 +126,7 @@ export default function RetroAchievementsView({
   const isGameOnlyLive = Boolean(liveData?.gameOnly);
 
   const filteredLiveAchievements = useMemo(() => {
+    void translationsVersion;
     if (!liveData?.achievements) return [];
     const q = searchQuery.trim().toLowerCase();
     return liveData.achievements.filter((ach) => {
@@ -125,7 +141,8 @@ export default function RetroAchievementsView({
       const translated = resolveAchievementTranslation(
         ach.title,
         ach.description,
-        raGameId
+        raGameId,
+        ach.id
       );
       return (
         ach.title.toLowerCase().includes(q) ||
@@ -141,6 +158,7 @@ export default function RetroAchievementsView({
     raGameId,
     statusFilter,
     searchQuery,
+    translationsVersion,
   ]);
 
   const filteredBuiltin = useMemo(() => {
@@ -875,12 +893,14 @@ export default function RetroAchievementsView({
                     (ach.type ?? '').toLowerCase() === 'missable';
                   const isChallenge = isChallengeAchievement(
                     ach.title,
-                    ach.description
+                    ach.description,
+                    raGameId
                   );
                   const translated = resolveAchievementTranslation(
                     ach.title,
                     ach.description,
-                    raGameId
+                    raGameId,
+                    ach.id
                   );
 
                   const displayTitle =
@@ -1111,12 +1131,14 @@ export default function RetroAchievementsView({
                     (ach.type ?? '').toLowerCase() === 'missable';
                   const isChallenge = isChallengeAchievement(
                     ach.title,
-                    ach.description
+                    ach.description,
+                    raGameId
                   );
                   const translated = resolveAchievementTranslation(
                     ach.title,
                     ach.description,
-                    raGameId
+                    raGameId,
+                    ach.id
                   );
 
                   const displayTitle =
