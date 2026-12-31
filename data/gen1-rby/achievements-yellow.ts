@@ -5,6 +5,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pokedex',
     raOrder: 10,
+    raAchievementId: 81655,
     raTitleEn: 'Pokemon - I Choose You!',
     title: 'Pokémon — Eu Escolho Você! (Pokédex)',
     descriptionEn: 'Obtain a Pokedex from Prof. Oak.',
@@ -18,6 +19,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-rival-r22',
     raOrder: 11,
+    raAchievementId: 81656,
     raTitleEn: 'Smell You Later!',
     title: 'Até Mais Ver! (Rival na Rota 22 — Perdível)',
     descriptionEn: 'Defeat your Rival on Route 22 before traveling to Pewter City.',
@@ -31,6 +33,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-full-team',
     raOrder: 24,
+    raAchievementId: 4436,
     raTitleEn: 'Preparing to Be the Very Best',
     title: 'Montando a Equipe (6 Pokémon)',
     descriptionEn: 'Assemble a full team of Pokemon.',
@@ -46,6 +49,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-brock',
     raOrder: 1,
+    raAchievementId: 4428,
     raTitleEn: 'Showdown in Pewter City',
     title: 'Duelo em Pewter City (Brock)',
     descriptionEn: 'Earn the Boulder Badge in Pewter City.',
@@ -61,6 +65,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-magikarp-scam',
     raOrder: 32,
+    raAchievementId: 81658,
     raTitleEn: 'Fish Out Of Water',
     title: 'Peixe Fora d’Água (Magikarp $500)',
     descriptionEn: 'Get ripped off in the Pokemon Center on Route 3.',
@@ -74,6 +79,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-fossil',
     raOrder: 26,
+    raAchievementId: 4441,
     raTitleEn: 'Attack of the Prehistoric Pokemon',
     title: 'Ataque dos Pokémon Pré-Históricos (Fóssil)',
     descriptionEn: 'Acquire a fossilized Pokemon in Mt. Moon.',
@@ -87,6 +93,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-jessie-mtmoon',
     raOrder: 17,
+    raAchievementId: 81657,
     raTitleEn: 'Prepare for Trouble!',
     title: 'Preparem-se Para a Encrenca! (Jessie & James — Mt. Moon)',
     descriptionEn: 'Defeat Jessie and James of Team Rocket inside Mt. Moon using only Pikachu.',
@@ -101,6 +108,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-misty',
     raOrder: 2,
+    raAchievementId: 4429,
     raTitleEn: 'The Water Flower of Cerulean City',
     title: 'A Flor Aquática de Cerulean (Misty)',
     descriptionEn: 'Earn the Cascade Badge in Cerulean City.',
@@ -114,6 +122,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-rival-nugget',
     raOrder: 12,
+    raAchievementId: 81659,
     raTitleEn: 'Gatekeeper of the Nugget Bridge',
     title: 'Guardião da Ponte de Ouro (Rival em Cerulean)',
     descriptionEn: "Defeat your Rival on Cerulean City's Nugget Bridge.",
@@ -127,6 +136,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-gift-bulbasaur',
     raOrder: 33,
+    raAchievementId: 81661,
     raTitleEn: 'Take care of Bulbasaur!',
     title: 'Cuide Bem do Bulbasaur! (Cerulean)',
     descriptionEn: 'Obtain Bulbasaur from Melanie in Cerulean City.',
@@ -140,6 +150,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-gift-charmander',
     raOrder: 34,
+    raAchievementId: 81660,
     raTitleEn: 'Charmander - The Stray Pokemon',
     title: 'Charmander — O Pokémon Perdido (Rota 24)',
     descriptionEn: 'Obtain Charmander from Guy on Route 24.',
@@ -155,6 +166,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-rival-ssanne',
     raOrder: 13,
+    raAchievementId: 81665,
     raTitleEn: 'Battle Aboard the St. Anne',
     title: 'Batalha a Bordo do S.S. Anne (Rival)',
     descriptionEn: 'Defeat your Rival aboard the S.S. Anne in Vermilion City.',
@@ -168,6 +180,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-surge',
     raOrder: 3,
+    raAchievementId: 4430,
     raTitleEn: 'Electric Shock Showdown',
     title: 'Duelo de Choque Elétrico (Lt. Surge)',
     descriptionEn: 'Earn the Thunder Badge in Vermillion City.',
@@ -181,6 +194,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-gift-squirtle',
     raOrder: 35,
+    raAchievementId: 81666,
     raTitleEn: 'Here Comes the Squirtle Squad!',
     title: 'Aí Vem o Esquadrão Squirtle! (Vermilion)',
     descriptionEn: 'Obtain Squirtle from Officer Jenny in Vermilion City.',
@@ -196,6 +210,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-rock-tunnel-noflash',
     raOrder: 44,
+    raAchievementId: 81680,
     raTitleEn: 'Who Needs Flash?',
     title: 'Quem Precisa de Flash? (Rock Tunnel no Escuro)',
     descriptionEn: 'Navigate Rock Tunnel from Route 9 to Lavender Town without using Flash.',
@@ -210,6 +225,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-erika',
     raOrder: 4,
+    raAchievementId: 4431,
     raTitleEn: 'Pokemon Scent-sation',
     title: 'Perfume de Celadon (Erika)',
     descriptionEn: 'Earn the Rainbow Badge in Celadon City.',
@@ -225,6 +241,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-jessie-hideout',
     raOrder: 18,
+    raAchievementId: 81668,
     raTitleEn: 'Make it Double!',
     title: 'Façam em Dobro! (Jessie & James — Hideout)',
     descriptionEn: 'Defeat Jessie and James inside the Team Rocket Hideout in Celadon City using only Pikachu.',
@@ -239,6 +256,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-hideout-clear',
     raOrder: 19,
+    raAchievementId: 81669,
     raTitleEn: 'Protect the World From Devastation',
     title: 'Proteger o Mundo da Devastação (Hideout)',
     descriptionEn: 'Defeat Team Rocket in their Hideout in Celadon City.',
@@ -252,6 +270,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-rival-tower',
     raOrder: 14,
+    raAchievementId: 81667,
     raTitleEn: 'Not the most appropriate arena...',
     title: 'Arena Pouco Apropriada... (Rival na Torre)',
     descriptionEn: 'Defeat your Rival inside the Pokemon Tower in Lavender Town.',
@@ -265,6 +284,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-tower-ghost',
     raOrder: 28,
+    raAchievementId: 4445,
     raTitleEn: 'The Tower of Terror',
     title: 'A Torre do Terror (Espírito da Marowak)',
     descriptionEn: 'Encounter the ghost blocking the final stairs inside Pokemon Tower',
@@ -278,6 +298,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-jessie-tower',
     raOrder: 20,
+    raAchievementId: 81670,
     raTitleEn: 'Unite All Peoples Within Our Nation',
     title: 'Unir Todos os Povos (Jessie & James — Torre)',
     descriptionEn: 'Defeat Jessie and James inside the Pokemon Tower in Lavender Town using only Pikachu.',
@@ -292,6 +313,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-snorlax',
     raOrder: 29,
+    raAchievementId: 4446,
     raTitleEn: 'The Sleeper Awakens',
     title: 'O Adormecido Desperta (Snorlax)',
     descriptionEn: 'Use the Pokeflute to awaken and capture a Pokemon.',
@@ -307,6 +329,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-safari-209',
     raOrder: 45,
+    raAchievementId: 81675,
     raTitleEn: 'Safari Perfectionist',
     title: 'Perfeccionista do Safari (HM03 com 209 Passos)',
     descriptionEn: 'Talk to the guy that gives you HM03 in the Safari Zone with 209 steps left. (One Session, No Surf)',
@@ -321,6 +344,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-gauntlet-12-15',
     raOrder: 46,
+    raAchievementId: 81681,
     raTitleEn: 'The Long Way Gauntlet',
     title: 'Maratona das Rotas 12–15 (Em 1 Sessão)',
     descriptionEn: 'Defeat all Trainers from Routes 12-15 without leaving the "Route 12-15" area. (One Session)',
@@ -335,6 +359,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-koga',
     raOrder: 5,
+    raAchievementId: 4432,
     raTitleEn: 'The Ninja Poke-Showdown',
     title: 'Duelo Ninja de Fuchsia (Koga)',
     descriptionEn: 'Earn the Soul Badge in Fuchsia City.',
@@ -350,6 +375,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-rival-silph',
     raOrder: 15,
+    raAchievementId: 81672,
     raTitleEn: 'Do we REALLY have to do this now?',
     title: 'Precisamos Mesmo Lutar Agora? (Rival na Silph Co.)',
     descriptionEn: 'Defeat your Rival inside the Silph Co. in Saffron City.',
@@ -363,6 +389,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-jessie-silph',
     raOrder: 21,
+    raAchievementId: 81673,
     raTitleEn: 'Denounce the Evils of Truth and Love',
     title: 'Denunciar os Males da Verdade e do Amor (Jessie & James — Silph)',
     descriptionEn: 'Defeat Jessie and James inside the Silph Co. in Saffron City using only Pikachu.',
@@ -377,6 +404,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-silph-clear',
     raOrder: 22,
+    raAchievementId: 81674,
     raTitleEn: 'Extend Our Reach to the Stars Above',
     title: 'Estender Nosso Alcance às Estrelas (Silph Co.)',
     descriptionEn: 'Force Team Rocket out of Silph Co. in Saffron City.',
@@ -390,6 +418,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-dojo',
     raOrder: 27,
+    raAchievementId: 4443,
     raTitleEn: 'King of the Dojo',
     title: 'Rei do Dojo (Hitmonlee / Hitmonchan)',
     descriptionEn: 'Defeat the master of the Fighting Dojo and claim your prize in Saffron City.',
@@ -403,6 +432,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-sabrina',
     raOrder: 6,
+    raAchievementId: 4433,
     raTitleEn: 'Psychic Showdown',
     title: 'Duelo Psíquico em Saffron (Sabrina)',
     descriptionEn: 'Earn the Marsh Badge in Saffron City.',
@@ -418,6 +448,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-blaine',
     raOrder: 7,
+    raAchievementId: 4434,
     raTitleEn: 'Volcanic Panic',
     title: 'Pânico Vulcânico em Cinnabar (Blaine)',
     descriptionEn: 'Earn the Volcano Badge in Cinnabar Island.',
@@ -433,6 +464,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-giovanni',
     raOrder: 8,
+    raAchievementId: 4435,
     raTitleEn: "Team Rocket's Blasting Off Again!",
     title: 'Equipe Rocket Decolando de Novo! (Giovanni)',
     descriptionEn: 'Earn the Earth Badge in Viridian City.',
@@ -446,6 +478,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-rival-r22-end',
     raOrder: 16,
+    raAchievementId: 81679,
     raTitleEn: 'Gatekeeper of Victory Road',
     title: 'Guardião da Victory Road (Rival na Rota 22)',
     descriptionEn: 'Defeat your Rival on Route 22 while traveling to the Pokemon League.',
@@ -461,6 +494,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-champion',
     raOrder: 9,
+    raAchievementId: 4437,
     raTitleEn: 'Pokemon Master!',
     title: 'Mestre Pokémon! (Campeão da Liga)',
     descriptionEn: 'Defeat the Elite Four and the Champion of the Pokemon League.',
@@ -474,6 +508,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pikachu-solo-e4',
     raOrder: 48,
+    raAchievementId: 4449,
     raTitleEn: "That's Shocking!",
     title: 'Chocante! (Liga Só com Pikachu)',
     descriptionEn: 'Beat the Elite Four and the Champion of the Pokemon League with only Pikachu in your party. (One Session, No Surfing Pikachu)',
@@ -488,6 +523,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-halfway-50',
     raOrder: 25,
+    raAchievementId: 4439,
     raTitleEn: 'Halfway',
     title: 'Metade do Caminho (6 Pokémon no Nv. 50)',
     descriptionEn: 'Get all 6 Pokemon in your party to Level 50. (No Legendaries, Triggers on Level Up)',
@@ -501,6 +537,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-birds',
     raOrder: 30,
+    raAchievementId: 4447,
     raTitleEn: 'Uno, Dos, Tres',
     title: 'Uno, Dos, Tres (Trio de Aves Lendárias)',
     descriptionEn: 'Capture a trio of legendary Pokemon.',
@@ -514,6 +551,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-mewtwo',
     raOrder: 31,
+    raAchievementId: 4448,
     raTitleEn: 'Creation Gone Wrong',
     title: 'Criação Que Deu Errado (Mewtwo)',
     descriptionEn: 'Capture a legendary Pokemon in Cerulean Cave.',
@@ -527,6 +565,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-dex-129',
     raOrder: 43,
+    raAchievementId: 4450,
     raTitleEn: "Gotta Catch 'em All - Yellow",
     title: 'Temos Que Pegar! (129 Pokémon em Yellow)',
     descriptionEn: 'Catch all 129 normally obtainable Pokemon on a single save file.',
@@ -541,6 +580,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-trade-mrmime',
     raOrder: 37,
+    raAchievementId: 81663,
     raTitleEn: "It's Mr. Mime Time!",
     title: 'Troca: Clefairy → Mr. Mime (Rota 2)',
     descriptionEn: 'Trade a Clefairy for a Mr. Mime on Route 2.',
@@ -554,6 +594,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-trade-machoke',
     raOrder: 36,
+    raAchievementId: 81662,
     raTitleEn: 'King of Fighters',
     title: 'Troca: Cubone → Machoke (Rota 5)',
     descriptionEn: 'Trade a Cubone for a Machoke on Route 5.',
@@ -567,6 +608,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-trade-dugtrio',
     raOrder: 38,
+    raAchievementId: 81664,
     raTitleEn: 'Can You Dig It?',
     title: 'Troca: Lickitung → Dugtrio (Rota 11)',
     descriptionEn: 'Trade a Lickitung for a Dugtrio on Route 11.',
@@ -580,6 +622,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-trade-parasect',
     raOrder: 39,
+    raAchievementId: 81671,
     raTitleEn: 'The Problem with Parasect',
     title: 'Troca: Tangela → Parasect (Rota 18)',
     descriptionEn: 'Trade a Tangela for a Parasect on Route 18.',
@@ -593,6 +636,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-trade-muk',
     raOrder: 40,
+    raAchievementId: 81676,
     raTitleEn: 'Literal Pile of S***',
     title: 'Troca: Kangaskhan → Muk (Cinnabar)',
     descriptionEn: 'Trade a Kangaskhan for a Muk on Cinnabar Island.',
@@ -606,6 +650,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-trade-dewgong',
     raOrder: 41,
+    raAchievementId: 81677,
     raTitleEn: 'Saved a Trip to the Islands!',
     title: 'Troca: Growlithe → Dewgong (Cinnabar)',
     descriptionEn: 'Trade a Growlithe for a Dewgong on Cinnabar Island.',
@@ -619,6 +664,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-trade-rhydon',
     raOrder: 42,
+    raAchievementId: 81678,
     raTitleEn: 'The Real Number One',
     title: 'Troca: Golduck → Rhydon (Cinnabar)',
     descriptionEn: 'Trade a Golduck for a Rhydon on Cinnabar Island.',
@@ -633,6 +679,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-1',
     raOrder: 69,
+    raAchievementId: 81795,
     raTitleEn: 'A N G E R Y',
     title: 'Pikachu Furioso (Amizade 0–50 · Humor Ruim)',
     descriptionEn: '0 <= Friendship <= 50 Mood: Bad',
@@ -646,6 +693,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-2',
     raOrder: 69,
+    raAchievementId: 81796,
     raTitleEn: 'Smug Little Rat',
     title: 'Ratinho Esnobe (Amizade 0–50 · Humor Normal)',
     descriptionEn: '0 <= Friendship <= 50 Mood: Normal',
@@ -659,6 +707,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-3',
     raOrder: 69,
+    raAchievementId: 81797,
     raTitleEn: "You're lucky I'm feeling generous today",
     title: 'De Bom Humor Hoje (Amizade 0–50 · Humor Bom)',
     descriptionEn: '0 <= Friendship <= 50 Mood: Good',
@@ -672,6 +721,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-4',
     raOrder: 69,
+    raAchievementId: 81798,
     raTitleEn: "Look at me when I'm talking to you!",
     title: 'Olhe Para Mim! (Amizade 51–100 · Humor Ruim)',
     descriptionEn: '51 <= Friendship <= 100 Mood: Bad',
@@ -685,6 +735,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-5',
     raOrder: 69,
+    raAchievementId: 81799,
     raTitleEn: 'Ear Twitches',
     title: 'Orelhinhas Mexendo (Amizade 51–100 · Humor Normal)',
     descriptionEn: '51 <= Friendship <= 100 Mood: Normal',
@@ -698,6 +749,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-6',
     raOrder: 69,
+    raAchievementId: 81800,
     raTitleEn: 'Not Mad, Just Disappointed',
     title: 'Apenas Desapontado (Amizade 51–100 · Humor Bom)',
     descriptionEn: '51 <= Friendship <= 100 Mood: Good',
@@ -711,6 +763,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-7',
     raOrder: 69,
+    raAchievementId: 81801,
     raTitleEn: 'Angry Ear Twitches',
     title: 'Orelhas Nervosas (Amizade 101–160 · Humor Ruim)',
     descriptionEn: '101 <= Friendship <= 160 Mood: Bad',
@@ -724,6 +777,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-8',
     raOrder: 69,
+    raAchievementId: 81802,
     raTitleEn: 'Friendly Pikachu',
     title: 'Pikachu Amigável (Amizade 101–130 · Humor Normal)',
     descriptionEn: '101 <= Friendship <= 130 Mood: Normal',
@@ -737,6 +791,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-9',
     raOrder: 69,
+    raAchievementId: 81803,
     raTitleEn: 'So Happy',
     title: 'Tão Feliz! (Amizade 101–130 · Humor Bom)',
     descriptionEn: '101 <= Friendship <= 130 Mood: Good',
@@ -750,6 +805,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-10',
     raOrder: 69,
+    raAchievementId: 81804,
     raTitleEn: 'Happier Pikachu',
     title: 'Pikachu Mais Feliz (Amizade 131–160 · Humor Normal)',
     descriptionEn: '131 <= Friendship <= 160 Mood: Normal',
@@ -763,6 +819,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-11',
     raOrder: 69,
+    raAchievementId: 81805,
     raTitleEn: 'High Five!',
     title: 'Toca Aqui! (Amizade 131–160 · Humor Bom)',
     descriptionEn: '131 <= Friendship <= 160 Mood: Good',
@@ -776,6 +833,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-12',
     raOrder: 69,
+    raAchievementId: 81806,
     raTitleEn: 'Depressed Pikachu',
     title: 'Pikachu Triste (Amizade 161–255 · Humor Ruim)',
     descriptionEn: '161 <= Friendship <= 255 Mood: Bad',
@@ -789,6 +847,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-13',
     raOrder: 69,
+    raAchievementId: 81807,
     raTitleEn: 'Cheery Mood',
     title: 'Clima Alegre (Amizade 161–200 · Humor Normal)',
     descriptionEn: '161 <= Friendship <= 200 Mood: Normal',
@@ -802,6 +861,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-14',
     raOrder: 69,
+    raAchievementId: 81808,
     raTitleEn: 'Hug Me!',
     title: 'Me Abraça! (Amizade 161–200 · Humor Bom)',
     descriptionEn: '161 <= Friendship <= 200 Mood: Good',
@@ -815,6 +875,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-15',
     raOrder: 69,
+    raAchievementId: 81809,
     raTitleEn: 'Pikachu Loves Me!',
     title: 'Pikachu Me Ama! (Amizade 201–250 · Humor Normal)',
     descriptionEn: '201 <= Friendship <= 250 Mood: Normal',
@@ -828,6 +889,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-16',
     raOrder: 69,
+    raAchievementId: 81810,
     raTitleEn: 'Really Loves Me!',
     title: 'Ama Muito! (Amizade 201–250 · Humor Bom)',
     descriptionEn: '201 <= Friendship <= 250 Mood: Good',
@@ -841,6 +903,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-17',
     raOrder: 69,
+    raAchievementId: 81811,
     raTitleEn: 'Best Friends Forever',
     title: 'Melhores Amigos Para Sempre (Amizade 251–255 · Normal)',
     descriptionEn: '251 <= Friendship <= 255 Mood: Normal',
@@ -854,6 +917,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-mood-18',
     raOrder: 69,
+    raAchievementId: 81812,
     raTitleEn: 'Just Like Ash',
     title: 'Igualzinho ao Ash (Amizade 251–255 · Humor Bom)',
     descriptionEn: '251 <= Friendship <= 255 Mood: Good',
@@ -868,6 +932,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-catch',
     raOrder: 71,
+    raAchievementId: 81813,
     raTitleEn: "Gotta Catch em'",
     title: 'Pegou Um! (Falar com Pikachu Após Captura)',
     descriptionEn: 'Catch a Pokemon and then talk to Pikachu.',
@@ -881,6 +946,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-bucket',
     raOrder: 71,
+    raAchievementId: 81814,
     raTitleEn: 'Buckethead',
     title: 'Balde na Cabeça (Falar com Pikachu Após Pescar)',
     descriptionEn: 'Use a fishing rod and then talk to Pikachu.',
@@ -894,6 +960,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-thunderstone',
     raOrder: 71,
+    raAchievementId: 81815,
     raTitleEn: 'No need for the B Button',
     title: 'Não Precisa do Botão B (Tentar Evoluir Pikachu)',
     descriptionEn: 'Try to evolve Pikachu and then talk to him.',
@@ -907,6 +974,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-thunder',
     raOrder: 71,
+    raAchievementId: 81816,
     raTitleEn: 'Signature Move',
     title: 'Golpe Característico (Ensinar Thunder/Thunderbolt)',
     descriptionEn: 'Teach Pikachu Thunder or Thunderbolt and then talk to them.',
@@ -920,6 +988,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-sleep',
     raOrder: 71,
+    raAchievementId: 81817,
     raTitleEn: 'Just Give Me 5 More Minutes',
     title: 'Só Mais 5 Minutinhos (Pikachu Dormindo)',
     descriptionEn: 'Talk to Pikachu while he has the Sleep status. (No Pokemon Center)',
@@ -933,6 +1002,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-status',
     raOrder: 71,
+    raAchievementId: 81818,
     raTitleEn: 'Better Bring Full Heal',
     title: 'Melhor Trazer Full Heal (Pikachu com Outro Status)',
     descriptionEn: 'Talk to Pikachu while he has any status besides Sleep.',
@@ -946,6 +1016,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-jiggly',
     raOrder: 71,
+    raAchievementId: 81819,
     raTitleEn: 'Jigglypuff Used Sing',
     title: 'Jigglypuff Usou Sing (Centro Pokémon de Pewter)',
     descriptionEn: "Talk to Pikachu after having fallen asleep due to Jigglypuff's song. (NOT THE STATUS EFFECT)",
@@ -959,6 +1030,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-ghost',
     raOrder: 71,
+    raAchievementId: 81820,
     raTitleEn: 'Scared of Ghosts',
     title: 'Medo de Fantasmas (Pikachu na Pokémon Tower)',
     descriptionEn: 'Talk to Pikachu in the Pokemon Tower.',
@@ -972,6 +1044,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-bill',
     raOrder: 71,
+    raAchievementId: 81976,
     raTitleEn: 'Surprised Pikachu Face',
     title: 'Pikachu Surpreso (Casa do Bill)',
     descriptionEn: 'Have Pikachu be confused by the transformed Bill and be amazed when he changes back.',
@@ -985,6 +1058,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-fanclub',
     raOrder: 71,
+    raAchievementId: 81977,
     raTitleEn: 'Clefairy Used Attract',
     title: 'Pikachu Apaixonado (Pokémon Fan Club)',
     descriptionEn: 'Have Pikachu fall in love with the Clefairy in the Pokemon Fan Club.',
@@ -998,6 +1072,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-release',
     raOrder: 74,
+    raAchievementId: 81978,
     raTitleEn: "You're Not Getting Away from Me That Easily",
     title: 'Não Vai Escapar Tão Fácil (Tentar Soltar Pikachu)',
     descriptionEn: 'Try to release your Pikachu.',
@@ -1011,6 +1086,7 @@ export const YELLOW_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'yel-ach-pika-dance',
     raOrder: 75,
+    raAchievementId: 82089,
     raTitleEn: "Look, I'm Dancing!",
     title: 'Olha, Estou Dançando! (Pikachu Atrás do Degrau)',
     descriptionEn: 'Have Pikachu stand behind a ledge for a while.',

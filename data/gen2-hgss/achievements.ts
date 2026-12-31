@@ -5,6 +5,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-mom-package',
     raOrder: 1,
+    raAchievementId: 124160,
     raTitleEn: "Mommy's Favorite",
     title: 'Favorito da Mamãe (Encomenda)',
     descriptionEn: 'Obtain a Package from your Mother.',
@@ -19,6 +20,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-1',
     raOrder: 2,
+    raAchievementId: 124887,
     raTitleEn: "The Wind Wasn't with Him",
     title: 'Insígnia Zéfiro (Falkner)',
     descriptionEn: 'Defeat Falkner for the Zephyr Badge.',
@@ -33,6 +35,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-1-challenge',
     raOrder: 3,
+    raAchievementId: 119420,
     raTitleEn: 'Strong Gusts from the East',
     title: 'Desafio de Falkner (Set Mode Nv. ≤13)',
     descriptionEn:
@@ -50,6 +53,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-unown-call',
     raOrder: 4,
+    raAchievementId: 125789,
     raTitleEn: 'Call the Unown',
     title: 'Chamado dos Unown (Rádio)',
     descriptionEn:
@@ -66,6 +70,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-unown-puzzles',
     raOrder: 5,
+    raAchievementId: 124350,
     raTitleEn: 'A Lost Civilization',
     title: 'Civilização Perdida (8 Quebra-Cabeças)',
     descriptionEn: 'Solve all eight Puzzles of the Ruins of Alph.',
@@ -80,6 +85,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-unown-report',
     raOrder: 6,
+    raAchievementId: 125790,
     raTitleEn: "It's Not Unown Anymore",
     title: 'Mistérios das Ruins of Alph',
     descriptionEn:
@@ -96,6 +102,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-apricorn-farmer',
     raOrder: 7,
+    raAchievementId: 124162,
     raTitleEn: 'Apricorn Farmer',
     title: 'Colheita de Apricorns',
     descriptionEn: 'Harvest all Apricorn Trees on one day.',
@@ -110,6 +117,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-2',
     raOrder: 8,
+    raAchievementId: 124888,
     raTitleEn: "His Bugs Aren't That Tough",
     title: 'Insígnia Colmeia (Bugsy)',
     descriptionEn: 'Defeat Bugsy for the Hive Badge.',
@@ -124,6 +132,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-2-challenge',
     raOrder: 9,
+    raAchievementId: 119438,
     raTitleEn: 'Breaking the Hive',
     title: 'Desafio de Bugsy (Set Mode Nv. ≤17)',
     descriptionEn:
@@ -141,6 +150,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-3',
     raOrder: 10,
+    raAchievementId: 124889,
     raTitleEn: 'She Just Lost, You Hear?',
     title: 'Insígnia Planície (Whitney)',
     descriptionEn: 'Defeat Whitney for the Plain Badge.',
@@ -155,6 +165,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-3-challenge',
     raOrder: 11,
+    raAchievementId: 120238,
     raTitleEn: 'Rolled Too Far',
     title: 'Desafio de Whitney (Set Mode Nv. ≤19)',
     descriptionEn:
@@ -172,6 +183,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-goldenrod-herb',
     raOrder: 12,
+    raAchievementId: 124353,
     raTitleEn: 'Is There a Reason They Are Sold in the Underground?',
     title: 'Ervas do Subterrâneo de Goldenrod',
     descriptionEn: 'Buy some Medicine from the Herb Shop in the Goldenrod Tunnel.',
@@ -186,6 +198,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-haircut',
     raOrder: 13,
+    raAchievementId: 125277,
     raTitleEn: "I Don't See a Difference",
     title: 'Corte no Subterrâneo de Goldenrod',
     descriptionEn: 'Let one of the Haircut Brothers give your Pokemon a new Haircut.',
@@ -200,6 +213,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-4',
     raOrder: 14,
+    raAchievementId: 124890,
     raTitleEn: 'Does He Believe in Ghosts?',
     title: 'Insígnia Névoa (Morty)',
     descriptionEn: 'Defeat Morty for the Fog Badge.',
@@ -214,6 +228,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-4-challenge',
     raOrder: 15,
+    raAchievementId: 120382,
     raTitleEn: 'Cursed Forever',
     title: 'Desafio de Morty (Set Mode Nv. ≤25)',
     descriptionEn:
@@ -231,6 +246,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-bug-contest-win',
     raOrder: 16,
+    raAchievementId: 124570,
     raTitleEn: 'I Should Become a Bug Catcher',
     title: 'Campeão do Bug-Catching Contest',
     descriptionEn: 'Win the Bug Catching Contest and get your Reward.',
@@ -245,6 +261,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-moomoo-milk',
     raOrder: 17,
+    raAchievementId: 124242,
     raTitleEn: 'Miltank Veterinarian',
     title: 'Veterinário da Miltank (MooMoo Farm)',
     descriptionEn: 'Help the sick Miltank.',
@@ -259,6 +276,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-5',
     raOrder: 18,
+    raAchievementId: 124891,
     raTitleEn: 'The Pounding Waterfall',
     title: 'Insígnia Tempestade (Chuck)',
     descriptionEn: 'Defeat Chuck for the Storm Badge.',
@@ -273,6 +291,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-5-challenge',
     raOrder: 19,
+    raAchievementId: 120389,
     raTitleEn: 'Getting an Uppercut',
     title: 'Desafio de Chuck (Set Mode Nv. ≤31)',
     descriptionEn:
@@ -290,6 +309,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-tentacool-gift',
     raOrder: 20,
+    raAchievementId: 125746,
     raTitleEn: 'Stranded From the Rest of the World',
     title: 'Tentacool de Emergência (Cianwood)',
     descriptionEn: 'Get gifted a Tentacool.',
@@ -304,6 +324,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-6',
     raOrder: 21,
+    raAchievementId: 124892,
     raTitleEn: "She's Rusty",
     title: 'Insígnia Mineral (Jasmine)',
     descriptionEn: 'Defeat Jasmine for the Mineral Badge.',
@@ -318,6 +339,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-6-challenge',
     raOrder: 22,
+    raAchievementId: 120391,
     raTitleEn: 'Magnetic Anomaly',
     title: 'Desafio de Jasmine (Set Mode Nv. ≤35)',
     descriptionEn:
@@ -335,6 +357,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-magikarp-guru',
     raOrder: 23,
+    raAchievementId: 124351,
     raTitleEn: 'Joining the Magikarp Competition',
     title: 'Recorde do Magikarp (Lake of Rage)',
     descriptionEn: 'Show the Fishing Guru a big Magikarp and get rewarded for it.',
@@ -349,6 +372,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-7',
     raOrder: 24,
+    raAchievementId: 124893,
     raTitleEn: 'When the Ice and Snow Melt, Spring Arrives',
     title: 'Insígnia Geleira (Pryce)',
     descriptionEn: 'Defeat Pryce for the Glacier Badge.',
@@ -363,6 +387,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-7-challenge',
     raOrder: 25,
+    raAchievementId: 121219,
     raTitleEn: 'Crushing Some Ice for My Drink',
     title: 'Desafio de Pryce (Set Mode Nv. ≤34)',
     descriptionEn:
@@ -380,6 +405,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-bargain-shop',
     raOrder: 26,
+    raAchievementId: 124352,
     raTitleEn: 'Buy Cheap, Sell Expensive',
     title: 'Liquidação de Segunda (Goldenrod)',
     descriptionEn: 'Buy all Items from the Man in the Bargain Shop on Monday Morning.',
@@ -394,6 +420,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-lottery',
     raOrder: 27,
+    raAchievementId: 125793,
     raTitleEn: 'My Lucky Number',
     title: 'Loteria da Radio Tower',
     descriptionEn: 'Win a Prize at the Pokemon Lottery Corner.',
@@ -408,6 +435,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-8',
     raOrder: 28,
+    raAchievementId: 124894,
     raTitleEn: 'This Is Where Her Battle Ends',
     title: 'Insígnia Ascensão (Clair)',
     descriptionEn: 'Defeat Clair for the Rising Badge.',
@@ -422,6 +450,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gym-8-challenge',
     raOrder: 29,
+    raAchievementId: 121657,
     raTitleEn: 'Unleash the Dragon',
     title: 'Desafio de Clair (Set Mode Nv. ≤41)',
     descriptionEn:
@@ -439,6 +468,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-dragons-den',
     raOrder: 30,
+    raAchievementId: 121775,
     raTitleEn: 'The Impeccable One',
     title: 'Dratini com ExtremeSpeed',
     descriptionEn:
@@ -456,6 +486,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-hooh',
     raOrder: 31,
+    raAchievementId: 125540,
     raTitleEn: 'Tower Guardians',
     title: 'Captura de Ho-Oh (Sem Master Ball)',
     descriptionEn: 'Catch Ho-Oh (No Master Ball).',
@@ -470,6 +501,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-lugia',
     raOrder: 32,
+    raAchievementId: 125541,
     raTitleEn: 'Ring the Bell',
     title: 'Captura de Lugia (Sem Master Ball)',
     descriptionEn: 'Catch Lugia (No Master Ball).',
@@ -484,6 +516,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-e4-round1',
     raOrder: 33,
+    raAchievementId: 125178,
     raTitleEn: 'Final Battle... Or Is It?',
     title: 'Campeão de Johto (1ª Liga)',
     descriptionEn: 'Defeat the Elite Four in Round One and enter the Hall of Fame.',
@@ -498,6 +531,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-e4-round1-challenge',
     raOrder: 34,
+    raAchievementId: 122018,
     raTitleEn: 'Round One... Fight!',
     title: 'Desafio da Liga — Rodada 1 (Set Mode Nv. ≤45)',
     descriptionEn:
@@ -515,6 +549,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-kanto-surge',
     raOrder: 35,
+    raAchievementId: 125179,
     raTitleEn: 'Zzzap!',
     title: 'Insígnia Trovão (Lt. Surge)',
     descriptionEn: 'Defeat Lt. Surge for the Thunder Badge.',
@@ -529,6 +564,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-kanto-sabrina',
     raOrder: 36,
+    raAchievementId: 125180,
     raTitleEn: 'The Future Was Wrong',
     title: 'Insígnia Pântano (Sabrina)',
     descriptionEn: 'Defeat Sabrina for the Marsh Badge.',
@@ -543,6 +579,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-kanto-misty',
     raOrder: 37,
+    raAchievementId: 125181,
     raTitleEn: 'Date Interrupting Pest',
     title: 'Insígnia Cascata (Misty)',
     descriptionEn: 'Defeat Misty for the Cascade Badge.',
@@ -557,6 +594,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-kanto-erika',
     raOrder: 38,
+    raAchievementId: 125182,
     raTitleEn: 'Flower Arrangement',
     title: 'Insígnia Arco-Íris (Erika)',
     descriptionEn: 'Defeat Erika for the Rainbow Badge.',
@@ -571,6 +609,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gb-sounds',
     raOrder: 39,
+    raAchievementId: 125006,
     raTitleEn: 'It Is Called Retro',
     title: 'Item GB Sounds (Música Retrô)',
     descriptionEn: "Obtain the GB Sounds from Game Freak's Sound Designer.",
@@ -585,6 +624,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-kanto-janine',
     raOrder: 40,
+    raAchievementId: 125183,
     raTitleEn: 'Like Father Like Daughter',
     title: 'Insígnia Alma (Janine)',
     descriptionEn: 'Defeat Janine for the Soul Badge.',
@@ -599,6 +639,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-kanto-brock',
     raOrder: 41,
+    raAchievementId: 125184,
     raTitleEn: 'Rock-Hard Resistance',
     title: 'Insígnia Rocha (Brock)',
     descriptionEn: 'Defeat Brock for the Boulder Badge.',
@@ -613,6 +654,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-kanto-blaine',
     raOrder: 42,
+    raAchievementId: 125185,
     raTitleEn: 'Spirit Burned Out',
     title: 'Insígnia Vulcão (Blaine)',
     descriptionEn: 'Defeat Blaine for the Volcano Badge.',
@@ -627,6 +669,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-kanto-blue',
     raOrder: 43,
+    raAchievementId: 125186,
     raTitleEn: "You're That Pathetic?",
     title: 'Insígnia Terra (Blue)',
     descriptionEn: 'Defeat Blue for the Earth Badge.',
@@ -641,6 +684,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-red-mt-silver',
     raOrder: 44,
+    raAchievementId: 125205,
     raTitleEn: 'Battle at the Snowy Peak',
     title: 'Batalha no Pico Nevado (Red)',
     descriptionEn: 'Defeat Red.',
@@ -655,6 +699,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-e4-round2',
     raOrder: 45,
+    raAchievementId: 125204,
     raTitleEn: 'Rise of a New Champion',
     title: 'Liga Pokémon — Rodada 2',
     descriptionEn: 'Defeat the Elite Four in Round Two and enter the Hall of Fame.',
@@ -669,6 +714,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-battle-tower-100',
     raOrder: 46,
+    raAchievementId: 125702,
     raTitleEn: "Johto's Battle Royale",
     title: '100 Vitórias na Battle Tower',
     descriptionEn:
@@ -686,6 +732,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-silver-license',
     raOrder: 47,
+    raAchievementId: 123895,
     raTitleEn: 'Silver License of Pokemon Catching',
     title: 'Pokédex de Johto Solo (221 Pokémon)',
     descriptionEn:
@@ -702,6 +749,7 @@ export const HGSS_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'hgss-ach-gold-license',
     raOrder: 48,
+    raAchievementId: 123898,
     raTitleEn: 'Gold License of Pokemon Catching',
     title: 'Pokédex Nacional Solo (373 Pokémon)',
     descriptionEn:

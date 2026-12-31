@@ -5,6 +5,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-rival-1',
     raOrder: 1,
+    raAchievementId: 31199,
     raTitleEn: 'Just Heating Up',
     title: 'Só Esquentando (1º Rival)',
     descriptionEn: 'Defeat Brendan or May for the first time.',
@@ -18,6 +19,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-badge-1',
     raOrder: 2,
+    raAchievementId: 31206,
     raTitleEn: 'The Rock-Loving Honors Student',
     title: 'Aluna Honrosa das Rochas (Roxanne)',
     descriptionEn: 'Earn the Stone Badge.',
@@ -33,6 +35,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-badge-2',
     raOrder: 3,
+    raAchievementId: 31207,
     raTitleEn: 'A Big Wave in Fighting',
     title: 'Uma Grande Onda de Luta (Brawly)',
     descriptionEn: 'Earn the Knuckle Badge.',
@@ -48,6 +51,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-rival-2',
     raOrder: 4,
+    raAchievementId: 31200,
     raTitleEn: "You Aren't Half Bad",
     title: 'Nada Mal (2º Rival — Rota 110)',
     descriptionEn: 'Defeat Brendan or May for the second time.',
@@ -61,6 +65,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-badge-3',
     raOrder: 5,
+    raAchievementId: 31208,
     raTitleEn: 'The Cheerfully Electrifying Man',
     title: 'O Homem Alegremente Eletrizante (Wattson)',
     descriptionEn: 'Earn the Dynamo Badge.',
@@ -74,6 +79,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-azurill-gender',
     raOrder: 6,
+    raAchievementId: 91997,
     raTitleEn: 'Successful Transition',
     title: 'Transição Bem-Sucedida (Azurill → Marill)',
     descriptionEn: 'The gender of Azurill just changed!',
@@ -89,6 +95,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-maxie-chimney',
     raOrder: 7,
+    raAchievementId: 31214,
     raTitleEn: 'Volcanic Showdown',
     title: 'Confronto Vulcânico (Mt. Chimney)',
     descriptionEn: 'Defeat Maxie at Mt. Chimney.',
@@ -102,6 +109,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-badge-4',
     raOrder: 8,
+    raAchievementId: 31209,
     raTitleEn: 'One with a Fiery Passion That Burns',
     title: 'Paixão Ardente que Queima (Flannery)',
     descriptionEn: 'Earn the Heat Badge.',
@@ -117,6 +125,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-badge-5',
     raOrder: 9,
+    raAchievementId: 31210,
     raTitleEn: 'A Man in Pursuit of Power',
     title: 'Um Homem em Busca de Poder (Norman)',
     descriptionEn: 'Earn the Balance Badge.',
@@ -130,6 +139,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-new-mauville',
     raOrder: 10,
+    raAchievementId: 91983,
     raTitleEn: 'Eco-Friendly Trainer',
     title: 'Treinador Ecológico (New Mauville)',
     descriptionEn: 'Turn off the generator in New Mauville and claim your reward.',
@@ -143,6 +153,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-silver-powder',
     raOrder: 11,
+    raAchievementId: 91989,
     raTitleEn: 'Pilferer',
     title: 'Mão Leve (Silver Powder)',
     descriptionEn: 'Acquire a Silver Powder.',
@@ -158,6 +169,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-weather-institute',
     raOrder: 12,
+    raAchievementId: 31215,
     raTitleEn: 'Panic at the Institute',
     title: 'Pânico no Instituto do Clima',
     descriptionEn: 'Defeat Courtney at the Weather Institute.',
@@ -171,6 +183,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-rival-3',
     raOrder: 13,
+    raAchievementId: 31201,
     raTitleEn: 'You Are Pretty Decent Actually',
     title: 'Até que Você é Bom (3º Rival — Rota 119)',
     descriptionEn: 'Defeat Brendan or May for the third time.',
@@ -184,6 +197,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-badge-6',
     raOrder: 14,
+    raAchievementId: 31211,
     raTitleEn: 'The Bird User Taking Flight into the World',
     title: 'Domadora dos Céus (Winona)',
     descriptionEn: 'Earn the Feather Badge.',
@@ -197,6 +211,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-feebas',
     raOrder: 15,
+    raAchievementId: 91999,
     raTitleEn: 'Squishy Son of a Fish',
     title: 'Peixe Raro da Rota 119 (Feebas)',
     descriptionEn: 'Catch a Feebas.',
@@ -212,6 +227,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-rival-4',
     raOrder: 16,
+    raAchievementId: 31202,
     raTitleEn: "You're Pretty Good",
     title: 'Você é Muito Bom (4º Rival — Lilycove)',
     descriptionEn: 'Defeat Brendan or May for the fourth time.',
@@ -225,6 +241,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-master-ball',
     raOrder: 17,
+    raAchievementId: 31205,
     raTitleEn: 'The Ultimate Ball',
     title: 'A Bola Suprema (Master Ball)',
     descriptionEn: 'Find the Master Ball in the Team Magma Hideout.',
@@ -238,6 +255,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-magma-hideout',
     raOrder: 18,
+    raAchievementId: 31216,
     raTitleEn: 'Not-So-Secret Hideout',
     title: 'Esconderijo Nem Tão Secreto (Magma Hideout)',
     descriptionEn: 'Defeat Tabitha in the Team Magma Hideout.',
@@ -251,6 +269,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-black-belt',
     raOrder: 19,
+    raAchievementId: 91988,
     raTitleEn: 'Pickpocket',
     title: 'Batedor de Carteira (Black Belt)',
     descriptionEn: 'Acquire a Black Belt.',
@@ -266,6 +285,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-badge-7',
     raOrder: 20,
+    raAchievementId: 31212,
     raTitleEn: 'The Mystic Combination',
     title: 'A Combinação Mística (Tate & Liza)',
     descriptionEn: 'Earn the Mind Badge.',
@@ -279,6 +299,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-scanner',
     raOrder: 21,
+    raAchievementId: 91986,
     raTitleEn: 'Treasure Deliverer',
     title: 'Entregador de Tesouros (Scanner)',
     descriptionEn: 'Return the Scanner to Captain Stern.',
@@ -292,6 +313,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-shell-bell',
     raOrder: 22,
+    raAchievementId: 91985,
     raTitleEn: 'Ancient Crafting',
     title: 'Artesanato Ancestral (Shell Bell)',
     descriptionEn: 'Obtain the ingredients needed and craft a Shell Bell.',
@@ -305,6 +327,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-seafloor',
     raOrder: 23,
+    raAchievementId: 31217,
     raTitleEn: 'Awaken, My Master!',
     title: 'Desperte, Meu Mestre! (Seafloor Cavern)',
     descriptionEn: 'Defeat Maxie in the Seafloor Cavern.',
@@ -320,6 +343,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-groudon',
     raOrder: 24,
+    raAchievementId: 31224,
     raTitleEn: 'Heavy Weather',
     title: 'Clima Pesado (Groudon)',
     descriptionEn: 'Catch Groudon.',
@@ -333,6 +357,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-farewell',
     raOrder: 25,
+    raAchievementId: 91987,
     raTitleEn: 'Farewell',
     title: 'Despedida (Devolver a Red Orb)',
     descriptionEn: 'Return the Red Orb to the place where it came from.',
@@ -346,6 +371,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-badge-8',
     raOrder: 26,
+    raAchievementId: 31213,
     raTitleEn: 'Artist, and Lover of Water',
     title: 'Artista e Amante da Água (Wallace)',
     descriptionEn: 'Earn the Rain Badge.',
@@ -359,6 +385,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-size-matters',
     raOrder: 27,
+    raAchievementId: 91995,
     raTitleEn: 'Size Does Matter',
     title: 'Tamanho é Documento (Pacifidlog)',
     descriptionEn: 'Show a big Pokémon to two competitive brothers.',
@@ -374,6 +401,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-wally',
     raOrder: 28,
+    raAchievementId: 31218,
     raTitleEn: 'From Zero to Hero',
     title: 'De Zero a Herói (Wally)',
     descriptionEn: 'Defeat Wally in Victory Road.',
@@ -387,6 +415,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-champion',
     raOrder: 29,
+    raAchievementId: 31223,
     raTitleEn: 'The Birth of a New Champion',
     title: 'O Nascimento de um Novo Campeão',
     descriptionEn: 'Become the new Hoenn Champion.',
@@ -400,6 +429,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-epic-sweep',
     raOrder: 30,
+    raAchievementId: 92000,
     raTitleEn: 'Epic Sweep',
     title: 'Varredura Épica (Time de Exclusivos)',
     descriptionEn: 'Win the Pokémon League using a team of 6 non-legendary version-exclusive Pokémon in one session.',
@@ -413,6 +443,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-dragon-fang',
     raOrder: 31,
+    raAchievementId: 91990,
     raTitleEn: 'Hoard Lord',
     title: 'Senhor do Tesouro (Dragon Fang)',
     descriptionEn: 'Acquire a Dragon Fang.',
@@ -426,6 +457,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-owning-wally',
     raOrder: 32,
+    raAchievementId: 92004,
     raTitleEn: 'Owning Wally',
     title: 'Dominando Wally (Revanche Solo)',
     descriptionEn: 'Win the fourth rematch onwards against Wally in Victory Road using only a single Pokémon that is not a Legendary or a pseudo-Legendary.',
@@ -441,6 +473,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-latios',
     raOrder: 33,
+    raAchievementId: 31229,
     raTitleEn: 'Roaming for Eons',
     title: 'Vagando por Eras (Latios)',
     descriptionEn: 'Catch Latios.',
@@ -454,6 +487,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-latios-pro',
     raOrder: 34,
+    raAchievementId: 92003,
     raTitleEn: 'Professional Catcher',
     title: 'Caçador Profissional (Latios sem Master Ball)',
     descriptionEn: 'Catch Latios without using a Master Ball.',
@@ -467,6 +501,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-rayquaza',
     raOrder: 35,
+    raAchievementId: 31225,
     raTitleEn: 'Sky High',
     title: 'No Alto dos Céus (Rayquaza)',
     descriptionEn: 'Catch Rayquaza.',
@@ -480,6 +515,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-regirock',
     raOrder: 36,
+    raAchievementId: 31226,
     raTitleEn: 'The Stone Titan',
     title: 'O Titã de Pedra (Regirock)',
     descriptionEn: 'Catch Regirock.',
@@ -493,6 +529,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-regice',
     raOrder: 37,
+    raAchievementId: 31227,
     raTitleEn: 'The Ice Titan',
     title: 'O Titã de Gelo (Regice)',
     descriptionEn: 'Catch Regice.',
@@ -506,6 +543,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-registeel',
     raOrder: 38,
+    raAchievementId: 31228,
     raTitleEn: 'The Iron Titan',
     title: 'O Titã de Aço (Registeel)',
     descriptionEn: 'Catch Registeel.',
@@ -519,6 +557,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-pest-control',
     raOrder: 39,
+    raAchievementId: 92005,
     raTitleEn: 'Pest Control',
     title: 'Controle de Pragas (Todos os Estáticos)',
     descriptionEn: 'Interact with all of the stationary Pokémon in Hoenn.',
@@ -534,6 +573,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-trick-house',
     raOrder: 40,
+    raAchievementId: 91984,
     raTitleEn: 'Dethroning the Trick Master',
     title: 'Destronando o Trick Master',
     descriptionEn: 'Clear all the puzzles in the Trick House and claim the last reward.',
@@ -547,6 +587,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-gifts-trades',
     raOrder: 41,
+    raAchievementId: 92002,
     raTitleEn: 'Not Totally Scammed',
     title: 'Não Foi Golpe (Presentes & Trocas)',
     descriptionEn: 'Acquire all Pokémon that are obtainable via Gifts or in-game trades.',
@@ -560,6 +601,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-machine-collector',
     raOrder: 42,
+    raAchievementId: 89506,
     raTitleEn: 'Machine Collector',
     title: 'Colecionador de TMs (Todos os 50)',
     descriptionEn:
@@ -574,6 +616,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-mystery-event',
     raOrder: 43,
+    raAchievementId: 91996,
     raTitleEn: 'Mysterious Feature',
     title: 'Recurso Misterioso (Mystery Event)',
     descriptionEn: 'Become a member of the Mystery Event Club.',
@@ -587,6 +630,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-trainers-eyes',
     raOrder: 44,
+    raAchievementId: 91991,
     raTitleEn: 'Renowned Trainer',
     title: 'Treinador Renomado (Trainer’s Eyes)',
     descriptionEn: "Completely fill the Trainer's Eyes list.",
@@ -600,6 +644,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-absol-chain',
     raOrder: 45,
+    raAchievementId: 92001,
     raTitleEn: 'Chain of My Chains',
     title: 'Corrente de Egg Move (Absol com Baton Pass)',
     descriptionEn: 'Breed an Absol with Baton Pass and enter a battle with it.',
@@ -613,6 +658,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-bt-50-lv50',
     raOrder: 46,
+    raAchievementId: 91992,
     raTitleEn: 'Master',
     title: 'Mestre da Battle Tower (50× Nv. 50)',
     descriptionEn: 'Win 50 times in a row in the Battle Tower on Level 50 mode.',
@@ -626,6 +672,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-bt-50-lv100',
     raOrder: 47,
+    raAchievementId: 91993,
     raTitleEn: 'Grandmaster',
     title: 'Grão-Mestre da Battle Tower (50× Nv. 100)',
     descriptionEn: 'Win 50 times in a row in the Battle Tower on Level 100 mode.',
@@ -639,6 +686,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-bt-100',
     raOrder: 48,
+    raAchievementId: 91994,
     raTitleEn: 'Champion of Champions',
     title: 'Campeão dos Campeões (100× Battle Tower)',
     descriptionEn: 'Win 100 times in a row in the Battle Tower on any mode.',
@@ -652,6 +700,7 @@ export const RUBY_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'rb-ach-dex-177',
     raOrder: 49,
+    raAchievementId: 91998,
     raTitleEn: "Gotta Catch 'Em All - Ruby",
     title: 'Temos que Pegar! (177 Pokémon em Ruby)',
     descriptionEn: 'Catch all 177 Pokémon that are obtainable outside of external trading.',
@@ -669,6 +718,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-rival-1',
     raOrder: 1,
+    raAchievementId: 31146,
     raTitleEn: 'Rivalry by the River',
     title: 'Rivalidade à Beira do Rio (1º Rival)',
     descriptionEn: 'Defeat Brendan or May for the first time',
@@ -682,6 +732,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-badge-1',
     raOrder: 2,
+    raAchievementId: 31151,
     raTitleEn: 'Probing the Integration of Nature and Science',
     title: 'Natureza e Ciência (Roxanne)',
     descriptionEn: 'Defeat the Gym Leader in Rustboro City and earn the Stone Badge',
@@ -697,6 +748,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-badge-2',
     raOrder: 3,
+    raAchievementId: 31152,
     raTitleEn: 'A Tiny Island in the Blue Sea',
     title: 'Uma Pequena Ilha no Mar Azul (Brawly)',
     descriptionEn: 'Defeat the Gym Leader in Dewford Town and earn the Knuckle Badge',
@@ -710,6 +762,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-heavens-door',
     raOrder: 4,
+    raAchievementId: 92017,
     raTitleEn: "Heaven's Door",
     title: 'Mural da Fama em Dewford (Heaven’s Door)',
     descriptionEn: 'See your name displayed on a specific section of the wall in the Dewford Gym',
@@ -725,6 +778,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-rival-2',
     raOrder: 5,
+    raAchievementId: 31147,
     raTitleEn: 'Off the Beaten Path',
     title: 'Fora da Rota Principal (2º Rival — Rota 110)',
     descriptionEn: 'Defeat Brendan or May for the second time',
@@ -738,6 +792,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-badge-3',
     raOrder: 6,
+    raAchievementId: 31153,
     raTitleEn: 'The Bright and Shiny City of Fun',
     title: 'Cidade Brilhante da Diversão (Wattson)',
     descriptionEn: 'Defeat the Gym Leader in Mauville City and earn the Dynamo Badge',
@@ -751,6 +806,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-cycling-road',
     raOrder: 7,
+    raAchievementId: 92006,
     raTitleEn: 'Going All Out',
     title: 'Velocidade Máxima na Cycling Road (≤9,5s)',
     descriptionEn: 'Achieve a time of 9.5 seconds or less with no collisions on the Cycling Road',
@@ -766,6 +822,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-archie-chimney',
     raOrder: 8,
+    raAchievementId: 31159,
     raTitleEn: 'Heated Confrontation',
     title: 'Confronto Acalorado (Mt. Chimney)',
     descriptionEn: 'Defeat Archie on Mt. Chimney',
@@ -779,6 +836,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-badge-4',
     raOrder: 9,
+    raAchievementId: 31154,
     raTitleEn: 'An Excellent Place for Relaxing',
     title: 'Um Ótimo Lugar para Relaxar (Flannery)',
     descriptionEn: 'Defeat the Gym Leader in Lavaridge Town and earn the Heat Badge',
@@ -794,6 +852,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-badge-5',
     raOrder: 10,
+    raAchievementId: 31155,
     raTitleEn: 'Where People Mingle with Nature',
     title: 'Onde o Povo Vive com a Natureza (Norman)',
     descriptionEn: 'Defeat the Gym Leader in Petalburg City and earn the Balance Badge',
@@ -807,6 +866,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-new-mauville',
     raOrder: 11,
+    raAchievementId: 92019,
     raTitleEn: "That's Watt Friends Are For",
     title: 'Para Isso Servem os Amigos (New Mauville)',
     descriptionEn: "Obtain Wattson's reward after helping him with New Mauville's generator",
@@ -822,6 +882,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-weather-institute',
     raOrder: 12,
+    raAchievementId: 31160,
     raTitleEn: 'Clearing the Air',
     title: 'Limpando os Ares (Weather Institute)',
     descriptionEn: 'Defeat Shelly at the Weather Institute',
@@ -835,6 +896,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-rival-3',
     raOrder: 13,
+    raAchievementId: 31148,
     raTitleEn: 'Tensions in the Tropics',
     title: 'Tensões nos Trópicos (3º Rival — Rota 119)',
     descriptionEn: 'Defeat Brendan or May for the third time',
@@ -848,6 +910,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-badge-6',
     raOrder: 14,
+    raAchievementId: 31156,
     raTitleEn: 'The Treetop City That Frolics with Nature',
     title: 'Cidade nas Copas das Árvores (Winona)',
     descriptionEn: 'Defeat the Gym Leader in Fortree City and earn the Feather Badge',
@@ -863,6 +926,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-rival-4',
     raOrder: 15,
+    raAchievementId: 31149,
     raTitleEn: 'Coastal Conclusion',
     title: 'Conclusão Costeira (4º Rival — Lilycove)',
     descriptionEn: 'Defeat Brendan or May for the fourth time',
@@ -876,6 +940,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-master-ball',
     raOrder: 16,
+    raAchievementId: 31163,
     raTitleEn: 'One Ball to Rule Them All',
     title: 'Uma Bola para Todas Dominar (Master Ball)',
     descriptionEn: 'Obtain the Master Ball in the Aqua Hideout',
@@ -889,6 +954,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-aqua-hideout',
     raOrder: 17,
+    raAchievementId: 31161,
     raTitleEn: 'Hidden in Plain Sight',
     title: 'Escondido à Vista de Todos (Aqua Hideout)',
     descriptionEn: 'Defeat Matt in the Aqua Hideout',
@@ -902,6 +968,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-lottery',
     raOrder: 18,
+    raAchievementId: 92018,
     raTitleEn: 'Pray to RNGsus',
     title: 'Sorte na Loteria (Lilycove Dept. Store)',
     descriptionEn: 'Win any prize at the Lottery Corner',
@@ -917,6 +984,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-badge-7',
     raOrder: 19,
+    raAchievementId: 31157,
     raTitleEn: 'Our Slogan? Cherish Pokémon!',
     title: 'Nosso Lema? Cuidar dos Pokémon! (Tate & Liza)',
     descriptionEn: 'Defeat the Gym Leaders in Mossdeep City and earn the Mind Badge',
@@ -930,6 +998,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-scanner',
     raOrder: 20,
+    raAchievementId: 92020,
     raTitleEn: 'Echoes from the Deep',
     title: 'Ecos das Profundezas (Scanner)',
     descriptionEn: 'Return the Scanner to Captain Stern',
@@ -943,6 +1012,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-shell-bell',
     raOrder: 21,
+    raAchievementId: 92021,
     raTitleEn: 'For Whom the Shell Tolls',
     title: 'Por Quem a Concha Dobra (Shell Bell)',
     descriptionEn: 'Obtain a Shell Bell from the old man in Shoal Cave',
@@ -956,6 +1026,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-seafloor',
     raOrder: 22,
+    raAchievementId: 31162,
     raTitleEn: 'Depths of Despair',
     title: 'Profundezas do Desespero (Seafloor Cavern)',
     descriptionEn: 'Defeat Archie in the Seafloor Cavern',
@@ -971,6 +1042,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-kyogre',
     raOrder: 23,
+    raAchievementId: 31171,
     raTitleEn: 'Lord of the Sea',
     title: 'Senhor dos Mares (Kyogre sem Master Ball)',
     descriptionEn: 'Catch Kyogre without using the Master Ball',
@@ -984,6 +1056,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-blue-orb',
     raOrder: 24,
+    raAchievementId: 92024,
     raTitleEn: 'The Calm Beyond',
     title: 'A Calmaria Além (Devolver a Blue Orb)',
     descriptionEn: 'Return the Blue Orb to its original resting place at Mt. Pyre',
@@ -997,6 +1070,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-badge-8',
     raOrder: 25,
+    raAchievementId: 31158,
     raTitleEn: 'The Mystical City Where History Slumbers',
     title: 'Cidade Mística onde a História Repousa (Wallace)',
     descriptionEn: 'Defeat the Gym Leader in Sootopolis City and earn the Rain Badge',
@@ -1012,6 +1086,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-wally',
     raOrder: 26,
+    raAchievementId: 31164,
     raTitleEn: 'Air of Determination',
     title: 'Ar de Determinação (Wally)',
     descriptionEn: 'Defeat Wally in Victory Road',
@@ -1025,6 +1100,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-champion',
     raOrder: 27,
+    raAchievementId: 31169,
     raTitleEn: 'Champion of Hoenn',
     title: 'Campeão de Hoenn (Steven Stone)',
     descriptionEn: 'Become the new Pokémon League Champion',
@@ -1038,6 +1114,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-exclusive-excellence',
     raOrder: 28,
+    raAchievementId: 92023,
     raTitleEn: 'Exclusive Excellence',
     title: 'Excelência Exclusiva (Time de Sapphire)',
     descriptionEn:
@@ -1054,6 +1131,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-latias',
     raOrder: 29,
+    raAchievementId: 31176,
     raTitleEn: 'Scarlet Soul',
     title: 'Alma Escarlate (Latias)',
     descriptionEn: 'Catch Latias',
@@ -1067,6 +1145,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-rayquaza',
     raOrder: 30,
+    raAchievementId: 31172,
     raTitleEn: 'Lord of the Skies',
     title: 'Senhor dos Céus (Rayquaza sem Master Ball)',
     descriptionEn: 'Catch Rayquaza without using the Master Ball',
@@ -1080,6 +1159,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-regirock',
     raOrder: 31,
+    raAchievementId: 31173,
     raTitleEn: 'Stone Sentinel',
     title: 'Sentinela de Pedra (Regirock sem Master Ball)',
     descriptionEn: 'Catch Regirock without using the Master Ball',
@@ -1093,6 +1173,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-regice',
     raOrder: 32,
+    raAchievementId: 31174,
     raTitleEn: 'Sub-Zero Sentinel',
     title: 'Sentinela Sub-Zero (Regice sem Master Ball)',
     descriptionEn: 'Catch Regice without using the Master Ball',
@@ -1106,6 +1187,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-registeel',
     raOrder: 33,
+    raAchievementId: 31175,
     raTitleEn: 'Steel Sentinel',
     title: 'Sentinela de Aço (Registeel sem Master Ball)',
     descriptionEn: 'Catch Registeel without using the Master Ball',
@@ -1121,6 +1203,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-trick-house',
     raOrder: 34,
+    raAchievementId: 92012,
     raTitleEn: 'Breaking the Illusion',
     title: 'Quebrando a Ilusão (Trick House)',
     descriptionEn: 'Obtain the final reward from the Trick Master',
@@ -1134,6 +1217,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-berries',
     raOrder: 35,
+    raAchievementId: 92022,
     raTitleEn: 'Berry Maniac',
     title: 'Maníaco por Berries',
     descriptionEn: 'Collect every variety of Berry, excluding Wiki, Mago, Aguav, Durin, and Liechi',
@@ -1147,6 +1231,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-pokeblock',
     raOrder: 36,
+    raAchievementId: 92007,
     raTitleEn: 'Blending the Blender',
     title: 'Mestre do Berry Blender (Pokéblock Nv. 51+)',
     descriptionEn: 'Make a level 51 or higher Pokéblock',
@@ -1160,6 +1245,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-contest-win',
     raOrder: 37,
+    raAchievementId: 92011,
     raTitleEn: 'Contest Star',
     title: 'Estrela dos Contests (1º Master Rank)',
     descriptionEn: 'Win your first Master Rank Contest',
@@ -1173,6 +1259,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-contest-cool',
     raOrder: 38,
+    raAchievementId: 92028,
     raTitleEn: 'Cool! Cooler! Coolest!',
     title: 'Retrato Master: Cool Contest',
     descriptionEn: 'Have one of your Pokémon stand for a portrait after winning a Master Rank Cool Contest',
@@ -1186,6 +1273,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-contest-cute',
     raOrder: 39,
+    raAchievementId: 92027,
     raTitleEn: 'Cute as a Button',
     title: 'Retrato Master: Cute Contest',
     descriptionEn: 'Have one of your Pokémon stand for a portrait after winning a Master Rank Cute Contest',
@@ -1199,6 +1287,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-contest-beauty',
     raOrder: 40,
+    raAchievementId: 92029,
     raTitleEn: 'Stunning Beauty',
     title: 'Retrato Master: Beauty Contest',
     descriptionEn: 'Have one of your Pokémon stand for a portrait after winning a Master Rank Beauty Contest',
@@ -1212,6 +1301,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-contest-smart',
     raOrder: 41,
+    raAchievementId: 92025,
     raTitleEn: 'Unparalleled Cleverness',
     title: 'Retrato Master: Smart Contest',
     descriptionEn: 'Have one of your Pokémon stand for a portrait after winning a Master Rank Smart Contest',
@@ -1225,6 +1315,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-contest-tough',
     raOrder: 42,
+    raAchievementId: 92026,
     raTitleEn: "World's Toughest Pokemon",
     title: 'Retrato Master: Tough Contest',
     descriptionEn: 'Have one of your Pokémon stand for a portrait after winning a Master Rank Tough Contest',
@@ -1238,6 +1329,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-ribbon-master',
     raOrder: 43,
+    raAchievementId: 92010,
     raTitleEn: 'Ribbon Master',
     title: 'Mestre das Faixas (25 Ribbons)',
     descriptionEn: 'Obtain all 25 Ribbons on a single Pokémon and check them in the PokéNav',
@@ -1251,6 +1343,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-base-comfy',
     raOrder: 44,
+    raAchievementId: 92008,
     raTitleEn: 'This Place Is So Comfy',
     title: 'Cantinho Aconchegante (Secret Base)',
     descriptionEn: 'Fully furnish your Secret Base',
@@ -1264,6 +1357,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-base-orchestra',
     raOrder: 45,
+    raAchievementId: 92009,
     raTitleEn: 'GBA Orchestra',
     title: 'Orquestra GBA (Tema de Pallet)',
     descriptionEn: "Play the first 15 notes of the Pallet Town theme on Note Mats, keeping to the song's rhythm",
@@ -1277,6 +1371,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-base-chairs',
     raOrder: 46,
+    raAchievementId: 92013,
     raTitleEn: 'Chairman of the Board',
     title: 'Presidente do Conselho (Mesas & Cadeiras)',
     descriptionEn: 'Obtain all of the chairs, desks, and cushions for the Secret Base',
@@ -1290,6 +1385,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-base-mats',
     raOrder: 47,
+    raAchievementId: 92014,
     raTitleEn: 'I Need Some Fresh Air In Here',
     title: 'Preciso de Ar Fresco (Tapetes & Plantas)',
     descriptionEn: 'Obtain all of the mats, plants, and posters for the Secret Base',
@@ -1303,6 +1399,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-base-dolls',
     raOrder: 48,
+    raAchievementId: 92015,
     raTitleEn: 'This Dollhouse Is Looking Good',
     title: 'Casa de Bonecas (Dolls & Wailmer Doll)',
     descriptionEn: 'Obtain 16 small dolls and the big Wailmer Doll for the Secret Base',
@@ -1316,6 +1413,7 @@ export const SAPPHIRE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'sp-ach-base-ornaments',
     raOrder: 49,
+    raAchievementId: 92016,
     raTitleEn: "It's Beginning to Look a Lot Like Christmas",
     title: 'Clima de Decoração (Ornamentos)',
     descriptionEn: 'Obtain most of the ornaments for the Secret Base',

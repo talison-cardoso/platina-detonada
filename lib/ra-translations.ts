@@ -131,11 +131,13 @@ function findCachedBuiltin(
     return entry.byEnTitle.get(titleKey);
   }
 
-  for (const entry of GAME_CACHE.values()) {
-    if (hasValidRaId) {
+  if (hasValidRaId) {
+    for (const entry of GAME_CACHE.values()) {
       const byId = entry.byRaId.get(raAchievementId);
       if (byId) return byId;
     }
+  }
+  for (const entry of GAME_CACHE.values()) {
     const byTitle = entry.byEnTitle.get(titleKey);
     if (byTitle) return byTitle;
   }

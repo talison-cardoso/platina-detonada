@@ -5,6 +5,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-viridian-sample',
     raOrder: 1,
+    raAchievementId: 108020,
     raTitleEn: 'Free Points',
     title: 'Amostra Grátis (Viridian)',
     descriptionEn: 'Get a free sample courtesy of the Viridian City Pokémon Mart.',
@@ -18,6 +19,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-town-map',
     raOrder: 2,
+    raAchievementId: 108021,
     raTitleEn: 'The United Cities of Kanto',
     title: 'As Cidades Unidas de Kanto (Town Map)',
     descriptionEn: 'Obtain a map of the Kanto region.',
@@ -31,6 +33,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-pokedex',
     raOrder: 3,
+    raAchievementId: 108022,
     raTitleEn: 'Journey Has Started',
     title: 'A Jornada Começou (Pokédex)',
     descriptionEn: 'Obtain the Pokédex.',
@@ -44,6 +47,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-parting-gift',
     raOrder: 4,
+    raAchievementId: 108023,
     raTitleEn: 'Parting Gift',
     title: 'Presente de Partida (5 Poké Balls)',
     descriptionEn: 'Obtain 5 Poké Balls from Prof. Oak.',
@@ -59,6 +63,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-viridian-forest-all',
     raOrder: 5,
+    raAchievementId: 108024,
     raTitleEn: 'Setting the Forest Ablaze',
     title: 'Vasculhando a Viridian Forest',
     descriptionEn: 'Find every item and defeat every trainer in Viridian Forest.',
@@ -72,6 +77,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-viridian-forest-pacifist',
     raOrder: 6,
+    raAchievementId: 108026,
     raTitleEn: 'Anybody Home?',
     title: 'Tem Alguém Aí? (Sem Encontros na Floresta)',
     descriptionEn: 'Without resetting, and without using Repels or Cut, get from one entrance of Viridian Forest to the other without initiating any wild encounters.',
@@ -86,6 +92,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-brock',
     raOrder: 7,
+    raAchievementId: 4401,
     raTitleEn: 'Rock-Solid Boulder Badge',
     title: 'Boulder Badge Sólida como Rocha (Brock)',
     descriptionEn: 'Defeat Brock and earn the Boulder Badge in Pewter City.',
@@ -99,6 +106,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-brock-challenge',
     raOrder: 8,
+    raAchievementId: 108058,
     raTitleEn: 'Rock Smash',
     title: 'Desafio de Brock (Set Mode Nv. ≤14)',
     descriptionEn: 'Defeat Brock on Set Mode without using items in battle and without using Pokémon above level 14 at the beginning of the battle.',
@@ -115,6 +123,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-mtmoon-fossil',
     raOrder: 9,
+    raAchievementId: 4414,
     raTitleEn: 'Only Take One',
     title: 'Escolha Apenas Um (Fóssil no Mt. Moon)',
     descriptionEn: 'Choose the Helix Fossil or the Dome Fossil at the end of Mt. Moon.',
@@ -128,6 +137,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-mtmoon-all',
     raOrder: 10,
+    raAchievementId: 108025,
     raTitleEn: 'Shoot for the Moon',
     title: 'Rumo à Lua (100% do Mt. Moon)',
     descriptionEn: 'Find every item and defeat every trainer in Mt. Moon.',
@@ -141,6 +151,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-misty',
     raOrder: 11,
+    raAchievementId: 4402,
     raTitleEn: 'Raindrop Cascade Badge',
     title: 'Cascade Badge de Cerulean (Misty)',
     descriptionEn: 'Defeat Misty and earn the Cascade Badge in Cerulean City.',
@@ -154,6 +165,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-misty-challenge',
     raOrder: 12,
+    raAchievementId: 108059,
     raTitleEn: "Pool's Closed",
     title: 'Piscina Fechada (Desafio de Misty Nv. ≤21)',
     descriptionEn: 'Defeat Misty on Set Mode without using items in battle and without using Pokémon above level 21 at the beginning of the battle.',
@@ -168,6 +180,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-sleeping-giant',
     raOrder: 13,
+    raAchievementId: 108138,
     raTitleEn: 'Sleeping Giant',
     title: 'Gigante Adormecido (Lenda do Snorlax)',
     descriptionEn: 'Be told about a legendary Pokémon that sleeps a lot.',
@@ -183,6 +196,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-hm01-cut',
     raOrder: 14,
+    raAchievementId: 108030,
     raTitleEn: 'A Boatload of Fun',
     title: 'Um Barco de Diversão (HM01 Cut)',
     descriptionEn: "Rub the Captain's back on the S.S. Anne and obtain HM01 Cut.",
@@ -196,6 +210,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-ssanne-all',
     raOrder: 15,
+    raAchievementId: 108029,
     raTitleEn: 'My Heart Will Go On',
     title: 'Meu Coração Continuará (100% do S.S. Anne)',
     descriptionEn: 'Collect every optional item and defeat every optional trainer on the S.S. Anne.',
@@ -209,6 +224,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-hm05-flash',
     raOrder: 16,
+    raAchievementId: 108028,
     raTitleEn: 'Flashing Lights Warning',
     title: 'Aviso de Luzes Piscantes (HM05 Flash)',
     descriptionEn: "Obtain HM05 Flash from Prof. Oak's aide on Route 2.",
@@ -222,6 +238,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-itemfinder',
     raOrder: 17,
+    raAchievementId: 108027,
     raTitleEn: 'Metal Detector',
     title: 'Detector de Metais (Itemfinder)',
     descriptionEn: "Obtain the Itemfinder from Prof. Oak's aide on Route 11.",
@@ -235,6 +252,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-surge',
     raOrder: 18,
+    raAchievementId: 4403,
     raTitleEn: 'Sunny Thunder Badge',
     title: 'Thunder Badge Reluzente (Lt. Surge)',
     descriptionEn: 'Defeat Lt. Surge and earn the Thunder Badge in Vermilion City.',
@@ -248,6 +266,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-surge-challenge',
     raOrder: 19,
+    raAchievementId: 108060,
     raTitleEn: 'One Man Army',
     title: 'Exército de Um Homem Só (Desafio de Lt. Surge Nv. ≤24)',
     descriptionEn: 'Defeat Lt. Surge on Set Mode without using items in battle and without using Pokémon above level 24 at the beginning of the battle.',
@@ -262,6 +281,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-bicycle',
     raOrder: 20,
+    raAchievementId: 108049,
     raTitleEn: 'I Like to Ride It',
     title: 'Eu Gosto de Pedalar (Bicycle)',
     descriptionEn: 'Obtain the Bicycle from the Bike Shop in Cerulean City.',
@@ -277,6 +297,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-free-coins',
     raOrder: 21,
+    raAchievementId: 108037,
     raTitleEn: 'Pleading Face',
     title: 'Fichas Grátis do Cassino (Game Corner)',
     descriptionEn: 'Find all the free coins in the Celadon City Game Corner.',
@@ -290,6 +311,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-slot-bar',
     raOrder: 22,
+    raAchievementId: 108179,
     raTitleEn: "Second Place Isn't Bad",
     title: 'Segundo Lugar Não É Nada Mal (BAR no Cassino)',
     descriptionEn: 'Win a bar at the Celadon City Game Corner.',
@@ -303,6 +325,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-slot-777',
     raOrder: 23,
+    raAchievementId: 108180,
     raTitleEn: '7 Grand',
     title: 'Prêmio Máximo 777 (Jackpot)',
     descriptionEn: 'Win a jackpot at the Celadon City Game Corner.',
@@ -316,6 +339,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-9999-coins',
     raOrder: 25,
+    raAchievementId: 108182,
     raTitleEn: 'So Rich...',
     title: 'Tão Rico... (9.999 Fichas)',
     descriptionEn: 'Have 9,999 coins at once.',
@@ -329,6 +353,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-erika',
     raOrder: 28,
+    raAchievementId: 4404,
     raTitleEn: 'Floral Rainbow Badge',
     title: 'Rainbow Badge Floral (Erika)',
     descriptionEn: 'Defeat Erika and earn the Rainbow Badge in Celadon City.',
@@ -342,6 +367,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-erika-challenge',
     raOrder: 29,
+    raAchievementId: 108061,
     raTitleEn: 'Kicking Some Grass',
     title: 'Cortando a Grama (Desafio de Erika Nv. ≤29)',
     descriptionEn: 'Defeat Erika on Set Mode without using items in battle and without using Pokémon above level 29 at the beginning of the battle.',
@@ -356,6 +382,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-hm02-fly',
     raOrder: 30,
+    raAchievementId: 108036,
     raTitleEn: 'Prepare For Liftoff',
     title: 'Preparar para Decolar (HM02 Fly)',
     descriptionEn: 'Obtain HM02 Fly from the secret house on Route 16.',
@@ -371,6 +398,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-silph-scope',
     raOrder: 26,
+    raAchievementId: 108038,
     raTitleEn: 'Ghost Buster',
     title: 'Caça-Fantasmas (Silph Scope)',
     descriptionEn: 'Obtain the Silph Scope from the Rocket Hideout.',
@@ -384,6 +412,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-hideout-all',
     raOrder: 27,
+    raAchievementId: 108039,
     raTitleEn: 'Raiding the Vault',
     title: 'Saqueando o Cofre (100% do Rocket Hideout)',
     descriptionEn: 'Find every item and defeat every trainer in the Rocket Hideout.',
@@ -397,6 +426,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-pokeflute',
     raOrder: 31,
+    raAchievementId: 4418,
     raTitleEn: 'GHOST!?',
     title: 'FANTASMA!? (Poké Flute)',
     descriptionEn: 'Save Mr. Fuji and obtain the Poké Flute.',
@@ -410,6 +440,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-pokedoll-ghost',
     raOrder: 32,
+    raAchievementId: 108040,
     raTitleEn: 'Dearly Beloved',
     title: 'Atalho da Poké Doll (Sem Silph Scope)',
     descriptionEn: 'Gift the Ghost at the top of Lavender Tower a Poké Doll to calm it without using the Silph Scope.',
@@ -424,6 +455,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-tower-all',
     raOrder: 33,
+    raAchievementId: 108041,
     raTitleEn: 'Grave Robbing',
     title: 'Explorador da Torre (100% da Pokémon Tower)',
     descriptionEn: 'Find every item and defeat every trainer in the Pokémon Tower.',
@@ -437,6 +469,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-snorlax',
     raOrder: 66,
+    raAchievementId: 4419,
     raTitleEn: 'The Sleeper Awakens',
     title: 'O Adormecido Desperta (Snorlax)',
     descriptionEn: 'Use the Poké Flute to awaken and catch a Snorlax.',
@@ -452,6 +485,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-hm03-surf',
     raOrder: 34,
+    raAchievementId: 108046,
     raTitleEn: 'Too Much Water',
     title: 'Água Demais (HM03 Surf)',
     descriptionEn: 'Obtain HM03 Surf from the Safari Zone.',
@@ -465,6 +499,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-safari-items',
     raOrder: 35,
+    raAchievementId: 108045,
     raTitleEn: 'No Item Left Behind',
     title: 'Nenhum Item Para Trás (Safari em 1 Visita)',
     descriptionEn: 'Without resetting, collect all optional items in the Safari Zone within a single Safari Hunt.',
@@ -479,6 +514,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-hm04-strength',
     raOrder: 36,
+    raAchievementId: 108048,
     raTitleEn: 'Performance Enhancement Disk',
     title: 'Força Bruta (HM04 Strength)',
     descriptionEn: 'Obtain HM04 Strength from the Safari Zone Warden in Fuchsia City.',
@@ -492,6 +528,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-safari-10',
     raOrder: 37,
+    raAchievementId: 108047,
     raTitleEn: "Getting Your Money's Worth",
     title: 'Fazendo Valer o Ingresso (10 Capturas no Safari)',
     descriptionEn: 'Without resetting, catch 10 Pokémon in a single Safari Hunt.',
@@ -505,6 +542,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-chansey',
     raOrder: 38,
+    raAchievementId: 618978,
     raTitleEn: 'Lucky Egg',
     title: 'Ovo da Sorte (Chansey no Safari)',
     descriptionEn: 'Catch Chansey in the Safari Zone.',
@@ -518,6 +556,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-kangaskhan',
     raOrder: 38,
+    raAchievementId: 618979,
     raTitleEn: 'Caring Mother',
     title: 'Mãe Protetora (Kangaskhan)',
     descriptionEn: 'Catch Kangaskhan in the Safari Zone.',
@@ -531,6 +570,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-tauros',
     raOrder: 38,
+    raAchievementId: 618980,
     raTitleEn: 'Bull Rush',
     title: 'Investida de Touro (Tauros)',
     descriptionEn: 'Catch Tauros in the Safari Zone.',
@@ -544,6 +584,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-scyther',
     raOrder: 38,
+    raAchievementId: 618981,
     raTitleEn: 'Bug Ninja',
     title: 'Ninja Inseto (Scyther)',
     descriptionEn: 'Catch Scyther in the Safari Zone.',
@@ -557,6 +598,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-koga',
     raOrder: 39,
+    raAchievementId: 4405,
     raTitleEn: 'Heart and Soul Badge',
     title: 'Soul Badge de Koga',
     descriptionEn: 'Defeat Koga and earn the Soul Badge in Fuchsia City.',
@@ -570,6 +612,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-koga-challenge',
     raOrder: 40,
+    raAchievementId: 108062,
     raTitleEn: 'Ninja Gaiden',
     title: 'Ninja Gaiden (Desafio de Koga Nv. ≤43)',
     descriptionEn: 'Defeat Koga on Set Mode without using items in battle and without using Pokémon above level 43 at the beginning of the battle.',
@@ -584,6 +627,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-koga-maze',
     raOrder: 41,
+    raAchievementId: 108057,
     raTitleEn: 'Ace of the Maze',
     title: 'Ás do Labirinto (Ginásio de Koga)',
     descriptionEn: 'Starting from the gym entrance, navigate through the Fuchsia City Gym without hitting any walls.',
@@ -597,6 +641,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-rods',
     raOrder: 42,
+    raAchievementId: 108043,
     raTitleEn: 'Froggy!',
     title: 'Todas as 3 Varas de Pesca',
     descriptionEn: 'Obtain all 3 Fishing Rods.',
@@ -610,6 +655,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-binoculars',
     raOrder: 43,
+    raAchievementId: 108139,
     raTitleEn: 'Unidentified Flying Object',
     title: 'Objeto Voador (Binóculos da Rota 15)',
     descriptionEn: 'Glance at a mysterious bird in the distance using the binoculars.',
@@ -623,6 +669,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-exp-all',
     raOrder: 44,
+    raAchievementId: 108044,
     raTitleEn: 'Sharing Is Caring',
     title: 'Compartilhar é Cuidar (Exp. All)',
     descriptionEn: "Obtain an Exp. All from Prof. Oak's aide in Fuchsia City.",
@@ -638,6 +685,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-master-ball',
     raOrder: 45,
+    raAchievementId: 108050,
     raTitleEn: 'Biggest Balls in Kanto',
     title: 'O Prêmio Supremo da Silph Co. (Master Ball)',
     descriptionEn: 'Obtain the Master Ball from the President of Silph Co.',
@@ -651,6 +699,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-ekans-dilos',
     raOrder: 46,
+    raAchievementId: 108069,
     raTitleEn: 'Ekans Dilos',
     title: 'Infiltração Silph Co. (Máx. 1 Treinador)',
     descriptionEn: 'Reach the Rival in Silph Co. without defeating more than 1 trainer.',
@@ -665,6 +714,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-silph-all',
     raOrder: 47,
+    raAchievementId: 108051,
     raTitleEn: 'Hostage Situation',
     title: 'Resgate Completo (100% da Silph Co.)',
     descriptionEn: 'Find every item, defeat every trainer, and open every door in Silph Co.',
@@ -678,6 +728,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-dojo',
     raOrder: 48,
+    raAchievementId: 4416,
     raTitleEn: 'Enter the Dragon',
     title: 'Mestre do Fighting Dojo',
     descriptionEn: 'Claim your prize from the Saffron City Dojo.',
@@ -691,6 +742,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-sabrina',
     raOrder: 49,
+    raAchievementId: 4406,
     raTitleEn: 'Golden Marsh Badge',
     title: 'Marsh Badge Dourada (Sabrina)',
     descriptionEn: 'Defeat Sabrina and earn the Marsh Badge in Saffron City.',
@@ -704,6 +756,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-sabrina-challenge',
     raOrder: 50,
+    raAchievementId: 108063,
     raTitleEn: 'Brawn Over Brains',
     title: 'Força Sobre Mente (Desafio de Sabrina Nv. ≤43)',
     descriptionEn: 'Defeat Sabrina on Set Mode without using items in battle and without using Pokémon above level 43 at the beginning of the battle.',
@@ -718,6 +771,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-sabrina-warps',
     raOrder: 51,
+    raAchievementId: 108064,
     raTitleEn: "Monkey's Tounge",
     title: 'Atalho dos Teleportadores (4 Warps)',
     descriptionEn: 'Starting from the gym entrance, navigate through the Saffron City Gym using only 4 warps.',
@@ -733,6 +787,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-mansion-journals',
     raOrder: 52,
+    raAchievementId: 108054,
     raTitleEn: 'GB Bungaku Zenshuu',
     title: 'Diários da Mansão Pokémon',
     descriptionEn: 'Without resetting and without leaving the building, read every journal in the Cinnabar Mansion.',
@@ -746,6 +801,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-blaine',
     raOrder: 53,
+    raAchievementId: 4407,
     raTitleEn: 'Fiery Volcano Badge',
     title: 'Volcano Badge Ardente (Blaine)',
     descriptionEn: 'Defeat Blaine and earn the Volcano Badge at Cinnabar Island.',
@@ -759,6 +815,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-blaine-challenge',
     raOrder: 54,
+    raAchievementId: 108065,
     raTitleEn: 'Fire Fighter',
     title: 'Bombeiro (Desafio de Blaine Nv. ≤47)',
     descriptionEn: 'Defeat Blaine on Set Mode without using items in battle and without using Pokémon above level 47 at the beginning of the battle.',
@@ -773,6 +830,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-blaine-quiz',
     raOrder: 55,
+    raAchievementId: 108056,
     raTitleEn: '2000 IQ Super Quiz',
     title: 'Super Quiz QI 2000 (Ginásio de Cinnabar)',
     descriptionEn: 'Without resetting and without leaving the building, complete all of the quizzes in the Cinnabar Island Gym without fighting any trainers.',
@@ -789,6 +847,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-giovanni',
     raOrder: 56,
+    raAchievementId: 4408,
     raTitleEn: 'Feathered Earth Badge',
     title: 'Earth Badge (Giovanni)',
     descriptionEn: 'Defeat Giovanni and earn the Earth Badge in Viridian City.',
@@ -802,6 +861,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-giovanni-challenge',
     raOrder: 57,
+    raAchievementId: 108068,
     raTitleEn: 'Blasting off Again',
     title: 'Decolando de Novo (Desafio de Giovanni Nv. ≤50)',
     descriptionEn: 'Defeat Giovanni in the Viridian Gym on Set Mode without using items in battle and without using Pokémon above level 50 at the beginning of the battle.',
@@ -816,6 +876,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-viridian-nospin',
     raOrder: 58,
+    raAchievementId: 108067,
     raTitleEn: 'Spin to Lose',
     title: 'Sem Pisar nos Giros (Ginásio de Viridian)',
     descriptionEn: 'Starting from the gym entrance, navigate through the Viridian City Gym without using any spin tiles.',
@@ -829,6 +890,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-gym-item',
     raOrder: 59,
+    raAchievementId: 108066,
     raTitleEn: 'One of a Kind',
     title: 'Item Único em Ginásio (Revive em Viridian)',
     descriptionEn: 'Grab the only item in the game that is inside of a Gym.',
@@ -844,6 +906,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-victory-road',
     raOrder: 60,
+    raAchievementId: 108140,
     raTitleEn: 'Victory Lap',
     title: 'Volta da Vitória (100% da Victory Road)',
     descriptionEn: 'Find every item and defeat every trainer in Victory Road.',
@@ -857,6 +920,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-champion',
     raOrder: 61,
+    raAchievementId: 4410,
     raTitleEn: 'Pokémon Master!',
     title: 'Mestre Pokémon! (Campeão da Liga)',
     descriptionEn: 'Beat the Elite Four and the Champion of the Pokémon League.',
@@ -870,6 +934,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-elite-solo',
     raOrder: 62,
+    raAchievementId: 4422,
     raTitleEn: 'Elite Stomp',
     title: 'Atropelo Solo na Liga (1 Pokémon, sem Mew/Mewtwo)',
     descriptionEn: 'Without resetting, beat the Pokémon League with only one Pokémon in your party; it cannot be Mew or Mewtwo. ',
@@ -884,6 +949,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-red-loyalty',
     raOrder: 63,
+    raAchievementId: 108169,
     raTitleEn: 'Brand Loyalty',
     title: 'Lealdade à Versão Red (Time Exclusivo)',
     descriptionEn: 'Without resetting, beat the Pokémon League with a full party of Pokémon exclusive to Red.',
@@ -898,6 +964,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-prof-perfect',
     raOrder: 64,
+    raAchievementId: 108170,
     raTitleEn: 'Prof. Perfect',
     title: 'Professor Perfeito (Sem Desmaios Nv. ≤60)',
     descriptionEn: 'Without resetting, beat the Pokémon League without having any Pokémon faint and without using Pokémon above level 60 at the beginning of the League.',
@@ -912,6 +979,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-smogon',
     raOrder: 65,
+    raAchievementId: 108171,
     raTitleEn: 'Smogon',
     title: 'Desafio Smogon (Set Mode, Sem Itens, Nv. ≤50)',
     descriptionEn: 'In a single session, enter the Pokémon League and beat it on Set Mode without using items in battle and without using Pokémon above level 50 at the beginning of the League.',
@@ -926,6 +994,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-birds',
     raOrder: 67,
+    raAchievementId: 4420,
     raTitleEn: 'Uno, Dos, Tres!',
     title: 'Uno, Dos, Tres! (Trio de Aves Lendárias)',
     descriptionEn: 'Catch the three legendary birds.',
@@ -939,6 +1008,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-mewtwo',
     raOrder: 68,
+    raAchievementId: 4421,
     raTitleEn: 'The Strongest Pokémon Ever!',
     title: 'O Pokémon Mais Forte de Todos! (Mewtwo)',
     descriptionEn: 'Catch the fabled Mewtwo.',
@@ -952,6 +1022,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-cerulean-cave-all',
     raOrder: 69,
+    raAchievementId: 108175,
     raTitleEn: 'Area Unknown',
     title: 'Área Desconhecida (100% da Cerulean Cave)',
     descriptionEn: 'Without resetting and without leaving the cave, catch one of every Pokémon available in Cerulean Cave besides Mewtwo and fishing Pokémon without using the Master Ball.',
@@ -966,6 +1037,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-mewtwo-fair',
     raOrder: 70,
+    raAchievementId: 108176,
     raTitleEn: 'A Fair Fight',
     title: 'Luta Justa (Mewtwo sem Master Ball)',
     descriptionEn: 'Catch Mewtwo without using the Master Ball.',
@@ -980,6 +1052,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-gifts',
     raOrder: 71,
+    raAchievementId: 108052,
     raTitleEn: 'No Balls Necessary',
     title: 'Sem Precisar de Poké Balls (6 Presentes)',
     descriptionEn: 'Receive 6 Pokémon as gifts.',
@@ -993,6 +1066,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-all-trades',
     raOrder: 72,
+    raAchievementId: 108053,
     raTitleEn: 'No ~Multi~ Set Required',
     title: 'Sem Precisar de Cabo Link (9 Trocas)',
     descriptionEn: 'Complete all 9 in-game trades.',
@@ -1006,6 +1080,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-game-corner-all',
     raOrder: 73,
+    raAchievementId: 108183,
     raTitleEn: 'This Is Illegal, You Know',
     title: 'Prêmios do Cassino em 1 Sessão',
     descriptionEn: 'In a single session, buy all of the Game Corner Pokémon.',
@@ -1019,6 +1094,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-stationary-all',
     raOrder: 74,
+    raAchievementId: 108174,
     raTitleEn: 'Now It Is 100 Percent Safe',
     title: 'Todos os Pokémon Estáticos',
     descriptionEn: 'Defeat or catch every stationary Pokémon.',
@@ -1032,6 +1108,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-red-exclusives',
     raOrder: 75,
+    raAchievementId: 108141,
     raTitleEn: 'cOmPlEtElY dIfFeReNt GaMeS',
     title: 'Exclusivos de Pokémon Red',
     descriptionEn: 'Catch all of the Pokémon exclusive to Red version.',
@@ -1045,6 +1122,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-dex-124',
     raOrder: 76,
+    raAchievementId: 4425,
     raTitleEn: "Gotta Catch 'em All",
     title: 'Temos Que Pegar! (124 Pokémon em Red)',
     descriptionEn: 'Catch all 124 Pokémon that are available in Red Version',
@@ -1058,6 +1136,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-all-tms',
     raOrder: 81,
+    raAchievementId: 108365,
     raTitleEn: 'Disk Collector',
     title: 'Colecionador de Discos (Todas as 50 TMs/HMs do Mapa)',
     descriptionEn: 'Find all 50 unmissable TMs and HMs on the overworld.',
@@ -1071,6 +1150,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-buy-tms',
     raOrder: 82,
+    raAchievementId: 108366,
     raTitleEn: 'Disk Buyer',
     title: 'Comprador de TMs (Celadon)',
     descriptionEn: 'In a single session and without resetting, buy 1 of every TM possible from the Department Store and Game Corner.',
@@ -1084,6 +1164,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-living-itemfinder',
     raOrder: 90,
+    raAchievementId: 108367,
     raTitleEn: 'Living Itemfinder',
     title: 'Itemfinder Vivo (Todos os Itens do Mapa)',
     descriptionEn: 'Find all unmissable items, including hidden items, on the overworld.',
@@ -1097,6 +1178,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-genocide-route',
     raOrder: 100,
+    raAchievementId: 108368,
     raTitleEn: 'Genocide Route',
     title: 'Todos os Treinadores de Kanto',
     descriptionEn: 'Defeat all unmissable trainers in the Kanto region.',
@@ -1110,6 +1192,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-full-team',
     raOrder: 110,
+    raAchievementId: 4409,
     raTitleEn: 'Preparing to Be the Very Best',
     title: 'Montando a Equipe (6 Pokémon)',
     descriptionEn: 'Assemble a full team of Pokémon.',
@@ -1123,6 +1206,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-anti-darwinism',
     raOrder: 111,
+    raAchievementId: 108370,
     raTitleEn: 'Anti-Darwinism',
     title: 'Anti-Darwinismo (Cancelar Evolução)',
     descriptionEn: 'Prevent your Pokémon from evolving.',
@@ -1136,6 +1220,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-halfway-solo',
     raOrder: 112,
+    raAchievementId: 4411,
     raTitleEn: 'Halfway (Solo)',
     title: 'Metade do Caminho (1 Pokémon Nv. 50)',
     descriptionEn: 'Get the Pokémon in Slot 1 from Level 49 to Level 50.',
@@ -1149,6 +1234,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-halfway-party',
     raOrder: 113,
+    raAchievementId: 4412,
     raTitleEn: 'Halfway (Party)',
     title: 'Metade do Caminho (Time Todo Nv. 50+)',
     descriptionEn: 'In a party of five Pokémon of level 50 or greater, get your final Pokémon to level 50.',
@@ -1162,6 +1248,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-gone-critical',
     raOrder: 141,
+    raAchievementId: 108033,
     raTitleEn: 'Gone Critical!',
     title: '5 Críticos Seguidos',
     descriptionEn: 'In a single battle, land five critical hits in a row.',
@@ -1175,6 +1262,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-target-acquired',
     raOrder: 142,
+    raAchievementId: 108034,
     raTitleEn: 'Target Acquired',
     title: 'Alvo Adquirido (5 OHKO Seguidos)',
     descriptionEn: 'In a single battle, land five one-hit KO moves in a row.',
@@ -1188,6 +1276,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-stalemate',
     raOrder: 143,
+    raAchievementId: 108042,
     raTitleEn: 'Stalemate',
     title: 'Impasse (20 Turnos Sem Dano)',
     descriptionEn: 'Enter a battle with full HP and survive 20 turns without switching out or having either Pokémon take damage.',
@@ -1201,6 +1290,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-surprise-mechanics',
     raOrder: 144,
+    raAchievementId: 108172,
     raTitleEn: 'Surprise Mechanics',
     title: 'Mecânica Surpresa (Metronome → Selfdestruct/Explosion)',
     descriptionEn: 'Use Metronome and go out with a bang!',
@@ -1214,6 +1304,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-ditto-faker',
     raOrder: 146,
+    raAchievementId: 108173,
     raTitleEn: 'I Found You, Faker!',
     title: 'Te Achei, Impostor! (Ditto vs. Ditto)',
     descriptionEn: 'As Ditto, use Transform on another Ditto.',
@@ -1227,6 +1318,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-frozen-today',
     raOrder: 147,
+    raAchievementId: 108364,
     raTitleEn: 'I Was Frozen Today',
     title: 'Descongelado em Batalha (Sem Itens)',
     descriptionEn: 'Be cured of being Frozen in battle without using an item in that battle.',
@@ -1240,6 +1332,7 @@ export const RED_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'red-ach-lawn-mower',
     raOrder: 151,
+    raAchievementId: 108035,
     raTitleEn: 'Lawn Mower',
     title: 'Cortador de Grama (Cut na Grama)',
     descriptionEn: 'Cut the grass.',

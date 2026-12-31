@@ -5,6 +5,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-pokedex',
     raOrder: 1,
+    raAchievementId: 540248,
     raTitleEn: 'Smell Ya Later!',
     title: 'A Jornada Começa (Obter a Pokédex)',
     descriptionEn: 'Obtain the Pokédex. (Pokémon that can only be obtained by glitches or trading will lock achievements.)',
@@ -18,6 +19,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-town-map',
     raOrder: 1,
+    raAchievementId: 540268,
     raTitleEn: 'Actually Asking For Directions',
     title: 'Pedindo Direções (Town Map)',
     descriptionEn: 'Obtain a map of the Kanto region.',
@@ -31,6 +33,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-free-balls',
     raOrder: 2,
+    raAchievementId: 540258,
     raTitleEn: 'Free Ballin\'',
     title: 'Poké Balls Gratuitas (Prof. Oak)',
     descriptionEn: 'Obtain 5 Poké Balls from Prof. Oak.',
@@ -44,6 +47,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-viridian-sample',
     raOrder: 2,
+    raAchievementId: 540267,
     raTitleEn: '100% Discount',
     title: '100% de Desconto (Potion Grátis)',
     descriptionEn: 'Get a free sample courtesy of the Viridian City Pokémon Mart.',
@@ -59,6 +63,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-oak-junior',
     raOrder: 39,
+    raAchievementId: 540290,
     raTitleEn: 'Professor Oak Challenge; Junior Edition',
     title: 'Desafio Prof. Oak Júnior (Viridian Forest)',
     descriptionEn: 'Catch a Weedle or Caterpie in Viridian Forest and, without leaving, evolve it to Beedrill or Butterfree.',
@@ -73,6 +78,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-brock',
     raOrder: 3,
+    raAchievementId: 540249,
     raTitleEn: 'Rock On',
     title: 'Firme na Pedra (Brock)',
     descriptionEn: 'Defeat Brock and earn the Boulder Badge in Pewter City.',
@@ -86,6 +92,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-brock-sweep',
     raOrder: 3,
+    raAchievementId: 540306,
     raTitleEn: "I've Trained For This",
     title: 'Treinei Para Isso (Ginásio de Pewter em 1 Sessão)',
     descriptionEn: 'Without resetting or leaving the gym, defeat every trainer and the gym leader of the Pewter City Gym.',
@@ -99,6 +106,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-brock-mono',
     raOrder: 4,
+    raAchievementId: 540298,
     raTitleEn: 'Just Normal Enough',
     title: 'Apenas Normal (Brock só com Tipo Normal)',
     descriptionEn: 'Defeat Brock while only using Normal Type Pokémon.',
@@ -115,6 +123,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-fossil',
     raOrder: 61,
+    raAchievementId: 540284,
     raTitleEn: 'Fossils, Da Da Da',
     title: 'Fósseis (Helix ou Dome no Mt. Moon)',
     descriptionEn: 'Choose the Helix Fossil or the Dome Fossil at the end of Mt. Moon.',
@@ -128,6 +137,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-bicycle',
     raOrder: 38,
+    raAchievementId: 540283,
     raTitleEn: 'Races Are Coming Your Way',
     title: 'Corridas à Vista (Bicycle)',
     descriptionEn: 'Obtain the Bicycle from the Bike Shop in Cerulean City.',
@@ -141,6 +151,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-misty',
     raOrder: 5,
+    raAchievementId: 540250,
     raTitleEn: 'Misty Falls',
     title: 'Cachoeira de Misty (Cascade Badge)',
     descriptionEn: 'Defeat Misty and earn the Cascade Badge in Cerulean City.',
@@ -154,6 +165,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-misty-sweep',
     raOrder: 6,
+    raAchievementId: 540307,
     raTitleEn: 'Clearing the Waters',
     title: 'Limpando as Águas (Ginásio de Cerulean em 1 Sessão)',
     descriptionEn: 'Without resetting or leaving the gym, defeat every trainer and the gym leader of the Cerulean City Gym.',
@@ -167,6 +179,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-misty-mono',
     raOrder: 7,
+    raAchievementId: 540299,
     raTitleEn: 'Bugged Out',
     title: 'Insetos na Água (Misty só com Tipo Inseto)',
     descriptionEn: 'Defeat Misty while only using  Bug Type Pokémon.',
@@ -183,6 +196,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-hm01-cut',
     raOrder: 56,
+    raAchievementId: 540277,
     raTitleEn: "I'm Not Licensed",
     title: 'Sem Licença Médica (HM01 Cut)',
     descriptionEn: "Rub the Captain's back on the S.S. Anne and obtain HM01 Cut.",
@@ -196,6 +210,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-ssanne-all',
     raOrder: 8,
+    raAchievementId: 540265,
     raTitleEn: 'Yeah Buoy',
     title: 'Limpeza Total do S.S. Anne',
     descriptionEn: 'Collect every optional item and defeat every optional trainer on the S.S. Anne.',
@@ -209,6 +224,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-hm05-flash',
     raOrder: 57,
+    raAchievementId: 540278,
     raTitleEn: 'Solar Flare!',
     title: 'Clarão Solar! (HM05 Flash)',
     descriptionEn: "Obtain HM05 Flash from Prof. Oak's aide on Route 2.",
@@ -222,6 +238,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-itemfinder',
     raOrder: 37,
+    raAchievementId: 540282,
     raTitleEn: "One Man's Trash...",
     title: 'Tesouro Escondido (Itemfinder)',
     descriptionEn: "Obtain the Itemfinder from Prof. Oak's aide on Route 11.",
@@ -235,6 +252,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-surge',
     raOrder: 8,
+    raAchievementId: 540251,
     raTitleEn: 'Power Outage',
     title: 'Apagão em Vermilion (Lt. Surge)',
     descriptionEn: 'Defeat Lt. Surge and earn the Thunder Badge in Vermilion City.',
@@ -248,6 +266,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-surge-sweep',
     raOrder: 9,
+    raAchievementId: 540308,
     raTitleEn: 'Brighten Up',
     title: 'Ilumine o Ginásio (Ginásio de Vermilion em 1 Sessão)',
     descriptionEn: 'Without resetting or leaving the gym, defeat every trainer and the gym leader of the Vermilion City Gym.',
@@ -261,6 +280,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-surge-mono',
     raOrder: 10,
+    raAchievementId: 540300,
     raTitleEn: 'Electrical Fire',
     title: 'Curto-Circuito de Fogo (Lt. Surge só com Tipo Fogo)',
     descriptionEn: 'Defeat Lt. Surge while only using Fire Type Pokémon.',
@@ -277,6 +297,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-free-coins',
     raOrder: 36,
+    raAchievementId: 540276,
     raTitleEn: 'Can I Have Some?',
     title: 'Posso Pegar Algumas? (Fichas Grátis do Cassino)',
     descriptionEn: 'Find all the free coins in the Celadon City Game Corner.',
@@ -290,6 +311,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-erika',
     raOrder: 12,
+    raAchievementId: 540252,
     raTitleEn: 'Have Some Pride',
     title: 'Orgulho em Flor (Erika)',
     descriptionEn: 'Defeat Erika and earn the Rainbow Badge in Celadon City.',
@@ -303,6 +325,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-erika-sweep',
     raOrder: 12,
+    raAchievementId: 540309,
     raTitleEn: 'Lady Killer',
     title: 'Limpeza no Jardim (Ginásio de Celadon em 1 Sessão)',
     descriptionEn: 'Without resetting or leaving the gym, defeat every trainer and the gym leader of the Celadon City Gym.',
@@ -316,6 +339,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-erika-mono',
     raOrder: 13,
+    raAchievementId: 540301,
     raTitleEn: 'Power Plant',
     title: 'Usina Elétrica (Erika só com Tipo Elétrico)',
     descriptionEn: 'Defeat Erika while only using Electric Type Pokémon.',
@@ -330,6 +354,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-hm02-fly',
     raOrder: 58,
+    raAchievementId: 540279,
     raTitleEn: 'I Can See My House From Here',
     title: 'Vejo Minha Casa Daqui (HM02 Fly)',
     descriptionEn: 'Obtain HM02 Fly from the secret house on Route 16.',
@@ -343,6 +368,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-porygon',
     raOrder: 66,
+    raAchievementId: 540291,
     raTitleEn: 'Gambling Really Does Pay Off!',
     title: 'Cassino Vale a Pena! (Porygon)',
     descriptionEn: 'Obtain a Porygon.',
@@ -358,6 +384,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-hideout-all',
     raOrder: 11,
+    raAchievementId: 540259,
     raTitleEn: 'Get Whacked',
     title: 'Limpeza no Esconderijo Rocket',
     descriptionEn: 'Find every item and defeat every trainer in the Rocket Hideout.',
@@ -371,6 +398,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-pokeflute',
     raOrder: 62,
+    raAchievementId: 540285,
     raTitleEn: 'Fairy Flute or Poké Flute',
     title: 'Flauta Mágica (Poké Flute)',
     descriptionEn: 'Save Mr. Fuji and obtain the Poké Flute.',
@@ -384,6 +412,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-snorlax',
     raOrder: 40,
+    raAchievementId: 540260,
     raTitleEn: 'Waking Nightmare',
     title: 'Pesadelo Acordado (Snorlax)',
     descriptionEn: 'Use the Poké Flute to awaken and catch a Snorlax.',
@@ -399,6 +428,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-hm03-surf',
     raOrder: 59,
+    raAchievementId: 540280,
     raTitleEn: 'Over the Deep Blue',
     title: 'Sobre o Azul Profundo (HM03 Surf)',
     descriptionEn: 'Obtain HM03 Surf from the Safari Zone.',
@@ -412,6 +442,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-hm04-strength',
     raOrder: 60,
+    raAchievementId: 540281,
     raTitleEn: 'I Choose You, Chris Redfield',
     title: 'Força Para Empurrar Pedras (HM04 Strength)',
     descriptionEn: 'Obtain HM04 Strength from the Safari Zone Warden in Fuchsia City.',
@@ -425,6 +456,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-safari-10',
     raOrder: 42,
+    raAchievementId: 540287,
     raTitleEn: 'Funga Safari',
     title: 'Safari Produtivo (10 Capturas)',
     descriptionEn: 'Without resetting, catch 10 Pokémon in a single Safari Hunt.',
@@ -438,6 +470,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-koga',
     raOrder: 14,
+    raAchievementId: 540253,
     raTitleEn: 'Secret Ninja Arts; Fullheal',
     title: 'Artes Ninja Secretas (Koga)',
     descriptionEn: 'Defeat Koga and earn the Soul Badge in Fuchsia City.',
@@ -451,6 +484,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-koga-sweep',
     raOrder: 15,
+    raAchievementId: 540310,
     raTitleEn: 'Whose Footprints Are These?',
     title: 'De Quem São Essas Pegadas? (Ginásio de Fuchsia em 1 Sessão)',
     descriptionEn: 'Without resetting or leaving the gym, defeat every trainer and the gym leader of the Fuchsia City Gym.',
@@ -464,6 +498,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-koga-mono',
     raOrder: 16,
+    raAchievementId: 540302,
     raTitleEn: 'Natural Antidote',
     title: 'Antídoto Natural (Koga só com Tipo Planta)',
     descriptionEn: 'Defeat Koga while only using Grass Type Pokémon.',
@@ -478,6 +513,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-exp-all',
     raOrder: 35,
+    raAchievementId: 540273,
     raTitleEn: 'Personal Trainer',
     title: 'Personal Trainer (Exp. All)',
     descriptionEn: "Obtain an Exp. All from Prof. Oak's aide in Fuchsia City.",
@@ -491,6 +527,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-binoculars',
     raOrder: 33,
+    raAchievementId: 540269,
     raTitleEn: 'Unidentified Aerial Phenomenon',
     title: 'Fenômeno Aéreo Não Identificado (Binóculos)',
     descriptionEn: 'Glance at a mysterious bird in the distance using the binoculars.',
@@ -504,6 +541,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-rods',
     raOrder: 54,
+    raAchievementId: 540272,
     raTitleEn: "Gone Fishin'",
     title: 'Hora da Pescaria (3 Varas de Pesca)',
     descriptionEn: 'Obtain all 3 Fishing Rods.',
@@ -519,6 +557,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-silph-all',
     raOrder: 17,
+    raAchievementId: 540264,
     raTitleEn: 'Happy Trails',
     title: 'Trilhas Felizes (100% da Silph Co.)',
     descriptionEn: 'Find every item, defeat every trainer, and open every door in Silph Co.',
@@ -532,6 +571,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-master-ball',
     raOrder: 50,
+    raAchievementId: 540275,
     raTitleEn: 'Severance Package',
     title: 'Pacote de Demissão (Master Ball)',
     descriptionEn: 'Obtain the Master Ball from the President of Silph Co.',
@@ -545,6 +585,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-dojo',
     raOrder: 51,
+    raAchievementId: 540274,
     raTitleEn: 'Way of the Dragon',
     title: 'Caminho do Dragão (Fighting Dojo)',
     descriptionEn: 'Claim your prize from the Saffron City Dojo.',
@@ -558,6 +599,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-sabrina',
     raOrder: 18,
+    raAchievementId: 540254,
     raTitleEn: 'Out of the Dollhouse',
     title: 'Fora da Casa de Bonecas (Sabrina)',
     descriptionEn: 'Defeat Sabrina and earn the Marsh Badge in Saffron City.',
@@ -571,6 +613,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-sabrina-sweep',
     raOrder: 18,
+    raAchievementId: 540311,
     raTitleEn: 'Mind Crush',
     title: 'Colapso Mental (Ginásio de Saffron em 1 Sessão)',
     descriptionEn: 'Without resetting or leaving the gym, defeat every trainer and the gym leader of the Saffron City Gym.',
@@ -584,6 +627,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-sabrina-mono',
     raOrder: 19,
+    raAchievementId: 540303,
     raTitleEn: 'No Scientific Explanation',
     title: 'Sem Explicação Científica (Sabrina só com Fantasma)',
     descriptionEn: 'Defeat Sabrina while only using Ghost type Pokémon.',
@@ -600,6 +644,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-mansion-journals',
     raOrder: 65,
+    raAchievementId: 540288,
     raTitleEn: 'I Love Reading',
     title: 'Amo Ler (Diários da Cinnabar Mansion)',
     descriptionEn: 'Without resetting and without leaving the building, read every journal in the Cinnabar Mansion.',
@@ -613,6 +658,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-fish-cinnabar',
     raOrder: 44,
+    raAchievementId: 540292,
     raTitleEn: 'Fish Fear Me',
     title: 'Os Peixes Me Temem (Pesca em Cinnabar)',
     descriptionEn: 'On Cinnabar Island, catch Magikarp, Poliwag, Goldeen, Shellder, Horsea, and Staryu in one session without leaving the island.',
@@ -626,6 +672,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-blaine',
     raOrder: 20,
+    raAchievementId: 540255,
     raTitleEn: 'Too Hot, Too Hot!',
     title: 'Quente Demais! (Blaine)',
     descriptionEn: 'Defeat Blaine and earn the Volcano Badge at Cinnabar Island.',
@@ -639,6 +686,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-blaine-sweep',
     raOrder: 21,
+    raAchievementId: 540312,
     raTitleEn: 'Get Those Nerds!',
     title: 'Derrote os Cientistas! (Ginásio de Cinnabar em 1 Sessão)',
     descriptionEn: 'Without resetting or leaving the gym, defeat every trainer and the gym leader of the Cinnabar Island Gym.',
@@ -652,6 +700,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-blaine-mono',
     raOrder: 22,
+    raAchievementId: 540304,
     raTitleEn: 'Fire Punch',
     title: 'Soco de Fogo (Blaine só com Tipo Lutador)',
     descriptionEn: 'Defeat Blaine while only using Fighting Type Pokémon.',
@@ -668,6 +717,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-giovanni',
     raOrder: 23,
+    raAchievementId: 540256,
     raTitleEn: "You're Grounded!",
     title: 'Você Está Aterrado! (Giovanni)',
     descriptionEn: 'Defeat Giovanni and earn the Earth Badge in Viridian City.',
@@ -681,6 +731,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-giovanni-sweep',
     raOrder: 24,
+    raAchievementId: 540313,
     raTitleEn: 'Leave the Poké Ball, Take the Badge',
     title: 'Pegue a Insígnia (Ginásio de Viridian em 1 Sessão)',
     descriptionEn: 'Without resetting or leaving the gym, defeat every trainer and the gym leader of the Viridian City Gym.',
@@ -694,6 +745,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-giovanni-mono',
     raOrder: 25,
+    raAchievementId: 540305,
     raTitleEn: 'Mind Games',
     title: 'Jogos Mentais (Giovanni só com Tipo Psíquico)',
     descriptionEn: 'Defeat Giovanni while only using Psychic Type Pokémon.',
@@ -708,6 +760,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-gym-item',
     raOrder: 55,
+    raAchievementId: 540266,
     raTitleEn: 'Finders Keepers',
     title: 'Achado Não é Roubado (Item no Ginásio)',
     descriptionEn: 'Find the item hidden inside of the Viridian Gym.',
@@ -723,6 +776,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-champion',
     raOrder: 26,
+    raAchievementId: 540257,
     raTitleEn: 'The Very Best',
     title: 'O Melhor de Todos (Campeão da Liga)',
     descriptionEn: 'Beat the Elite Four and the Champion of the Pokémon League.',
@@ -736,6 +790,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-team-full',
     raOrder: 34,
+    raAchievementId: 540270,
     raTitleEn: "Squad Rollin' Deep",
     title: 'Esquadrão Completo (6 Pokémon)',
     descriptionEn: 'Assemble a full team of Pokémon.',
@@ -749,6 +804,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-pay-day',
     raOrder: 63,
+    raAchievementId: 540336,
     raTitleEn: 'Lunch Money',
     title: 'Dinheiro do Lanche ($2.000+ com Pay Day)',
     descriptionEn: 'Generate over $2000 in a single battle using Pay Day.',
@@ -762,6 +818,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-league-blue',
     raOrder: 67,
+    raAchievementId: 540293,
     raTitleEn: 'Beaten Black and Blue',
     title: 'Liga Só com Exclusivos de Blue',
     descriptionEn: 'Without resetting, beat the Pokémon League with a party of Pokémon exclusive to Blue.',
@@ -776,6 +833,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-league-safari',
     raOrder: 68,
+    raAchievementId: 540294,
     raTitleEn: 'Professor Irwin',
     title: 'Liga Só com Pokémon da Safari Zone',
     descriptionEn: 'Without resetting, beat the Pokémon League with a party of Pokémon that can be found in the Safari Zone (and their respective evolutions).',
@@ -790,6 +848,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-league-fairy',
     raOrder: 69,
+    raAchievementId: 540295,
     raTitleEn: 'Believe in Fairy Boy',
     title: 'Liga "Tipo Fada" (Clefable, Wigglytuff, Mr. Mime)',
     descriptionEn: 'Without resetting, beat the Pokémon League with a party of "Fairy" type pokemon (Clefairy, Clefable, Jigglypuff, Wigglytuff, Mr Mime).',
@@ -804,6 +863,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-league-babies',
     raOrder: 70,
+    raAchievementId: 540296,
     raTitleEn: 'Babies "R" Us',
     title: 'Liga Só com Pokémon Não Evoluídos',
     descriptionEn: 'Without resetting, beat the Pokémon League with a party of Pokémon that can be evolved.',
@@ -818,6 +878,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-league-water',
     raOrder: 71,
+    raAchievementId: 540297,
     raTitleEn: 'Power Wash',
     title: 'Lavagem de Alta Pressão (Liga Só de Água)',
     descriptionEn: 'Without resetting, beat the Pokémon League with a party of Water type Pokémon.',
@@ -832,6 +893,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-blue-exclusives',
     raOrder: 41,
+    raAchievementId: 540263,
     raTitleEn: 'To Be Oh So Blue',
     title: 'Exclusivos de Pokémon Blue',
     descriptionEn: 'Catch all of the Pokémon exclusive to Blue version.',
@@ -845,6 +907,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-stationary-all',
     raOrder: 43,
+    raAchievementId: 540289,
     raTitleEn: 'No Threats Detected',
     title: 'Sem Ameaças (Todos os Estáticos)',
     descriptionEn: 'Defeat or catch every stationary Pokémon.',
@@ -858,6 +921,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-birds',
     raOrder: 45,
+    raAchievementId: 540261,
     raTitleEn: 'Bird Up!',
     title: 'As Três Aves Lendárias',
     descriptionEn: 'Catch the three legendary birds.',
@@ -871,6 +935,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-mewtwo',
     raOrder: 46,
+    raAchievementId: 540262,
     raTitleEn: 'The Most Powerful Pokémon of All',
     title: 'O Pokémon Mais Poderoso de Todos (Mewtwo)',
     descriptionEn: 'Catch the fabled Mewtwo.',
@@ -884,6 +949,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-dex-124',
     raOrder: 46,
+    raAchievementId: 540348,
     raTitleEn: "Gotta Catch 'Em All",
     title: 'Temos Que Pegar! (124 Pokémon em Blue)',
     descriptionEn: 'Catch all 124 Pokémon that are available in Blue Version without outside trading and without acquiring any other Pokémon through any method.',
@@ -897,6 +963,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-gifts',
     raOrder: 53,
+    raAchievementId: 540271,
     raTitleEn: 'The Dad Who Stepped Up',
     title: '6 Pokémon Recebidos de Presente',
     descriptionEn: 'Receive 6 Pokémon as gifts.',
@@ -910,6 +977,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-all-tms',
     raOrder: 64,
+    raAchievementId: 540286,
     raTitleEn: 'CD Case',
     title: 'Porta-CDs (Todas as 50 TMs/HMs do Mapa)',
     descriptionEn: 'Find all 50 unmissable TMs and HMs on the overworld.',
@@ -924,6 +992,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trade-mrmime',
     raOrder: 72,
+    raAchievementId: 540314,
     raTitleEn: 'Taken Out of the Invisible Box',
     title: 'Troca: Abra → Mr. Mime (Rota 2)',
     descriptionEn: 'Trade an Abra for a Mr. Mime on Route 2.',
@@ -937,6 +1006,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trade-nidoranf',
     raOrder: 73,
+    raAchievementId: 540315,
     raTitleEn: 'Tit for Tat, Rat for Rat',
     title: 'Troca: Nidoran♂ → Nidoran♀ (Rota 5)',
     descriptionEn: 'Trade a NidoranM for a NidoranF on Route 5.',
@@ -950,6 +1020,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trade-nidorina',
     raOrder: 74,
+    raAchievementId: 540316,
     raTitleEn: 'Twice the Poison',
     title: 'Troca: Nidorino → Nidorina (Rota 11)',
     descriptionEn: 'Trade a Nidorino for a Nidorina on Route 11.',
@@ -963,6 +1034,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trade-lickitung',
     raOrder: 75,
+    raAchievementId: 540317,
     raTitleEn: 'A Slow Sendoff',
     title: 'Troca: Slowbro → Lickitung (Rota 18)',
     descriptionEn: 'Trade a Slowbro for a Lickitung on Route 18.',
@@ -976,6 +1048,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trade-jynx',
     raOrder: 76,
+    raAchievementId: 540318,
     raTitleEn: 'A Water Punch for an Ice Punch',
     title: 'Troca: Poliwhirl → Jynx (Cerulean)',
     descriptionEn: 'Trade a Poliwhirl for a Jynx in Cerulean City.',
@@ -989,6 +1062,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trade-farfetchd',
     raOrder: 77,
+    raAchievementId: 540319,
     raTitleEn: 'No One Will Believe You',
     title: 'Troca: Spearow → Farfetch’d (Vermilion)',
     descriptionEn: "Trade a Spearow for a Farfetch'd in Vermilion City.",
@@ -1002,6 +1076,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trade-electrode',
     raOrder: 78,
+    raAchievementId: 540320,
     raTitleEn: 'Totally Shocking',
     title: 'Troca: Raichu → Electrode (Cinnabar)',
     descriptionEn: 'Trade a Raichu for an Electrode on Cinnabar Island.',
@@ -1015,6 +1090,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trade-tangela',
     raOrder: 79,
+    raAchievementId: 540321,
     raTitleEn: 'Bugs Through the Net',
     title: 'Troca: Venonat → Tangela (Cinnabar)',
     descriptionEn: 'Trade a Venonat for a Tangela on Cinnabar Island.',
@@ -1028,6 +1104,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trade-seel',
     raOrder: 80,
+    raAchievementId: 540322,
     raTitleEn: 'Treading Water',
     title: 'Troca: Ponyta → Seel (Cinnabar)',
     descriptionEn: 'Trade a Ponyta for a Seel on Cinnabar Island.',
@@ -1042,6 +1119,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-items-routes',
     raOrder: 81,
+    raAchievementId: 540323,
     raTitleEn: 'Routine Check',
     title: 'Inspeção de Rotina (Itens nas Rotas)',
     descriptionEn: 'Find all unmissable items, including hidden items, on Routes 4, 9, 10, 11, 12, 13, 17, 23, and  25',
@@ -1055,6 +1133,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-items-caves',
     raOrder: 82,
+    raAchievementId: 540324,
     raTitleEn: 'Spelunker',
     title: 'Espeleólogo (Itens de Cavernas)',
     descriptionEn: 'Find all unmissable items, including hidden items, in Cerulean Cave, Cinnabar Mansion, Mt. Moon, and Seafoam Islands',
@@ -1068,6 +1147,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-items-manmade',
     raOrder: 83,
+    raAchievementId: 540325,
     raTitleEn: 'Man-Made Materials',
     title: 'Materiais Artificiais (Subterrâneos, Silph Co. e Power Plant)',
     descriptionEn: 'Find all unmissable items, including hidden items, in each Underground Path, Silph Co, and Power Plant',
@@ -1081,6 +1161,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-items-jizo',
     raOrder: 84,
+    raAchievementId: 540326,
     raTitleEn: 'Gifts for the Jizō',
     title: 'Itens de Floresta, Safari, Torre e Victory Road',
     descriptionEn: 'Find all unmissable items, including hidden items, in Viridian Forest, Safari Zone, Pokemon Tower, and Victory Road',
@@ -1094,6 +1175,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-items-cities',
     raOrder: 85,
+    raAchievementId: 540327,
     raTitleEn: 'Palette Cleanser',
     title: 'Itens Escondidos das Cidades',
     descriptionEn: 'Find all unmissable items, including hidden items, in Cerulean, Vermilion, Celadon, Viridian, Saffron, and Fuchsia City',
@@ -1107,6 +1189,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trainers-1',
     raOrder: 86,
+    raAchievementId: 540328,
     raTitleEn: 'Humble Beginnings',
     title: 'Começo Humilde (Treinadores Iniciais)',
     descriptionEn: 'Defeat every unmissable trainer from the Viridian Forest, Route 3, Mt. Moon, and Route 4',
@@ -1120,6 +1203,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trainers-2',
     raOrder: 87,
+    raAchievementId: 540329,
     raTitleEn: 'Stuck in the Middle With You',
     title: 'Treinadores das Rotas 24, 25 e 6',
     descriptionEn: 'Defeat every unmissable trainer from Route 24, Route 25, and Route 6',
@@ -1133,6 +1217,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trainers-3',
     raOrder: 88,
+    raAchievementId: 540330,
     raTitleEn: 'Eastern Cleanup',
     title: 'Limpeza do Leste (Rotas 11, 9 e 10)',
     descriptionEn: 'Defeat every unmissable trainer from Route 11, Route 9, and Route 10',
@@ -1146,6 +1231,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trainers-4',
     raOrder: 89,
+    raAchievementId: 540331,
     raTitleEn: 'Enemies in the Dark',
     title: 'Inimigos no Escuro (Rock Tunnel, Rota 8 e Pokémon Tower)',
     descriptionEn: 'Defeat every unmissable trainer from Rock Tunnel, Route 8, and Pokemon Tower',
@@ -1159,6 +1245,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trainers-5',
     raOrder: 90,
+    raAchievementId: 540332,
     raTitleEn: 'Through the Fields',
     title: 'Pelos Campos (Treinadores das Rotas 12–15)',
     descriptionEn: 'Defeat every unmissable trainer from Route 12, Route 13, Route 14, and Route 15',
@@ -1172,6 +1259,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trainers-6',
     raOrder: 91,
+    raAchievementId: 540333,
     raTitleEn: "Rollin' Rollin' Rollin'",
     title: 'Ciclovia Completa (Treinadores das Rotas 16–18)',
     descriptionEn: 'Defeat every unmissable trainer from Route 16, Route 17, and Route 18',
@@ -1185,6 +1273,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trainers-7',
     raOrder: 92,
+    raAchievementId: 540334,
     raTitleEn: 'Water Works',
     title: 'Rotas Marítimas (Treinadores das Rotas 19 e 20)',
     descriptionEn: 'Defeat every unmissable trainer from Route 19 and Route 20',
@@ -1198,6 +1287,7 @@ export const BLUE_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'blue-ach-trainers-8',
     raOrder: 93,
+    raAchievementId: 540335,
     raTitleEn: 'Last Surprise',
     title: 'Última Surpresa (Mansion, Rota 21 e Victory Road)',
     descriptionEn: 'Defeat every unmissable trainer in Cinnabar Mansion, Route 21, and Victory Road',

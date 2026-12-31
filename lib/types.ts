@@ -176,6 +176,7 @@ export type AchievementCategory =
 export interface BuiltinAchievement {
   id: string;
   raOrder: number;
+  raAchievementId?: number;
   raTitleEn: string;
   title: string;
   descriptionEn: string;

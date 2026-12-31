@@ -5,6 +5,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-birch',
     raOrder: 1000,
+    raAchievementId: 537183,
     raTitleEn: 'Zigzagone',
     title: 'Socorro ao Prof. Birch',
     descriptionEn: 'Help out Professor Birch with the help of your new little friend',
@@ -19,6 +20,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-oldale-potion',
     raOrder: 1001,
+    raAchievementId: 537203,
     raTitleEn: 'Loyalty Program',
     title: 'Amostra Grátis em Oldale',
     descriptionEn: 'Receive a free Potion sample in Oldale Town',
@@ -33,6 +35,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-rival-r103',
     raOrder: 1002,
+    raAchievementId: 27592,
     raTitleEn: "Let's Have a Quick Battle!",
     title: 'Primeiro Duelo na Rota 103',
     descriptionEn: 'Defeat your Rival on Route 103',
@@ -47,6 +50,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-wally',
     raOrder: 1003,
+    raAchievementId: 537184,
     raTitleEn: 'Little Brother',
     title: 'Ajudando Wally em Petalburg',
     descriptionEn: 'Assist Wally in catching his first Pokémon',
@@ -61,6 +65,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-wailmer-pail',
     raOrder: 1005,
+    raAchievementId: 537126,
     raTitleEn: 'Gardening Pro',
     title: 'Regador Wailmer Pail (Rota 104)',
     descriptionEn: 'Receive a Wailmer Pail at the Pretty Petal flower shop on Route 104',
@@ -75,6 +80,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-petalburg-woods',
     raOrder: 1004,
+    raAchievementId: 537185,
     raTitleEn: 'Woody Rumble',
     title: 'Resgate em Petalburg Woods',
     descriptionEn: 'Save the Devon employee from the suspicious grunt trying to rob the documents',
@@ -91,6 +97,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-quick-claw',
     raOrder: 1006,
+    raAchievementId: 537204,
     raTitleEn: 'Good Student',
     title: 'Quick Claw na Trainer School',
     descriptionEn: 'Receive a Quick Claw for attending the Trainer School',
@@ -105,6 +112,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-trade-seedot',
     raOrder: 1007,
+    raAchievementId: 537133,
     raTitleEn: 'Even the Mightiest Oak',
     title: 'Troca: Ralts por Seedot',
     descriptionEn: 'Trade a Ralts for a Seedot in Rustboro City',
@@ -119,6 +127,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym1-trainers',
     raOrder: 1099,
+    raAchievementId: 537116,
     raTitleEn: 'Battle Addict - Rustboro',
     title: 'Viciado em Batalha — Rustboro',
     descriptionEn: 'Defeat every trainer in Rustboro Gym',
@@ -133,6 +142,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym1',
     raOrder: 1100,
+    raAchievementId: 27596,
     raTitleEn: "Rockin' Whiz",
     title: '1ª Insígnia: Stone Badge (Roxanne)',
     descriptionEn: 'Defeat Roxanne to earn the Stone Badge',
@@ -147,6 +157,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-pokenav',
     raOrder: 1101,
+    raAchievementId: 537186,
     raTitleEn: 'Amazing Tech in the Palm of Your Hand',
     title: 'PokéNav na Devon Corp.',
     descriptionEn: 'Receive the PokéNav from the Devon Corporation president',
@@ -161,6 +172,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-rival-rustboro',
     raOrder: 1102,
+    raAchievementId: 537115,
     raTitleEn: 'How About a Little Battle?',
     title: 'Rival em Rustboro / Rota 104',
     descriptionEn: 'Defeat your rival at Rustboro City or Route 104',
@@ -177,6 +189,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-trendy',
     raOrder: 1103,
+    raAchievementId: 537205,
     raTitleEn: 'Everyone Knows',
     title: 'Frase da Moda em Dewford',
     descriptionEn: 'Set a new trendy phrase',
@@ -191,6 +204,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-old-rod',
     raOrder: 1104,
+    raAchievementId: 537206,
     raTitleEn: 'Fishing Trainee',
     title: 'Vara de Pesca Antiga (Old Rod)',
     descriptionEn: 'Receive the Old Rod in Dewford Town',
@@ -205,6 +219,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym2-trainers',
     raOrder: 1199,
+    raAchievementId: 537117,
     raTitleEn: 'Battle Addict - Dewford',
     title: 'Viciado em Batalha — Dewford',
     descriptionEn: 'Defeat every trainer in Dewford Gym',
@@ -219,6 +234,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym2',
     raOrder: 1200,
+    raAchievementId: 27597,
     raTitleEn: 'The Big Hit',
     title: '2ª Insígnia: Knuckle Badge (Brawly)',
     descriptionEn: 'Defeat Brawly to earn the Knuckle Badge',
@@ -233,6 +249,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-steven-letter',
     raOrder: 1201,
+    raAchievementId: 537187,
     raTitleEn: 'Rocky Courier',
     title: 'Carta para Steven (Granite Cave)',
     descriptionEn: 'Deliver the Letter to Steven',
@@ -247,6 +264,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-exp-share',
     raOrder: 1202,
+    raAchievementId: 537214,
     raTitleEn: 'Devon Delivery',
     title: 'Entrega Devon (Exp. Share)',
     descriptionEn: 'Receive the Exp. Share',
@@ -261,6 +279,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-seashore',
     raOrder: 1203,
+    raAchievementId: 537207,
     raTitleEn: 'Drinks on the House',
     title: 'Desafio da Seashore House',
     descriptionEn: 'Complete the Seashore House challenge and receive a prize',
@@ -275,6 +294,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-soothe-bell',
     raOrder: 1206,
+    raAchievementId: 537210,
     raTitleEn: 'Friendship Is Amazing!',
     title: 'Soothe Bell no Fã-Clube de Slateport',
     descriptionEn: 'Receive the Soothe Bell for showing a friendly Pokémon to a woman in the Pokémon Fan Club',
@@ -289,6 +309,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-museum',
     raOrder: 1207,
+    raAchievementId: 537188,
     raTitleEn: 'Fight at the Museum',
     title: 'Batalha no Museu Oceânico',
     descriptionEn: 'Defeat Team Aqua at the Oceanic Museum',
@@ -303,6 +324,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-tent-slateport',
     raOrder: 1208,
+    raAchievementId: 537128,
     raTitleEn: 'Trainer Extraordinaire - Slateport',
     title: 'Battle Tent de Slateport',
     descriptionEn: 'Win at the Slateport Battle Tent and receive a prize',
@@ -319,6 +341,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-rival-r110',
     raOrder: 1209,
+    raAchievementId: 27593,
     raTitleEn: 'Long Time No See!',
     title: 'Rival na Rota 110 (Ciclovia)',
     descriptionEn: 'Defeat your Rival on Route 110',
@@ -333,6 +356,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-bike',
     raOrder: 1210,
+    raAchievementId: 537211,
     raTitleEn: 'Rydel Rydel Rydel Rydel Rydel Rydel Rydel Rydel',
     title: 'Bicicleta na Loja do Rydel',
     descriptionEn: "Receive a bike of your choice at Rydel's Cycles",
@@ -347,6 +371,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-coincase',
     raOrder: 1211,
+    raAchievementId: 537212,
     raTitleEn: 'Aw Dang It',
     title: 'Coin Case em Mauville City',
     descriptionEn: 'Exchange a Harbor Mail for a Coin Case',
@@ -361,6 +386,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-wally-mauville',
     raOrder: 1212,
+    raAchievementId: 537189,
     raTitleEn: 'Still a Novice',
     title: 'Duelo com Wally em Mauville',
     descriptionEn: 'Defeat Wally at the entrance to the Mauville Gym',
@@ -375,6 +401,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym3-trainers',
     raOrder: 1299,
+    raAchievementId: 537118,
     raTitleEn: 'Battle Addict - Mauville',
     title: 'Viciado em Batalha — Mauville',
     descriptionEn: 'Defeat every trainer in Mauville Gym',
@@ -389,6 +416,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym3',
     raOrder: 1300,
+    raAchievementId: 27598,
     raTitleEn: 'Swell Shock',
     title: '3ª Insígnia: Dynamo Badge (Wattson)',
     descriptionEn: 'Defeat Wattson to earn the Dynamo Badge',
@@ -405,6 +433,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-winstrate',
     raOrder: 1303,
+    raAchievementId: 537127,
     raTitleEn: 'Whole Winstrate Won',
     title: 'Família Winstrate (Macho Brace)',
     descriptionEn: 'Receive a reward for beating the Winstrate family on Route 111',
@@ -419,6 +448,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-tent-verdanturf',
     raOrder: 1302,
+    raAchievementId: 537129,
     raTitleEn: 'Trainer Extraordinaire - Verdanturf',
     title: 'Battle Tent de Verdanturf',
     descriptionEn: 'Win at the Verdanturf Battle Tent and receive a prize',
@@ -433,6 +463,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-tent-fallarbor',
     raOrder: 1305,
+    raAchievementId: 537130,
     raTitleEn: 'Trainer Extraordinaire - Fallarbor',
     title: 'Battle Tent de Fallarbor',
     descriptionEn: 'Win at the Fallarbor Battle Tent and receive a prize',
@@ -447,6 +478,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-cozmo',
     raOrder: 1307,
+    raAchievementId: 537190,
     raTitleEn: 'Free Falling',
     title: 'Resgate em Meteor Falls',
     descriptionEn: 'Help out Professor Cozmo at Meteor Falls',
@@ -461,6 +493,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-chimney-maxie',
     raOrder: 1308,
+    raAchievementId: 27604,
     raTitleEn: 'Geothermal Power',
     title: 'Confronto no Mt. Chimney (Maxie)',
     descriptionEn: 'Interfere with Team Magma on Mt. Chimney',
@@ -475,6 +508,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-jagged-grunt',
     raOrder: 1311,
+    raAchievementId: 537201,
     raTitleEn: 'Amoonguss Would Debut 6 Years Later',
     title: 'Recruta Suspeito na Jagged Pass',
     descriptionEn: 'Defeat the suspicious Magma grunt on Jagged Pass',
@@ -489,6 +523,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-wynaut-egg',
     raOrder: 1312,
+    raAchievementId: 537131,
     raTitleEn: 'Why Not?',
     title: 'Ovo de Wynaut em Lavaridge',
     descriptionEn: 'Receive an Egg from the old lady at the Lavaridge Springs',
@@ -503,6 +538,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym4-trainers',
     raOrder: 1399,
+    raAchievementId: 537119,
     raTitleEn: 'Battle Addict - Lavaridge',
     title: 'Viciado em Batalha — Lavaridge',
     descriptionEn: 'Defeat every trainer in Lavaridge Gym',
@@ -517,6 +553,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym4',
     raOrder: 1400,
+    raAchievementId: 27599,
     raTitleEn: 'Passion Burn',
     title: '4ª Insígnia: Heat Badge (Flannery)',
     descriptionEn: 'Defeat Flannery to earn the Heat Badge',
@@ -533,6 +570,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-fossil-1',
     raOrder: 1401,
+    raAchievementId: 57267,
     raTitleEn: 'Amateur Archaeologist',
     title: 'Primeiro Fóssil na Mirage Tower',
     descriptionEn: 'Acquire a fossil in the Mirage Tower',
@@ -547,6 +585,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym5-trainers',
     raOrder: 1499,
+    raAchievementId: 537120,
     raTitleEn: 'Battle Addict - Petalburg',
     title: 'Viciado em Batalha — Petalburg',
     descriptionEn: 'Defeat every trainer in Petalburg Gym',
@@ -561,6 +600,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym5',
     raOrder: 1500,
+    raAchievementId: 27600,
     raTitleEn: 'Reliable One',
     title: '5ª Insígnia: Balance Badge (Norman)',
     descriptionEn: 'Defeat Norman to earn the Balance Badge',
@@ -575,6 +615,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-amulet-coin',
     raOrder: 1501,
+    raAchievementId: 537218,
     raTitleEn: 'Growing Stronger Every Day',
     title: 'Amulet Coin da Mamãe',
     descriptionEn: 'Receive a special prize from your Mom for defeating your Dad',
@@ -589,6 +630,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-new-mauville',
     raOrder: 1502,
+    raAchievementId: 57271,
     raTitleEn: 'New Mauville Maintenance',
     title: 'Gerador de New Mauville (TM24)',
     descriptionEn: 'Disable the generator in New Mauville and obtain your reward',
@@ -605,6 +647,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-good-rod',
     raOrder: 1503,
+    raAchievementId: 537219,
     raTitleEn: 'Fishing Enthusiast',
     title: 'Vara Boa (Good Rod — Rota 118)',
     descriptionEn: 'Receive the Good Rod on Route 118',
@@ -619,6 +662,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-feebas',
     raOrder: 1504,
+    raAchievementId: 57265,
     raTitleEn: 'One Tile Away from Beauty',
     title: 'Captura do Raro Feebas',
     descriptionEn: 'Catch a wild Feebas',
@@ -633,6 +677,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-weather-grunts',
     raOrder: 1505,
+    raAchievementId: 537200,
     raTitleEn: 'Panic! At the Institute',
     title: 'Invasão no Weather Institute (Todos)',
     descriptionEn: 'Defeat every grunt at the Weather Institute',
@@ -647,6 +692,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-weather-aqua',
     raOrder: 1506,
+    raAchievementId: 27605,
     raTitleEn: 'Meteorological Interest',
     title: 'Resgate no Weather Institute (Castform)',
     descriptionEn: 'Deal with Team Aqua at the Weather Institute',
@@ -661,6 +707,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-rival-r119',
     raOrder: 1507,
+    raAchievementId: 27594,
     raTitleEn: 'How Much Stronger Have You Gotten?',
     title: 'Rival na Rota 119 (HM02 Fly)',
     descriptionEn: 'Defeat your Rival on Route 119',
@@ -675,6 +722,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-devon-scope',
     raOrder: 1510,
+    raAchievementId: 537191,
     raTitleEn: 'Who You Gonna Call?',
     title: 'Kecleon Invisível (Devon Scope)',
     descriptionEn: 'Defeat the invisible obstacle with the help of the Devon Scope',
@@ -689,6 +737,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym6-trainers',
     raOrder: 1599,
+    raAchievementId: 537121,
     raTitleEn: 'Battle Addict - Fortree',
     title: 'Viciado em Batalha — Fortree',
     descriptionEn: 'Defeat every trainer in Fortree Gym',
@@ -703,6 +752,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym6',
     raOrder: 1600,
+    raAchievementId: 27601,
     raTitleEn: 'Sky Tamer',
     title: '6ª Insígnia: Feather Badge (Winona)',
     descriptionEn: 'Defeat Winona to earn the Feather Badge',
@@ -719,6 +769,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-rival-lilycove',
     raOrder: 1601,
+    raAchievementId: 27595,
     raTitleEn: "I'll Battle with You",
     title: 'Último Duelo Rival em Lilycove',
     descriptionEn: 'Defeat your Rival in Lilycove City',
@@ -733,6 +784,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-mt-pyre',
     raOrder: 1602,
+    raAchievementId: 537192,
     raTitleEn: 'Orbs of Power',
     title: 'Topo do Mt. Pyre (Magma Emblem)',
     descriptionEn: "Witness the events on Mt. Pyre's summit",
@@ -747,6 +799,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-magma-clear',
     raOrder: 1603,
+    raAchievementId: 537194,
     raTitleEn: 'Earth Exterminator',
     title: 'Limpa Total no Magma Hideout',
     descriptionEn: 'Defeat every grunt and find every item in the Magma Hideout',
@@ -761,6 +814,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-magma-maxie',
     raOrder: 1604,
+    raAchievementId: 27606,
     raTitleEn: 'Expanding the Earth',
     title: 'Maxie no Magma Hideout',
     descriptionEn: "Defeat Maxie in Team Magma's hideout",
@@ -775,6 +829,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-aqua-clear',
     raOrder: 1605,
+    raAchievementId: 537195,
     raTitleEn: 'Valiant Vigilante',
     title: 'Limpa Total no Aqua Hideout',
     descriptionEn: 'Defeat every grunt and find every item in the Aqua Hideout',
@@ -789,6 +844,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-aqua-matt',
     raOrder: 1606,
+    raAchievementId: 27607,
     raTitleEn: 'Expanding the Seas',
     title: 'Admin Matt no Aqua Hideout',
     descriptionEn: "Defeat the Admin in Team Aqua's hideout",
@@ -805,6 +861,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-super-rod',
     raOrder: 1607,
+    raAchievementId: 537222,
     raTitleEn: 'Fishing Master',
     title: 'Super Rod em Mossdeep City',
     descriptionEn: 'Receive the Super Rod in Mossdeep City',
@@ -819,6 +876,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-shell-bell',
     raOrder: 1609,
+    raAchievementId: 57272,
     raTitleEn: 'Chime of the Sea',
     title: 'Shell Bell na Shoal Cave',
     descriptionEn: 'Craft a Shell Bell in Shoal Cave',
@@ -833,6 +891,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym7-trainers',
     raOrder: 1699,
+    raAchievementId: 537122,
     raTitleEn: 'Battle Addict - Mossdeep',
     title: 'Viciado em Batalha — Mossdeep',
     descriptionEn: 'Defeat every trainer in Mossdeep Gym',
@@ -847,6 +906,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym7',
     raOrder: 1700,
+    raAchievementId: 27602,
     raTitleEn: 'Mystic Duo',
     title: '7ª Insígnia: Mind Badge (Tate & Liza)',
     descriptionEn: 'Defeat Tate and Liza to earn the Mind Badge',
@@ -861,6 +921,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-space-grunts',
     raOrder: 1701,
+    raAchievementId: 537202,
     raTitleEn: 'Not the Space, Not the Time',
     title: 'Invasão no Centro Espacial (Todos)',
     descriptionEn: 'Defeat every grunt at the Space Center',
@@ -875,6 +936,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-space-steven',
     raOrder: 1702,
+    raAchievementId: 27608,
     raTitleEn: 'The Planet from Above',
     title: 'Batalha em Dupla com Steven no Centro Espacial',
     descriptionEn: 'Help Steven Stone in the Mossdeep Space Center',
@@ -891,6 +953,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-seafloor-clear',
     raOrder: 1703,
+    raAchievementId: 537196,
     raTitleEn: 'Ocean Obstructor',
     title: 'Limpa Total na Seafloor Cavern',
     descriptionEn: 'Defeat every grunt and find every item in the Seafloor Cavern',
@@ -905,6 +968,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-seafloor-archie',
     raOrder: 1704,
+    raAchievementId: 27609,
     raTitleEn: 'Submarine Showdown',
     title: 'Archie na Seafloor Cavern',
     descriptionEn: 'Defeat Archie in the Seafloor Cavern',
@@ -919,6 +983,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-rayquaza-cutscene',
     raOrder: 1705,
+    raAchievementId: 537193,
     raTitleEn: 'Ozone Peacekeeper',
     title: 'Rayquaza Acalma Groudon e Kyogre',
     descriptionEn: 'Watch Rayquaza put an end to the legendary showdown in Sootopolis City',
@@ -933,6 +998,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-all-hms',
     raOrder: 1706,
+    raAchievementId: 537233,
     raTitleEn: 'Found Machines',
     title: 'Todas as 8 Hidden Machines (HMs)',
     descriptionEn: 'Obtain every Hidden Machine',
@@ -947,6 +1013,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-rayquaza-catch',
     raOrder: 1807,
+    raAchievementId: 27620,
     raTitleEn: 'Sky-High Peacemaker',
     title: 'Captura de Rayquaza (Sky Pillar)',
     descriptionEn: 'Catch Rayquaza at the top of the Sky Pillar',
@@ -961,6 +1028,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-scanner',
     raOrder: 1708,
+    raAchievementId: 57270,
     raTitleEn: 'Salvaging Mission',
     title: 'Missão do Scanner (Abandoned Ship)',
     descriptionEn: 'Retrieve the Scanner from the Abandoned Ship and deliver it to Captain Stern',
@@ -975,6 +1043,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym8-trainers',
     raOrder: 1799,
+    raAchievementId: 537123,
     raTitleEn: 'Battle Addict - Sootopolis',
     title: 'Viciado em Batalha — Sootopolis',
     descriptionEn: 'Defeat every trainer in Sootopolis Gym',
@@ -989,6 +1058,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gym8',
     raOrder: 1800,
+    raAchievementId: 27603,
     raTitleEn: 'Dandy Charm',
     title: '8ª Insígnia: Rain Badge (Juan)',
     descriptionEn: 'Defeat Juan to earn the Rain Badge',
@@ -1005,6 +1075,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-trade-horsea',
     raOrder: 1801,
+    raAchievementId: 537135,
     raTitleEn: 'Dragon Charity',
     title: 'Troca: Bagon por Horsea (Pacifidlog)',
     descriptionEn: 'Trade a Bagon for a Horsea in Pacifidlog Town',
@@ -1019,6 +1090,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-scott-story',
     raOrder: 1808,
+    raAchievementId: 537197,
     raTitleEn: "Teacher's Pet",
     title: 'Todos os Encontros com Scott',
     descriptionEn: 'Meet Scott on every possible occasion during your adventure',
@@ -1033,6 +1105,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-wally-victory',
     raOrder: 1809,
+    raAchievementId: 27610,
     raTitleEn: 'Zero to Hero',
     title: 'Wally na Victory Road',
     descriptionEn: 'Defeat Wally on Victory Road',
@@ -1047,6 +1120,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-champion',
     raOrder: 1900,
+    raAchievementId: 27615,
     raTitleEn: 'League Champion',
     title: 'Campeão da Liga de Hoenn (Wallace)',
     descriptionEn: 'Defeat the current champion and become the Pokémon League Champion',
@@ -1063,6 +1137,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-eon',
     raOrder: 1901,
+    raAchievementId: 30885,
     raTitleEn: 'Flying Through the Eons',
     title: 'Captura de Latias ou Latios',
     descriptionEn: 'Catch either Latias or Latios',
@@ -1077,6 +1152,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-beldum',
     raOrder: 1905,
+    raAchievementId: 537132,
     raTitleEn: 'Introduction to Mineralogy',
     title: 'Beldum na Casa do Steven',
     descriptionEn: "Receive a Beldum at Steven's House in Mossdeep City",
@@ -1091,6 +1167,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-fossil-2',
     raOrder: 1904,
+    raAchievementId: 57268,
     raTitleEn: 'Fossil Enthusiast',
     title: 'Segundo Fóssil no Desert Underpass',
     descriptionEn: "Acquire another fossil from the Fossil Maniac's Cave",
@@ -1105,6 +1182,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-groudon',
     raOrder: 1902,
+    raAchievementId: 27618,
     raTitleEn: 'Continental Drought',
     title: 'Captura de Groudon (Terra Cave)',
     descriptionEn: 'Catch Groudon in Terra Cave',
@@ -1119,6 +1197,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-kyogre',
     raOrder: 1903,
+    raAchievementId: 27619,
     raTitleEn: 'Endless Sea Basin',
     title: 'Captura de Kyogre (Marine Cave)',
     descriptionEn: 'Catch Kyogre in Marine Cave',
@@ -1133,6 +1212,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-sealed-chamber',
     raOrder: 1803,
+    raAchievementId: 537225,
     raTitleEn: 'Ün Ün Ün',
     title: 'Abertura da Sealed Chamber (Regis)',
     descriptionEn: 'Unlock the Sealed Chamber',
@@ -1147,6 +1227,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-regirock',
     raOrder: 1804,
+    raAchievementId: 27621,
     raTitleEn: 'Rock Solid Golem',
     title: 'Captura de Regirock (Desert Ruins)',
     descriptionEn: 'Catch Regirock in the Desert Ruins',
@@ -1161,6 +1242,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-regice',
     raOrder: 1805,
+    raAchievementId: 27622,
     raTitleEn: 'Crystal Clear Golem',
     title: 'Captura de Regice (Island Cave)',
     descriptionEn: 'Catch Regice in the Island Cave',
@@ -1175,6 +1257,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-registeel',
     raOrder: 1806,
+    raAchievementId: 27623,
     raTitleEn: 'Advanced Alloy Golem',
     title: 'Captura de Registeel (Ancient Tomb)',
     descriptionEn: 'Catch Registeel in the Ancient Tomb',
@@ -1189,6 +1272,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-steven-stone',
     raOrder: 1935,
+    raAchievementId: 27617,
     raTitleEn: 'Ultimate Trainer',
     title: 'Superchefe Steven Stone (Meteor Falls)',
     descriptionEn: 'Defeat Steven Stone at the Meteor Falls',
@@ -1205,6 +1289,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-sudowoodo',
     raOrder: 1915,
+    raAchievementId: 537199,
     raTitleEn: 'It Moved!',
     title: 'Sudowoodo na Battle Frontier',
     descriptionEn: 'Catch the weird tree at the Battle Frontier',
@@ -1219,6 +1304,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-trade-meowth',
     raOrder: 1914,
+    raAchievementId: 537136,
     raTitleEn: 'Cat Exchange Program',
     title: 'Troca: Skitty por Meowth (Frontier)',
     descriptionEn: 'Trade a Skitty for a Meowth at the Battle Frontier',
@@ -1233,6 +1319,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-silver-tower',
     raOrder: 1920,
+    raAchievementId: 57297,
     raTitleEn: 'Test of Ability',
     title: 'Símbolo Prata — Battle Tower (Anabel)',
     descriptionEn: 'Defeat Salon Maiden Anabel to earn the Silver Ability Symbol',
@@ -1247,6 +1334,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gold-tower',
     raOrder: 1921,
+    raAchievementId: 57298,
     raTitleEn: 'Ultimate Test of Ability',
     title: 'Símbolo Ouro — Battle Tower (Anabel)',
     descriptionEn: 'Rematch and defeat Salon Maiden Anabel to earn the Gold Ability Symbol',
@@ -1261,6 +1349,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-silver-dome',
     raOrder: 1922,
+    raAchievementId: 57285,
     raTitleEn: 'Test of Tactics',
     title: 'Símbolo Prata — Battle Dome (Tucker)',
     descriptionEn: 'Defeat Dome Superstar Tucker to earn the Silver Tactics Symbol',
@@ -1275,6 +1364,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gold-dome',
     raOrder: 1923,
+    raAchievementId: 57286,
     raTitleEn: 'Ultimate Test of Tactics',
     title: 'Símbolo Ouro — Battle Dome (Tucker)',
     descriptionEn: 'Rematch and defeat Dome Ace Tucker to earn the Gold Tactics Symbol',
@@ -1289,6 +1379,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-silver-palace',
     raOrder: 1924,
+    raAchievementId: 57293,
     raTitleEn: 'Test of Spirit',
     title: 'Símbolo Prata — Battle Palace (Spenser)',
     descriptionEn: 'Defeat Palace Maven Spenser to earn the Silver Spirits Symbol',
@@ -1303,6 +1394,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gold-palace',
     raOrder: 1925,
+    raAchievementId: 57294,
     raTitleEn: 'Ultimate Test of Spirit',
     title: 'Símbolo Ouro — Battle Palace (Spenser)',
     descriptionEn: 'Rematch and defeat Palace Maven Spenser to earn the Gold Spirits Symbol',
@@ -1317,6 +1409,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-silver-arena',
     raOrder: 1926,
+    raAchievementId: 57289,
     raTitleEn: 'Test of Guts',
     title: 'Símbolo Prata — Battle Arena (Greta)',
     descriptionEn: 'Defeat Arena Tycoon Greta to earn the Silver Guts Symbol',
@@ -1331,6 +1424,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gold-arena',
     raOrder: 1927,
+    raAchievementId: 57290,
     raTitleEn: 'Ultimate Test of Guts',
     title: 'Símbolo Ouro — Battle Arena (Greta)',
     descriptionEn: 'Rematch and defeat Arena Tycoon Greta to earn the Gold Guts Symbol',
@@ -1345,6 +1439,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-silver-factory',
     raOrder: 1928,
+    raAchievementId: 57291,
     raTitleEn: 'Test of Knowledge',
     title: 'Símbolo Prata — Battle Factory (Noland)',
     descriptionEn: 'Defeat Factory Head Noland to earn the Silver Knowledge Symbol',
@@ -1359,6 +1454,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gold-factory',
     raOrder: 1929,
+    raAchievementId: 57292,
     raTitleEn: 'Ultimate Test of Knowledge',
     title: 'Símbolo Ouro — Battle Factory (Noland)',
     descriptionEn: 'Rematch and defeat Factory Head Noland to earn the Gold Knowledge Symbol',
@@ -1373,6 +1469,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-silver-pike',
     raOrder: 1930,
+    raAchievementId: 57287,
     raTitleEn: 'Test of Luck',
     title: 'Símbolo Prata — Battle Pike (Lucy)',
     descriptionEn: 'Defeat Pike Queen Lucy to earn the Silver Luck Symbol',
@@ -1387,6 +1484,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gold-pike',
     raOrder: 1931,
+    raAchievementId: 57288,
     raTitleEn: 'Ultimate Test of Luck',
     title: 'Símbolo Ouro — Battle Pike (Lucy)',
     descriptionEn: 'Rematch and defeat Pike Queen Lucy to earn the Gold Luck Symbol',
@@ -1401,6 +1499,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-silver-pyramid',
     raOrder: 1932,
+    raAchievementId: 57295,
     raTitleEn: 'Test of Bravery',
     title: 'Símbolo Prata — Battle Pyramid (Brandon)',
     descriptionEn: 'Defeat Pyramid King Brandon to earn the Silver Brave Symbol',
@@ -1415,6 +1514,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gold-pyramid',
     raOrder: 1933,
+    raAchievementId: 57296,
     raTitleEn: 'Ultimate Test of Bravery',
     title: 'Símbolo Ouro — Battle Pyramid (Brandon)',
     descriptionEn: 'Rematch and defeat Pyramid King Brandon to earn the Gold Brave Symbol',
@@ -1429,6 +1529,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-scott-all',
     raOrder: 1934,
+    raAchievementId: 537240,
     raTitleEn: 'Scott RetroAchievements',
     title: 'Todas as Recompensas do Scott',
     descriptionEn: 'Receive every reward from Scott',
@@ -1443,6 +1544,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-trick-master-clear',
     raOrder: 2007,
+    raAchievementId: 57269,
     raTitleEn: 'A New Trick Master Is Born',
     title: 'Mestre da Trick House (8 Quebra-Cabeças)',
     descriptionEn: 'Clear every puzzle in the Trick House and obtain every reward',
@@ -1457,6 +1559,7 @@ export const EMERALD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'em-ach-gotta-catch-em-all',
     raOrder: 1936,
+    raAchievementId: 57275,
     raTitleEn: "Gotta Catch 'Em All",
     title: 'Pokédex Completa de Emerald (212 Pokémon)',
     descriptionEn: 'Obtain all 212 available Pokémon in the game',

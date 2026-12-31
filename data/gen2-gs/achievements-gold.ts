@@ -4,6 +4,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-rival',
     raOrder: 1,
+    raAchievementId: 5086,
     raTitleEn: 'Be Nice',
     title: 'Nomeie seu Rival',
     descriptionEn: 'Give your new rival a name.',
@@ -17,6 +18,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-falkner',
     raOrder: 2,
+    raAchievementId: 5070,
     raTitleEn: 'Flying Monk',
     title: 'Insígnia Zephyr (Falkner)',
     descriptionEn: 'Defeat Falkner and gain the Zephyr Badge.',
@@ -30,6 +32,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-falkner-cap',
     raOrder: 3,
+    raAchievementId: 155162,
     raTitleEn: 'Gale Force Winds',
     title: 'Falkner no Set Mode (≤ Nv. 9)',
     descriptionEn: 'Defeat Falkner and gain the Zephyr Badge. [Set Mode, <= Lv.9]',
@@ -44,6 +47,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-slowpoke',
     raOrder: 4,
+    raAchievementId: 5092,
     raTitleEn: 'Rocket Slowpoke',
     title: 'Equipe Rocket em Slowpoke Well',
     descriptionEn: 'Defeat the newly formed Team Rocket in Slowpoke Well.',
@@ -57,6 +61,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-bugsy',
     raOrder: 5,
+    raAchievementId: 5071,
     raTitleEn: 'Bug Catcher',
     title: 'Insígnia Hive (Bugsy)',
     descriptionEn: 'Defeat Bugsy and gain the Hive Badge.',
@@ -70,6 +75,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-bugsy-cap',
     raOrder: 6,
+    raAchievementId: 155163,
     raTitleEn: 'Crawling in My Skin',
     title: 'Bugsy no Set Mode (≤ Nv. 16)',
     descriptionEn: 'Defeat Bugsy and gain the Hive Badge. [Set Mode, <= Lv.16]',
@@ -84,6 +90,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-whitney',
     raOrder: 7,
+    raAchievementId: 5072,
     raTitleEn: 'Milk Maid',
     title: 'Insígnia Plain (Whitney)',
     descriptionEn: 'Defeat Whitney and gain the Plain Badge.',
@@ -97,6 +104,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-whitney-cap',
     raOrder: 8,
+    raAchievementId: 155168,
     raTitleEn: 'A Normal Brat',
     title: 'Whitney no Set Mode (≤ Nv. 20)',
     descriptionEn: 'Defeat Whitney and gain the Plain Badge. [Set Mode, <= Lv.20]',
@@ -111,6 +119,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-morty',
     raOrder: 9,
+    raAchievementId: 5073,
     raTitleEn: 'Friendly Ghost',
     title: 'Insígnia Fog (Morty)',
     descriptionEn: 'Defeat Morty and gain the Fog Badge.',
@@ -124,6 +133,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-morty-cap',
     raOrder: 10,
+    raAchievementId: 155170,
     raTitleEn: 'A Nightmare',
     title: 'Morty no Set Mode (≤ Nv. 25)',
     descriptionEn: 'Defeat Morty and gain the Fog Badge. [Set Mode, <= Lv.25]',
@@ -138,6 +148,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-chuck',
     raOrder: 11,
+    raAchievementId: 5074,
     raTitleEn: 'Karate Island',
     title: 'Insígnia Storm (Chuck)',
     descriptionEn: 'Defeat Chuck and gain the Storm Badge.',
@@ -151,6 +162,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-chuck-cap',
     raOrder: 12,
+    raAchievementId: 155173,
     raTitleEn: 'One Inch Punch',
     title: 'Chuck no Set Mode (≤ Nv. 30)',
     descriptionEn: 'Defeat Chuck and gain the Storm Badge. [Set Mode, <= Lv.30]',
@@ -165,6 +177,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-jasmine',
     raOrder: 13,
+    raAchievementId: 5075,
     raTitleEn: 'Iron Maiden',
     title: 'Insígnia Mineral (Jasmine)',
     descriptionEn: 'Defeat Jasmine and gain the Mineral Badge.',
@@ -178,6 +191,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-jasmine-cap',
     raOrder: 14,
+    raAchievementId: 155174,
     raTitleEn: 'Brazen Bull',
     title: 'Jasmine no Set Mode (≤ Nv. 35)',
     descriptionEn: 'Defeat Jasmine and gain the Mineral Badge. [Set Mode, <= Lv.35]',
@@ -192,6 +206,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-rocket-mahogany',
     raOrder: 15,
+    raAchievementId: 5093,
     raTitleEn: 'Rocket Rage',
     title: 'Base Rocket em Mahogany',
     descriptionEn: 'Defeat Team Rocket in Mahagony Town.',
@@ -205,6 +220,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-pryce',
     raOrder: 16,
+    raAchievementId: 5076,
     raTitleEn: 'Old Man Winters',
     title: 'Insígnia Glacier (Pryce)',
     descriptionEn: 'Defeat Pryce and gain the Glacier Badge.',
@@ -218,6 +234,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-pryce-cap',
     raOrder: 17,
+    raAchievementId: 155175,
     raTitleEn: 'Bone Chilling',
     title: 'Pryce no Set Mode (≤ Nv. 31)',
     descriptionEn: 'Defeat Pryce and gain the Glacier Badge. [Set Mode, <= Lv.31]',
@@ -232,6 +249,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-rocket-radio',
     raOrder: 18,
+    raAchievementId: 5497,
     raTitleEn: 'Rocket Radio',
     title: 'Libertação da Radio Tower',
     descriptionEn: 'Defeat Team Rocket in the Radio Tower.',
@@ -245,6 +263,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-clair',
     raOrder: 19,
+    raAchievementId: 5077,
     raTitleEn: 'Training Dragon',
     title: 'Insígnia Rising (Clair)',
     descriptionEn: 'Defeat Clair and gain the Rising Badge.',
@@ -258,6 +277,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-clair-cap',
     raOrder: 20,
+    raAchievementId: 155176,
     raTitleEn: 'Mythical Beasts',
     title: 'Clair no Set Mode (≤ Nv. 40)',
     descriptionEn: 'Defeat Clair in her Gym. [Set Mode, <= Lv.40]',
@@ -272,6 +292,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-beasts',
     raOrder: 21,
+    raAchievementId: 5087,
     raTitleEn: 'Runaway Trio',
     title: 'Trio Errante (Entei, Raikou e Suicune)',
     descriptionEn: 'Catch Entei, Suicune and Raikou.',
@@ -285,6 +306,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-hooh',
     raOrder: 22,
+    raAchievementId: 5089,
     raTitleEn: 'Sacred Ash',
     title: 'Guardião da Torre (Ho-Oh)',
     descriptionEn: 'Catch Ho-Oh.',
@@ -298,6 +320,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-unown',
     raOrder: 23,
+    raAchievementId: 5091,
     raTitleEn: 'All Unown',
     title: 'Todas as 26 Formas de Unown',
     descriptionEn: 'Catch all 26 types of Unown.',
@@ -311,6 +334,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-elite4',
     raOrder: 24,
+    raAchievementId: 5509,
     raTitleEn: 'Elite Five',
     title: 'Campeão de Johto (Liga Pokémon)',
     descriptionEn: 'Defeat the Elite four and the Champion Lance for the first time.',
@@ -324,6 +348,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-five-chumps',
     raOrder: 25,
+    raAchievementId: 5511,
     raTitleEn: 'Five Chumps',
     title: 'Liga Pokémon em Solo (1 Pokémon)',
     descriptionEn: 'Defeat the Elite Four and the Champion with only one Pokemon in your party.',
@@ -338,6 +363,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-spearow',
     raOrder: 26,
+    raAchievementId: 155164,
     raTitleEn: 'A Little Baby Pigeon',
     title: 'Spearow de Presente (Kenya)',
     descriptionEn: 'Obtain a free Spearow.',
@@ -351,6 +377,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-trade-onix',
     raOrder: 27,
+    raAchievementId: 155165,
     raTitleEn: 'Rocky Balboa',
     title: 'Troca: Bellsprout por Onix',
     descriptionEn: 'Trade a Bellsprout for an Onix in Violet City.',
@@ -364,6 +391,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-trade-machop',
     raOrder: 28,
+    raAchievementId: 155166,
     raTitleEn: 'Mr. Muscle',
     title: 'Troca: Drowzee por Machop',
     descriptionEn: 'Trade a Drowzee for a Machop in Goldenrod City.',
@@ -377,6 +405,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-mystery-egg',
     raOrder: 29,
+    raAchievementId: 155167,
     raTitleEn: 'It Kept the Shell',
     title: 'Chocar o Mystery Egg (Togepi)',
     descriptionEn: 'Hatch the Mystery Egg and obtain the Pokemon within.',
@@ -390,6 +419,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-bill-eevee',
     raOrder: 30,
+    raAchievementId: 155169,
     raTitleEn: 'Wow! Thanks Bill!',
     title: 'Eevee de Presente do Bill',
     descriptionEn: 'Obtain the Eevee from Bill.',
@@ -403,6 +433,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-trade-voltorb',
     raOrder: 31,
+    raAchievementId: 155171,
     raTitleEn: 'A Shocking Swap',
     title: 'Troca: Krabby por Voltorb',
     descriptionEn: 'Trade a Krabby for a Voltorb in Olivine City.',
@@ -416,6 +447,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-shuckle',
     raOrder: 32,
+    raAchievementId: 155172,
     raTitleEn: 'I Did It for the Easy Pokedex Entry',
     title: 'Shuckle de Presente em Cianwood',
     descriptionEn: 'Obtain the Shuckle from Cianwood City',
@@ -429,6 +461,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-trade-rhydon',
     raOrder: 33,
+    raAchievementId: 155177,
     raTitleEn: "No... I'd Rather Have the Dragonair",
     title: 'Troca: Dragonair por Rhydon',
     descriptionEn: 'Trade a Dragonair for a Rhydon in Blackthorn City.',
@@ -442,6 +475,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-tyrogue',
     raOrder: 34,
+    raAchievementId: 155178,
     raTitleEn: 'The Chad Tyrogue',
     title: 'Tyrogue de Presente (Mt. Mortar)',
     descriptionEn: 'Obtain a free Tyrogue.',
@@ -455,6 +489,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-haircut',
     raOrder: 35,
+    raAchievementId: 155179,
     raTitleEn: 'Dad Got Me That Fade',
     title: 'Corte de Pelo em Goldenrod',
     descriptionEn: 'Give one of your Pokemon a sweet haircut.',
@@ -468,6 +503,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-kurt-ball',
     raOrder: 36,
+    raAchievementId: 155180,
     raTitleEn: "Kurt's Balls",
     title: 'Poké Bola Especial do Kurt',
     descriptionEn: 'Obtain a new Pokeball from Kurt.',
@@ -481,6 +517,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-surge',
     raOrder: 37,
+    raAchievementId: 5080,
     raTitleEn: 'Volt Military',
     title: 'Insígnia Thunder (Lt. Surge)',
     descriptionEn: 'Defeat Lt. Surge and gain the Thunder Badge.',
@@ -494,6 +531,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-surge-cap',
     raOrder: 38,
+    raAchievementId: 155181,
     raTitleEn: 'Danger, Danger! High Voltage!',
     title: 'Lt. Surge no Set Mode (≤ Nv. 46)',
     descriptionEn: 'Defeat Lt. Surge and gain the Thunder Badge. [Set Mode, <= Lv.46]',
@@ -508,6 +546,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-sabrina',
     raOrder: 39,
+    raAchievementId: 5083,
     raTitleEn: 'Twisted Spoons',
     title: 'Insígnia Marsh (Sabrina)',
     descriptionEn: 'Defeat Sabrina and gain the Marsh Badge.',
@@ -521,6 +560,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-sabrina-cap',
     raOrder: 40,
+    raAchievementId: 155182,
     raTitleEn: 'Uri Geller Lifted the Ban on My Pokemon',
     title: 'Sabrina no Set Mode (≤ Nv. 48)',
     descriptionEn: 'Defeat Sabrina and gain the Marsh Badge. [Set Mode, <= Lv.48]',
@@ -535,6 +575,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-erika',
     raOrder: 41,
+    raAchievementId: 5081,
     raTitleEn: 'Aromatherapists',
     title: 'Insígnia Rainbow (Erika)',
     descriptionEn: 'Defeat Erika and gain the Rainbow Badge.',
@@ -548,6 +589,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-erika-cap',
     raOrder: 42,
+    raAchievementId: 155183,
     raTitleEn: "There's a Boy in My Gym",
     title: 'Erika no Set Mode (≤ Nv. 46)',
     descriptionEn: 'Defeat Erika and gain the Rainbow Badge. [Set Mode, <= Lv.46]',
@@ -562,6 +604,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-janine',
     raOrder: 43,
+    raAchievementId: 5082,
     raTitleEn: 'Poisonous Ninja',
     title: 'Insígnia Soul (Janine)',
     descriptionEn: 'Defeat Janine and gain the Soul Badge.',
@@ -575,6 +618,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-janine-cap',
     raOrder: 44,
+    raAchievementId: 155184,
     raTitleEn: 'Toxicity',
     title: 'Janine no Set Mode (≤ Nv. 39)',
     descriptionEn: 'Defeat Janine and gain the Soul Badge. [Set Mode, <= Lv.39]',
@@ -589,6 +633,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-misty',
     raOrder: 45,
+    raAchievementId: 5079,
     raTitleEn: 'Watery Love',
     title: 'Insígnia Cascade (Misty)',
     descriptionEn: 'Defeat Misty and gain the Cascade Badge.',
@@ -602,6 +647,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-misty-cap',
     raOrder: 46,
+    raAchievementId: 155187,
     raTitleEn: "Davy Jones' Locker",
     title: 'Misty no Set Mode (≤ Nv. 47)',
     descriptionEn: 'Defeat Misty and gain the Cascade Badge. [Set Mode, <= Lv.47]',
@@ -616,6 +662,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-brock',
     raOrder: 47,
+    raAchievementId: 5078,
     raTitleEn: 'Rock Hard Defense',
     title: 'Insígnia Boulder (Brock)',
     descriptionEn: 'Defeat Brock and gain the Boulder Badge.',
@@ -629,6 +676,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-brock-cap',
     raOrder: 48,
+    raAchievementId: 155190,
     raTitleEn: 'My Trusty Frying Pan Into a Drying Pan!',
     title: 'Brock no Set Mode (≤ Nv. 44)',
     descriptionEn: 'Defeat Brock and gain the Boulder Badge. [Set Mode, <= Lv.44]',
@@ -643,6 +691,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-blaine',
     raOrder: 49,
+    raAchievementId: 5084,
     raTitleEn: 'Seclusive Flame',
     title: 'Insígnia Volcano (Blaine)',
     descriptionEn: 'Defeat Blaine and gain the Volcano Badge.',
@@ -656,6 +705,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-blaine-cap',
     raOrder: 50,
+    raAchievementId: 155191,
     raTitleEn: 'Might Want to Put a Burn Heal on Cinnabar Island',
     title: 'Blaine no Set Mode (≤ Nv. 50)',
     descriptionEn: 'Defeat Blaine and gain the Volcano Badge. [Set Mode, <= Lv.50]',
@@ -670,6 +720,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-blue',
     raOrder: 51,
+    raAchievementId: 5085,
     raTitleEn: 'One Time Champ',
     title: 'Insígnia Earth (Blue)',
     descriptionEn: 'Defeat Blue and gain the Earth Badge.',
@@ -683,6 +734,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-blue-cap',
     raOrder: 52,
+    raAchievementId: 155192,
     raTitleEn: 'Smell Ya Later!',
     title: 'Blue no Set Mode (≤ Nv. 58)',
     descriptionEn: 'Defeat Blue and gain the Earth Badge. [Set Mode, <= Lv.58]',
@@ -697,6 +749,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-lugia',
     raOrder: 53,
+    raAchievementId: 5088,
     raTitleEn: 'Master of Whirlwind',
     title: 'Guardião dos Mares (Lugia)',
     descriptionEn: 'Catch Lugia.',
@@ -710,6 +763,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-red',
     raOrder: 54,
+    raAchievementId: 5523,
     raTitleEn: 'Battle On the Mountain',
     title: 'Batalha na Montanha (Red)',
     descriptionEn: 'Defeat Red and become the new Pokemon Master.',
@@ -723,6 +777,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-seeing-red',
     raOrder: 55,
+    raAchievementId: 5524,
     raTitleEn: 'Seeing Red',
     title: 'Red em Solo (1 Pokémon)',
     descriptionEn: 'Defeat Red with only one Pokemon in your party.',
@@ -737,6 +792,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-machine-part',
     raOrder: 56,
+    raAchievementId: 155185,
     raTitleEn: 'Strong Very Much Be You!',
     title: 'Ladrão da Power Plant & Machine Part',
     descriptionEn: 'Defeat the Team Rocket Grunt on Route 24 and then find the Machine Part.',
@@ -750,6 +806,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-bills-grandpa',
     raOrder: 57,
+    raAchievementId: 155186,
     raTitleEn: 'Such a Sweet Old Man',
     title: 'Avô do Bill (Pedras Evolutivas)',
     descriptionEn: 'Show all the requested Pokemon to Bill\'s Grandpa.',
@@ -763,6 +820,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-snorlax',
     raOrder: 58,
+    raAchievementId: 155188,
     raTitleEn: 'Big Boy',
     title: 'Snorlax na Diglett’s Cave',
     descriptionEn: 'Catch the Snorlax in front of Diglett\'s Cave.',
@@ -776,6 +834,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-trade-rapidash',
     raOrder: 59,
+    raAchievementId: 155189,
     raTitleEn: 'My Own Noble Steed',
     title: 'Troca: Gloom por Rapidash',
     descriptionEn: 'Trade a Gloom for a Rapidash in Pewter City.',
@@ -789,6 +848,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-rival-mtmoon',
     raOrder: 60,
+    raAchievementId: 155193,
     raTitleEn: "I Hope You're Stronger Someday",
     title: 'Último Duelo com o Rival (Mt. Moon)',
     descriptionEn: 'Have one last battle with your Rival at Mt. Moon.',
@@ -802,6 +862,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-weekly-siblings',
     raOrder: 61,
+    raAchievementId: 155194,
     raTitleEn: 'Calendar Man',
     title: 'Irmãos dos Dias da Semana',
     descriptionEn: 'Speak to and receive all items from the Weekly Siblings.',
@@ -815,6 +876,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-trade-aerodactyl',
     raOrder: 62,
+    raAchievementId: 155195,
     raTitleEn: 'Wow! A Fossil!',
     title: 'Troca: Chansey por Aerodactyl',
     descriptionEn: 'Trade a Chansey for an Aerodactyl on Route 14.',
@@ -828,6 +890,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-all-tms',
     raOrder: 63,
+    raAchievementId: 155196,
     raTitleEn: "Gotta Learn 'em' All",
     title: 'Todos os TMs de Mapa e NPCs',
     descriptionEn: 'Found every Overworld TM & TMs gifted by NPCs.',
@@ -841,6 +904,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-items-50',
     raOrder: 64,
+    raAchievementId: 155197,
     raTitleEn: 'Ooh, Piece of Candy - Part 1',
     title: '50% dos Itens Visíveis (Johto & Kanto)',
     descriptionEn: 'Found 50% of items across Johto and Kanto.',
@@ -854,6 +918,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-items-100',
     raOrder: 65,
+    raAchievementId: 155198,
     raTitleEn: 'Ooh, Piece of Candy - Part 2',
     title: '100% dos Itens Visíveis (Johto & Kanto)',
     descriptionEn: 'Found 100% of items across Johto and Kanto.',
@@ -867,6 +932,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-hidden-50',
     raOrder: 66,
+    raAchievementId: 155199,
     raTitleEn: "I'll Need My Glasses - Part 1",
     title: '50% dos Itens Ocultos (Johto & Kanto)',
     descriptionEn: 'Found 50% of hidden items across Johto and Kanto.',
@@ -880,6 +946,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-hidden-100',
     raOrder: 67,
+    raAchievementId: 155200,
     raTitleEn: "I'll Need My Glasses - Part 2",
     title: '100% dos Itens Ocultos (Johto & Kanto)',
     descriptionEn: 'Found 100% of hidden items across Johto and Kanto.',
@@ -893,6 +960,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-trainers-johto-50',
     raOrder: 68,
+    raAchievementId: 155201,
     raTitleEn: "I'll Become Even Stronger - Part 1",
     title: '50% dos Treinadores de Johto',
     descriptionEn: 'Won against 50% of the Trainers in Johto.',
@@ -906,6 +974,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-trainers-johto-100',
     raOrder: 69,
+    raAchievementId: 155202,
     raTitleEn: "I'll Become Even Stronger - Part 2",
     title: '100% dos Treinadores de Johto',
     descriptionEn: 'Won against 100% of the Trainers in Johto.',
@@ -919,6 +988,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-trainers-kanto-100',
     raOrder: 70,
+    raAchievementId: 155203,
     raTitleEn: "I'll Become Even Stronger - Part 3",
     title: 'Todos os Treinadores de Kanto',
     descriptionEn: 'Won against all of the Trainers in Kanto.',
@@ -932,6 +1002,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-gifts',
     raOrder: 71,
+    raAchievementId: 155204,
     raTitleEn: 'Thanks For the Free Stuff!',
     title: 'Todos os Itens de Presente (NPCs)',
     descriptionEn: 'Obtain all Gift items given by the people of Johto and Kanto.',
@@ -945,6 +1016,7 @@ export const GOLD_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'gld-ach-gotta-catch',
     raOrder: 72,
+    raAchievementId: 5090,
     raTitleEn: "Gotta Catch 'em All - Gold",
     title: 'Mestre da Pokédex — Gold',
     descriptionEn: 'Catch all obtainable Pokemon.',

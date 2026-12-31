@@ -4,6 +4,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-rival-cherrygrove',
     raOrder: 5,
+    raAchievementId: 626572,
     raTitleEn: 'Mysterious Passerby',
     title: 'Passante Misterioso (Rival em Cherrygrove)',
     descriptionEn: 'Defeat the red-haired boy in Cherrygrove City',
@@ -18,6 +19,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-1',
     raOrder: 10,
+    raAchievementId: 623706,
     raTitleEn: 'Plucking the Competition',
     title: 'Insígnia Zéfiro (Falkner)',
     descriptionEn: 'Defeat Falkner and earn the Zephyr Badge',
@@ -32,6 +34,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-2',
     raOrder: 11,
+    raAchievementId: 623707,
     raTitleEn: 'A Net Victory',
     title: 'Insígnia Colmeia (Bugsy)',
     descriptionEn: 'Defeat Bugsy and earn the Hive Badge',
@@ -46,6 +49,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-3',
     raOrder: 12,
+    raAchievementId: 623708,
     raTitleEn: 'Milkshake',
     title: 'Insígnia Planície (Whitney)',
     descriptionEn: 'Defeat Whitney and earn the Plain Badge',
@@ -60,6 +64,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-4',
     raOrder: 13,
+    raAchievementId: 623709,
     raTitleEn: 'Exorcist',
     title: 'Insígnia Névoa (Morty)',
     descriptionEn: 'Defeat Morty and earn the Fog Badge',
@@ -74,6 +79,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-5',
     raOrder: 14,
+    raAchievementId: 623710,
     raTitleEn: 'Fighting Spirit',
     title: 'Insígnia Tempestade (Chuck)',
     descriptionEn: 'Defeat Chuck and earn the Storm Badge',
@@ -88,6 +94,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-6',
     raOrder: 15,
+    raAchievementId: 623711,
     raTitleEn: 'Pounding the Steel Flat',
     title: 'Insígnia Mineral (Jasmine)',
     descriptionEn: 'Defeat Jasmine and earn the Mineral Badge',
@@ -102,6 +109,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-7',
     raOrder: 16,
+    raAchievementId: 623712,
     raTitleEn: 'Tempering the Old Man',
     title: 'Insígnia Geada (Pryce)',
     descriptionEn: 'Defeat Pryce and earn the Glacier Badge',
@@ -116,6 +124,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-8',
     raOrder: 17,
+    raAchievementId: 623713,
     raTitleEn: 'Ready for the Big Leagues',
     title: 'Insígnia Ascensão (Clair)',
     descriptionEn: 'Defeat Clair and earn the Rising Badge',
@@ -130,6 +139,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-e4-round1',
     raOrder: 19,
+    raAchievementId: 640485,
     raTitleEn: 'Making History',
     title: 'Campeão da Liga Johto (1ª Rodada)',
     descriptionEn: 'Defeat the Elite Four in the first league and enter the Hall of Fame',
@@ -144,6 +154,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-brock',
     raOrder: 21,
+    raAchievementId: 623714,
     raTitleEn: 'Rock Smash',
     title: 'Insígnia Pedregulho (Brock)',
     descriptionEn: 'Defeat Brock and earn the Boulder Badge',
@@ -158,6 +169,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-misty',
     raOrder: 22,
+    raAchievementId: 623715,
     raTitleEn: 'Fishing Trip',
     title: 'Insígnia Cascata (Misty)',
     descriptionEn: 'Defeat Misty and earn the Cascade Badge',
@@ -172,6 +184,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-surge',
     raOrder: 23,
+    raAchievementId: 623716,
     raTitleEn: 'The Badge of a Lieutenant',
     title: 'Insígnia Trovão (Lt. Surge)',
     descriptionEn: 'Defeat Lt. Surge and earn the Thunder Badge',
@@ -186,6 +199,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-erika',
     raOrder: 24,
+    raAchievementId: 623717,
     raTitleEn: 'As Beautiful as Ever',
     title: 'Insígnia Arco-Íris (Erika)',
     descriptionEn: 'Defeat Erika and earn the Rainbow Badge',
@@ -200,6 +214,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-janine',
     raOrder: 25,
+    raAchievementId: 623718,
     raTitleEn: 'The New Generation',
     title: 'Insígnia Alma (Janine)',
     descriptionEn: 'Defeat Janine and earn the Soul Badge',
@@ -214,6 +229,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-sabrina',
     raOrder: 26,
+    raAchievementId: 623719,
     raTitleEn: 'Besting the Genius',
     title: 'Insígnia Pântano (Sabrina)',
     descriptionEn: 'Defeat Sabrina and earn the Marsh Badge',
@@ -228,6 +244,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-blaine',
     raOrder: 27,
+    raAchievementId: 623720,
     raTitleEn: 'The Fire Specialist at the Core of the Island',
     title: 'Insígnia Vulcão (Blaine)',
     descriptionEn: 'Defeat Blaine and earn the Volcano Badge',
@@ -242,6 +259,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-blue',
     raOrder: 28,
+    raAchievementId: 623721,
     raTitleEn: 'A Full Badge Collection',
     title: 'Insígnia Terra (Blue)',
     descriptionEn: 'Defeat Blue and earn the Earth Badge',
@@ -256,6 +274,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-e4-round2',
     raOrder: 30,
+    raAchievementId: 640486,
     raTitleEn: 'Two Times Champion',
     title: 'Bicampeão da Liga (2ª Rodada)',
     descriptionEn: 'Defeat the Elite Four in the second league and enter the Hall of Fame',
@@ -270,6 +289,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-red-mt-silver',
     raOrder: 31,
+    raAchievementId: 636238,
     raTitleEn: 'Fated Meeting at the Summit',
     title: 'Duelo Lendário Contra Red (Mt. Silver)',
     descriptionEn: 'Defeat Red on Mt. Silver',
@@ -284,6 +304,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-1-challenge',
     raOrder: 50,
+    raAchievementId: 634785,
     raTitleEn: 'Bird Hunter',
     title: 'Desafio de Falkner (Set Mode Nv. ≤13)',
     descriptionEn:
@@ -301,6 +322,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-2-challenge',
     raOrder: 51,
+    raAchievementId: 636093,
     raTitleEn: 'Vermin Squasher',
     title: 'Desafio de Bugsy (Set Mode Nv. ≤17)',
     descriptionEn:
@@ -318,6 +340,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-3-challenge',
     raOrder: 52,
+    raAchievementId: 636094,
     raTitleEn: 'A Normal Show of Dominance',
     title: 'Desafio de Whitney (Set Mode Nv. ≤19)',
     descriptionEn:
@@ -335,6 +358,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-4-challenge',
     raOrder: 53,
+    raAchievementId: 636095,
     raTitleEn: 'The Living Triumphs Over the Dead',
     title: 'Desafio de Morty (Set Mode Nv. ≤25)',
     descriptionEn:
@@ -352,6 +376,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-5-challenge',
     raOrder: 54,
+    raAchievementId: 636096,
     raTitleEn: 'Knockout After Knockout',
     title: 'Desafio de Chuck (Set Mode Nv. ≤31)',
     descriptionEn:
@@ -369,6 +394,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-6-challenge',
     raOrder: 55,
+    raAchievementId: 636104,
     raTitleEn: 'The Lone Steel Specialist',
     title: 'Desafio de Jasmine (Set Mode Nv. ≤35)',
     descriptionEn:
@@ -386,6 +412,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-7-challenge',
     raOrder: 56,
+    raAchievementId: 636105,
     raTitleEn: 'Surviving the Everlasting Blizzard',
     title: 'Desafio de Pryce (Set Mode Nv. ≤34)',
     descriptionEn:
@@ -403,6 +430,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gym-8-challenge',
     raOrder: 57,
+    raAchievementId: 636177,
     raTitleEn: 'Dragonslayer',
     title: 'Desafio de Clair (Set Mode Nv. ≤41)',
     descriptionEn:
@@ -420,6 +448,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-e4-round1-challenge',
     raOrder: 59,
+    raAchievementId: 636212,
     raTitleEn: 'Dominating the League',
     title: 'Desafio da Liga — 1ª Rodada (Set Mode Nv. ≤45)',
     descriptionEn:
@@ -437,6 +466,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-brock-challenge',
     raOrder: 61,
+    raAchievementId: 636178,
     raTitleEn: 'Reducing the Hard Heads to Dust',
     title: 'Desafio de Brock (Set Mode Nv. ≤54)',
     descriptionEn:
@@ -454,6 +484,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-misty-challenge',
     raOrder: 62,
+    raAchievementId: 636179,
     raTitleEn: 'Somebody Call the Lifesaver... But Not for Me!',
     title: 'Desafio de Misty (Set Mode Nv. ≤54)',
     descriptionEn:
@@ -471,6 +502,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-surge-challenge',
     raOrder: 63,
+    raAchievementId: 636180,
     raTitleEn: 'Pulling the Plug',
     title: 'Desafio de Lt. Surge (Set Mode Nv. ≤53)',
     descriptionEn:
@@ -488,6 +520,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-erika-challenge',
     raOrder: 64,
+    raAchievementId: 636181,
     raTitleEn: 'Tending to the Crops',
     title: 'Desafio de Erika (Set Mode Nv. ≤56)',
     descriptionEn:
@@ -505,6 +538,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-janine-challenge',
     raOrder: 65,
+    raAchievementId: 636182,
     raTitleEn: "Sanitizing the Daughter's Gym",
     title: 'Desafio de Janine (Set Mode Nv. ≤50)',
     descriptionEn:
@@ -522,6 +556,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-sabrina-challenge',
     raOrder: 66,
+    raAchievementId: 636184,
     raTitleEn: 'Taking the Big City Dwellers Down a Notch',
     title: 'Desafio de Sabrina (Set Mode Nv. ≤55)',
     descriptionEn:
@@ -539,6 +574,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-blaine-challenge',
     raOrder: 67,
+    raAchievementId: 636185,
     raTitleEn: 'Extinguishing Flame After Flame',
     title: 'Desafio de Blaine (Set Mode Nv. ≤59)',
     descriptionEn:
@@ -556,6 +592,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-kanto-blue-challenge',
     raOrder: 68,
+    raAchievementId: 636208,
     raTitleEn: 'Dismantling the A Team',
     title: 'Desafio de Blue (Set Mode Nv. ≤60)',
     descriptionEn:
@@ -573,6 +610,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-e4-round2-challenge',
     raOrder: 69,
+    raAchievementId: 636213,
     raTitleEn: 'Asserting Worldwide Dominance',
     title: 'Desafio da Liga — 2ª Rodada (Set Mode Nv. ≤70)',
     descriptionEn:
@@ -590,6 +628,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-silver-license',
     raOrder: 71,
+    raAchievementId: 636912,
     raTitleEn: 'Tower Tycoon Palmer Met and Defeated',
     title: 'Silver Print — Battle Tower (Palmer)',
     descriptionEn: 'Obtain the Silver Print in the Battle Tower',
@@ -604,6 +643,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gold-license',
     raOrder: 72,
+    raAchievementId: 636913,
     raTitleEn: "Palmer's Ultimate Team",
     title: 'Gold Print — Battle Tower (Palmer)',
     descriptionEn: 'Obtain the Gold Print in the Battle Tower',
@@ -618,6 +658,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-factory-silver',
     raOrder: 73,
+    raAchievementId: 636914,
     raTitleEn: 'Factory Head Thorton Met and Defeated',
     title: 'Silver Print — Battle Factory (Thorton)',
     descriptionEn: 'Obtain the Silver Print in the Battle Factory',
@@ -632,6 +673,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-factory-gold',
     raOrder: 74,
+    raAchievementId: 636915,
     raTitleEn: 'Rematch with Thorton',
     title: 'Gold Print — Battle Factory (Thorton)',
     descriptionEn: 'Obtain the Gold Print in the Battle Factory',
@@ -646,6 +688,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-hall-silver',
     raOrder: 75,
+    raAchievementId: 636916,
     raTitleEn: 'Hall Matron Argenta Met and Defeated',
     title: 'Silver Print — Battle Hall (Argenta)',
     descriptionEn: 'Obtain the Silver Print in the Battle Hall',
@@ -660,6 +703,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-hall-gold',
     raOrder: 76,
+    raAchievementId: 636917,
     raTitleEn: 'Choose Your Very Best',
     title: 'Gold Print — Battle Hall (Argenta)',
     descriptionEn: 'Obtain the Gold Print in the Battle Hall',
@@ -674,6 +718,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-castle-silver',
     raOrder: 77,
+    raAchievementId: 636918,
     raTitleEn: 'Castle Valet Darach Met and Defeated',
     title: 'Silver Print — Battle Castle (Darach)',
     descriptionEn: 'Obtain the Silver Print in the Battle Castle',
@@ -688,6 +733,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-castle-gold',
     raOrder: 78,
+    raAchievementId: 636919,
     raTitleEn: "Darach's Ultimate Team",
     title: 'Gold Print — Battle Castle (Darach)',
     descriptionEn: 'Obtain the Gold Print in the Battle Castle',
@@ -702,6 +748,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-arcade-silver',
     raOrder: 79,
+    raAchievementId: 636920,
     raTitleEn: 'Arcade Star Dahlia Met and Defeated',
     title: 'Silver Print — Battle Arcade (Dahlia)',
     descriptionEn: 'Obtain the Silver Print in the Battle Arcade',
@@ -716,6 +763,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-arcade-gold',
     raOrder: 80,
+    raAchievementId: 636921,
     raTitleEn: "Dahlia's Ultimate Team",
     title: 'Gold Print — Battle Arcade (Dahlia)',
     descriptionEn: 'Obtain the Gold Print in the Battle Arcade',
@@ -730,6 +778,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-battle-tower-100',
     raOrder: 90,
+    raAchievementId: 648045,
     raTitleEn: 'Frontier Legend',
     title: 'Lenda da Battle Tower (100 Vitórias)',
     descriptionEn: 'Reach a streak of 100 wins in the Battle Tower and obtain a Trainer Card star',
@@ -744,6 +793,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-phones-johto',
     raOrder: 100,
+    raAchievementId: 636214,
     raTitleEn: "Friends with Johto's Upper Crust",
     title: 'Contatos dos Líderes de Johto (Pokégear)',
     descriptionEn: "Obtain every Johto Gym Leader's Pokegear number",
@@ -758,6 +808,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-phones-kanto',
     raOrder: 101,
+    raAchievementId: 636235,
     raTitleEn: "Friends with Kanto's Upper Crust",
     title: 'Contatos dos Líderes de Kanto (Pokégear)',
     descriptionEn: "Obtain every Kanto Gym Leader's Pokegear number",
@@ -772,6 +823,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-falkner',
     raOrder: 111,
+    raAchievementId: 634786,
     raTitleEn: 'Feather Dance',
     title: 'Dojo: Revanche de Falkner (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -789,6 +841,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-bugsy',
     raOrder: 112,
+    raAchievementId: 636190,
     raTitleEn: 'Bug Buzz',
     title: 'Dojo: Revanche de Bugsy (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -806,6 +859,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-whitney',
     raOrder: 113,
+    raAchievementId: 636191,
     raTitleEn: 'Body Slam',
     title: 'Dojo: Revanche de Whitney (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -823,6 +877,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-morty',
     raOrder: 114,
+    raAchievementId: 636192,
     raTitleEn: 'Shadow Ball',
     title: 'Dojo: Revanche de Morty (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -840,6 +895,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-chuck',
     raOrder: 115,
+    raAchievementId: 636193,
     raTitleEn: 'Focus Punch',
     title: 'Dojo: Revanche de Chuck (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -857,6 +913,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-jasmine',
     raOrder: 116,
+    raAchievementId: 636194,
     raTitleEn: 'Gyro Ball',
     title: 'Dojo: Revanche de Jasmine (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -874,6 +931,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-pryce',
     raOrder: 117,
+    raAchievementId: 636195,
     raTitleEn: 'Blizzard',
     title: 'Dojo: Revanche de Pryce (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -891,6 +949,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-clair',
     raOrder: 118,
+    raAchievementId: 636196,
     raTitleEn: 'Dragon Rush',
     title: 'Dojo: Revanche de Clair (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -908,6 +967,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-brock',
     raOrder: 119,
+    raAchievementId: 636197,
     raTitleEn: 'Rock Polish',
     title: 'Dojo: Revanche de Brock (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -925,6 +985,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-misty',
     raOrder: 120,
+    raAchievementId: 636198,
     raTitleEn: 'Waterfall',
     title: 'Dojo: Revanche de Misty (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -942,6 +1003,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-surge',
     raOrder: 121,
+    raAchievementId: 636199,
     raTitleEn: 'Thunderbolt',
     title: 'Dojo: Revanche de Lt. Surge (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -959,6 +1021,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-erika',
     raOrder: 122,
+    raAchievementId: 636200,
     raTitleEn: 'Leaf Storm',
     title: 'Dojo: Revanche de Erika (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -976,6 +1039,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-janine',
     raOrder: 123,
+    raAchievementId: 636201,
     raTitleEn: 'Cross Poison',
     title: 'Dojo: Revanche de Janine (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -993,6 +1057,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-sabrina',
     raOrder: 124,
+    raAchievementId: 636202,
     raTitleEn: 'Calm Mind',
     title: 'Dojo: Revanche de Sabrina (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -1010,6 +1075,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-blaine',
     raOrder: 125,
+    raAchievementId: 636203,
     raTitleEn: 'Overheat',
     title: 'Dojo: Revanche de Blaine (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -1027,6 +1093,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dojo-blue',
     raOrder: 126,
+    raAchievementId: 636204,
     raTitleEn: 'Bring Out the T-Tar',
     title: 'Dojo: Revanche de Blue (Só Johto Nv. ≤60)',
     descriptionEn:
@@ -1044,6 +1111,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dex-johto',
     raOrder: 130,
+    raAchievementId: 637030,
     raTitleEn: 'Local Connoisseur',
     title: 'Pokédex de Johto Completa (221)',
     descriptionEn: 'Catch all 221 Pokémon in the Johto Pokedex, not including events or external trades',
@@ -1058,6 +1126,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dex-national',
     raOrder: 131,
+    raAchievementId: 637031,
     raTitleEn: "Gotta Catch 'Em All - SoulSilver Edition",
     title: 'Temos que Pegar! — Edição SoulSilver (371)',
     descriptionEn: 'Catch all 371 Pokémon in the National Pokedex, not including events or external trades',
@@ -1072,6 +1141,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-catch-headbutt',
     raOrder: 132,
+    raAchievementId: 637032,
     raTitleEn: 'Hard-Headed',
     title: 'Mestre das Árvores (Headbutt)',
     descriptionEn: 'Catch all Pokémon that can be found by Headbutting specific trees',
@@ -1086,6 +1156,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-catch-hoenn-sound',
     raOrder: 133,
+    raAchievementId: 637033,
     raTitleEn: 'The Sound of Wednesdays',
     title: 'Sintonizado em Hoenn (Quarta-feira)',
     descriptionEn: 'Catch all Pokémon that can be found via Hoenn Sound',
@@ -1100,6 +1171,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-catch-sinnoh-sound',
     raOrder: 134,
+    raAchievementId: 637034,
     raTitleEn: "Thursday's Funky Beats",
     title: 'Sintonizado em Sinnoh (Quinta-feira)',
     descriptionEn: 'Catch all Pokémon that can be found via Sinnoh Sound',
@@ -1114,6 +1186,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-catch-swarms',
     raOrder: 136,
+    raAchievementId: 637035,
     raTitleEn: 'Invasive Species',
     title: 'Caçador de Swarms (Professor Oak)',
     descriptionEn: 'Catch all Pokémon that can be found in Swarms',
@@ -1128,6 +1201,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-catch-bug-contest-all',
     raOrder: 137,
+    raAchievementId: 637036,
     raTitleEn: 'All With My Trusty Net',
     title: 'Colecionador do Concurso de Insetos',
     descriptionEn: 'Catch all Pokémon that can be found during the Bug Catching Contest',
@@ -1142,6 +1216,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-lugia',
     raOrder: 140,
+    raAchievementId: 623741,
     raTitleEn: 'The Silvered Soul',
     title: 'Alma Prateada (Captura de Lugia)',
     descriptionEn: 'Catch Lugia in the Whirl Islands',
@@ -1156,6 +1231,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-hooh',
     raOrder: 141,
+    raAchievementId: 623742,
     raTitleEn: 'The Golden Heart',
     title: 'Coração Dourado (Captura de Ho-Oh)',
     descriptionEn: 'Catch Ho-Oh on the Bell Tower',
@@ -1170,6 +1246,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-suicune',
     raOrder: 142,
+    raAchievementId: 623743,
     raTitleEn: 'Aurora Borealis',
     title: 'Aurora Boreal (Suicune)',
     descriptionEn: 'Catch Suicune',
@@ -1184,6 +1261,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-raikou',
     raOrder: 143,
+    raAchievementId: 637184,
     raTitleEn: 'Cry Thunder',
     title: 'Grito do Trovão (Raikou)',
     descriptionEn: 'Catch Raikou',
@@ -1198,6 +1276,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-entei',
     raOrder: 144,
+    raAchievementId: 637183,
     raTitleEn: 'The Best with a Volcanic Birth',
     title: 'Fera Vulcânica (Entei)',
     descriptionEn: 'Catch Entei',
@@ -1212,6 +1291,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-mewtwo',
     raOrder: 145,
+    raAchievementId: 623744,
     raTitleEn: "Mr. Fuji's Creation",
     title: 'A Criação de Mr. Fuji (Mewtwo)',
     descriptionEn: 'Catch Mewtwo in Cerulean Cave',
@@ -1226,6 +1306,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-articuno',
     raOrder: 146,
+    raAchievementId: 623745,
     raTitleEn: 'Chilling Wind',
     title: 'Vento Glacial (Articuno)',
     descriptionEn: 'Catch Articuno in the Seafoam Islands',
@@ -1240,6 +1321,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-zapdos',
     raOrder: 147,
+    raAchievementId: 623746,
     raTitleEn: 'Directly from Thunderclouds',
     title: 'Direto das Nuvens de Trovão (Zapdos)',
     descriptionEn: 'Catch Zapdos outside the Power Plant on Route 10',
@@ -1254,6 +1336,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-moltres',
     raOrder: 148,
+    raAchievementId: 623747,
     raTitleEn: 'Blazing Plumes',
     title: 'Plumas Flamejantes (Moltres)',
     descriptionEn: 'Catch Moltres in Silver Cave',
@@ -1268,6 +1351,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-latios',
     raOrder: 149,
+    raAchievementId: 637185,
     raTitleEn: 'Gentle Voyager',
     title: 'Viajante Gentil (Latios)',
     descriptionEn: 'Catch Latios',
@@ -1282,6 +1366,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-groudon',
     raOrder: 150,
+    raAchievementId: 623748,
     raTitleEn: 'The Avatar of Land',
     title: 'O Avatar da Terra (Groudon)',
     descriptionEn: 'Catch Groudon in the Hidden Tower',
@@ -1296,6 +1381,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-porygon',
     raOrder: 160,
+    raAchievementId: 651804,
     raTitleEn: 'Shocking Prize',
     title: 'Prêmio Eletrizante (Porygon em Celadon)',
     descriptionEn: 'Purchase a Porygon from the Celadon Prize Corner',
@@ -1310,6 +1396,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-safari-riolu',
     raOrder: 161,
+    raAchievementId: 651807,
     raTitleEn: 'Safari Hunt in the Meadow',
     title: 'Caçada no Safari: Riolu (Meadow)',
     descriptionEn: 'Catch a Riolu in the Safari Zone',
@@ -1324,6 +1411,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-safari-gible',
     raOrder: 162,
+    raAchievementId: 651806,
     raTitleEn: 'Safari Hunt on Rocky Beach',
     title: 'Caçada no Safari: Gible (Rocky Beach)',
     descriptionEn: 'Catch a Gible in the Safari Zone',
@@ -1338,6 +1426,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-safari-bagon',
     raOrder: 163,
+    raAchievementId: 651805,
     raTitleEn: 'Safari Hunt in the Swamp',
     title: 'Caçada no Safari: Bagon (Swamp)',
     descriptionEn: 'Catch a Bagon in the Safari Zone',
@@ -1352,6 +1441,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-collect-incenses',
     raOrder: 171,
+    raAchievementId: 626570,
     raTitleEn: 'The Sweet Smell of Babies',
     title: 'Coleção Completa de Incensos',
     descriptionEn: 'Obtain every Incense',
@@ -1366,6 +1456,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-collect-plates',
     raOrder: 172,
+    raAchievementId: 648476,
     raTitleEn: 'Tesselation',
     title: 'Mosaico Elemental (Todas as Plates)',
     descriptionEn: 'Obtain every Plate',
@@ -1380,6 +1471,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-collect-flutes',
     raOrder: 173,
+    raAchievementId: 626571,
     raTitleEn: 'Blowhard',
     title: 'Todas as Flautas Coloridas',
     descriptionEn: 'Obtain every colored Flute',
@@ -1394,6 +1486,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-01',
     raOrder: 181,
+    raAchievementId: 633585,
     raTitleEn: 'Hometown Collector',
     title: 'Itens: New Bark, Cherrygrove & Rotas 29–30',
     descriptionEn: 'Find every item and hidden item in New Bark Town, Route 29, Cherrygrove City, and Route 30',
@@ -1408,6 +1501,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-02',
     raOrder: 182,
+    raAchievementId: 633586,
     raTitleEn: 'Treasures with Nostalgic Scents',
     title: 'Itens: Rota 31, Violet City & Sprout Tower',
     descriptionEn: 'Find every item and hidden item in Route 31, Violet City, and Sprout Tower',
@@ -1422,6 +1516,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-03',
     raOrder: 183,
+    raAchievementId: 633587,
     raTitleEn: 'Archeological Digs',
     title: 'Itens: Rota 32, Ruins of Alph & Union Cave',
     descriptionEn: 'Find every item and hidden item in Route 32, Ruins of Alph, and Union Cave',
@@ -1436,6 +1531,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-04',
     raOrder: 184,
+    raAchievementId: 633588,
     raTitleEn: 'Living Happily with Freebies',
     title: 'Itens: Azalea, Slowpoke Well, Ilex Forest & Rota 34',
     descriptionEn: 'Find every item and hidden item in Azalea Town, Slowpoke Well, Ilex Forest, and Route 34',
@@ -1450,6 +1546,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-05',
     raOrder: 185,
+    raAchievementId: 633589,
     raTitleEn: 'Coastal Pickups',
     title: 'Itens: Goldenrod, Dept. Store, Radio Tower & Tunnel',
     descriptionEn: 'Find every item and hidden item in Goldrod City, Goldenrod Department Center, Goldenrod Radio Tower, Goldenrod Tunnel',
@@ -1464,6 +1561,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-06',
     raOrder: 186,
+    raAchievementId: 633590,
     raTitleEn: 'Cleaning Up Litter at the Park',
     title: 'Itens: Rotas 35–36, Pokéathlon Dome & National Park',
     descriptionEn: 'Find every item and hidden item in Route 35, Route 36, the Pokeathlon Dome, and the National Park',
@@ -1478,6 +1576,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-07',
     raOrder: 187,
+    raAchievementId: 633591,
     raTitleEn: 'A Historical Collection',
     title: 'Itens: Ecruteak, Burned Tower & Rotas 38–39',
     descriptionEn: 'Find every item and hidden item in Ecruteak City, the Burned Tower, Route 38, and Route 39',
@@ -1492,6 +1591,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-08',
     raOrder: 188,
+    raAchievementId: 633592,
     raTitleEn: 'Legendary Crumbs Left Here and There',
     title: 'Itens: Bellchime Trail & Bell Tower',
     descriptionEn: 'Find every item and hidden item on Bellchime Trail and in the Bell Tower',
@@ -1506,6 +1606,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-09',
     raOrder: 189,
+    raAchievementId: 633593,
     raTitleEn: 'The Port the Sea-crets',
     title: 'Itens: Olivine, Lighthouse, Rota 40 & Frontier Access',
     descriptionEn: 'Find every item and hidden item in Olivine City, Glitter Lighthouse, Route 40, and the Frontier Access',
@@ -1520,6 +1621,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-10',
     raOrder: 190,
+    raAchievementId: 633594,
     raTitleEn: 'A Port of Crashing Leftovers',
     title: 'Itens: Cianwood, Cliff Cave, Rotas 47–48 & Safari Gate',
     descriptionEn: 'Find every item and hidden item in Cianwood City, Cliff Edge Gate, Cliff Cave, Route 47, Route 48, and the Safari Zone Gate',
@@ -1534,6 +1636,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-11',
     raOrder: 191,
+    raAchievementId: 633595,
     raTitleEn: 'Shinies in the Cenote',
     title: 'Itens: Mt. Mortar',
     descriptionEn: 'Find every item and hidden item in Mt. Mortar',
@@ -1548,6 +1651,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-12',
     raOrder: 192,
+    raAchievementId: 633596,
     raTitleEn: "Gyarados' Trove",
     title: 'Itens: Rotas 42–43 & Lake of Rage',
     descriptionEn: 'Find every item and hidden item in Route 42, Route 43, and the Lake of Rage',
@@ -1562,6 +1666,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-13',
     raOrder: 193,
+    raAchievementId: 633597,
     raTitleEn: 'Illegal Riches',
     title: 'Itens: Base da Team Rocket (Mahogany)',
     descriptionEn: 'Find every item and hidden item in the Team Rocket HQ',
@@ -1576,6 +1681,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-14',
     raOrder: 194,
+    raAchievementId: 633598,
     raTitleEn: 'Frosty Surprises',
     title: 'Itens: Rota 44 & Ice Path',
     descriptionEn: 'Find every item and hidden item in Route 44 and the Ice Path',
@@ -1590,6 +1696,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-15',
     raOrder: 195,
+    raAchievementId: 633599,
     raTitleEn: "Sweeping the Den's Floor",
     title: 'Itens: Dragon’s Den & Rota 45',
     descriptionEn: "Find every item and hidden item in the Dragon's Den and Route 45",
@@ -1604,6 +1711,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-16',
     raOrder: 196,
+    raAchievementId: 633600,
     raTitleEn: 'Lost and Found in the Darkness',
     title: 'Itens: Dark Cave & Rota 46',
     descriptionEn: 'Find every item and hidden item in the Dark Cave and Route 46',
@@ -1618,6 +1726,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-17',
     raOrder: 197,
+    raAchievementId: 633601,
     raTitleEn: 'The Grand Connection and its Hidden Good Stuff',
     title: 'Itens: Rota 27, Tohjo Falls & Rota 26',
     descriptionEn: 'Find every item and hidden item in Route 27, Tohjo Falls, and Route 26',
@@ -1632,6 +1741,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-18',
     raOrder: 198,
+    raAchievementId: 633602,
     raTitleEn: 'Recovering Everything Ditched on the Road to Victory',
     title: 'Itens: Victory Road & Indigo Plateau',
     descriptionEn: 'Find every item and hidden item in Victory Road and the Indigo Plateau',
@@ -1646,6 +1756,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-19',
     raOrder: 199,
+    raAchievementId: 633603,
     raTitleEn: 'Nuggets and Precious Gems Whirling About',
     title: 'Itens: Rota 41 & Whirl Islands',
     descriptionEn: 'Find every item and hidden item in Route 41 and the Whirl Islands',
@@ -1660,6 +1771,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-20',
     raOrder: 200,
+    raAchievementId: 633604,
     raTitleEn: 'The Eternal Green Junk',
     title: 'Itens: Vermilion, Rota 11 & Rota 6',
     descriptionEn: 'Find every item and hidden item in Vermilion City, Route 11, and Route 6',
@@ -1674,6 +1786,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-21',
     raOrder: 201,
+    raAchievementId: 633605,
     raTitleEn: 'What the Land of Commerce Throws Away',
     title: 'Itens: Rotas 5, 7 & 8',
     descriptionEn: 'Find every item and hidden item in Route 5, Route 7, and Route 8',
@@ -1688,6 +1801,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-22',
     raOrder: 202,
+    raAchievementId: 633606,
     raTitleEn: 'Dabbling in the Dark',
     title: 'Itens: Rock Tunnel & Rotas 9–10',
     descriptionEn: 'Find every item and hidden item in the Rock Tunnel, Route 9, and Route 10',
@@ -1702,6 +1816,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-23',
     raOrder: 203,
+    raAchievementId: 633607,
     raTitleEn: 'The Mysterious Blue Ground Nuggets',
     title: 'Itens: Cerulean City & Rotas 24–25',
     descriptionEn: 'Find every item and hidden item in Cerulean City, Route 24, and Route 25',
@@ -1716,6 +1831,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-24',
     raOrder: 204,
+    raAchievementId: 633608,
     raTitleEn: 'Rainbow Dream of Free Samples',
     title: 'Itens: Celadon, Rota 17 & Fuchsia City',
     descriptionEn: 'Find every item and hidden item in Celadon City, Route 17, and Fuchsia City',
@@ -1730,6 +1846,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-25',
     raOrder: 205,
+    raAchievementId: 633609,
     raTitleEn: "The Digletts Must Have Dug These Out",
     title: 'Itens: Diglett’s Cave & Rotas 12–15',
     descriptionEn: "Find every item and hidden item in Diglett's Cave, Route 12, Route 13, Route 14, and Route 15",
@@ -1744,6 +1861,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-26',
     raOrder: 206,
+    raAchievementId: 633610,
     raTitleEn: 'Moonlight Collector',
     title: 'Itens: Pewter, Rotas 3–4 & Mt. Moon',
     descriptionEn: 'Find every item and hidden item in Pewter City, Route 3, Route 4, and Mt. Moon',
@@ -1758,6 +1876,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-27',
     raOrder: 207,
+    raAchievementId: 633611,
     raTitleEn: 'Robbing Bees Blind',
     title: 'Itens: Viridian City, Viridian Forest & Rota 2',
     descriptionEn: 'Find every item and hidden item in Viridian City, Viridian Forest, and Route 2',
@@ -1772,6 +1891,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-28',
     raOrder: 208,
+    raAchievementId: 633612,
     raTitleEn: 'Cool Wind and Cool Findings',
     title: 'Itens: Cinnabar Island & Rotas 19–21',
     descriptionEn: 'Find every item and hidden item in Cinnabar Island, Route 19, Route 20, and Route 21',
@@ -1786,6 +1906,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-29',
     raOrder: 209,
+    raAchievementId: 633613,
     raTitleEn: 'Pillaging the Archipelago',
     title: 'Itens: Seafoam Islands',
     descriptionEn: 'Find every item and hidden item in the Seafoam Islands',
@@ -1800,6 +1921,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-30',
     raOrder: 210,
+    raAchievementId: 633614,
     raTitleEn: 'Treasure from the Cave of Legends',
     title: 'Itens: Mt. Silver & Rota 28',
     descriptionEn: 'Find every item and hidden item in Mt. Silver and Route 28',
@@ -1814,6 +1936,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-items-31',
     raOrder: 211,
+    raAchievementId: 633615,
     raTitleEn: 'These Smell Like Clones',
     title: 'Itens: Cerulean Cave',
     descriptionEn: 'Find every item and hidden item in Cerulean Cave',
@@ -1828,6 +1951,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-01',
     raOrder: 230,
+    raAchievementId: 633568,
     raTitleEn: 'The World Tour Begins',
     title: 'Treinadores: Rotas 30–31 & Sprout Tower',
     descriptionEn: 'Defeat every unmissable trainer in Route 30, Route 31, and Sprout Tower',
@@ -1842,6 +1966,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-02',
     raOrder: 231,
+    raAchievementId: 633569,
     raTitleEn: 'Rumor of a Promising Trainer',
     title: 'Treinadores: Rotas 32–33, Ruins of Alph & Union Cave',
     descriptionEn: 'Defeat every unmissable trainer in Route 32, Route 33, Ruins of Alph, and Union Cave',
@@ -1856,6 +1981,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-03',
     raOrder: 232,
+    raAchievementId: 633570,
     raTitleEn: 'A Champion in the Making',
     title: 'Treinadores: Rotas 34–35 & Goldenrod Tunnel',
     descriptionEn: 'Defeat every unmissable trainer in Route 34, Route 35, and the Goldenrod Tunnel',
@@ -1870,6 +1996,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-04',
     raOrder: 233,
+    raAchievementId: 633571,
     raTitleEn: 'Will Accept Any Challenge',
     title: 'Treinadores: National Park, Rotas 36–37 & Burned Tower',
     descriptionEn: 'Defeat every unmissable trainer in National Park, Route 36, Route 37, and the Burned Tower',
@@ -1884,6 +2011,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-05',
     raOrder: 234,
+    raAchievementId: 633572,
     raTitleEn: 'Spreading Your Name',
     title: 'Treinadores: Rotas 38–39, Olivine & Lighthouse',
     descriptionEn: 'Defeat every unmissable trainer in Route 38, Route 39, Olivine City, and Glitter Lighthouse',
@@ -1898,6 +2026,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-06',
     raOrder: 235,
+    raAchievementId: 633573,
     raTitleEn: 'All the Way to the West',
     title: 'Treinadores: Rotas 40, 41 & 47',
     descriptionEn: 'Defeat every unmissable trainer in Route 40, Route 41, and Route 47',
@@ -1912,6 +2041,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-07',
     raOrder: 236,
+    raAchievementId: 633574,
     raTitleEn: 'All the Way to the North',
     title: 'Treinadores: Rotas 42–43, Mt. Mortar & Lake of Rage',
     descriptionEn: 'Defeat every unmissable trainer in Route 42, Route 43, Mt. Mortar, and the Lake of Rage',
@@ -1926,6 +2056,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-08',
     raOrder: 237,
+    raAchievementId: 633575,
     raTitleEn: 'All the Way to the East',
     title: 'Treinadores: Dragon’s Den & Rotas 44–46',
     descriptionEn: "Defeat every unmissable trainer in Dragon's Den, Route 44, Route 45, and Route 46",
@@ -1940,6 +2071,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-09',
     raOrder: 238,
+    raAchievementId: 633576,
     raTitleEn: 'Going National',
     title: 'Treinadores: Rotas 27 & 26',
     descriptionEn: 'Defeat every unmissable trainer in Route 27 and Route 26',
@@ -1954,6 +2086,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-10',
     raOrder: 239,
+    raAchievementId: 633577,
     raTitleEn: 'On Land and on the Sea',
     title: 'Treinadores: S.S. Aqua',
     descriptionEn: 'Defeat every unmissable trainer on the S.S. Aqua',
@@ -1968,6 +2101,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-11',
     raOrder: 240,
+    raAchievementId: 633578,
     raTitleEn: 'The Rumor Spreads in Kanto',
     title: 'Treinadores: Rotas 6, 11 & 12',
     descriptionEn: 'Defeat every unmissable trainer in Route 6, Route 11, and Route 12',
@@ -1982,6 +2116,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-12',
     raOrder: 241,
+    raAchievementId: 633579,
     raTitleEn: 'To the Northeast',
     title: 'Treinadores: Rotas 8, 9 & 10',
     descriptionEn: 'Defeat every unmissable trainer in Route 8, Route 9, and Route 10',
@@ -1996,6 +2131,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-13',
     raOrder: 242,
+    raAchievementId: 633580,
     raTitleEn: 'Northern Kanto Conquest',
     title: 'Treinadores: Rotas 24, 25, 3 & 4',
     descriptionEn: 'Defeat every unmissable trainer in Route 24, Route 25, Route 3, and Route 4',
@@ -2010,6 +2146,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-14',
     raOrder: 243,
+    raAchievementId: 633581,
     raTitleEn: 'And Down the Pump Tracks',
     title: 'Treinadores: Rotas 17 & 18',
     descriptionEn: 'Defeat every unmissable trainer in Route 17, and Route 18',
@@ -2024,6 +2161,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-15',
     raOrder: 244,
+    raAchievementId: 633582,
     raTitleEn: 'To the Southeast',
     title: 'Treinadores: Rotas 13, 14 & 15',
     descriptionEn: 'Defeat every unmissable trainer in Route 13, Route 14, Route 15',
@@ -2038,6 +2176,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-16',
     raOrder: 245,
+    raAchievementId: 633583,
     raTitleEn: 'Around the Hometown of the Past Legend',
     title: 'Treinadores: Rotas 1, 2 & Viridian Forest',
     descriptionEn: 'Defeat every unmissable trainer in Route 1, Route 2, and Viridian Forest',
@@ -2052,6 +2191,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainers-17',
     raOrder: 246,
+    raAchievementId: 633584,
     raTitleEn: 'And to Every Single Island!',
     title: 'Treinadores: Rotas 19–21 & Seafoam Islands',
     descriptionEn: 'Defeat every unmissable trainer in Route 19, Route 20, Route 21, and the Seafoam Islands',
@@ -2066,6 +2206,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trainer-house-cal',
     raOrder: 250,
+    raAchievementId: 637005,
     raTitleEn: 'Taming Torrents, Flames, and Outgrowths in One Fell Swoop',
     title: 'Trainer House: Ace Trainer Cal',
     descriptionEn: 'Defeat Ace Trainer Cal at the Trainer House',
@@ -2080,6 +2221,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-rematch-sunday',
     raOrder: 251,
+    raAchievementId: 636998,
     raTitleEn: 'Training on the Weekend',
     title: 'Revanches de Domingo (Pokégear)',
     descriptionEn: "Defeat every rematchable trainer's final team who are present on Sunday",
@@ -2094,6 +2236,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-rematch-monday',
     raOrder: 252,
+    raAchievementId: 636999,
     raTitleEn: 'Funday Monday',
     title: 'Revanches de Segunda-feira (Pokégear)',
     descriptionEn: "Defeat every rematchable trainer's final team who are present on Monday",
@@ -2108,6 +2251,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-rematch-tuesday',
     raOrder: 253,
+    raAchievementId: 637000,
     raTitleEn: 'Title Tuesday',
     title: 'Revanches de Terça-feira (Pokégear)',
     descriptionEn: "Defeat every rematchable trainer's final team who are present on Tuesday",
@@ -2122,6 +2266,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-rematch-wednesday',
     raOrder: 254,
+    raAchievementId: 637001,
     raTitleEn: 'Midweek Travels',
     title: 'Revanches de Quarta-feira (Pokégear)',
     descriptionEn: "Defeat every rematchable trainer's final team who are present on Wednesday",
@@ -2136,6 +2281,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-rematch-thursday',
     raOrder: 255,
+    raAchievementId: 637002,
     raTitleEn: 'Six Magikarps and Still No Dragons',
     title: 'Revanches de Quinta-feira (Pokégear)',
     descriptionEn: "Defeat every rematchable trainer's final team who are present on Thursday",
@@ -2150,6 +2296,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-rematch-friday',
     raOrder: 256,
+    raAchievementId: 637003,
     raTitleEn: 'Gotta Get Down on Friday',
     title: 'Revanches de Sexta-feira (Pokégear)',
     descriptionEn: "Defeat every rematchable trainer's final team who are present on Friday",
@@ -2164,6 +2311,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-rematch-saturday',
     raOrder: 257,
+    raAchievementId: 637004,
     raTitleEn: 'Saturday Night Live',
     title: 'Revanches de Sábado (Pokégear)',
     descriptionEn: "Defeat every rematchable trainer's final team who are present on Saturday",
@@ -2178,6 +2326,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-fashion-case',
     raOrder: 271,
+    raAchievementId: 648478,
     raTitleEn: 'Ready for All Occasions',
     title: 'Fashion Case Completo (Acessórios e Fundos)',
     descriptionEn: 'Obtain at least one of every accessory and backdrop for the Fashion Case',
@@ -2192,6 +2341,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-seals-77',
     raOrder: 272,
+    raAchievementId: 637186,
     raTitleEn: 'Endless Customization',
     title: 'Customização Infinita (77 Selos)',
     descriptionEn: 'Collect all 77 obtainable Seals in the Seal Case at once',
@@ -2206,6 +2356,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-berries-43',
     raOrder: 273,
+    raAchievementId: 648477,
     raTitleEn: 'Each and Every Flavour At Your Fingertips',
     title: 'Todas as 43 Berries no Berry Pocket',
     descriptionEn: 'Collect all 43 available regular Berries in the Berry Pocket at once',
@@ -2220,6 +2371,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-bugsy',
     raOrder: 281,
+    raAchievementId: 637007,
     raTitleEn: 'Meet the Leaders: the Great Outdoors',
     title: 'Foto com Bugsy (National Park)',
     descriptionEn: 'Take a photo with Bugsy at the National Park on Friday',
@@ -2234,6 +2386,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-daycare',
     raOrder: 282,
+    raAchievementId: 637008,
     raTitleEn: 'Day Off',
     title: 'Foto com o Senhor da Day-Care (Rota 34)',
     descriptionEn: 'Take a photo with the Day-Care Man on Route 34 on Wednesday or Thursday',
@@ -2248,6 +2401,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-elder',
     raOrder: 283,
+    raAchievementId: 637009,
     raTitleEn: 'Meeting the Elder in his Favored Terrain',
     title: 'Foto com o Ancião (Dragon’s Den)',
     descriptionEn: "Take a photo with the Dragon Master in the Dragon's Den Shrine on Monday or Thursday",
@@ -2262,6 +2416,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-falkner',
     raOrder: 284,
+    raAchievementId: 637010,
     raTitleEn: 'Meet the Leaders: Grocery Edition',
     title: 'Foto com Falkner (Celadon Dept. Store)',
     descriptionEn: 'Take a photo with Falkner in the Celadon Department Store on Wednesday',
@@ -2276,6 +2431,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-whitney',
     raOrder: 285,
+    raAchievementId: 637011,
     raTitleEn: 'Meet the Leaders: Just Shopping',
     title: 'Foto com Whitney (Goldenrod Dept. Store)',
     descriptionEn: 'Take a photo with Whitney in the Goldenrod Department Store',
@@ -2290,6 +2446,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-morty',
     raOrder: 286,
+    raAchievementId: 637012,
     raTitleEn: 'Meet the Leaders: the Tower Trail',
     title: 'Foto com Morty (Bellchime Trail)',
     descriptionEn: 'Take a photo with Morty on Bellchime Trail on Friday',
@@ -2304,6 +2461,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-pryce',
     raOrder: 287,
+    raAchievementId: 637013,
     raTitleEn: 'Meet the Leaders: Home',
     title: 'Foto com Pryce (Mahogany Gym)',
     descriptionEn: 'Take a photo with Pryce at Mahogany Gym',
@@ -2318,6 +2476,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-janine',
     raOrder: 288,
+    raAchievementId: 637014,
     raTitleEn: 'Meet the Leaders: Visiting Her Dad',
     title: 'Foto com Janine (Reception Gate)',
     descriptionEn: 'Take a photo with Janine at the Pokémon League Reception Gate',
@@ -2332,6 +2491,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-surge',
     raOrder: 289,
+    raAchievementId: 637015,
     raTitleEn: 'Meet the Leaders: A Long Way from Home',
     title: 'Foto com Lt. Surge (Rota 39)',
     descriptionEn: 'Take a photo with Lt. Surge on Route 39 on Friday or Saturday',
@@ -2346,6 +2506,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-erika',
     raOrder: 290,
+    raAchievementId: 637016,
     raTitleEn: 'Meet the Leaders: Pit Stop at the Local Shopping Center',
     title: 'Foto com Erika (Celadon City)',
     descriptionEn: 'Take a photo with Erika in Celadon City on Monday',
@@ -2360,6 +2521,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-clair',
     raOrder: 291,
+    raAchievementId: 637017,
     raTitleEn: "Meet the Leaders: Clair's Regular Trip",
     title: 'Foto com Clair (Dragon’s Den)',
     descriptionEn: "Take a photo with Clair in the Dragon's Den",
@@ -2374,6 +2536,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-misty',
     raOrder: 292,
+    raAchievementId: 637018,
     raTitleEn: 'Meet the Leaders: On the Way to the Cottage',
     title: 'Foto com Misty (Rota 25)',
     descriptionEn: 'Take a photo with Misty on Route 25',
@@ -2388,6 +2551,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-blaine',
     raOrder: 293,
+    raAchievementId: 637019,
     raTitleEn: 'Meet the Leaders: Island Chilling',
     title: 'Foto com Blaine (Cinnabar Island)',
     descriptionEn: 'Take a photo with Blaine on Cinnabar Island on Thursday',
@@ -2402,6 +2566,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-brock',
     raOrder: 294,
+    raAchievementId: 637020,
     raTitleEn: 'Meet the Leaders: Underground Fun',
     title: 'Foto com Brock (Diglett’s Cave)',
     descriptionEn: "Take a photo with Brock in Diglett's Cave",
@@ -2416,6 +2581,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-sabrina',
     raOrder: 295,
+    raAchievementId: 637021,
     raTitleEn: 'Meet the Leaders: On a Trip',
     title: 'Foto com Sabrina (Olivine Harbor)',
     descriptionEn: 'Take a photo with Sabrina at Olivine Harbor on Monday',
@@ -2430,6 +2596,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-jasmine',
     raOrder: 296,
+    raAchievementId: 637022,
     raTitleEn: 'Meet the Leaders: Around a Cup',
     title: 'Foto com Jasmine (Olivine Café)',
     descriptionEn: 'Take a photo with Jasmine at Olivine Cafe',
@@ -2444,6 +2611,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-chuck',
     raOrder: 297,
+    raAchievementId: 637023,
     raTitleEn: 'Meet the Leaders: Waterfall Training',
     title: 'Foto com Chuck (Rota 47)',
     descriptionEn: 'Take a photo with Chuck on Route 47 on Sunday',
@@ -2458,6 +2626,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-blue',
     raOrder: 298,
+    raAchievementId: 637024,
     raTitleEn: 'Meet the Leaders: Probably Looking for MissingNo',
     title: 'Foto com Blue (Cinnabar Island)',
     descriptionEn: 'Take a photo with Blue on Cinnabar Island on Friday',
@@ -2472,6 +2641,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-photo-undercover',
     raOrder: 300,
+    raAchievementId: 637026,
     raTitleEn: 'Undercover',
     title: 'Disfarçado (Foto de Equipe Rocket)',
     descriptionEn: 'Take a photo in Goldenrod Tunnel while dressed in a Team Rocket uniform',
@@ -2486,6 +2656,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-mom-package',
     raOrder: 301,
+    raAchievementId: 648880,
     raTitleEn: 'Mom Knows Best',
     title: 'Mamãe Sabe Tudo (Focus Sash)',
     descriptionEn: 'Obtain a Focus Sash as a gift from your Mother',
@@ -2500,6 +2671,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-bug-contest-win',
     raOrder: 310,
+    raAchievementId: 638389,
     raTitleEn: "And That's Number One!",
     title: 'Campeão do Bug-Catching Contest',
     descriptionEn: 'Win the Bug Catching Contest at the National Park',
@@ -2514,6 +2686,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-bug-contest-350',
     raOrder: 311,
+    raAchievementId: 638390,
     raTitleEn: 'Only the Best',
     title: '350+ Pontos no Bug-Catching Contest',
     descriptionEn: 'Catch a Pokémon in the Bug Catching Contest worth at least 350 points',
@@ -2528,6 +2701,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-everstone-elm',
     raOrder: 340,
+    raAchievementId: 623749,
     raTitleEn: 'Arrested Development',
     title: 'Everstone do Prof. Elm (Togepi)',
     descriptionEn: 'Receive an Everstone from Professor Elm after showing him the hatched Togepi',
@@ -2542,6 +2716,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-kenya-hp-up',
     raOrder: 341,
+    raAchievementId: 638391,
     raTitleEn: "Here's to a Job Well Done",
     title: 'Correio Entregue: Kenya (HP Up)',
     descriptionEn: 'Receive an HP Up from Gate Keeper Randy near Goldenrod City after delivering Kenya the Spearow to Route 31',
@@ -2556,6 +2731,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-bill-eevee',
     raOrder: 342,
+    raAchievementId: 623750,
     raTitleEn: 'Young and Still Able to Become Anything',
     title: 'Eevee de Presente (Bill em Goldenrod)',
     descriptionEn: 'Receive an Eevee from Bill at his house in Goldenrod City',
@@ -2570,6 +2746,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-shuckie-gift',
     raOrder: 344,
+    raAchievementId: 638392,
     raTitleEn: 'The Hardest Rock Around',
     title: 'Shuckie de Presente (Cianwood)',
     descriptionEn: 'Receive Shuckie the Shuckle as a gift from a trainer in Cianwood City',
@@ -2584,6 +2761,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-tyrogue-gift',
     raOrder: 345,
+    raAchievementId: 623751,
     raTitleEn: 'Martial Initiate',
     title: 'Tyrogue do Karate King (Mt. Mortar)',
     descriptionEn: 'Receive a Tyrogue from the Karate King in Mt. Mortar',
@@ -2598,6 +2776,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-dragons-den',
     raOrder: 346,
+    raAchievementId: 648046,
     raTitleEn: 'Legends Start Small',
     title: 'Dratini com ExtremeSpeed (Dragon’s Den)',
     descriptionEn: "Receive a Dratini from the elders in the Dragon's Den",
@@ -2612,6 +2791,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-starter-kanto',
     raOrder: 348,
+    raAchievementId: 648044,
     raTitleEn: 'Kanto Square One',
     title: 'Inicial de Kanto (Prof. Oak)',
     descriptionEn: 'Obtain a Bulbasaur, Charmander, or Squirtle from Professor Oak after defeating Red',
@@ -2626,6 +2806,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-starter-hoenn',
     raOrder: 349,
+    raAchievementId: 636239,
     raTitleEn: 'Hoenn Square One',
     title: 'Inicial de Hoenn (Steven na Silph Co.)',
     descriptionEn: 'Obtain a Treecko, Torchic, or Mudkip from Steven in Silph Co. after defeating Red',
@@ -2640,6 +2821,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trade-01',
     raOrder: 360,
+    raAchievementId: 623722,
     raTitleEn: 'Trading Up in Weight',
     title: 'Troca: Bellsprout por Onix (Violet City)',
     descriptionEn: 'Trade a Bellsprout for an Onix in Violet City',
@@ -2654,6 +2836,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trade-02',
     raOrder: 361,
+    raAchievementId: 623723,
     raTitleEn: 'Brains for Brawns',
     title: 'Troca: Drowzee por Machop (Goldenrod)',
     descriptionEn: 'Trade a Drowzee for a Machop in the Goldenrod Department Store',
@@ -2668,6 +2851,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trade-03',
     raOrder: 362,
+    raAchievementId: 623724,
     raTitleEn: 'Shocking Trade',
     title: 'Troca: Krabby por Voltorb (Olivine City)',
     descriptionEn: 'Trade a Krabby for a Voltorb in Olivine City',
@@ -2682,6 +2866,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trade-04',
     raOrder: 363,
+    raAchievementId: 623725,
     raTitleEn: 'Scammed',
     title: 'Troca: Dragonair por Dodrio (Blackthorn)',
     descriptionEn: 'Trade a female Dragonair for a Dodrio in Blackthorn City',
@@ -2696,6 +2881,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trade-05',
     raOrder: 364,
+    raAchievementId: 623726,
     raTitleEn: 'Letting You Go So You Can Grow, Pal',
     title: 'Troca: Haunter por Xatu (Pewter City)',
     descriptionEn: 'Trade a Haunter for a Xatu in Pewter City',
@@ -2710,6 +2896,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trade-06',
     raOrder: 365,
+    raAchievementId: 623727,
     raTitleEn: 'From Raw Dirt to Refined Metal',
     title: 'Troca: Dugtrio por Magneton (Power Plant)',
     descriptionEn: 'Trade a Dugtrio for a Magneton in the Power Plant on Route 10',
@@ -2724,6 +2911,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trade-07',
     raOrder: 366,
+    raAchievementId: 623728,
     raTitleEn: 'Pikaswap',
     title: 'Troca: Pikachu por Pikachu do Lt. Surge',
     descriptionEn: 'Trade a Pikachu for a Pikachu to Lt. Surge in the Saffron City Magnet Train Station',
@@ -2738,6 +2926,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trade-08',
     raOrder: 367,
+    raAchievementId: 623729,
     raTitleEn: 'With Some Silph Co. Stocks, Please',
     title: 'Troca: Forretress por Beldum do Steven',
     descriptionEn: 'Trade a Forretress for a Beldum to Steven in the lobby of Silph Co.',
@@ -2752,6 +2941,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trade-09',
     raOrder: 368,
+    raAchievementId: 623730,
     raTitleEn: 'Rock Collectors Sharing',
     title: 'Troca: Bonsly por Rhyhorn do Brock',
     descriptionEn: "Trade a Bonsly for a Rhyhorn to Brock in Diglett's Cave on Saturday",
@@ -2766,6 +2956,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trade-10',
     raOrder: 369,
+    raAchievementId: 623731,
     raTitleEn: "Don't Mind If I Do!",
     title: 'Troca: Qualquer Pokémon por Steelix da Jasmine',
     descriptionEn: 'Trade any Pokémon for a Steelix to Jasmine in her gym',
@@ -2780,6 +2971,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-shiny-leaf-1',
     raOrder: 400,
+    raAchievementId: 637866,
     raTitleEn: 'Look What I Found!',
     title: 'Primeira Shiny Leaf',
     descriptionEn: 'Show Lyra or Ethan a Pokemon who has found a Shiny Leaf',
@@ -2794,6 +2986,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-shiny-leaf-5',
     raOrder: 401,
+    raAchievementId: 637865,
     raTitleEn: 'Explored the World, On Foot',
     title: 'Coroa de Folhas (5 Shiny Leaves)',
     descriptionEn: 'Have a Leaf Crown made by Lyra or Ethan after collecting 5 Shiny Leaves on a Pokémon',
@@ -2808,6 +3001,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-farfetchd-stick',
     raOrder: 402,
+    raAchievementId: 648997,
     raTitleEn: 'Taking a Leek',
     title: 'Alho-Poró (Stick do Farfetch’d)',
     descriptionEn: "Catch a Farfetch'd holding a Stick, or steal it",
@@ -2822,6 +3016,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-unown-puzzles',
     raOrder: 410,
+    raAchievementId: 647321,
     raTitleEn: 'Ancient Enigma',
     title: 'Enigmas das Ruins of Alph (8 Quebra-Cabeças)',
     descriptionEn: 'Solve all eight puzzles of the Ruins of Alph',
@@ -2836,6 +3031,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-unown-report',
     raOrder: 411,
+    raAchievementId: 647466,
     raTitleEn: 'Archeologist Extraordinaire',
     title: 'Unown Report Completo (28 Formas)',
     descriptionEn: 'Complete every page of the Unown Report',
@@ -2850,6 +3046,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-shard-berries',
     raOrder: 420,
+    raAchievementId: 648017,
     raTitleEn: 'Midbattle Snacks',
     title: 'Lanches de Batalha (Troca de Shard)',
     descriptionEn: 'Receive three berries in exchange for a colored shard from the Juggler in Violet City',
@@ -2864,6 +3061,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-kurt-apricorn',
     raOrder: 421,
+    raAchievementId: 648031,
     raTitleEn: 'Nature and Technology',
     title: 'Pokébola Artesanal do Kurt',
     descriptionEn: 'Receive a Pokeball made from Apricorns from Kurt in Azalea Town',
@@ -2878,6 +3076,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-lottery',
     raOrder: 444,
+    raAchievementId: 648010,
     raTitleEn: 'Winner Winner Chicken Dinner',
     title: 'Prêmio na Loteria (Radio Tower)',
     descriptionEn: 'Win a prize at the Lottery Corner in the Goldenrod Radio Tower',
@@ -2892,6 +3091,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-bills-grandfather',
     raOrder: 447,
+    raAchievementId: 648184,
     raTitleEn: 'Big Thanks Old Man',
     title: 'Desejos do Avô de Bill (5 Itens)',
     descriptionEn: "Obtain all 5 items from Bill's Grandfather on Route 25 after showing him specific Pokémon",
@@ -2906,6 +3106,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-goldenrod-herb',
     raOrder: 448,
+    raAchievementId: 646972,
     raTitleEn: 'Weekend Dealings',
     title: 'Compra na Herb Shop (Fim de Semana)',
     descriptionEn: 'Make a purchase at the Herb Shop in the Goldenrod Tunnel on Saturday or Sunday',
@@ -2920,6 +3121,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-bargain-shop',
     raOrder: 449,
+    raAchievementId: 646970,
     raTitleEn: "Won't Be There Tomorrow, Buy Now!",
     title: 'Liquidação da Bargain Shop (Segunda de Manhã)',
     descriptionEn: 'Purchase every item from the Bargain Shop in the Goldenrod Tunnel on Monday morning',
@@ -2934,6 +3136,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-haircut',
     raOrder: 450,
+    raAchievementId: 637028,
     raTitleEn: 'Fresh Look',
     title: 'Visual Novo (Haircut Brothers)',
     descriptionEn: 'Have one of the Haircut Brothers give your Pokémon a haircut in the Goldenrod Tunnel',
@@ -2948,6 +3151,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-magikarp-guru',
     raOrder: 452,
+    raAchievementId: 637864,
     raTitleEn: 'What a Catch!',
     title: 'Magikarp Gigante (Lake of Rage)',
     descriptionEn: 'Obtain an Ether after showing the Fishing Guru a large Magikarp at the Lake of Rage',
@@ -2962,6 +3166,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-daisy-grooming',
     raOrder: 453,
+    raAchievementId: 637027,
     raTitleEn: 'After School Makeover',
     title: 'Massagem da Daisy (Pallet Town 15h)',
     descriptionEn: "Have Daisy groom one of your Pokémon at the Rival's house in Pallet Town between 3:00-3:59PM",
@@ -2976,6 +3181,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-buena-number',
     raOrder: 457,
+    raAchievementId: 648183,
     raTitleEn: 'Friends with the Radio Crew',
     title: 'Número da Buena (30 Pontos no Rádio)',
     descriptionEn: "Obtain Buena's Pokegear number after earning 30 points from her radio show",
@@ -2990,6 +3196,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-trendy-phrases',
     raOrder: 458,
+    raAchievementId: 637037,
     raTitleEn: 'You Fight like a Dairy Farmer',
     title: 'Todas as Frases da Moda (Rota 16)',
     descriptionEn: 'Learn all the trendy phrases from the old man on Route 16',
@@ -3004,6 +3211,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-scratch-off',
     raOrder: 459,
+    raAchievementId: 648013,
     raTitleEn: 'Perfect Match',
     title: 'Raspadinha Premiada (Battle Frontier)',
     descriptionEn: 'Win a prize by matching three of the same Pokémon on a Scratch-Off Card at the Battle Frontier',
@@ -3018,6 +3226,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-gb-sounds',
     raOrder: 460,
+    raAchievementId: 637029,
     raTitleEn: 'Knocking on the Fourth Wall',
     title: 'GB Sounds (Trilha Clássica 8-bit)',
     descriptionEn: "Obtain GB Sounds from a Game Freak's Sound Designer in Celadon City",
@@ -3032,6 +3241,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-lucky-punch',
     raOrder: 461,
+    raAchievementId: 623752,
     raTitleEn: 'Fortune Strikes Again and Again',
     title: 'Lucky Punch (Mostre Chansey na Rota 14)',
     descriptionEn: 'Obtain Lucky Punch from showing a lady on Route 14 a Chansey',
@@ -3046,6 +3256,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-snorlax-wake',
     raOrder: 462,
+    raAchievementId: 648042,
     raTitleEn: 'Bothering the Local Wild Life Just Trying to Sleep',
     title: 'Despertar do Snorlax (Rota 11)',
     descriptionEn: 'Wake up the Snorlax on Route 11',
@@ -3060,6 +3271,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-effort-ribbon',
     raOrder: 463,
+    raAchievementId: 638394,
     raTitleEn: 'No Pain No Gain',
     title: 'Effort Ribbon (Blackthorn City)',
     descriptionEn: 'Obtain an Effort Ribbon from a woman in Blackthorn City',
@@ -3074,6 +3286,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-hm06-rock-smash',
     raOrder: 479,
+    raAchievementId: 651803,
     raTitleEn: 'Smashing Discovery',
     title: 'HM06 Rock Smash (Rota 36)',
     descriptionEn: 'Obtain HM06 Rock Smash from a man on Route 36',
@@ -3088,6 +3301,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-tm27-return',
     raOrder: 480,
+    raAchievementId: 636812,
     raTitleEn: 'Return of the Technical Machines',
     title: 'TM27 Return (Goldenrod Dept. Store)',
     descriptionEn: 'Obtain TM27 Return from showing a lady in Goldenrod Department Store a high friendship Pokémon on Sunday',
@@ -3102,6 +3316,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-tm05-roar',
     raOrder: 481,
+    raAchievementId: 623732,
     raTitleEn: 'Scary Roar',
     title: 'TM05 Roar (Rota 32)',
     descriptionEn: 'Obtain TM05 Roar from a man on Route 32',
@@ -3116,6 +3331,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-tm10-hidden-power',
     raOrder: 482,
+    raAchievementId: 623733,
     raTitleEn: 'What Type Will It Be?',
     title: 'TM10 Hidden Power (Lake of Rage)',
     descriptionEn: 'Obtain TM10 Hidden Power from a man at the Lake of Rage',
@@ -3130,6 +3346,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-tm11-sunny-day',
     raOrder: 483,
+    raAchievementId: 623734,
     raTitleEn: 'Sunny Weather',
     title: 'TM11 Sunny Day (Radio Tower)',
     descriptionEn: 'Obtain TM11 Sunny Day from a woman at Goldenrod Radio Tower after defeating Team Rocket',
@@ -3144,6 +3361,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-tm37-sandstorm',
     raOrder: 484,
+    raAchievementId: 623735,
     raTitleEn: 'Bring the Desert Anywhere',
     title: 'TM37 Sandstorm (Rota 27)',
     descriptionEn: 'Obtain TM37 Sandstorm from a woman on Route 27',
@@ -3158,6 +3376,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-tm36-sludge-bomb',
     raOrder: 485,
+    raAchievementId: 623736,
     raTitleEn: 'Technical Gunk',
     title: 'TM36 Sludge Bomb (Rota 43)',
     descriptionEn: 'Obtain TM36 Sludge Bomb from a guard on Route 43 after clearing Team Rocket HQ',
@@ -3172,6 +3391,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-tm47-steel-wing',
     raOrder: 486,
+    raAchievementId: 623737,
     raTitleEn: 'Metallic Slash',
     title: 'TM47 Steel Wing (Rota 28)',
     descriptionEn: 'Obtain TM47 Steel Wing from a celebrity on Route 28',
@@ -3186,6 +3406,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-tm64-explosion',
     raOrder: 487,
+    raAchievementId: 636815,
     raTitleEn: 'And Boom Goes the Pokémon',
     title: 'TM64 Explosion (RageCandyBar)',
     descriptionEn: 'Obtain TM64 Explosion from a man in the Underground Path between Route 5 and 6 in exchange for a Ragecandybar',
@@ -3200,6 +3421,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-hgss-ach-moomoo-milk',
     raOrder: 488,
+    raAchievementId: 623738,
     raTitleEn: 'All Natural',
     title: 'TM83 Natural Gift (Moomoo Farm)',
     descriptionEn: "Obtain TM83 Natural Gift from the Moomoo Farm's owner's wife after healing Moomoo",
@@ -3214,6 +3436,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-tm85-dream-eater',
     raOrder: 489,
+    raAchievementId: 623739,
     raTitleEn: 'Sleep Tight',
     title: 'TM85 Dream Eater (Viridian City)',
     descriptionEn: 'Obtain TM85 Dream Eater from a man in Viridian City',
@@ -3228,6 +3451,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-dowsing-mchn',
     raOrder: 490,
+    raAchievementId: 623740,
     raTitleEn: 'Goodie Detector',
     title: 'Detector de Itens (Dowsing MCHN)',
     descriptionEn: 'Obtain the Dowsing MCHN in Ecruteak City',
@@ -3242,6 +3466,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-exp-share',
     raOrder: 491,
+    raAchievementId: 646993,
     raTitleEn: 'The Wise Pokémon Learns from the Mistakes of Others',
     title: 'Exp. Share (Red Scale ao Mr. Pokémon)',
     descriptionEn: 'Obtain an Exp. Share from Mr. Pokémon in exchange for the Red Scale',
@@ -3256,6 +3481,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-bicycle',
     raOrder: 492,
+    raAchievementId: 636240,
     raTitleEn: 'Speed on Wheels',
     title: 'Bicicleta (Goldenrod City)',
     descriptionEn: 'Obtain a Bicycle in Goldenrod City',
@@ -3270,6 +3496,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-magnet-pass',
     raOrder: 493,
+    raAchievementId: 646994,
     raTitleEn: 'Right on Tracks',
     title: 'Passe do Magnet Train (Saffron City)',
     descriptionEn: 'Obtain a Pass to board the Magnet Train in Saffron City',
@@ -3284,6 +3511,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-fishing-rods',
     raOrder: 494,
+    raAchievementId: 636922,
     raTitleEn: 'Ocean Sampler',
     title: 'Todas as 3 Varas de Pesca',
     descriptionEn: 'Obtain all 3 fishing rods',
@@ -3298,6 +3526,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-lapras-friday',
     raOrder: 495,
+    raAchievementId: 648041,
     raTitleEn: 'A Rare Sight',
     title: 'Aparição Rara: Lapras (Sexta-feira)',
     descriptionEn: 'Encounter a Lapras in Union Cave on Friday',
@@ -3312,6 +3541,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-clefairy-moon',
     raOrder: 496,
+    raAchievementId: 646971,
     raTitleEn: 'Blessings from the Moon',
     title: 'Dança das Clefairy (Mt. Moon)',
     descriptionEn: 'Witness the Clefairy dance at Mt. Moon on Monday night or Tuesday morning',
@@ -3326,6 +3556,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-double-dragon',
     raOrder: 497,
+    raAchievementId: 647011,
     raTitleEn: 'Taking Down a Pair of Legends',
     title: 'Batalha em Dupla: Clair & Lance (Dragon’s Den)',
     descriptionEn: "Defeat Clair and Lance in a double battle at the Dragon's Den",
@@ -3340,6 +3571,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-week-siblings',
     raOrder: 505,
+    raAchievementId: 637006,
     raTitleEn: 'Right Place, Right Time',
     title: 'Irmãos dos Dias da Semana (Todos os 7 Itens)',
     descriptionEn: 'Obtain every item from the Week Siblings',
@@ -3354,6 +3586,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-rival-indigo-rematch',
     raOrder: 506,
+    raAchievementId: 648187,
     raTitleEn: 'Rematch at the Summit',
     title: 'Revanche com o Rival (Indigo Plateau)',
     descriptionEn: 'Defeat your rival at the Indigo Plateau on Monday or Wednesday',
@@ -3368,6 +3601,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-diamond-dust',
     raOrder: 507,
+    raAchievementId: 647013,
     raTitleEn: 'No Hail Tonight',
     title: 'Diamond Dust no Mt. Silver',
     descriptionEn: 'Witness Diamond Dust on Mt. Silver on a special day',
@@ -3382,6 +3616,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-pay-day-bank',
     raOrder: 510,
+    raAchievementId: 637863,
     raTitleEn: 'Making Bank',
     title: 'Dobro de Lucro (Pay Day + Amulet Coin)',
     descriptionEn: 'Have your Pay Day earnings doubled with an Amulet Coin or Luck Incense',
@@ -3396,6 +3631,7 @@ export const SOULSILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'ss-ach-voltorb-flip-5',
     raOrder: 520,
+    raAchievementId: 638709,
     raTitleEn: 'Brotlov',
     title: 'Mestre do Voltorb Flip (Nível 5)',
     descriptionEn: 'Complete level 5 in Voltorb Flip',

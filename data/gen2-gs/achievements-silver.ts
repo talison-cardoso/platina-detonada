@@ -4,6 +4,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-rival',
     raOrder: 1,
+    raAchievementId: 5113,
     raTitleEn: 'Be Nice',
     title: 'Nomeie seu Rival',
     descriptionEn: 'Give your new rival a name.',
@@ -17,6 +18,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-falkner',
     raOrder: 2,
+    raAchievementId: 5097,
     raTitleEn: 'Flying Monk',
     title: 'Insígnia Zephyr (Falkner)',
     descriptionEn: 'Defeat Falkner and gain the Zephyr Badge.',
@@ -30,6 +32,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-falkner-cap',
     raOrder: 3,
+    raAchievementId: 163143,
     raTitleEn: 'It Is a Bird, It Is a Plane!',
     title: 'Falkner no Set Mode (≤ Nv. 9)',
     descriptionEn: 'Defeat Falkner and gain the Zephyr Badge. [Set Mode, <= Lv.9]',
@@ -44,6 +47,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-falkner-mono',
     raOrder: 4,
+    raAchievementId: 163144,
     raTitleEn: 'True Flying Type Master',
     title: 'Mestre Voador: Falkner (≤ Nv. 9)',
     descriptionEn: 'Defeat Falkner using only Flying type Pokemon [Set Mode, <= Lv.9]',
@@ -58,6 +62,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-slowpoke',
     raOrder: 5,
+    raAchievementId: 5118,
     raTitleEn: 'Rocket Slowpoke',
     title: 'Equipe Rocket em Slowpoke Well',
     descriptionEn: 'Defeat the newly formed Team Rocket in Slowpoke Well.',
@@ -71,6 +76,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-bugsy',
     raOrder: 6,
+    raAchievementId: 5098,
     raTitleEn: 'Bug Catcher',
     title: 'Insígnia Hive (Bugsy)',
     descriptionEn: 'Defeat Bugsy and gain the Hive Badge.',
@@ -84,6 +90,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-bugsy-cap',
     raOrder: 7,
+    raAchievementId: 163145,
     raTitleEn: 'Bug Kid Wonder',
     title: 'Bugsy no Set Mode (≤ Nv. 16)',
     descriptionEn: 'Defeat Bugsy and gain the Hive Badge. [Set Mode, <= Lv.16]',
@@ -98,6 +105,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-bugsy-mono',
     raOrder: 8,
+    raAchievementId: 163146,
     raTitleEn: 'Bug Type Master',
     title: 'Mestre Inseto: Bugsy (≤ Nv. 16)',
     descriptionEn: 'Defeat Bugsy using only Bug type Pokemon [Set Mode, <= Lv.16]',
@@ -112,6 +120,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-whitney',
     raOrder: 9,
+    raAchievementId: 5099,
     raTitleEn: 'Milk Maid',
     title: 'Insígnia Plain (Whitney)',
     descriptionEn: 'Defeat Whitney and gain the Plain Badge.',
@@ -125,6 +134,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-whitney-cap',
     raOrder: 10,
+    raAchievementId: 163147,
     raTitleEn: 'Make Joey Proud',
     title: 'Whitney no Set Mode (≤ Nv. 20)',
     descriptionEn: 'Defeat Whitney and gain the Plain Badge. [Set Mode, <= Lv.20]',
@@ -139,6 +149,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-whitney-mono',
     raOrder: 11,
+    raAchievementId: 163148,
     raTitleEn: 'Normal Type Master',
     title: 'Mestre Normal: Whitney (≤ Nv. 20)',
     descriptionEn: 'Defeat Whitney using only Normal type Pokemon [Set Mode, <= Lv.20]',
@@ -153,6 +164,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-morty',
     raOrder: 12,
+    raAchievementId: 5100,
     raTitleEn: 'Friendly Ghost',
     title: 'Insígnia Fog (Morty)',
     descriptionEn: 'Defeat Morty and gain the Fog Badge.',
@@ -166,6 +178,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-morty-cap',
     raOrder: 13,
+    raAchievementId: 163149,
     raTitleEn: 'Sight Unseen',
     title: 'Morty no Set Mode (≤ Nv. 25)',
     descriptionEn: 'Defeat Morty and gain the Fog Badge. [Set Mode, <= Lv.25]',
@@ -180,6 +193,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-morty-mono',
     raOrder: 14,
+    raAchievementId: 163150,
     raTitleEn: 'A Ghastly Encounter',
     title: 'Mestre Fantasma/Noturno: Morty (≤ Nv. 25)',
     descriptionEn: 'Defeat Morty using only Ghost/Dark type Pokemon [Set Mode, <= Lv.25]',
@@ -194,6 +208,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-chuck',
     raOrder: 15,
+    raAchievementId: 5101,
     raTitleEn: 'Karate Island',
     title: 'Insígnia Storm (Chuck)',
     descriptionEn: 'Defeat Chuck and gain the Storm Badge.',
@@ -207,6 +222,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-chuck-cap',
     raOrder: 16,
+    raAchievementId: 163153,
     raTitleEn: 'One Hit KO',
     title: 'Chuck no Set Mode (≤ Nv. 30)',
     descriptionEn: 'Defeat Chuck and gain the Storm Badge. [Set Mode, <= Lv.30]',
@@ -221,6 +237,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-chuck-mono',
     raOrder: 17,
+    raAchievementId: 163154,
     raTitleEn: 'Fighter Type Master',
     title: 'Mestre Lutador: Chuck (≤ Nv. 30)',
     descriptionEn: 'Defeat Chuck using only Fighting type Pokemon [Set Mode, <= Lv.30]',
@@ -235,6 +252,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-jasmine',
     raOrder: 18,
+    raAchievementId: 5102,
     raTitleEn: 'Iron Maiden',
     title: 'Insígnia Mineral (Jasmine)',
     descriptionEn: 'Defeat Jasmine and gain the Mineral Badge.',
@@ -248,6 +266,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-jasmine-cap',
     raOrder: 19,
+    raAchievementId: 163151,
     raTitleEn: 'Stronger Than Steel',
     title: 'Jasmine no Set Mode (≤ Nv. 35)',
     descriptionEn: 'Defeat Jasmine and gain the Mineral Badge. [Set Mode, <= Lv.35]',
@@ -262,6 +281,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-jasmine-mono',
     raOrder: 20,
+    raAchievementId: 163152,
     raTitleEn: 'Steel Type Master',
     title: 'Mestre Aço: Jasmine (≤ Nv. 35)',
     descriptionEn: 'Defeat Jasmine using only Steel type Pokemon [Set Mode, <= Lv.35]',
@@ -276,6 +296,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-rocket-mahogany',
     raOrder: 21,
+    raAchievementId: 5119,
     raTitleEn: 'Rocket Rage',
     title: 'Base Rocket em Mahogany',
     descriptionEn: 'Defeat Team Rocket in Mahagony Town.',
@@ -289,6 +310,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-pryce',
     raOrder: 22,
+    raAchievementId: 5103,
     raTitleEn: 'Old Man Winters',
     title: 'Insígnia Glacier (Pryce)',
     descriptionEn: 'Defeat Pryce and gain the Glacier Badge.',
@@ -302,6 +324,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-pryce-cap',
     raOrder: 23,
+    raAchievementId: 163155,
     raTitleEn: 'A Sub Zero Encounter',
     title: 'Pryce no Set Mode (≤ Nv. 31)',
     descriptionEn: 'Defeat Pryce and gain the Glacier Badge. [Set Mode, <= Lv.31]',
@@ -316,6 +339,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-pryce-mono',
     raOrder: 24,
+    raAchievementId: 163156,
     raTitleEn: 'Ice Type Master',
     title: 'Mestre Gelo: Pryce (≤ Nv. 31)',
     descriptionEn: 'Defeat Pryce using only Ice type Pokemon [Set Mode, <= Lv.31]',
@@ -330,6 +354,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-rocket-radio',
     raOrder: 25,
+    raAchievementId: 5498,
     raTitleEn: 'Rocket Radio',
     title: 'Libertação da Radio Tower',
     descriptionEn: 'Defeat Team Rocket in the Radio Tower.',
@@ -343,6 +368,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-clair',
     raOrder: 26,
+    raAchievementId: 5104,
     raTitleEn: 'Training Dragon',
     title: 'Insígnia Rising (Clair)',
     descriptionEn: 'Defeat Clair and gain the Rising Badge.',
@@ -356,6 +382,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-clair-cap',
     raOrder: 27,
+    raAchievementId: 163157,
     raTitleEn: 'Dungeons and Dragons',
     title: 'Clair no Set Mode (≤ Nv. 40)',
     descriptionEn: 'Defeat Clair the Blackthorn City Gym Leader [Set Mode, <= Lv.40]',
@@ -370,6 +397,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-clair-mono',
     raOrder: 28,
+    raAchievementId: 163158,
     raTitleEn: 'Dragon Type Master',
     title: 'Mestre Dragão: Clair (≤ Nv. 40)',
     descriptionEn: 'Defeat Clair using only Dragon type Pokemon [Set Mode, <= Lv.40]',
@@ -384,6 +412,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-beasts',
     raOrder: 29,
+    raAchievementId: 5114,
     raTitleEn: 'Runaway Trio',
     title: 'Trio Errante (Entei, Raikou e Suicune)',
     descriptionEn: 'Catch Entei, Suicune and Raikou.',
@@ -397,6 +426,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-hooh',
     raOrder: 30,
+    raAchievementId: 5116,
     raTitleEn: 'Sacred Ash',
     title: 'Guardião da Torre (Ho-Oh)',
     descriptionEn: 'Catch Ho-Oh.',
@@ -410,6 +440,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-unown',
     raOrder: 31,
+    raAchievementId: 5117,
     raTitleEn: 'All Unown',
     title: 'Todas as 26 Formas de Unown',
     descriptionEn: 'Catch all 26 types of Unown.',
@@ -423,6 +454,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-elite4',
     raOrder: 32,
+    raAchievementId: 5520,
     raTitleEn: 'Elite Five',
     title: 'Campeão de Johto (Liga Pokémon)',
     descriptionEn: 'Defeat the Elite Four and the Champion Lance for the first time.',
@@ -436,6 +468,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-five-chumps',
     raOrder: 33,
+    raAchievementId: 5521,
     raTitleEn: 'Five Chumps',
     title: 'Liga Pokémon em Solo (1 Pokémon)',
     descriptionEn: 'Defeat the Elite Four and the Champion with only one Pokemon in your party.',
@@ -450,6 +483,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-brock',
     raOrder: 34,
+    raAchievementId: 5105,
     raTitleEn: 'Rock Hard Defense',
     title: 'Insígnia Boulder (Brock)',
     descriptionEn: 'Defeat Brock and gain the Boulder Badge.',
@@ -463,6 +497,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-brock-cap',
     raOrder: 35,
+    raAchievementId: 163169,
     raTitleEn: 'I Am Gonna Teach You How to Be Successful in Love, Just Like Me!',
     title: 'Brock no Set Mode (≤ Nv. 44)',
     descriptionEn: 'Defeat Brock and gain the Boulder Badge. [Set Mode, <= Lv.44]',
@@ -477,6 +512,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-brock-mono',
     raOrder: 36,
+    raAchievementId: 163170,
     raTitleEn: 'Rock Type Master',
     title: 'Mestre Pedra: Brock (≤ Nv. 44)',
     descriptionEn: 'Defeat Brock using only Rock type Pokemon [Set Mode, <= Lv.44]',
@@ -491,6 +527,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-misty',
     raOrder: 37,
+    raAchievementId: 5106,
     raTitleEn: 'Watery Love',
     title: 'Insígnia Cascade (Misty)',
     descriptionEn: 'Defeat Misty and gain the Cascade Badge.',
@@ -504,6 +541,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-misty-cap',
     raOrder: 38,
+    raAchievementId: 163167,
     raTitleEn: 'Love Is All About Who Lands the First Punch!',
     title: 'Misty no Set Mode (≤ Nv. 47)',
     descriptionEn: 'Defeat Misty and gain the Cascade Badge. [Set Mode, <= Lv.47]',
@@ -518,6 +556,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-misty-mono',
     raOrder: 39,
+    raAchievementId: 163168,
     raTitleEn: 'Water Type Master',
     title: 'Mestre Água: Misty (≤ Nv. 47)',
     descriptionEn: 'Defeat Misty using only Water type Pokemon [Set Mode, <= Lv.47]',
@@ -532,6 +571,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-surge',
     raOrder: 40,
+    raAchievementId: 5107,
     raTitleEn: 'Volt Military',
     title: 'Insígnia Thunder (Lt. Surge)',
     descriptionEn: 'Defeat Lt. Surge and gain the Thunder Badge.',
@@ -545,6 +585,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-surge-cap',
     raOrder: 41,
+    raAchievementId: 163165,
     raTitleEn: "I'll Shock You Into Surrender!",
     title: 'Lt. Surge no Set Mode (≤ Nv. 46)',
     descriptionEn: 'Defeat Lt.Surge and gain the Thunder Badge. [Set Mode, <= Lv.46]',
@@ -559,6 +600,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-surge-mono',
     raOrder: 42,
+    raAchievementId: 163166,
     raTitleEn: 'Electric Type Master',
     title: 'Mestre Elétrico: Lt. Surge (≤ Nv. 46)',
     descriptionEn: 'Defeat Lt.Surge using only Electric type Pokemon [Set Mode, <= Lv.46]',
@@ -573,6 +615,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-erika',
     raOrder: 43,
+    raAchievementId: 5108,
     raTitleEn: 'Aromatherapists',
     title: 'Insígnia Rainbow (Erika)',
     descriptionEn: 'Defeat Erika and gain the Rainbow Badge.',
@@ -586,6 +629,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-erika-cap',
     raOrder: 44,
+    raAchievementId: 163173,
     raTitleEn: 'Lovely Weather Is It Not?',
     title: 'Erika no Set Mode (≤ Nv. 46)',
     descriptionEn: 'Defeat Erika and gain the Rainbow Badge. [Set Mode, <= Lv.46]',
@@ -600,6 +644,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-erika-mono',
     raOrder: 45,
+    raAchievementId: 163174,
     raTitleEn: 'Grass Type Master',
     title: 'Mestre Planta: Erika (≤ Nv. 46)',
     descriptionEn: 'Defeat Erika using only Grass type Pokemon [Set Mode, <= Lv.46]',
@@ -614,6 +659,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-janine',
     raOrder: 46,
+    raAchievementId: 5109,
     raTitleEn: 'Poisonous Ninja',
     title: 'Insígnia Soul (Janine)',
     descriptionEn: 'Defeat Janine and gain the Soul Badge.',
@@ -627,6 +673,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-janine-cap',
     raOrder: 47,
+    raAchievementId: 163171,
     raTitleEn: 'I Am a Modern Ninja!',
     title: 'Janine no Set Mode (≤ Nv. 39)',
     descriptionEn: 'Defeat Janine and gain the Soul Badge. [Set Mode, <= Lv.39]',
@@ -641,6 +688,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-janine-mono',
     raOrder: 48,
+    raAchievementId: 163172,
     raTitleEn: 'Poison Type Master',
     title: 'Mestre Veneno: Janine (≤ Nv. 39)',
     descriptionEn: 'Defeat Janine using only Poison type Pokemon [Set Mode, <= Lv.39]',
@@ -655,6 +703,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-sabrina',
     raOrder: 49,
+    raAchievementId: 5110,
     raTitleEn: 'Twisted Spoons',
     title: 'Insígnia Marsh (Sabrina)',
     descriptionEn: 'Defeat Sabrina and gain the Marsh Badge.',
@@ -668,6 +717,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-sabrina-mono',
     raOrder: 50,
+    raAchievementId: 163163,
     raTitleEn: 'Psychic Type Master',
     title: 'Mestre Psíquico: Sabrina (≤ Nv. 48)',
     descriptionEn: 'Defeat Sabrina using only Psychic type Pokemon [Set Mode, <= Lv.48]',
@@ -682,6 +732,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-sabrina-cap',
     raOrder: 51,
+    raAchievementId: 163164,
     raTitleEn: 'I Knew You Would Say That',
     title: 'Sabrina no Set Mode (≤ Nv. 48)',
     descriptionEn: 'Defeat Sabrina and gain the Marsh Badge. [Set Mode, <= Lv.48]',
@@ -696,6 +747,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-blaine',
     raOrder: 52,
+    raAchievementId: 5111,
     raTitleEn: 'Seclusive Flame',
     title: 'Insígnia Volcano (Blaine)',
     descriptionEn: 'Defeat Blaine and gain the Volcano Badge.',
@@ -709,6 +761,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-blaine-cap',
     raOrder: 53,
+    raAchievementId: 163175,
     raTitleEn: 'When You Are Hot, You Are Hot',
     title: 'Blaine no Set Mode (≤ Nv. 50)',
     descriptionEn: 'Defeat Blaine and gain the Volcano Badge. [Set Mode, <= Lv.50]',
@@ -723,6 +776,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-blaine-mono',
     raOrder: 54,
+    raAchievementId: 163176,
     raTitleEn: 'Fire Type Master',
     title: 'Mestre Fogo: Blaine (≤ Nv. 50)',
     descriptionEn: 'Defeat Blaine using only Fire type Pokemon [Set Mode, <= Lv.50]',
@@ -737,6 +791,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-blue',
     raOrder: 55,
+    raAchievementId: 5112,
     raTitleEn: 'One Time Champ',
     title: 'Insígnia Earth (Blue)',
     descriptionEn: 'Defeat Blue and gain the Earth Badge.',
@@ -750,6 +805,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-blue-special',
     raOrder: 56,
+    raAchievementId: 163187,
     raTitleEn: 'A Terrible Achievement',
     title: 'Blue: Equipe Especial (≤ Nv. 58)',
     descriptionEn: "Defeat Blue using a team of: Delibird, Corsola, Lickitung, Aipom, Farfetch'd, Onix. [Set Mode, <= Lv.58]",
@@ -764,6 +820,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-blue-cap',
     raOrder: 57,
+    raAchievementId: 163188,
     raTitleEn: 'A Short Lived Champion',
     title: 'Blue no Set Mode (≤ Nv. 58)',
     descriptionEn: 'Defeat Blue and gain the Earth Badge. [Set Mode, <= Lv.58]',
@@ -778,6 +835,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-lugia',
     raOrder: 58,
+    raAchievementId: 5115,
     raTitleEn: 'Master of Whirlwind',
     title: 'Guardião dos Mares (Lugia)',
     descriptionEn: 'Catch Lugia.',
@@ -791,6 +849,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-red',
     raOrder: 59,
+    raAchievementId: 5525,
     raTitleEn: 'Battle on the Mountain',
     title: 'Batalha na Montanha (Red)',
     descriptionEn: 'Defeat Red and become the new Pokemon Master.',
@@ -804,6 +863,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-seeing-red',
     raOrder: 60,
+    raAchievementId: 5526,
     raTitleEn: 'Seeing Red',
     title: 'Red em Solo (1 Pokémon)',
     descriptionEn: 'Defeat Red with only one Pokemon in your party.',
@@ -818,6 +878,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-dolls',
     raOrder: 61,
+    raAchievementId: 163177,
     raTitleEn: 'Mom Loves Me!',
     title: 'Os 4 Bonecos Comprados pela Mãe',
     descriptionEn: 'Have your mom buy you all 4 collectible dolls for your room!',
@@ -831,6 +892,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-phone',
     raOrder: 62,
+    raAchievementId: 163189,
     raTitleEn: 'Popularity Contest',
     title: 'Agenda da Pokégear Lotada (10 Contatos)',
     descriptionEn: 'Fill all 10 phone number slots in your phone',
@@ -844,6 +906,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-hidden-25',
     raOrder: 63,
+    raAchievementId: 163162,
     raTitleEn: 'Who Left This Here?',
     title: '25% dos Itens Ocultos (Johto & Kanto)',
     descriptionEn: 'Found 25% of hidden items across Johto and Kanto.',
@@ -857,6 +920,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-hidden-50',
     raOrder: 64,
+    raAchievementId: 163160,
     raTitleEn: 'I Have Dropped My Glasses...',
     title: '50% dos Itens Ocultos (Johto & Kanto)',
     descriptionEn: 'Found 50% of hidden items across Johto and Kanto.',
@@ -870,6 +934,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-hidden-100',
     raOrder: 65,
+    raAchievementId: 163161,
     raTitleEn: 'I Sure Am Glad I Have This Item Finder.',
     title: '100% dos Itens Ocultos (Johto & Kanto)',
     descriptionEn: 'Found 100% of hidden items across Johto and Kanto.',
@@ -883,6 +948,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-tms-50',
     raOrder: 66,
+    raAchievementId: 163178,
     raTitleEn: 'Limited Potential?',
     title: '50% dos TMs de Mapa e NPCs',
     descriptionEn: 'Found half of every Overworld TM & TMs gifted by NPCs.',
@@ -896,6 +962,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-tms-100',
     raOrder: 67,
+    raAchievementId: 163159,
     raTitleEn: 'Unlimited Potential!',
     title: '100% dos TMs de Mapa e NPCs',
     descriptionEn: 'Found every Overworld TM & TMs gifted by NPCs.',
@@ -909,6 +976,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-mystery-egg',
     raOrder: 68,
+    raAchievementId: 163185,
     raTitleEn: 'A Lucky Egg',
     title: 'Chocar o Mystery Egg (Togepi)',
     descriptionEn: 'Hatch the Mystery Egg and obtain the Pokemon within.',
@@ -922,6 +990,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-trade-onix',
     raOrder: 69,
+    raAchievementId: 163179,
     raTitleEn: 'Rock Solid',
     title: 'Troca: Bellsprout por Onix',
     descriptionEn: 'Trade a Bellsprout for an Onix in Violet City.',
@@ -935,6 +1004,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-trade-machop',
     raOrder: 70,
+    raAchievementId: 163180,
     raTitleEn: 'Brawn Over Brains',
     title: 'Troca: Drowzee por Machop',
     descriptionEn: 'Trade a Drowzee for a Machop in Goldenrod City.',
@@ -948,6 +1018,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-trade-voltorb',
     raOrder: 71,
+    raAchievementId: 163181,
     raTitleEn: 'A Crab for a Pokeball',
     title: 'Troca: Krabby por Voltorb',
     descriptionEn: 'Trade a Krabby for a Voltorb in Olivine City.',
@@ -961,6 +1032,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-trade-rhydon',
     raOrder: 72,
+    raAchievementId: 163182,
     raTitleEn: 'A Dragon for a Rock',
     title: 'Troca: Dragonair por Rhydon',
     descriptionEn: 'Trade a Dragonair for a Rhydon in Blackthorn City.',
@@ -974,6 +1046,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-trade-rapidash',
     raOrder: 73,
+    raAchievementId: 163183,
     raTitleEn: 'A Gloomy Time',
     title: 'Troca: Gloom por Rapidash',
     descriptionEn: 'Trade a Gloom for a Rapidash in Pewter City.',
@@ -987,6 +1060,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-trade-aerodactyl',
     raOrder: 74,
+    raAchievementId: 163184,
     raTitleEn: 'An Egg for a Fossil',
     title: 'Troca: Chansey por Aerodactyl',
     descriptionEn: 'Trade a Chansey for an Aerodactyl on Route 14.',
@@ -1000,6 +1074,7 @@ export const SILVER_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'slv-ach-gotta-catch',
     raOrder: 75,
+    raAchievementId: 5120,
     raTitleEn: "Gotta Catch 'em All - Silver",
     title: 'Mestre da Pokédex — Silver',
     descriptionEn: 'Catch 199 Pokemon without external trading or glitch to get more starters-stones',

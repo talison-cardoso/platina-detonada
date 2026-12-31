@@ -46,6 +46,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-001',
     raOrder: 1,
+    raAchievementId: 5636,
     raTitleEn: 'The Silver Case',
     title: 'Nomeie seu Rival',
     descriptionEn: "Give your rival's name to the officer at Professor Elm's lab.",
@@ -59,6 +60,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-002',
     raOrder: 2,
+    raAchievementId: 5637,
     raTitleEn: "Flying in Father's Footsteps",
     title: 'Insígnia Zephyr (Falkner)',
     descriptionEn: 'Defeat Falkner in Violet City and earn the Zephyr Badge.',
@@ -72,6 +74,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-003',
     raOrder: 3,
+    raAchievementId: 199603,
     raTitleEn: "Clipping the Pigeon's Wings",
     title: 'Falkner no Set Mode (≤ Nv. 9)',
     descriptionEn:
@@ -88,6 +91,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-004',
     raOrder: 4,
+    raAchievementId: 5934,
     raTitleEn: 'Criminal Underground',
     title: 'Equipe Rocket em Slowpoke Well',
     descriptionEn: 'Defeat the Rocket Grunt leading the raid on the Slowpoke Well.',
@@ -101,6 +105,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-005',
     raOrder: 5,
+    raAchievementId: 5638,
     raTitleEn: 'Entomology Prodigy',
     title: 'Insígnia Hive (Bugsy)',
     descriptionEn: 'Defeat Bugsy in Azalea Town and earn the Hive Badge.',
@@ -114,6 +119,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-006',
     raOrder: 6,
+    raAchievementId: 199604,
     raTitleEn: 'Did Someone Call an Exterminator?',
     title: 'Bugsy no Set Mode (≤ Nv. 16)',
     descriptionEn:
@@ -130,6 +136,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-007',
     raOrder: 7,
+    raAchievementId: 5639,
     raTitleEn: 'No Crying over Spilt Milk',
     title: 'Insígnia Plain (Whitney)',
     descriptionEn: 'Defeat Whitney in Goldenrod City and earn the Plain Badge.',
@@ -143,6 +150,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-008',
     raOrder: 8,
+    raAchievementId: 199605,
     raTitleEn: 'Attack of the Mad Cow',
     title: 'Whitney no Set Mode (≤ Nv. 20)',
     descriptionEn:
@@ -159,6 +167,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-009',
     raOrder: 9,
+    raAchievementId: 199564,
     raTitleEn: 'Falsa Wood',
     title: 'Capturar Sudowoodo na Rota 36',
     descriptionEn: 'Catch the Sudowoodo on Route 36 and register it in the Pokédex.',
@@ -172,6 +181,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-010',
     raOrder: 10,
+    raAchievementId: 199566,
     raTitleEn: "Have Eusine What I've Seen?!",
     title: 'Encontro com Eusine na Burned Tower',
     descriptionEn: 'Complete the Eusine sidequest in the Burned Tower.',
@@ -185,6 +195,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-011',
     raOrder: 11,
+    raAchievementId: 5640,
     raTitleEn: 'The Future Is Fright',
     title: 'Insígnia Fog (Morty)',
     descriptionEn: 'Defeat Morty in Ecruteak City and earn the Fog Badge.',
@@ -198,6 +209,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-012',
     raOrder: 12,
+    raAchievementId: 199606,
     raTitleEn: 'In the Spirit of Battle',
     title: 'Morty no Set Mode (≤ Nv. 25)',
     descriptionEn:
@@ -214,6 +226,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-013',
     raOrder: 13,
+    raAchievementId: 199568,
     raTitleEn: 'The Dashing Dog-Chaser',
     title: 'Derrotar Eusine em Cianwood City',
     descriptionEn: 'Defeat Eusine in Cianwood City.',
@@ -227,6 +240,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-014',
     raOrder: 14,
+    raAchievementId: 5641,
     raTitleEn: 'Bare-Fisted Beast Taming',
     title: 'Insígnia Storm (Chuck)',
     descriptionEn: 'Defeat Chuck in Cianwood City and earn the Storm Badge.',
@@ -240,6 +254,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-015',
     raOrder: 15,
+    raAchievementId: 199607,
     raTitleEn: 'Black Belt in Training',
     title: 'Chuck no Set Mode (≤ Nv. 30)',
     descriptionEn:
@@ -256,6 +271,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-016',
     raOrder: 16,
+    raAchievementId: 199569,
     raTitleEn: 'Working the Light Shift',
     title: 'Curar Amphy no Farol de Olivine',
     descriptionEn: 'Cure Amphy at the top of Olivine Lighthouse.',
@@ -269,6 +285,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-017',
     raOrder: 17,
+    raAchievementId: 5642,
     raTitleEn: 'Iron Maiden',
     title: 'Insígnia Mineral (Jasmine)',
     descriptionEn: 'Defeat Jasmine in Olivine City and earn the Mineral Badge.',
@@ -282,6 +299,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-018',
     raOrder: 18,
+    raAchievementId: 199608,
     raTitleEn: 'Stainless Stealing Victory',
     title: 'Jasmine no Set Mode (≤ Nv. 35)',
     descriptionEn:
@@ -298,6 +316,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-019',
     raOrder: 19,
+    raAchievementId: 199594,
     raTitleEn: 'Life, the Universe, and Aurorae',
     title: 'Avistar Suicune na Rota 42',
     descriptionEn: 'Encounter Suicune on Route 42.',
@@ -311,6 +330,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-020',
     raOrder: 20,
+    raAchievementId: 199570,
     raTitleEn: 'Everybody Gets One',
     title: 'Capturar o Gyarados Vermelho',
     descriptionEn: 'Catch the red Gyarados in the Lake of Rage.',
@@ -324,6 +344,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-021',
     raOrder: 21,
+    raAchievementId: 5946,
     raTitleEn: 'Evil Makes Waves',
     title: 'Desmantelar Esconderijo Rocket',
     descriptionEn: 'Thwart the efforts of Team Rocket in their hideout in Mahogany Town.',
@@ -337,6 +358,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-022',
     raOrder: 22,
+    raAchievementId: 199571,
     raTitleEn: 'Calling Off the Launch',
     title: 'Todos os Treinadores do Esconderijo',
     descriptionEn: "Defeat every Trainer in Team Rocket's Hideout in Mahogany Town.",
@@ -350,6 +372,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-023',
     raOrder: 23,
+    raAchievementId: 5643,
     raTitleEn: 'Out with the Cold, In with the New',
     title: 'Insígnia Glacier (Pryce)',
     descriptionEn: 'Defeat Pryce in Mahogany Town and earn the Glacier Badge.',
@@ -363,6 +386,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-024',
     raOrder: 24,
+    raAchievementId: 199609,
     raTitleEn: 'Braving a Brutal Blizzard',
     title: 'Pryce no Set Mode (≤ Nv. 31)',
     descriptionEn:
@@ -379,6 +403,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-025',
     raOrder: 25,
+    raAchievementId: 5947,
     raTitleEn: 'Taken Off the Air',
     title: 'Libertar a Goldenrod Radio Tower',
     descriptionEn: 'Defeat every Rocket Executive in the Goldenrod Radio Tower.',
@@ -392,6 +417,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-026',
     raOrder: 26,
+    raAchievementId: 199572,
     raTitleEn: 'Golden-Rocket Roundup',
     title: 'Todos os Treinadores da Radio Tower',
     descriptionEn: 'Defeat every Trainer in the Goldenrod Radio Tower and the Underground.',
@@ -405,6 +431,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-027',
     raOrder: 27,
+    raAchievementId: 199595,
     raTitleEn: 'Forest of Fate',
     title: 'Avistar Suicune na Rota 36',
     descriptionEn: 'Encounter Suicune on Route 36.',
@@ -418,6 +445,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-028',
     raOrder: 28,
+    raAchievementId: 5948,
     raTitleEn: 'Calming the Northern Winds',
     title: 'Capturar Suicune',
     descriptionEn: 'Catch Suicune, the Aurora Pokémon.',
@@ -431,6 +459,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-029',
     raOrder: 29,
+    raAchievementId: 199573,
     raTitleEn: 'Crystalline Catch',
     title: 'Suicune sem Master Ball',
     descriptionEn: 'Catch Suicune and register it in the Pokédex without using a Master Ball.',
@@ -445,6 +474,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-030',
     raOrder: 30,
+    raAchievementId: 5644,
     raTitleEn: "Dragon's Destiny",
     title: 'Insígnia Rising (Clair)',
     descriptionEn: 'Defeat Clair in Blackthorn City and earn the Rising Badge.',
@@ -458,6 +488,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-031',
     raOrder: 31,
+    raAchievementId: 199610,
     raTitleEn: 'Down to the Last Breath',
     title: 'Clair no Set Mode (≤ Nv. 40)',
     descriptionEn:
@@ -474,6 +505,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-032',
     raOrder: 32,
+    raAchievementId: 199576,
     raTitleEn: 'Truthfulness Bears Rewards',
     title: 'Dratini com ExtremeSpeed no Dragon Shrine',
     descriptionEn:
@@ -489,6 +521,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-033',
     raOrder: 33,
+    raAchievementId: 5949,
     raTitleEn: "The Johto Journey's End",
     title: 'Campeão da Liga de Johto',
     descriptionEn:
@@ -504,6 +537,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-034',
     raOrder: 34,
+    raAchievementId: 199611,
     raTitleEn: 'Overcoming the Heavenly Kings',
     title: 'Liga Pokémon no Set Mode (≤ Nv. 44)',
     descriptionEn:
@@ -520,6 +554,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-035',
     raOrder: 35,
+    raAchievementId: 5950,
     raTitleEn: 'Struggle to the Top',
     title: 'Liga Pokémon com Apenas 1 Pokémon',
     descriptionEn: 'Defeat the Elite Four and Lance using only a single Pokémon.',
@@ -533,6 +568,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-036',
     raOrder: 36,
+    raAchievementId: 5647,
     raTitleEn: 'The Other Electric Soldier',
     title: 'Insígnia Thunder (Lt. Surge)',
     descriptionEn: 'Defeat Lt. Surge in Vermillion City and earn the Thunder Badge.',
@@ -546,6 +582,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-037',
     raOrder: 37,
+    raAchievementId: 199612,
     raTitleEn: 'Shock to the System',
     title: 'Lt. Surge no Set Mode (≤ Nv. 46)',
     descriptionEn:
@@ -562,6 +599,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-038',
     raOrder: 38,
+    raAchievementId: 5650,
     raTitleEn: 'Born with a Twisted Spoon',
     title: 'Insígnia Marsh (Sabrina)',
     descriptionEn: 'Defeat Sabrina in Saffron City and earn the Marsh Badge.',
@@ -575,6 +613,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-039',
     raOrder: 39,
+    raAchievementId: 199613,
     raTitleEn: 'Telepathic Miscommunications',
     title: 'Sabrina no Set Mode (≤ Nv. 48)',
     descriptionEn:
@@ -591,6 +630,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-040',
     raOrder: 40,
+    raAchievementId: 199585,
     raTitleEn: "We're Gonna Give You the Power",
     title: 'Devolver a Machine Part na Usina',
     descriptionEn: 'Return the stolen Machine Part to the staff of the Kanto Power Plant.',
@@ -604,6 +644,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-041',
     raOrder: 41,
+    raAchievementId: 5646,
     raTitleEn: 'The Third Water Wheel',
     title: 'Insígnia Cascade (Misty)',
     descriptionEn: 'Defeat Misty in Cerulean City and earn the Cascade Badge.',
@@ -617,6 +658,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-042',
     raOrder: 42,
+    raAchievementId: 199614,
     raTitleEn: 'Poor, Washed-Up Mermaid',
     title: 'Misty no Set Mode (≤ Nv. 47)',
     descriptionEn:
@@ -633,6 +675,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-043',
     raOrder: 43,
+    raAchievementId: 5648,
     raTitleEn: 'Two Green Thumbs Up',
     title: 'Insígnia Rainbow (Erika)',
     descriptionEn: 'Defeat Erika in Celadon City and earn the Rainbow Badge.',
@@ -646,6 +689,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-044',
     raOrder: 44,
+    raAchievementId: 199615,
     raTitleEn: 'Slicing the Blades of Yesterday',
     title: 'Erika no Set Mode (≤ Nv. 46)',
     descriptionEn:
@@ -662,6 +706,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-045',
     raOrder: 45,
+    raAchievementId: 5649,
     raTitleEn: "'Cause You Know That You're Toxic",
     title: 'Insígnia Soul (Janine)',
     descriptionEn: 'Defeat Janine in Fuchsia City and earn the Soul Badge.',
@@ -675,6 +720,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-046',
     raOrder: 46,
+    raAchievementId: 199616,
     raTitleEn: 'Separating the "Ill" from "Illusions"',
     title: 'Janine no Set Mode (≤ Nv. 39)',
     descriptionEn:
@@ -691,6 +737,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-047',
     raOrder: 47,
+    raAchievementId: 199586,
     raTitleEn: 'The Lazy Song',
     title: 'Capturar Snorlax em Vermilion',
     descriptionEn: 'Catch the Snorlax in Vermillion City and register it in the Pokédex.',
@@ -704,6 +751,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-048',
     raOrder: 48,
+    raAchievementId: 5645,
     raTitleEn: 'Rock-Solid Reunion',
     title: 'Insígnia Boulder (Brock)',
     descriptionEn: 'Defeat Brock in Pewter City and earn the Boulder Badge.',
@@ -717,6 +765,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-049',
     raOrder: 49,
+    raAchievementId: 199632,
     raTitleEn: 'Gneiss Try, Mr. Jelly Donut!',
     title: 'Brock no Set Mode (≤ Nv. 44)',
     descriptionEn:
@@ -733,6 +782,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-050',
     raOrder: 50,
+    raAchievementId: 5651,
     raTitleEn: 'Home Is Where the Hot Is',
     title: 'Insígnia Volcano (Blaine)',
     descriptionEn: 'Defeat Blaine on Cinnabar Island and earn the Volcano Badge.',
@@ -746,6 +796,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-051',
     raOrder: 51,
+    raAchievementId: 199617,
     raTitleEn: 'Frying Up the Egg-Head',
     title: 'Blaine no Set Mode (≤ Nv. 50)',
     descriptionEn:
@@ -762,6 +813,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-052',
     raOrder: 52,
+    raAchievementId: 5652,
     raTitleEn: 'The Fallen Rival Returns',
     title: 'Insígnia Earth (Blue)',
     descriptionEn: 'Defeat Blue in Viridian City and earn the Earth Badge.',
@@ -775,6 +827,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-053',
     raOrder: 53,
+    raAchievementId: 199618,
     raTitleEn: 'Until Next Time... Smell Ya Later!',
     title: 'Blue no Set Mode (≤ Nv. 58)',
     descriptionEn:
@@ -791,6 +844,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-054',
     raOrder: 54,
+    raAchievementId: 5958,
     raTitleEn: 'Clash of the Champions',
     title: 'Derrotar Red no Mt. Silver',
     descriptionEn: 'Defeat Pokémon Trainer Red at the summit of Mt. Silver!',
@@ -804,6 +858,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-055',
     raOrder: 55,
+    raAchievementId: 199619,
     raTitleEn: 'To Train Them Is My Cause',
     title: 'Red no Set Mode (≤ Nv. 65)',
     descriptionEn:
@@ -820,6 +875,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-056',
     raOrder: 56,
+    raAchievementId: 5959,
     raTitleEn: 'A League of Your Own',
     title: 'Derrotar Red com Apenas 1 Pokémon',
     descriptionEn: 'Defeat Red using only a single Pokémon.',
@@ -833,6 +889,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-057',
     raOrder: 57,
+    raAchievementId: 5951,
     raTitleEn: 'Beasts of the Brass',
     title: 'Capturar Entei e Raikou',
     descriptionEn: 'Catch Entei and Raikou, the Volcano and Thunder Pokémon.',
@@ -846,6 +903,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-058',
     raOrder: 58,
+    raAchievementId: 199574,
     raTitleEn: 'Lightning in a Ball',
     title: 'Raikou sem Master Ball',
     descriptionEn: 'Catch Raikou and register it in the Pokédex without using a Master Ball.',
@@ -860,6 +918,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-059',
     raOrder: 59,
+    raAchievementId: 199575,
     raTitleEn: 'Pyroplastic Pacifier',
     title: 'Entei sem Master Ball',
     descriptionEn: 'Catch Entei and register it in the Pokédex without using a Master Ball.',
@@ -874,6 +933,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-060',
     raOrder: 60,
+    raAchievementId: 5952,
     raTitleEn: 'Fateful Eye-to-Eye',
     title: 'Capturar Lugia nas Whirl Islands',
     descriptionEn: 'Catch Lugia, the Diving Pokémon, in the Whirl Islands.',
@@ -887,6 +947,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-061',
     raOrder: 61,
+    raAchievementId: 199589,
     raTitleEn: 'Serenity Beyond the Storm',
     title: 'Lugia sem Master Ball',
     descriptionEn: 'Catch Lugia and register it in the Pokédex without using a Master Ball.',
@@ -901,6 +962,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-062',
     raOrder: 62,
+    raAchievementId: 5953,
     raTitleEn: 'Phoenix of a Pure Heart',
     title: 'Capturar Ho-Oh na Tin Tower',
     descriptionEn: 'Catch Ho-Oh, the Rainbow Pokémon, in Tin Tower.',
@@ -914,6 +976,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-063',
     raOrder: 63,
+    raAchievementId: 199590,
     raTitleEn: 'At the End of the Rainbow',
     title: 'Ho-Oh sem Master Ball',
     descriptionEn: 'Catch Ho-Oh and register it in the Pokédex without using a Master Ball.',
@@ -928,6 +991,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-064',
     raOrder: 64,
+    raAchievementId: 199582,
     raTitleEn: 'But Which Came First?',
     title: 'Receber a Everstone do Prof. Elm',
     descriptionEn: 'Receive an Everstone from Professor Elm by showing him the hatched Mystery Egg.',
@@ -941,6 +1005,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-065',
     raOrder: 65,
+    raAchievementId: 199601,
     raTitleEn: 'Apri-Cornucopia',
     title: 'Lote de 10 Poké Bolas do Kurt',
     descriptionEn: 'Receive a batch of at least 10 special Poké Balls at once from Kurt in Azalea Town.',
@@ -954,6 +1019,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-066',
     raOrder: 66,
+    raAchievementId: 199596,
     raTitleEn: 'I Slept Like a Log...',
     title: 'Pokémon Dormindo com Headbutt',
     descriptionEn: 'Encounter a sleeping Pokémon by using Headbutt on a tree.',
@@ -967,6 +1033,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-067',
     raOrder: 67,
+    raAchievementId: 199561,
     raTitleEn: 'Served Shiny Side Up?',
     title: 'Receber o Odd Egg (Rota 34)',
     descriptionEn: 'Receive the Odd Egg from the Day-Care Man on Route 34.',
@@ -980,6 +1047,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-068',
     raOrder: 68,
+    raAchievementId: 199634,
     raTitleEn: 'Megaton Chances',
     title: 'Ver o Golem nos Caça-Níqueis',
     descriptionEn: 'See Golem by lining up two 7s on a slot machine in a Game Corner.',
@@ -993,6 +1061,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-069',
     raOrder: 69,
+    raAchievementId: 199635,
     raTitleEn: 'Underage Gambling Pays Off!',
     title: 'Tirar 7-7-7 nos Caça-Níqueis',
     descriptionEn: 'Earn a 7-7-7 on a slot machine in a Game Corner.',
@@ -1006,6 +1075,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-070',
     raOrder: 70,
+    raAchievementId: 199627,
     raTitleEn: 'Double Dozen Deduction',
     title: 'Aposta x24 no Card Flip',
     descriptionEn: 'Win a x24 bet in the Card Flip minigame in a Game Corner.',
@@ -1019,6 +1089,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-071',
     raOrder: 71,
+    raAchievementId: 199622,
     raTitleEn: 'Cast Your Net Far & Wide',
     title: 'Vencer o Bug-Catching Contest',
     descriptionEn: 'Win the Bug-Catching Contest in the National Park.',
@@ -1032,6 +1103,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-072',
     raOrder: 72,
+    raAchievementId: 199623,
     raTitleEn: 'Cuddly Crawlie Challenge',
     title: 'Concurso de Insetos (Desafio)',
     descriptionEn:
@@ -1048,6 +1120,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-073',
     raOrder: 73,
+    raAchievementId: 199624,
     raTitleEn: 'Earning Style Points',
     title: 'Vencer o Concurso contra Nick',
     descriptionEn: 'Win the Bug-Catching Contest with Cooltrainer Nick as a participant.',
@@ -1062,6 +1135,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-074',
     raOrder: 74,
+    raAchievementId: 199580,
     raTitleEn: 'Udder Selflessness',
     title: 'Curar a Moomoo na Fazenda',
     descriptionEn: 'Nurse Moomoo back to health on Moomoo Farm.',
@@ -1075,6 +1149,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-075',
     raOrder: 75,
+    raAchievementId: 199633,
     raTitleEn: 'Sorry, No Rare Candies!',
     title: 'Shuckle Produzir Berry Juice',
     descriptionEn: 'Have a Shuckle turn a Berry into Berry Juice after a battle.',
@@ -1088,6 +1163,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-076',
     raOrder: 76,
+    raAchievementId: 199630,
     raTitleEn: 'Worth Its Weight in Mold',
     title: 'Ficar com o Shuckie em Cianwood',
     descriptionEn:
@@ -1103,6 +1179,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-077',
     raOrder: 77,
+    raAchievementId: 199591,
     raTitleEn: 'Ferry Fountain Fridays',
     title: 'Capturar o Lapras de Sexta-feira',
     descriptionEn: 'Catch the Lapras in Union Cave and register it in the Pokédex.',
@@ -1116,6 +1193,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-078',
     raOrder: 78,
+    raAchievementId: 199636,
     raTitleEn: 'Let the Unown Be Known',
     title: 'Todos os Puzzles das Ruins of Alph',
     descriptionEn: 'Solve each of the puzzle chambers and collect every item in the Ruins of Alph.',
@@ -1129,6 +1207,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-079',
     raOrder: 79,
+    raAchievementId: 5955,
     raTitleEn: 'Alphabet Scoop',
     title: 'Capturar Todos os 26 Unown',
     descriptionEn: 'Catch all 26 forms of Unown.',
@@ -1142,6 +1221,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-080',
     raOrder: 80,
+    raAchievementId: 199578,
     raTitleEn: 'Scaling for Scaling',
     title: 'Trocar Red Scale pelo EXP Share',
     descriptionEn: 'Trade the Red Scale to Mr. Pokémon on Route 30 for the EXP Share.',
@@ -1155,6 +1235,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-081',
     raOrder: 81,
+    raAchievementId: 199581,
     raTitleEn: "That Bass's Too Fat!",
     title: 'Recorde de Tamanho de Magikarp',
     descriptionEn:
@@ -1170,6 +1251,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-082',
     raOrder: 82,
+    raAchievementId: 199559,
     raTitleEn: 'Go Ahead, Make My Day',
     title: 'Presentes dos 7 Irmãos da Semana',
     descriptionEn: 'Receive all seven gifts from each of the Week Siblings.',
@@ -1183,6 +1265,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-083',
     raOrder: 83,
+    raAchievementId: 199620,
     raTitleEn: "Gambler's Charity",
     title: 'Aprender Golpe com o Move Tutor',
     descriptionEn: "Learn a new move from Bill's father outside the Goldenrod City Game Corner.",
@@ -1197,6 +1280,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-084',
     raOrder: 84,
+    raAchievementId: 199637,
     raTitleEn: "Cruisin' for a Bruisin'",
     title: 'Todos os Treinadores do S.S. Aqua',
     descriptionEn: 'Defeat every possible Trainer aboard the S.S. Aqua, excluding those from the first voyage.',
@@ -1210,6 +1294,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-085',
     raOrder: 85,
+    raAchievementId: 199588,
     raTitleEn: 'Pokémania Runs in the Family',
     title: 'Todas as Pedras do Avô do Bill',
     descriptionEn: "Show all five requested Pokémon to Bill's grandfather on Route 25.",
@@ -1223,6 +1308,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-086',
     raOrder: 86,
+    raAchievementId: 199640,
     raTitleEn: "This One's For You, Doll",
     title: 'Receber o Pass do Magnet Train',
     descriptionEn: 'Receive a Pass for the Magnet Train from the Copycat in Saffron City.',
@@ -1236,6 +1322,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-087',
     raOrder: 87,
+    raAchievementId: 199639,
     raTitleEn: 'The Reel Pokédex',
     title: 'Conseguir as 3 Varas de Pesca',
     descriptionEn: 'Collect all three of the fishing rods.',
@@ -1249,6 +1336,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-088',
     raOrder: 88,
+    raAchievementId: 199587,
     raTitleEn: 'Lunatical Onlooker',
     title: 'Dança das Clefairy em Mt. Moon',
     descriptionEn: 'Receive a Moon Stone after witnessing the Clefairy ritual in Mt. Moon Square.',
@@ -1262,6 +1350,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-089',
     raOrder: 89,
+    raAchievementId: 199593,
     raTitleEn: "The Thief's Last Stand",
     title: 'Batalha Opcional contra o Rival',
     descriptionEn: 'Win the optional battle against your rival in Indigo Plateau.',
@@ -1275,6 +1364,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-090',
     raOrder: 90,
+    raAchievementId: 199625,
     raTitleEn: 'For That Nice & Shiny Coat',
     title: 'Escovar Pokémon com Daisy Oak',
     descriptionEn: 'Have Daisy Oak comb your Pokémon in Pallet Town.',
@@ -1288,6 +1378,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-091',
     raOrder: 91,
+    raAchievementId: 199629,
     raTitleEn: 'Cute, Soft, & Made with Love',
     title: 'Todas as 4 Poké Dolls da Mãe',
     descriptionEn: 'Own all four Poké Dolls purchased by Mom.',
@@ -1301,6 +1392,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-092',
     raOrder: 92,
+    raAchievementId: 199621,
     raTitleEn: "The Anger of a Gentle 'Mon",
     title: 'Return ou Frustration no Poder Máximo',
     descriptionEn: 'Have your Pokémon use Frustration or Return at its maximum power.',
@@ -1314,6 +1406,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-093',
     raOrder: 93,
+    raAchievementId: 199626,
     raTitleEn: "Didn't Know You Had It in You!",
     title: 'Dano Super Eficaz com Hidden Power',
     descriptionEn: 'Deal super effective damage with Hidden Power.',
@@ -1327,6 +1420,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-094',
     raOrder: 94,
+    raAchievementId: 199567,
     raTitleEn: 'Element of Generosity',
     title: 'Pedra Evolutiva pelo Pokégear',
     descriptionEn: 'Receive an Evolution stone from a registered Pokégear Trainer.',
@@ -1340,6 +1434,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-095',
     raOrder: 95,
+    raAchievementId: 199638,
     raTitleEn: 'Deals on Wheels',
     title: 'Ficar com a Bicicleta da Miracle Cycle',
     descriptionEn: 'Promote the Miracle Cycle bike shop in Goldenrod City and be allowed to keep the bike.',
@@ -1353,6 +1448,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-096',
     raOrder: 96,
+    raAchievementId: 199631,
     raTitleEn: "Our Store's Up High, But Our Prices Are Low",
     title: 'Compra na Rooftop Sale',
     descriptionEn: 'Make a purchase in the Rooftop Sale on the roof of the Goldenrod Department Store.',
@@ -1366,6 +1462,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-097',
     raOrder: 97,
+    raAchievementId: 199597,
     raTitleEn: 'Password Perfectionist',
     title: '30 Pontos no Blue Card da Buena',
     descriptionEn: "Add Buena's phone number to your Pokégear after earning 30 Blue Card points.",
@@ -1379,6 +1476,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-098',
     raOrder: 98,
+    raAchievementId: 199579,
     raTitleEn: 'Fun to Sell Off, Not to Eat',
     title: 'Nugget da Beverly ou Derek',
     descriptionEn: 'Receive a Nugget from either Pokéfan Beverly or Pokéfan Derek.',
@@ -1392,6 +1490,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-099',
     raOrder: 99,
+    raAchievementId: 199577,
     raTitleEn: 'Practicing One Move Ten Thousand Times',
     title: 'PP Up do Blackbelt Kenji',
     descriptionEn: 'Receive a PP Up from Blackbelt Kenji.',
@@ -1405,6 +1504,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-100',
     raOrder: 100,
+    raAchievementId: 199602,
     raTitleEn: 'Strength from Numbers',
     title: '5 Vitaminas de Revanches',
     descriptionEn: 'Receive a vitamin from all five Trainer rematches that reward one.',
@@ -1418,6 +1518,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-101',
     raOrder: 101,
+    raAchievementId: 199565,
     raTitleEn: 'More Valuable than Any Dollar',
     title: 'Todos os Pokémon de Presente',
     descriptionEn: 'Receive every in-game Gift Pokémon.',
@@ -1431,6 +1532,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-102',
     raOrder: 102,
+    raAchievementId: 199592,
     raTitleEn: 'Link Cable Not Included',
     title: 'Todas as Trocas Internas',
     descriptionEn: 'Complete every in-game trade.',
@@ -1444,6 +1546,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-103',
     raOrder: 103,
+    raAchievementId: 199560,
     raTitleEn: 'Landly Legend',
     title: 'Todos os Treinadores de Johto',
     descriptionEn: 'Defeat every non-missable Trainer in Johto.',
@@ -1458,6 +1561,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-104',
     raOrder: 104,
+    raAchievementId: 199562,
     raTitleEn: 'Flourishing Findings',
     title: 'Todos os Itens de Johto',
     descriptionEn: 'Collect every visible and hidden field item in Johto.',
@@ -1472,6 +1576,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-105',
     raOrder: 105,
+    raAchievementId: 199583,
     raTitleEn: 'Urban Underdog',
     title: 'Todos os Treinadores de Kanto',
     descriptionEn: 'Defeat every non-missable Trainer in Kanto.',
@@ -1486,6 +1591,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-106',
     raOrder: 106,
+    raAchievementId: 199584,
     raTitleEn: 'Colorful Collector',
     title: 'Todos os Itens de Kanto',
     descriptionEn: 'Collect every visible and hidden field item in Kanto.',
@@ -1500,6 +1606,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-107',
     raOrder: 107,
+    raAchievementId: 199563,
     raTitleEn: 'Machine Learning',
     title: 'Coletar Todas as TMs e HMs Finitas',
     descriptionEn: 'Collect every finite TM and HM.',
@@ -1513,6 +1620,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-108',
     raOrder: 108,
+    raAchievementId: 199598,
     raTitleEn: "Don't Give Them the Stick!",
     title: 'Obter um Stick de Farfetch’d',
     descriptionEn: "Obtain a Stick from a wild Farfetch'd by either catching the Pokémon or stealing it.",
@@ -1526,6 +1634,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-109',
     raOrder: 109,
+    raAchievementId: 199599,
     raTitleEn: 'More Like the Orphan Club!',
     title: 'Obter um Thick Club de Cubone/Marowak',
     descriptionEn:
@@ -1540,6 +1649,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-110',
     raOrder: 110,
+    raAchievementId: 199600,
     raTitleEn: 'Easter Surprise',
     title: 'Obter um Lucky Egg de Chansey',
     descriptionEn:
@@ -1555,6 +1665,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-111',
     raOrder: 111,
+    raAchievementId: 5936,
     raTitleEn: 'Game of Death-Defiance',
     title: 'Vencer a Battle Tower (7 Seguidas)',
     descriptionEn: 'Clear the Battle Tower by defeating 7 Trainers in a row.',
@@ -1568,6 +1679,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-112',
     raOrder: 112,
+    raAchievementId: 199628,
     raTitleEn: 'Local Competition',
     title: 'Battle Tower só com Pokémon de Johto',
     descriptionEn:
@@ -1584,6 +1696,7 @@ export const CRYSTAL_BUILTIN_ACHIEVEMENTS: BuiltinAchievement[] = [
   {
     id: 'cry-ach-113',
     raOrder: 113,
+    raAchievementId: 5954,
     raTitleEn: "Gotta Catch 'Em All - Crystal",
     title: 'Capturar Todos os 206 Pokémon',
     descriptionEn:
