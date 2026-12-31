@@ -3,7 +3,11 @@ import {
   getBuiltinAchievementsByGame,
   getChaptersForGame,
   getObjectivesForGame,
+  getRouteAreasForGame,
 } from '@/data/game-registry';
+import { getPokedexFamiliesForGame } from '@/data/pokedex-data';
+import { normalizeTypeList, TYPE_LABEL_PT } from '@/lib/pokemon-types';
+import { adaptEncounterForGame } from '@/lib/version-adapter';
 import {
   inferChapterForLiveAchievement,
   preloadGameTranslations,
@@ -434,3 +438,213 @@ export function queryGameSearchIndex(
     total: chapters.length + achievements.length + routesPokedex.length,
   };
 }
+
+export interface SearchRoutePokedexOptions {
+  mode?: 'all' | 'rotas' | 'pokedex';
+  maxResults?: number;
+}
+
+/**
+ * Computes route & Pokédex candidate matches for a game using the same field rules
+ * as RoutesPokedexView so the global top-bar search works from any tab without
+ * duplicating index logic.
+ */
+export function searchRoutePokedexForGame(
+  activeGameId: string,
+  rawQuery: string,
+  options: SearchRoutePokedexOptions = {}
+): RoutePokedexSearchResult[] {
+  const { mode = 'all', maxResults = SEARCH_MAX_RESULTS } = options;
+  const q = normalizeSearchText(rawQuery);
+  if (q.length < SEARCH_MIN_LENGTH) return [];
+
+  const candidates: RoutePokedexSearchResult[] = [];
+  const seen = new Set<string>();
+
+  if (mode === 'all' || mode === 'rotas') {
+    const routeAreas = getRouteAreasForGame(activeGameId);
+    for (const area of routeAreas) {
+      if (candidates.length >= maxResults) break;
+
+      const areaNameMatch = normalizeSearchText(area.name).includes(q);
+      const matchedEncounters = area.encounters
+        .map((enc) => adaptEncounterForGame(enc, activeGameId))
+        .filter((enc) => {
+          if (areaNameMatch) return true;
+          const paddedId = String(enc.pokemonId).padStart(3, '0');
+          const ptTypes = normalizeTypeList(enc.types).map((t) =>
+            normalizeSearchText(TYPE_LABEL_PT[t])
+          );
+          return (
+            normalizeSearchText(enc.name).includes(q) ||
+            normalizeSearchText(enc.location).includes(q) ||
+            normalizeSearchText(enc.method).includes(q) ||
+            enc.types.some((t) => normalizeSearchText(t).includes(q)) ||
+            ptTypes.some((t) => t.includes(q)) ||
+            String(enc.pokemonId).includes(q) ||
+            paddedId.includes(q)
+          );
+        });
+
+      if (matchedEncounters.length === 0) continue;
+
+      if (areaNameMatch) {
+        const areaKey = `area-${area.id}`;
+        if (!seen.has(areaKey)) {
+          seen.add(areaKey);
+          candidates.push({
+            id: areaKey,
+            label: area.name,
+            subtitle: `Rota · ${matchedEncounters.length} ${
+              matchedEncounters.length === 1 ? 'encontro' : 'encontros'
+            }`,
+            query: area.name,
+            targetTab: 'rotas',
+          });
+        }
+      }
+
+      for (const enc of matchedEncounters) {
+        if (candidates.length >= maxResults) break;
+        const encKey = `enc-${enc.pokemonId}`;
+        if (seen.has(encKey)) continue;
+        seen.add(encKey);
+        candidates.push({
+          id: encKey,
+          label: `${enc.name} (#${String(enc.pokemonId).padStart(3, '0')})`,
+          subtitle: `${area.name} · ${enc.method}`,
+          query: enc.name,
+          targetTab: 'rotas',
+        });
+      }
+    }
+  }
+
+  if ((mode === 'all' || mode === 'pokedex') && candidates.length < maxResults) {
+    const families = getPokedexFamiliesForGame(activeGameId);
+    for (const fam of families) {
+      if (candidates.length >= maxResults) break;
+      const titleMatch = normalizeSearchText(fam.title).includes(q);
+      const matchedNode = fam.nodes.find((node) => {
+        if (titleMatch) return true;
+        const paddedId = String(node.pokemonId).padStart(3, '0');
+        const ptTypes = node.types.map((t) =>
+          normalizeSearchText(TYPE_LABEL_PT[t])
+        );
+        const enTypes = node.types.map((t) => normalizeSearchText(t));
+        return (
+          normalizeSearchText(node.name).includes(q) ||
+          String(node.pokemonId).includes(q) ||
+          paddedId.includes(q) ||
+          (node.evolutionMethod
+            ? normalizeSearchText(node.evolutionMethod).includes(q)
+            : false) ||
+          ptTypes.some((t) => t.includes(q)) ||
+          enTypes.some((t) => t.includes(q))
+        );
+      });
+
+      if (!matchedNode) continue;
+
+      const firstNode = fam.nodes[0] ?? matchedNode;
+      // Avoid repeating the exact same Pokémon if already suggested via route encounter
+      if (mode === 'all' && seen.has(`enc-${matchedNode.pokemonId}`)) {
+        continue;
+      }
+
+      const key = `dex-${fam.familyId}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      candidates.push({
+        id: key,
+        label: fam.title,
+        subtitle: `Pokédex · #${String(firstNode.pokemonId).padStart(3, '0')} ${firstNode.name}`,
+        query: matchedNode.name,
+        targetTab: 'pokedex',
+      });
+    }
+  }
+
+  return candidates;
+}
+
+export interface GameSearchSuggestion {
+  label: string;
+  query: string;
+  hint: string;
+}
+
+/**
+ * Generates 3 short example queries backed by the active game's lazy index
+ * so users understand search spans chapters/TMs, achievements/objectives, and routes/Pokédex.
+ */
+export function getGameSearchSuggestions(
+  index: GameSearchIndex | null
+): GameSearchSuggestion[] {
+  if (!index) {
+    return [
+      { label: 'Eevee', query: 'Eevee', hint: 'Pokémon / Rota' },
+      { label: 'TM28', query: 'TM28', hint: 'Item / Capítulo' },
+      { label: 'Liga', query: 'Liga', hint: 'Conquista / Marco' },
+    ];
+  }
+
+  const hasEevee =
+    searchRoutePokedexForGame(index.gameId, 'Eevee', { maxResults: 1 }).length >
+    0;
+  let pokemonQuery = 'Eevee';
+  if (!hasEevee) {
+    const firstFamilyNode = getPokedexFamiliesForGame(index.gameId)[0]?.nodes[0];
+    if (firstFamilyNode?.name) {
+      pokemonQuery = firstFamilyNode.name;
+    }
+  }
+
+  let tmQuery = 'TM28';
+  const hasTm28 = index.chapters.some(
+    (ch) =>
+      ch.items.some((item) => item.includes('tm28')) ||
+      ch.titleNorm.includes('tm28')
+  );
+  if (!hasTm28) {
+    let foundTm: string | null = null;
+    for (const ch of index.chapters) {
+      const label = ch.itemLabels.find((lbl) => /^(TM|HM|TR)\s?\d+/i.test(lbl));
+      if (label) {
+        const match = label.match(/^((?:TM|HM|TR)\s?\d{1,3})/i);
+        foundTm = match ? match[1] : label;
+        break;
+      }
+    }
+    tmQuery = foundTm ?? 'Ginásio';
+  }
+
+  const shortAchievement =
+    index.achievements.find(
+      (ach) => ach.title.length >= 4 && ach.title.length <= 24
+    ) ?? index.achievements[0];
+  const achievementQuery = shortAchievement
+    ? shortAchievement.title.slice(0, 24).trim()
+    : index.isObjectives
+    ? 'Liga'
+    : 'Champion';
+
+  return [
+    {
+      label: pokemonQuery,
+      query: pokemonQuery,
+      hint: 'Pokémon / Rota',
+    },
+    {
+      label: tmQuery,
+      query: tmQuery,
+      hint: 'TM / Capítulo',
+    },
+    {
+      label: achievementQuery,
+      query: achievementQuery,
+      hint: index.isObjectives ? 'Objetivo' : 'Conquista',
+    },
+  ];
+}
+

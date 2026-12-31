@@ -95,6 +95,7 @@ export default function RoutesPokedexView({
   raGameId = 0,
   liveData = null,
   tabParam = null,
+  initialSearchQuery = '',
   caughtPokemonIds,
   evolvedPokemonIds,
   onToggleCaught,
@@ -110,7 +111,12 @@ export default function RoutesPokedexView({
   const { themeId, tokens } = useAppTheme();
   const isVibrant = themeId === 'vibrant';
   const viewTab: ViewTab = parseViewTabParam(tabParam) ?? 'rotas';
-  const [searchQuery, setSearchQuery] = useState('');
+  const [prevInitialSearch, setPrevInitialSearch] = useState(
+    `${viewTab}:${initialSearchQuery}`
+  );
+  const [searchQuery, setSearchQuery] = useState(
+    viewTab === 'pokedex' ? '' : initialSearchQuery
+  );
   const [indexedGameId, setIndexedGameId] = useState<string | null>(null);
   const [debouncedSearchQuery, setDebouncedSearchQuery] = useState('');
   const [regionFilter, setRegionFilter] = useState<string>('Todas');
@@ -200,7 +206,20 @@ export default function RoutesPokedexView({
     }
   };
 
-  const [dexSearch, setDexSearch] = useState('');
+  const [dexSearch, setDexSearch] = useState(
+    viewTab === 'pokedex' ? initialSearchQuery : ''
+  );
+  const nextInitialKey = `${viewTab}:${initialSearchQuery}`;
+  if (nextInitialKey !== prevInitialSearch) {
+    setPrevInitialSearch(nextInitialKey);
+    if (initialSearchQuery) {
+      if (viewTab === 'pokedex') {
+        setDexSearch(initialSearchQuery);
+      } else {
+        setSearchQuery(initialSearchQuery);
+      }
+    }
+  }
   const [dexEraFilter, setDexEraFilter] = useState<PokedexEraFilter>('todas');
   const [dexStatusFilter, setDexStatusFilter] =
     useState<PokedexStatusFilter>('todos');

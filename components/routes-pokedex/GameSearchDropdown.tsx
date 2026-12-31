@@ -14,6 +14,7 @@ interface GameSearchDropdownProps {
   onSelectChapter: (chapterId: string) => void;
   onSelectAchievement: (title: string) => void;
   onSelectRoutePokedex: (item: RoutePokedexSearchResult) => void;
+  variant?: 'dropdown' | 'inline';
 }
 
 export default function GameSearchDropdown({
@@ -24,6 +25,7 @@ export default function GameSearchDropdown({
   onSelectChapter,
   onSelectAchievement,
   onSelectRoutePokedex,
+  variant = 'dropdown',
 }: GameSearchDropdownProps) {
   if (!results) return null;
 
@@ -35,15 +37,20 @@ export default function GameSearchDropdown({
     ? 'flex w-full flex-col gap-0.5 px-3 py-2 text-left transition-colors hover:bg-amber-50 focus-visible:bg-amber-50 focus-visible:outline-none'
     : 'flex w-full flex-col gap-0.5 px-3 py-2 text-left transition-colors hover:bg-slate-50 focus-visible:bg-slate-50 focus-visible:outline-none';
 
+  const containerClass =
+    variant === 'inline'
+      ? 'w-full max-h-[58vh] overflow-y-auto border-t border-slate-100'
+      : `absolute left-0 top-full z-40 mt-1.5 w-full sm:w-[400px] lg:w-[440px] max-w-[calc(100vw-2rem)] max-h-[60vh] overflow-y-auto ${
+          isVibrant
+            ? 'rounded-2xl border-2 border-slate-900 bg-white shadow-[0_6px_0_0_#0F172A]'
+            : 'rounded-xl border border-slate-200/90 bg-white shadow-lg shadow-slate-900/10'
+        }`;
+
   return (
     <div
       role="listbox"
       aria-label={`Resultados da busca para ${query}`}
-      className={`absolute left-0 top-full z-40 mt-1.5 w-full sm:w-[400px] lg:w-[440px] max-w-[calc(100vw-2rem)] max-h-[60vh] overflow-y-auto ${
-        isVibrant
-          ? 'rounded-2xl border-2 border-slate-900 bg-white shadow-[0_6px_0_0_#0F172A]'
-          : 'rounded-xl border border-slate-200/90 bg-white shadow-lg shadow-slate-900/10'
-      }`}
+      className={containerClass}
     >
       {results.total === 0 ? (
         <div className="px-4 py-5 text-center text-xs text-slate-500">

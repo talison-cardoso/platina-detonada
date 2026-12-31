@@ -25,6 +25,7 @@ function RotasPageContent() {
         raGameId={progress.raGameId}
         liveData={liveData}
         tabParam={searchParams.get('aba')}
+        initialSearchQuery={searchParams.get('busca') ?? ''}
         caughtPokemonIds={progress.caughtPokemonIds}
         evolvedPokemonIds={progress.evolvedPokemonIds}
         onToggleCaught={toggleCaught}

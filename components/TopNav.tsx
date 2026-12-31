@@ -8,6 +8,7 @@ import {
   ArrowLeftRight,
   BookOpen,
   Compass,
+  Search,
   Settings,
   Trophy,
   Users,
@@ -23,6 +24,7 @@ interface TopNavProps {
   starter?: StarterId;
   showPokemonSprites?: boolean;
   spriteStyle?: SpriteStyle;
+  onOpenSearch?: () => void;
 }
 
 const STARTER_INFO: Record<StarterId, { pokemonId: number; name: string }> = {
@@ -99,6 +101,7 @@ export default function TopNav({
   starter = 'bulbasaur',
   showPokemonSprites = true,
   spriteStyle = 'gba',
+  onOpenSearch,
 }: TopNavProps) {
   const [imgFailedKey, setImgFailedKey] = useState<string | null>(null);
   const pathname = usePathname();
@@ -120,7 +123,7 @@ export default function TopNav({
 
   return (
     <header className={`sticky top-0 z-40 ${tokens.nav.header}`}>
-      <div className="mx-auto flex h-14 sm:h-16 max-w-[1360px] items-center justify-between gap-2.5 md:gap-4 xl:gap-6 px-4 sm:px-6">
+      <div className="mx-auto flex h-14 sm:h-16 max-w-[1360px] items-center justify-between gap-2 md:gap-4 xl:gap-6 px-3 sm:px-6">
         {/* Desktop & Mobile Brand Logo (full logo on home/no-save; compact icon + game + starter when save is active) */}
         {showJourneyTabs ? (
           <Link
@@ -168,7 +171,7 @@ export default function TopNav({
                   )}
                 </span>
                 <span
-                  className={`truncate font-semibold ${
+                  className={`hidden sm:inline truncate font-semibold ${
                     isVibrant ? 'text-emerald-700' : 'text-slate-600'
                   }`}
                 >
@@ -244,20 +247,37 @@ export default function TopNav({
           </nav>
         ) : null}
 
-        <div className="flex items-center gap-3 shrink-0">
+        <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
           {showJourneyTabs ? (
-            <Link
-              href="/"
-              className={`inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 ${tokens.nav.ctaOutline}`}
-            >
-              <ArrowLeftRight
-                className={`h-3.5 w-3.5 shrink-0 ${
-                  isVibrant ? 'text-slate-800' : 'text-slate-500'
+            <>
+              <button
+                type="button"
+                onClick={onOpenSearch}
+                aria-label="Buscar no jogo"
+                title="Buscar no detonado, conquistas e rotas"
+                className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 ${
+                  isVibrant
+                    ? 'border-2 border-slate-900 bg-white text-slate-900 shadow-[0_2px_0_0_#0F172A] hover:bg-slate-50 active:translate-y-[1px] active:shadow-none transition-all'
+                    : 'border border-slate-200 bg-white text-slate-700 shadow-[0_1px_2px_rgba(15,23,42,0.04)] hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900 transition-colors'
                 }`}
-                aria-hidden="true"
-              />
-              <span>Trocar jogo</span>
-            </Link>
+              >
+                <Search className="h-4 w-4 shrink-0" aria-hidden="true" />
+              </button>
+              <Link
+                href="/"
+                aria-label="Trocar jogo"
+                title="Trocar jogo"
+                className={`inline-flex h-9 items-center justify-center gap-1.5 whitespace-nowrap shrink-0 !px-2.5 min-[375px]:!px-3.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 ${tokens.nav.ctaOutline}`}
+              >
+                <ArrowLeftRight
+                  className={`h-3.5 w-3.5 shrink-0 ${
+                    isVibrant ? 'text-slate-800' : 'text-slate-500'
+                  }`}
+                  aria-hidden="true"
+                />
+                <span className="hidden min-[375px]:inline">Trocar jogo</span>
+              </Link>
+            </>
           ) : (
             <Link
               href="/settings"

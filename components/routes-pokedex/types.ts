@@ -5,6 +5,7 @@ export interface RoutesPokedexViewProps {
   raGameId?: number;
   liveData?: LiveRetroAchievementsResponse | null;
   tabParam?: string | null;
+  initialSearchQuery?: string;
   caughtPokemonIds: number[];
   evolvedPokemonIds: number[];
   onToggleCaught: (pokemonId: number) => void;
