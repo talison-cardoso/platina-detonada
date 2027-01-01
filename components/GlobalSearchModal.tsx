@@ -7,7 +7,6 @@ import { useAppTheme } from '@/hooks/useAppTheme';
 import { isObjectivesGame } from '@/data/games';
 import {
   buildGameSearchIndex,
-  getGameSearchSuggestions,
   queryGameSearchIndex,
   RoutePokedexSearchResult,
   SEARCH_MIN_LENGTH,
@@ -99,11 +98,6 @@ function GlobalSearchDialog({
     [activeGameId, raGameId, liveData]
   );
 
-  const suggestions = useMemo(
-    () => getGameSearchSuggestions(gameSearchIndex),
-    [gameSearchIndex]
-  );
-
   const routePokedexCandidates = useMemo(() => {
     if (debouncedQuery.trim().length < SEARCH_MIN_LENGTH) return [];
     return searchRoutePokedexForGame(activeGameId, debouncedQuery, {
@@ -119,12 +113,6 @@ function GlobalSearchDialog({
       routePokedexCandidates
     );
   }, [gameSearchIndex, debouncedQuery, routePokedexCandidates]);
-
-  const handleApplySuggestion = (suggestedQuery: string) => {
-    setQuery(suggestedQuery);
-    setDebouncedQuery(suggestedQuery);
-    inputRef.current?.focus();
-  };
 
   const handleSelectChapter = (chapterId: string) => {
     onClose();
@@ -174,7 +162,10 @@ function GlobalSearchDialog({
           />
           <input
             ref={inputRef}
-            type="search"
+            type="text"
+            inputMode="search"
+            enterKeyHint="search"
+            autoComplete="off"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={`Buscar no detonado, ${
@@ -201,7 +192,7 @@ function GlobalSearchDialog({
             onClick={onClose}
             aria-label="Fechar busca"
             title="Fechar busca"
-            className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600`}
+            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-red-600 transition-colors hover:bg-red-50 hover:text-red-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -219,7 +210,7 @@ function GlobalSearchDialog({
             onSelectRoutePokedex={handleSelectRoutePokedex}
           />
         ) : (
-          <div className="border-t border-slate-100 px-3.5 py-3.5 sm:px-4 sm:py-4 space-y-3">
+          <div className="border-t border-slate-100 px-3.5 py-3.5 sm:px-4">
             <p className="text-xs leading-relaxed text-slate-600">
               Busca em todo o jogo{' '}
               <span className="font-semibold text-slate-800">
@@ -229,30 +220,6 @@ function GlobalSearchDialog({
               {isObjectives ? 'objetivos & marcos' : 'conquistas'} e rotas ou
               Pokédex.
             </p>
-            <div className="space-y-1.5">
-              <span className="block text-[11px] font-semibold uppercase tracking-wide text-slate-400">
-                Exemplos para testar
-              </span>
-              <div className="flex flex-wrap gap-2">
-                {suggestions.map((item) => (
-                  <button
-                    key={`${item.hint}-${item.query}`}
-                    type="button"
-                    onClick={() => handleApplySuggestion(item.query)}
-                    className={`inline-flex min-h-[36px] items-center gap-1.5 px-3 py-1.5 text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 ${
-                      isVibrant
-                        ? 'rounded-xl border-2 border-slate-900 bg-slate-50 font-bold text-slate-900 hover:bg-amber-50'
-                        : 'rounded-lg border border-slate-200 bg-slate-50/80 font-medium text-slate-800 hover:border-slate-300 hover:bg-slate-100'
-                    }`}
-                  >
-                    <span>{item.label}</span>
-                    <span className="text-[11px] font-normal text-slate-500">
-                      · {item.hint}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            </div>
           </div>
         )}
       </div>

@@ -134,13 +134,13 @@ export default function TopNav({
             <Image
               src="/icons/icon.svg"
               alt="Platina Detonada"
-              width={32}
-              height={32}
+              width={36}
+              height={36}
               priority
               unoptimized
-              className="h-7 w-7 sm:h-8 sm:w-8 shrink-0 object-contain"
+              className="h-8 w-8 sm:h-9 sm:w-9 shrink-0 object-contain"
             />
-            <span className="inline-flex items-center gap-1.5 min-w-0 text-xs sm:text-[13px]">
+            <span className="inline-flex items-center gap-1.5 sm:gap-2 min-w-0 text-[13px] sm:text-sm">
               <span className="font-display font-bold tracking-tight text-slate-900 truncate">
                 {displayGameTitle}
               </span>
@@ -149,23 +149,23 @@ export default function TopNav({
               </span>
               <span className="inline-flex items-center gap-1.5 min-w-0">
                 <span
-                  className={`flex h-5 w-5 sm:h-6 sm:w-6 shrink-0 items-center justify-center overflow-hidden ${tokens.progressStrip.starterFrame}`}
+                  className={`flex h-7 w-7 sm:h-8 sm:w-8 shrink-0 items-center justify-center overflow-hidden ${tokens.progressStrip.starterFrame}`}
                 >
                   {showSprite ? (
                     <Image
                       src={spriteSrc}
                       alt={starterMeta.name}
-                      width={24}
-                      height={24}
+                      width={28}
+                      height={28}
                       unoptimized
                       referrerPolicy="no-referrer"
                       onError={() => setImgFailedKey(spriteKey)}
-                      className={`h-4 w-4 sm:h-5 sm:w-5 object-contain ${
+                      className={`h-[22px] w-[22px] sm:h-6 sm:w-6 object-contain ${
                         spriteStyle === 'gba' ? '[image-rendering:pixelated]' : ''
                       }`}
                     />
                   ) : (
-                    <span className="font-mono text-[9px] font-bold text-slate-500">
+                    <span className="font-mono text-[10px] font-bold text-slate-500">
                       #{starterMeta.pokemonId}
                     </span>
                   )}
@@ -193,7 +193,7 @@ export default function TopNav({
               height={36}
               priority
               unoptimized
-              className="h-7 sm:h-8 lg:h-9 w-auto shrink-0 object-contain"
+              className="h-8 sm:h-9 w-auto shrink-0 object-contain"
             />
           </Link>
         )}
