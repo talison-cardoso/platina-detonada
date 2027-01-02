@@ -40,9 +40,15 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'xy-01-room',
-          title: 'Trocar de roupa no quarto e conhecer os vizinhos',
+          title: 'Trocar de roupa no quarto em Vaniville Town',
           description:
-            'Interaja com o espelho, desça para falar com sua mãe e encontre Calem/Serena e Shauna do lado de fora de Vaniville Town.',
+            'Interaja com o espelho no quarto e desça as escadas para falar com sua mãe.',
+        },
+        {
+          id: 'xy-01-neighbors',
+          title: 'Conhecer Calem/Serena e Shauna fora de casa',
+          description:
+            'Encontre seus vizinhos do lado de fora de Vaniville Town e siga para Aquacorde Town.',
         },
         {
           id: 'xy-01-starter',
@@ -60,19 +66,31 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
           id: 'xy-01-catch-tutorial',
           title: 'Assistir ao tutorial de captura na Rota 2',
           description:
-            'Calem/Serena ensina a capturar Pokémon e entrega 10 Poké Balls. Capture Fletchling, Zigzagoon (para HMs depois) ou Bunnelby.',
+            'Calem/Serena ensina a capturar Pokémon e entrega 10 Poké Balls.',
+        },
+        {
+          id: 'xy-01-r2-catch',
+          title: 'Capturar Fletchling na Rota 2',
+          description:
+            'Excelente reforço inicial — evolui para Talonflame (Fogo/Voador).',
         },
         {
           id: 'xy-01-forest',
           title: 'Atravessar a Santalune Forest',
           description:
-            'Shauna cura seu time durante o trajeto pela floresta. Colete a Antidote, Potion e Poké Ball escondidas entre as árvores e fique atento a Scatterbug, Pansage/Pansear/Panpour e Pikachu.',
+            'Shauna cura seu time durante o trajeto pela floresta. Colete Antidote, Potion e Poké Ball escondidas entre as árvores.',
         },
         {
           id: 'xy-01-route3',
           title: 'Seguir pela Rota 3 até Santalune City',
           description:
-            'Enfrente os treinadores iniciais e capture Azurill (Água/Fada) ou Bidoof se quiser reforço para o começo. Em Santalune City, pegue os Roller Skates vencendo a patinadora na frente do ginásio.',
+            'Enfrente os treinadores iniciais (aproveite para capturar Azurill ou Bidoof se quiser reforço).',
+        },
+        {
+          id: 'xy-01-skates',
+          title: 'Pegar os Roller Skates em Santalune City',
+          description:
+            'Vença a patinadora em frente ao ginásio de Santalune para receber os Roller Skates.',
         },
         {
           id: 'xy-01-farfetchd',
@@ -123,9 +141,15 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'xy-02-lumiose-gate',
-          title: 'Entrar em Lumiose City e pegar o TM27 (Return)',
+          title: 'Entrar em Lumiose City (Sina e Dexio)',
           description:
-            'Conheça Sina e Dexio no portão da cidade, pegue o TM27 (Return) na boutique e siga para o prédio do laboratório de Sycamore na South Boulevard.',
+            'Conheça os assistentes do Prof. Sycamore no portão de Lumiose City.',
+        },
+        {
+          id: 'xy-02-tm27',
+          title: 'Pegar o TM27 (Return) em Lumiose City',
+          description:
+            'Entre na boutique próxima ao portão sul para receber o TM27 (Return) gratuitamente.',
         },
         {
           id: 'xy-02-sycamore',
@@ -179,13 +203,31 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
           id: 'xy-03-route5-6',
           title: 'Passar pelas Rotas 5 e 6 até Camphrier Town',
           description:
-            'Conheça Korrina e seus Lucario na Rota 5, enfrente Tierno e na Rota 6 (grama alta lateral) capture Honedge!',
+            'Conheça Korrina e seus Lucario na Rota 5 e enfrente Tierno no caminho.',
+        },
+        {
+          id: 'xy-03-honedge',
+          title: 'Capturar Honedge na grama alta lateral da Rota 6',
+          description:
+            'Aegislash é um dos Pokémon mais fortes de toda a campanha em Kalos.',
         },
         {
           id: 'xy-03-palace',
-          title: 'Resolver o evento no Parfum Palace',
+          title: 'Capturar o Furfrou perdido no jardim do Parfum Palace',
           description:
-            'Capture o Furfrou perdido no jardim com Shauna, assista aos fogos na sacada e receba a Poké Flute e o HM01 (Cut). Pegue também o Amulet Coin em um dos quartos!',
+            'Resolva o puzzle com Shauna para recuperar o Furfrou e assistir aos fogos na sacada.',
+        },
+        {
+          id: 'xy-03-pokeflute',
+          title: 'Receber a Poké Flute e o HM01 (Cut) no Parfum Palace',
+          description:
+            'Após os fogos de artifício, receba a Poké Flute e o HM01 (Cut) do nobre.',
+        },
+        {
+          id: 'xy-03-amuletcoin',
+          title: 'Pegar o Amulet Coin no Parfum Palace',
+          description:
+            'Explore os quartos do andar superior para recolher o Amulet Coin (dobra dinheiro de batalhas!).',
         },
         {
           id: 'xy-03-snorlax',
@@ -197,25 +239,43 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
           id: 'xy-03-berry-chateau',
           title: 'Desbloquear Berry Fields e Battle Chateau',
           description:
-            'Na Rota 7, conheça a plantação de berries (onde ocorrem mutações), passe pelo Pokémon Day Care e entre no Battle Chateau para ganhar o título de Baron/Baroness.',
+            'Na Rota 7, conheça a plantação de berries, o Day Care e entre no Battle Chateau para ganhar o título de Baron/Baroness.',
         },
         {
           id: 'xy-03-cave-rival',
-          title: 'Passar pela Connecting Cave e Rota 8',
+          title: 'Vencer Tierno e Trevor em dupla e cruzar a Connecting Cave',
           description:
-            'Derrote Tierno e Trevor em batalha dupla junto ao rival na Rota 7, atravesse a Connecting Cave (Zubat/Axew) e chegue a Ambrette Town. Pegue a Old Rod no Aquarium de Ambrette!',
+            'Lute ao lado do rival na Rota 7 e atravesse a caverna (Zubat/Axew) até Ambrette Town.',
+        },
+        {
+          id: 'xy-03-oldrod',
+          title: 'Pegar a Old Rod no Aquarium de Ambrette Town',
+          description:
+            'Converse com o pescador dentro do aquário para receber a Old Rod.',
         },
         {
           id: 'xy-03-fossil',
           title: 'Expulsar a Team Flare da Glittering Cave',
           description:
-            'Na Rota 9 (montado em Rhyhorn), entre na Glittering Cave, derrote a Team Flare e escolha entre Jaw Fossil (Tyrunt) ou Sail Fossil (Amaura). Reviva no laboratório de Ambrette!',
+            'Na Rota 9 (montado em Rhyhorn), entre na Glittering Cave e derrote os recrutas da Team Flare.',
+        },
+        {
+          id: 'xy-03-fossil-pick',
+          title: 'Escolher Jaw Fossil (Tyrunt) ou Sail Fossil (Amaura)',
+          description:
+            'Pegue um dos fósseis no fundo da Glittering Cave e reviva no laboratório de Ambrette Town.',
         },
         {
           id: 'xy-03-route8-coast',
           title: 'Subir a Rota 8 costeira até Cyllage City',
           description:
-            'Use a Old Rod / praias para capturar Inkay e Bagon/Absol e pegue a bicicleta grátis em Cyllage City.',
+            'Use a Old Rod / praias para capturar Inkay e Bagon/Absol no trajeto até Cyllage City.',
+        },
+        {
+          id: 'xy-03-bike',
+          title: 'Pegar a bicicleta grátis em Cyllage City',
+          description:
+            'Visite a loja de bicicletas de Cyllage para ganhar sua Bike gratuitamente.',
         },
         {
           id: 'xy-03-grant',
@@ -342,15 +402,27 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'xy-05-surf',
-          title: 'Receber o HM03 (Surf) e explorar Azure Bay',
+          title: 'Receber o HM03 (Surf) de Calem/Serena',
           description:
-            'Calem/Serena entrega o HM03 (Surf). Explore as ilhas de Azure Bay para pegar itens (como Ampharosite com o velho!) e capturar Slowpoke, Mantyke e Tentacool.',
+            'Na Rota 12, receba o HM03 (Surf) do seu rival.',
+        },
+        {
+          id: 'xy-05-azure',
+          title: 'Explorar Azure Bay (Ampharosite + capturas)',
+          description:
+            'Use Surf ao norte da Rota 12 para falar com o velho que entrega a Ampharosite e capturar Slowpoke/Mantyke.',
         },
         {
           id: 'xy-05-coumarine-fly',
-          title: 'Receber HM02 (Fly) e Good Rod em Coumarine City',
+          title: 'Receber o HM02 (Fly) com Prof. Sycamore',
           description:
-            'Fale com o Prof. Sycamore perto do monotrilho para ganhar Fly e com o pescador na parte litorânea para conseguir a Good Rod.',
+            'Fale com Sycamore perto da estação de monotrilho em Coumarine City.',
+        },
+        {
+          id: 'xy-05-goodrod',
+          title: 'Pegar a Good Rod no cais de Coumarine City',
+          description:
+            'Converse com o pescador na parte litorânea de Coumarine para receber a Good Rod.',
         },
         {
           id: 'xy-05-ramos',
@@ -475,9 +547,15 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'xy-07-factory',
-          title: 'Libertar a Poké Ball Factory e pegar a Master Ball',
+          title: 'Libertar a Poké Ball Factory (Celosia e Bryony)',
           description:
-            'Siga para o norte, vença os cientistas Celosia e Bryony em batalha dupla ao lado do rival e fale com o presidente para receber a Master Ball.',
+            'Siga ao norte de Laverre City e vença as cientistas em batalha dupla ao lado do rival.',
+        },
+        {
+          id: 'xy-07-masterball',
+          title: 'Pegar a Master Ball com o presidente da Factory',
+          description:
+            'Após expulsar a Team Flare, fale com o presidente da Poké Ball Factory para escolher entre Master Ball e Big Nugget (escolha Master Ball!).',
         },
       ],
       keyEncounters: [
@@ -519,7 +597,13 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
           id: 'xy-08-r15-hotel',
           title: 'Explorar a Rota 15 e o Lost Hotel',
           description:
-            'Capture Klefki, Pawniard e Litwick/Rotom no Lost Hotel (Rotom aparece sacudindo lixeiras às terças!). Pegue a Super Rod na casa do pescador da Rota 16.',
+            'Capture Klefki, Pawniard e Litwick (ou Rotom nas lixeiras às terças!).',
+        },
+        {
+          id: 'xy-08-superrod',
+          title: 'Pegar a Super Rod na cabana da Rota 16',
+          description:
+            'Visite a casa do pescador na Rota 16 para receber a Super Rod.',
         },
         {
           id: 'xy-08-frost',
@@ -543,13 +627,19 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
           id: 'xy-08-labs',
           title: 'Invadir os Lysandre Labs (Lumiose City)',
           description:
-            'Após a mensagem de Lysandre no Holo Caster, entre no Lysandre Café (Magenta Plaza), derrote os cientistas, encontre AZ e obtenha o Elevator Key.',
+            'Entre no Lysandre Café (Magenta Plaza), derrote os cientistas, encontre AZ e obtenha o Elevator Key.',
         },
         {
           id: 'xy-08-hq',
-          title: `Invadir o QG em Geosenge e capturar ${mascotName}`,
+          title: `Invadir o QG em Geosenge e capturar ${mascotName} (Nv. 50)`,
           description:
-            `Batalhe contra Lysandre, chegue ao núcleo subterrâneo da arma suprema, capture ${mascotName} (Nv. 50) e derrote Mega Gyarados de Lysandre.`,
+            `Batalhe pela base subterrânea em Geosenge Town e capture ${mascotName} no núcleo da arma suprema.`,
+        },
+        {
+          id: 'xy-08-lysandre-final',
+          title: 'Derrotar Lysandre (Mega Gyarados) no QG de Geosenge',
+          description:
+            `Logo após capturar ${mascotName}, vença a batalha final contra Lysandre para encerrar a arma suprema.`,
         },
       ],
       keyEncounters: [
@@ -691,19 +781,43 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
           id: 'xy-11-r21',
           title: 'Explorar a Rota 21 e Rota 22 (Draco Meteor)',
           description:
-            'Pegue o HM05 (Waterfall) ou Surf para achar o tutor de Draco Meteor na Rota 21 e capture Dratini/Scyther/Altaria!',
+            'Use Surf/Waterfall para achar o tutor de Draco Meteor na Rota 21 e capture Dratini/Scyther/Altaria!',
         },
         {
           id: 'xy-11-vr',
-          title: 'Atravessar a Victory Road e vencer o rival',
+          title: 'Atravessar a Victory Road (TM02 e TM03)',
           description:
-            'Tenha Surf, Strength e Rock Smash à mão. Recolha o TM02 (Dragon Claw) e TM03 (Psyshock), e no meio do caminho derrote Calem/Serena novamente.',
+            'Leve Surf, Strength e Rock Smash e colete TM02 (Dragon Claw) e TM03 (Psyshock).',
+        },
+        {
+          id: 'xy-11-vr-rival',
+          title: 'Derrotar Calem/Serena na Victory Road',
+          description:
+            'No meio da travessia da Victory Road, vença a revanche contra seu rival.',
         },
         {
           id: 'xy-11-e4',
-          title: 'Derrotar a Elite Four de Kalos',
+          title: 'Derrotar Malva (Fogo)',
           description:
-            'Malva (Fogo — use Água/Terra), Siebold (Água — Elétrico/Planta), Wikstrom (Aço — Fogo/Lutador/Terra) e Drasna (Dragão — Gelo/Fada) em ordem livre.',
+            'Use golpes de Água ou Terra contra a integrante de Fogo da Elite Four.',
+        },
+        {
+          id: 'xy-11-e4-siebold',
+          title: 'Derrotar Siebold (Água)',
+          description:
+            'Use golpes Elétricos ou Planta contra o integrante de Água da Elite Four.',
+        },
+        {
+          id: 'xy-11-e4-wikstrom',
+          title: 'Derrotar Wikstrom (Aço)',
+          description:
+            'Use golpes de Fogo, Lutador ou Terra contra o integrante de Aço.',
+        },
+        {
+          id: 'xy-11-e4-drasna',
+          title: 'Derrotar Drasna (Dragão)',
+          description:
+            'Use golpes de Gelo ou Fada contra a integrante de Dragão.',
         },
         {
           id: 'xy-11-diantha',
@@ -854,9 +968,28 @@ export function getXyChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'xy-15-maison',
-          title: 'Vencer as Chatelaines no Battle Maison (5 modos)',
-          description:
-            'Enfrente Nita (Single), Evelyn (Double), Dana (Triple), Morgan (Rotation) e duas delas em Multi Battle.',
+          title: 'Vencer Battle Maison — Modo Single (Nita)',
+          description: 'Derrote Nita no modo Single do Battle Maison.',
+        },
+        {
+          id: 'xy-15-maison-double',
+          title: 'Vencer Battle Maison — Modo Double (Evelyn)',
+          description: 'Derrote Evelyn no modo Double do Battle Maison.',
+        },
+        {
+          id: 'xy-15-maison-triple',
+          title: 'Vencer Battle Maison — Modo Triple (Dana)',
+          description: 'Derrote Dana no modo Triple do Battle Maison.',
+        },
+        {
+          id: 'xy-15-maison-rotation',
+          title: 'Vencer Battle Maison — Modo Rotation (Morgan)',
+          description: 'Derrote Morgan no modo Rotation do Battle Maison.',
+        },
+        {
+          id: 'xy-15-maison-multi',
+          title: 'Vencer Battle Maison — Modo Multi',
+          description: 'Derrote a dupla de Chatelaines no modo Multi Battle.',
         },
         {
           id: 'xy-15-chateau',

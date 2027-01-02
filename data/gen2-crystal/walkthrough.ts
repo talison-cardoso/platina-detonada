@@ -295,13 +295,23 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'cry-04-farfetchd',
-        title: 'Devolver o Farfetch’d e pegar HM01 Cut',
-        description: 'Ajude o lenhador em Ilex Forest a capturar os dois Farfetch’d para ganhar HM01 Cut.',
+        title: 'Devolver os dois Farfetch’d em Ilex Forest',
+        description: 'Ajude o lenhador em Ilex Forest a cercar e devolver os dois Farfetch’d fugitivos.',
+      },
+      {
+        id: 'cry-04-hm01',
+        title: 'Pegar HM01 Cut com o chefe do lenhador',
+        description: 'Após devolver os Farfetch’d, fale com o chefe do lenhador em Ilex Forest para receber HM01 Cut.',
       },
       {
         id: 'cry-04-headbutt',
         title: 'Pegar TM02 Headbutt em Ilex Forest',
-        description: 'Fale com o NPC no centro da floresta para receber Headbutt e use em uma árvore para achar um Pokémon dormindo.', achievementIds: ['cry-ach-066'],
+        description: 'Fale com o NPC no centro de Ilex Forest para receber TM02 Headbutt.',
+      },
+      {
+        id: 'cry-04-headbutt-b',
+        title: 'Usar Headbutt em uma árvore para achar Pokémon dormindo',
+        description: 'Use TM02 Headbutt em uma árvore de Ilex Forest (ou outra rota) para derrubar e encontrar um Pokémon dormindo.', achievementIds: ['cry-ach-066'],
       },
       {
         id: 'cry-04-oddegg',
@@ -353,8 +363,13 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'cry-04-bugcontest-challenge',
-        title: 'Bug-Catching Contest: desafio e Nick (opcional)',
-        description: 'Tente vencer sem Butterfree/Beedrill/Scyther/Pinsir e também quando Cooltrainer Nick participar.', achievementIds: ['cry-ach-072', 'cry-ach-073'],
+        title: 'Bug-Catching Contest sem Butterfree/Beedrill/Scyther/Pinsir (opcional)',
+        description: 'Vença o Bug-Catching Contest no National Park sem capturar Butterfree, Beedrill, Scyther ou Pinsir.', achievementIds: ['cry-ach-072'],
+      },
+      {
+        id: 'cry-04-bugcontest-nick',
+        title: 'Vencer o Bug-Catching Contest contra Cooltrainer Nick (opcional)',
+        description: 'Vença o Bug-Catching Contest em um dia em que o Cooltrainer Nick estiver participando.', achievementIds: ['cry-ach-073'],
       },
       {
         id: 'cry-04-slots-golem',
@@ -374,7 +389,12 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
       {
         id: 'cry-04-return',
         title: 'Pegar TM Return ou Frustration aos domingos',
-        description: 'Fale com a mulher no 5º andar do shopping de Goldenrod e use Return/Frustration no poder máximo.', achievementIds: ['cry-ach-092'],
+        description: 'Fale com a mulher no 5º andar do shopping de Goldenrod em um domingo para receber Return ou Frustration.',
+      },
+      {
+        id: 'cry-04-return-b',
+        title: 'Usar Return ou Frustration no poder máximo',
+        description: 'Atinja amizade máxima (ou mínima) com um Pokémon e use Return/Frustration em batalha.', achievementIds: ['cry-ach-092'],
       },
     ],
     keyEncounters: [
@@ -630,8 +650,13 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'cry-06-pokegear-gifts',
-        title: 'Anotar telefones de presentes (opcional)',
-        description: 'Registre treinadores que dão Pedras Evolutivas e Beverly/Derek (Nugget) no Pokégear.', achievementIds: ['cry-ach-094', 'cry-ach-098'],
+        title: 'Receber uma Pedra Evolutiva pelo Pokégear (opcional)',
+        description: 'Registre os treinadores que ligam oferecendo Pedras Evolutivas e colete pelo menos uma de presente.', achievementIds: ['cry-ach-094'],
+      },
+      {
+        id: 'cry-06-pokegear-gifts-b',
+        title: 'Receber uma Nugget de Beverly ou Derek (opcional)',
+        description: 'Registre Pokéfan Beverly (National Park) ou Pokéfan Derek (Rota 39) no Pokégear e receba uma Nugget.', achievementIds: ['cry-ach-098'],
       },
     ],
     keyEncounters: [
@@ -771,8 +796,13 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'cry-08-hideout',
-        title: 'Encerrar os 3 Electrode e pegar HM06 Whirlpool',
-        description: 'Com Lance, derrote os Electrode na sala dos geradores para receber HM06 Whirlpool.', achievementIds: ['cry-ach-021'],
+        title: 'Derrotar os 3 Electrode na sala dos geradores',
+        description: 'Com a ajuda de Lance no esconderijo de Mahogany, encerre os 3 Electrode que alimentam o transmissor.', achievementIds: ['cry-ach-021'],
+      },
+      {
+        id: 'cry-08-hideout-b',
+        title: 'Receber HM06 Whirlpool de Lance',
+        description: 'Após desligar os Electrode, converse com Lance para receber HM06 Whirlpool.',
       },
       {
         id: 'cry-08-pryce',
@@ -856,8 +886,13 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'cry-09-radiotower',
-        title: 'Derrotar os Executivos na Radio Tower',
-        description: 'Limpe todos os andares da Radio Tower até o Diretor entregar a Clear Bell (exclusivo de Crystal).', achievementIds: ['cry-ach-025', 'cry-ach-026'],
+        title: 'Derrotar todos os Executivos na Radio Tower',
+        description: 'Vença os Executivos da Equipe Rocket na Radio Tower até o Diretor entregar a Clear Bell (exclusivo de Crystal).', achievementIds: ['cry-ach-025'],
+      },
+      {
+        id: 'cry-09-radiotower-all',
+        title: 'Derrotar todos os treinadores da Radio Tower e Subterrâneo',
+        description: 'Garanta que nenhum capanga ficou para trás tanto nos andares da Radio Tower quanto no Subterrâneo de Goldenrod.', achievementIds: ['cry-ach-026'],
       },
       {
         id: 'cry-09-suicune36',
@@ -866,8 +901,13 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'cry-09-suicune-catch',
-        title: 'Capturar Suicune na Tin Tower (sem Master Ball)',
-        description: 'Entre na Tin Tower com a Clear Bell, enfrente os sábios, salve antes e capture Suicune (Nv. 40)!', achievementIds: ['cry-ach-028', 'cry-ach-029'],
+        title: 'Capturar Suicune na Tin Tower',
+        description: 'Entre na Tin Tower com a Clear Bell, enfrente os sábios, salve antes e capture Suicune (Nv. 40).', achievementIds: ['cry-ach-028'],
+      },
+      {
+        id: 'cry-09-suicune-nomb',
+        title: 'Garantir Suicune sem usar Master Ball',
+        description: 'Registre Suicune na Pokédex capturando-o com Ultra Ball, Great Ball ou outra bola comum (sem Master Ball).', achievementIds: ['cry-ach-029'],
       },
       {
         id: 'cry-09-siblings',
@@ -1190,8 +1230,13 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'cry-14-machinepart-find',
-        title: 'Recuperar a Machine Part em Cerulean',
-        description: 'Vença o Rocket na Nugget Bridge e encontre a peça escondida na piscina do ginásio de Cerulean.',
+        title: 'Vencer o recruta Rocket na Nugget Bridge',
+        description: 'Suba pela Nugget Bridge ao norte de Cerulean e derrote o membro da Equipe Rocket que escondeu a peça.',
+      },
+      {
+        id: 'cry-14-machinepart-find-b',
+        title: 'Pegar a Machine Part na piscina do ginásio de Cerulean',
+        description: 'Investigue o canto superior da piscina no ginásio de Cerulean para recolher a Machine Part oculta.',
       },
       {
         id: 'cry-14-returnpart',
@@ -1549,18 +1594,38 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'cry-20-beasts',
-        title: 'Capturar Raikou e Entei (sem Master Ball)',
-        description: 'Use Mean Look + Sleep/Paralisia nas rotas de Johto para capturar os dois Cães errantes.', achievementIds: ['cry-ach-057', 'cry-ach-058', 'cry-ach-059'],
+        title: 'Capturar Raikou e Entei nas rotas de Johto',
+        description: 'Use Mean Look + Sleep/Paralisia para capturar os dois Cães Lendários errantes de Johto.', achievementIds: ['cry-ach-057'],
+      },
+      {
+        id: 'cry-20-beasts-raikou-nomb',
+        title: 'Garantir Raikou sem usar Master Ball',
+        description: 'Capture Raikou e registre-o na Pokédex sem usar a Master Ball.', achievementIds: ['cry-ach-058'],
+      },
+      {
+        id: 'cry-20-beasts-entei-nomb',
+        title: 'Garantir Entei sem usar Master Ball',
+        description: 'Capture Entei e registre-o na Pokédex sem usar a Master Ball.', achievementIds: ['cry-ach-059'],
       },
       {
         id: 'cry-20-lugia',
-        title: 'Capturar Lugia nas Whirl Islands (sem Master Ball)',
-        description: 'Com a Silver Wing de Pewter, desça às Whirl Islands e capture Lugia (Nv. 60).', achievementIds: ['cry-ach-060', 'cry-ach-061'],
+        title: 'Capturar Lugia nas Whirl Islands',
+        description: 'Com a Silver Wing de Pewter, desça às profundezas das Whirl Islands e capture Lugia (Nv. 60).', achievementIds: ['cry-ach-060'],
+      },
+      {
+        id: 'cry-20-lugia-nomb',
+        title: 'Garantir Lugia sem usar Master Ball',
+        description: 'Capture Lugia e registre-o na Pokédex sem usar a Master Ball.', achievementIds: ['cry-ach-061'],
       },
       {
         id: 'cry-20-hooh',
-        title: 'Capturar Ho-Oh na Tin Tower (sem Master Ball)',
-        description: 'Com os 3 Cães capturados, receba a Rainbow Wing dos monges e suba a Tin Tower até Ho-Oh (Nv. 60).', achievementIds: ['cry-ach-062', 'cry-ach-063'],
+        title: 'Capturar Ho-Oh na Tin Tower',
+        description: 'Com os 3 Cães capturados, receba a Rainbow Wing dos monges e suba a Tin Tower até Ho-Oh (Nv. 60).', achievementIds: ['cry-ach-062'],
+      },
+      {
+        id: 'cry-20-hooh-nomb',
+        title: 'Garantir Ho-Oh sem usar Master Ball',
+        description: 'Capture Ho-Oh e registre-o na Pokédex sem usar a Master Ball.', achievementIds: ['cry-ach-063'],
       },
       {
         id: 'cry-20-tutor',
@@ -1569,8 +1634,13 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'cry-20-battletower',
-        title: 'Vencer os 7 treinadores da Battle Tower',
-        description: 'Entre na Battle Tower (Rota 40) e complete a sequência de 7 vitórias (tente também só com Pokémon de Johto).', achievementIds: ['cry-ach-111', 'cry-ach-112'],
+        title: 'Vencer 7 treinadores seguidos na Battle Tower',
+        description: 'Entre na Battle Tower (Rota 40) e complete uma sequência de 7 vitórias consecutivas.', achievementIds: ['cry-ach-111'],
+      },
+      {
+        id: 'cry-20-battletower-johto',
+        title: 'Vencer a Battle Tower só com Pokémon de Johto',
+        description: 'Complete 7 vitórias seguidas na Battle Tower usando apenas Pokémon de Johto (exceto Lugia e Ho-Oh).', achievementIds: ['cry-ach-112'],
       },
       {
         id: 'cry-20-rival-indigo',
@@ -1604,13 +1674,43 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'cry-20-trainers-items',
-        title: 'Todos os treinadores, itens e TMs/HMs',
-        description: 'Varra treinadores, itens visíveis/ocultos e TMs/HMs finitas de Johto e Kanto.', achievementIds: ['cry-ach-103', 'cry-ach-104', 'cry-ach-105', 'cry-ach-106', 'cry-ach-107'],
+        title: 'Derrotar todos os treinadores de Johto',
+        description: 'Derrote todos os treinadores não perdíveis da região de Johto.', achievementIds: ['cry-ach-103'],
+      },
+      {
+        id: 'cry-20-items-johto',
+        title: 'Coletar todos os itens de Johto',
+        description: 'Recolha todos os itens visíveis e ocultos no mapa inteiro de Johto.', achievementIds: ['cry-ach-104'],
+      },
+      {
+        id: 'cry-20-trainers-kanto',
+        title: 'Derrotar todos os treinadores de Kanto',
+        description: 'Derrote todos os treinadores não perdíveis da região de Kanto.', achievementIds: ['cry-ach-105'],
+      },
+      {
+        id: 'cry-20-items-kanto',
+        title: 'Coletar todos os itens de Kanto',
+        description: 'Recolha todos os itens visíveis e ocultos no mapa inteiro de Kanto.', achievementIds: ['cry-ach-106'],
+      },
+      {
+        id: 'cry-20-tms-hms',
+        title: 'Coletar todas as TMs e HMs finitas',
+        description: 'Garanta todas as TMs e HMs de quantidade limitada disponíveis em Pokémon Crystal.', achievementIds: ['cry-ach-107'],
       },
       {
         id: 'cry-20-rare-held',
-        title: 'Obter Stick, Thick Club e Lucky Egg',
-        description: 'Capture ou use Thief em Farfetch’d (Stick), Cubone/Marowak (Thick Club) e Chansey (Lucky Egg).', achievementIds: ['cry-ach-108', 'cry-ach-109', 'cry-ach-110'],
+        title: 'Obter um Stick de Farfetch’d selvagem',
+        description: 'Capture ou use Thief em Farfetch’d selvagem até conseguir o item segurado Stick.', achievementIds: ['cry-ach-108'],
+      },
+      {
+        id: 'cry-20-rare-thickclub',
+        title: 'Obter um Thick Club de Cubone/Marowak selvagem',
+        description: 'Capture ou use Thief em Cubone ou Marowak selvagem até conseguir um Thick Club.', achievementIds: ['cry-ach-109'],
+      },
+      {
+        id: 'cry-20-rare-luckyegg',
+        title: 'Obter um Lucky Egg de Chansey selvagem',
+        description: 'Capture ou use Thief em Chansey selvagem até conseguir o raríssimo Lucky Egg.', achievementIds: ['cry-ach-110'],
       },
       {
         id: 'cry-20-dex206',
@@ -1620,7 +1720,12 @@ export const CRYSTAL_CHAPTERS: WalkthroughChapter[] = [
       {
         id: 'cry-20-red',
         title: 'Derrotar Red no topo do Mt. Silver',
-        description: 'Enfrente Pikachu (81), Espeon (73), Snorlax (75), Venusaur, Charizard e Blastoise (77)!', achievementIds: ['cry-ach-054', 'cry-ach-056'],
+        description: 'Enfrente Pikachu (81), Espeon (73), Snorlax (75), Venusaur, Charizard e Blastoise (77)!', achievementIds: ['cry-ach-054'],
+      },
+      {
+        id: 'cry-20-red-solo',
+        title: 'Derrotar Red levando apenas 1 Pokémon (desafio)',
+        description: 'Vença Red no topo do Mt. Silver com apenas um único Pokémon na equipe.', achievementIds: ['cry-ach-056'],
       },
       {
         id: 'cry-20-red-challenge',

@@ -322,7 +322,13 @@ export function getDpChapters(gameId: string): WalkthroughChapter[] {
           id: 'dp-c3-s3',
           title: 'Derrote os recrutas Galactic em Floaroma Meadow',
           description:
-            'Entre pela passagem noroeste de Floaroma Town e recupere a Works Key.',
+            'Entre pela passagem noroeste de Floaroma Town e enfrente a dupla Galactic.',
+        },
+        {
+          id: 'dp-c3-s3-key',
+          title: 'Recupere a Works Key em Floaroma Meadow',
+          description:
+            'Após vencer os recrutas, pegue a Works Key para abrir o Valley Windworks.',
         },
         {
           id: 'dp-c3-s4',
@@ -732,9 +738,15 @@ export function getDpChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'dp-c6-s1',
-          title: 'Use a SecretPotion nos Psyduck que bloqueiam a Rota 210 Norte',
+          title: 'Use a SecretPotion nos Psyduck da Rota 210 Norte',
           description:
-            'Pegue o Old Charm com Cynthia para entregar à avó dela em Celestic Town.',
+            'Cure a dor de cabeça dos Psyduck que bloqueiam a passagem ao norte na Rota 210.',
+        },
+        {
+          id: 'dp-c6-s1-charm',
+          title: 'Pegue o Old Charm com Cynthia na Rota 210',
+          description:
+            'Logo após liberar a rota, receba o Old Charm de Cynthia para entregar à avó dela em Celestic Town.',
         },
         {
           id: 'dp-c6-s2',
@@ -841,9 +853,14 @@ export function getDpChapters(gameId: string): WalkthroughChapter[] {
       ],
       steps: [
         {
+          id: 'dp-c7-s1-rod',
+          title: 'Pegue a Good Rod no início da Rota 218',
+          description: 'Fale com o pescador na saída oeste de Jubilife City (Rota 218) para receber a Good Rod.',
+        },
+        {
           id: 'dp-c7-s1',
-          title: 'Use Surf na Rota 218 (oeste de Jubilife) até Canalave City',
-          description: 'Pegue a Good Rod no começo da rota com o pescador.',
+          title: 'Use Surf na Rota 218 até Canalave City',
+          description: 'Atravesse o canal a oeste de Jubilife usando Surf até chegar em Canalave City.',
         },
         {
           id: 'dp-c7-s2',
@@ -864,10 +881,16 @@ export function getDpChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'dp-c7-s5',
-          title: 'Receba o Ovo de Riolu com Riley',
+          title: 'Receba o Ovo de Riolu com Riley em Iron Island',
           description:
-            'Deixe espaço na equipe! Depois pegue o elevador e colete a Shiny Stone antes de sair.',
+            'Deixe um espaço livre na equipe para receber o Ovo de Riolu após vencer os recrutas Galactic.',
         achievementIds: ['dp-ach-riolu-egg'],
+        },
+        {
+          id: 'dp-c7-s5-stone',
+          title: 'Colete a Shiny Stone antes de sair de Iron Island',
+          description:
+            'Suba pelo elevador próximo à saída da caverna e pegue a Shiny Stone no canto da sala.',
         },
         {
           id: 'dp-c7-s6',
@@ -1123,14 +1146,26 @@ export function getDpChapters(gameId: string): WalkthroughChapter[] {
           id: 'dp-c9-s4',
           title: 'Derrote Cyrus no topo do HQ da Equipe Galactic',
           description:
-            'Ele usa Murkrow (Nv. 40), Golbat (Nv. 40) e Weavile (Nv. 43). Após vencer, receba a Master Ball!',
+            'Ele usa Murkrow (Nv. 40), Golbat (Nv. 40) e Weavile (Nv. 43).',
         achievementIds: ['dp-ach-galactic-hq'],
         },
         {
-          id: 'dp-c9-s5',
-          title: 'Vença Saturn e liberte Uxie, Mesprit e Azelf',
+          id: 'dp-c9-s4-mb',
+          title: 'Receba a Master Ball com Cyrus no HQ da Equipe Galactic',
           description:
-            'Aperte o botão vermelho após vencer Kadabra, Bronzor e Toxicroak (Nv. 40).',
+            'Após derrotar Cyrus em seu escritório, converse com ele para receber a Master Ball.',
+        },
+        {
+          id: 'dp-c9-s5',
+          title: 'Derrote Saturn no laboratório do Galactic HQ',
+          description:
+            'Enfrente Kadabra, Bronzor e Toxicroak (Nv. 40) na sala dos tanques.',
+        },
+        {
+          id: 'dp-c9-s5-trio',
+          title: 'Aperte o botão vermelho para libertar Uxie, Mesprit e Azelf',
+          description:
+            'Após vencer Saturn, interaja com o painel para soltar o trio dos lagos.',
         },
       ],
       keyEncounters: [],
@@ -1495,16 +1530,22 @@ export function getDpChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'dp-c13-s6',
-          title: 'Liberte Mesprit em Lake Verity e rastreie pelo Marking Map',
+          title: 'Liberte Mesprit em Lake Verity',
           description:
-            'Boa oportunidade para usar a Master Ball se preferir.',
+            'Interaja com Mesprit na caverna de Lake Verity para liberá-lo por Sinnoh e rastreá-lo pelo Marking Map.',
         },
         {
           id: 'dp-c13-s7',
-          title: 'Cure o garoto em Canalave e libere Cresselia (Fullmoon Island)',
+          title: 'Vá à Fullmoon Island e libere Cresselia',
           description:
-            'Fale com a mãe e o marinheiro em Canalave para ir à ilha e encontrar Cresselia (errante Nv. 50).',
+            'Fale com a mãe do garoto e o marinheiro em Canalave para navegar até Fullmoon Island e liberar Cresselia (errante Nv. 50).',
         achievementIds: ['dp-ach-cresselia'],
+        },
+        {
+          id: 'dp-c13-s7-wing',
+          title: 'Pegue a Lunar Wing e cure o garoto em Canalave',
+          description:
+            'Recolha a pena deixada por Cresselia na ilha e volte a Canalave para curar o pesadelo do garoto.',
         },
         {
           id: 'dp-c13-s8',
@@ -1515,9 +1556,15 @@ export function getDpChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'dp-c13-s9',
-          title: 'Explore Stark Mountain com Buck e capture Heatran Nv. 70',
+          title: 'Explore Stark Mountain com Buck até a Magma Stone',
           description:
-            'Após pegar a Magma Stone e devolver em Survival Area, retorne ao fundo da montanha.',
+            'Percorra o interior de Stark Mountain ao lado de Buck e pegue a Magma Stone.',
+        },
+        {
+          id: 'dp-c13-s9-heatran',
+          title: 'Devolva a Magma Stone e capture Heatran (Nv. 70)',
+          description:
+            'Fale com Buck na Survival Area e retorne ao fundo de Stark Mountain para enfrentar Heatran.',
         achievementIds: ['dp-ach-heatran'],
         },
         {

@@ -21,18 +21,38 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'bdsp-01-start',
-          title: 'Receber inicial no Lago Verity e pegar Pokétch',
-          description: 'Visite o laboratório em Sandgem Town para ganhar a Pokédex, capture Starly/Shinx na Rota 202 e complete o quiz dos 3 palhaços em Jubilife City para ganhar o Pokétch.',
+          title: 'Escolher Turtwig, Chimchar ou Piplup no Lago Verity',
+          description: 'Receba seu inicial na maleta do Prof. Rowan.',
+        },
+        {
+          id: 'bdsp-01-start-dex',
+          title: 'Receber a Pokédex em Sandgem Town',
+          description: 'Visite o laboratório do Prof. Rowan (capture Starly/Shinx na Rota 202).',
+        },
+        {
+          id: 'bdsp-01-start-poketch',
+          title: 'Pegar o Pokétch em Jubilife City',
+          description: 'Complete o quiz dos 3 palhaços espalhados pela cidade.',
         },
         {
           id: 'bdsp-01-r203-gate',
-          title: 'Vencer Barry na Rota 203 e atravessar o Oreburgh Gate',
-          description: 'Derrote Barry na saída leste de Jubilife, pegue o app Rock Smash no Oreburgh Gate e capture Geodude, Zubat ou Psyduck no interior.',
+          title: 'Vencer Barry na Rota 203',
+          description: 'Primeira batalha contra seu rival na saída leste de Jubilife.',
+        },
+        {
+          id: 'bdsp-01-r203-rocksmash',
+          title: 'Atravessar o Oreburgh Gate e pegar o app Rock Smash',
+          description: 'Capture Geodude, Zubat ou Psyduck no interior se precisar.',
         },
         {
           id: 'bdsp-01-roark',
-          title: 'Encontrar Roark na Oreburgh Mine e vencer a Coal Badge',
-          description: 'Fale com Roark no fundo da mina para ele voltar ao ginásio (aproveite para capturar Onix e Machop na Rota 207!) e derrote Geodude, Onix e Cranidos.',
+          title: 'Encontrar Roark no fundo da Oreburgh Mine',
+          description: 'Fale com o líder para que ele retorne ao ginásio.',
+        },
+        {
+          id: 'bdsp-01-roark-gym',
+          title: 'Derrotar Roark no Oreburgh Gym (Coal Badge)',
+          description: 'Vença Geodude, Onix e Cranidos (aproveite Machop na Rota 207 se precisar!).',
         },
       ],
       keyEncounters: [
@@ -74,13 +94,23 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'bdsp-02-floaroma-gifts',
-          title: 'Visitar Floaroma Town e checar presentes (Mew/Jirachi)',
-          description: 'Suba pela Rota 204 (Ravaged Path), pegue a TM de Grass Knot/Pluck no caminho, visite o casal no sudoeste de Floaroma para receber Mew/Jirachi e passe pela Floaroma Meadow.',
+          title: 'Atravessar a Rota 204 até Floaroma Town',
+          description: 'Passe pelo Ravaged Path e pegue a TM de Grass Knot/Pluck no caminho.',
+        },
+        {
+          id: 'bdsp-02-floaroma-mew',
+          title: 'Receber Mew/Jirachi em Floaroma (opcional — bônus de save)',
+          description: 'O casal no sudoeste dá Mew (save de Let’s Go) e Jirachi (save de Sword/Shield).',
         },
         {
           id: 'bdsp-02-windworks',
-          title: 'Expulsar a Team Galactic de Valley Windworks',
-          description: 'Pegue a Works Key na Floaroma Meadow, vença Mars (Purugly Nv. 17 — cuidado com Fake Out e Scratch!) e capture Buizel/Shellos/Pachirisu na Rota 205.',
+          title: 'Pegar a Works Key na Floaroma Meadow',
+          description: 'Vença os recrutas da Team Galactic para recuperar a chave.',
+        },
+        {
+          id: 'bdsp-02-windworks-mars',
+          title: 'Derrotar Mars em Valley Windworks',
+          description: 'Supere Purugly Nv. 17 (cuidado com Fake Out e Scratch!) e siga pela Rota 205.',
         },
         {
           id: 'bdsp-02-eterna-forest',
@@ -134,8 +164,13 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'bdsp-03-eterna-gal',
-          title: 'Vencer Jupiter no Eterna Galactic Building e pegar a Bicicleta',
-          description: 'Entre no prédio norte de Eterna (agora acessível com Cut), vença Jupiter (Skuntank Nv. 23 — use Terra/Rock Smash!) e receba a Bicycle grátis na loja.',
+          title: 'Vencer Jupiter no Eterna Galactic Building',
+          description: 'Entre no prédio norte (com Cut) e supere Skuntank Nv. 23.',
+        },
+        {
+          id: 'bdsp-03-eterna-bike',
+          title: 'Receber a Bicicleta grátis em Eterna City',
+          description: 'Fale com o dono da loja de bicicletas após libertar seus Pokémon.',
         },
         {
           id: 'bdsp-03-underground',
@@ -144,8 +179,13 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'bdsp-03-hearthome',
-          title: 'Pegar Gible e passar por Hearthome e Solaceon',
-          description: 'Entre na entrada escondida da Wayward Cave embaixo da Cycling Road para capturar Gible, passe pelo Mt. Coronet, visite Hearthome (Super Contests e Amity Square — Fantina volta depois!), pegue o ovo de Happiny na saída leste e chegue a Solaceon (Ruins e Day Care).',
+          title: 'Capturar Gible na entrada secreta da Wayward Cave (opcional)',
+          description: 'A entrada fica escondida diretamente sob a Cycling Road (sem precisar de Strength!).',
+        },
+        {
+          id: 'bdsp-03-hearthome-happiny',
+          title: 'Visitar Hearthome City e seguir até Solaceon Town',
+          description: 'Conheça Super Contests/Amity Square, pegue o ovo de Happiny na saída leste e chegue a Solaceon (Ruins e Day Care).',
         },
       ],
       keyEncounters: [
@@ -185,8 +225,13 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'bdsp-04-fly',
-          title: 'Ajudar Dawn/Lucas contra a Team Galactic e pegar o HM Fly',
-          description: 'Logo após o ginásio, vença os dois capangas em frente ao Galactic Warehouse para liberar a entrada e pegar o HM Fly dentro do depósito!',
+          title: 'Ajudar Dawn/Lucas contra os Galactic Grunts em Veilstone',
+          description: 'Vença a dupla em frente ao Galactic Warehouse logo após o ginásio.',
+        },
+        {
+          id: 'bdsp-04-fly-hm',
+          title: 'Pegar o HM Fly dentro do Galactic Warehouse',
+          description: 'Entre no depósito recém-liberado para obter a viagem rápida.',
         },
       ],
       keyEncounters: [
@@ -277,13 +322,23 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'bdsp-06-grunt-chase',
-          title: 'Perseguir o Galactic Grunt e pegar a Secret Potion com Cynthia',
-          description: 'Fale com o recruta fora do Great Marsh, corra atrás dele até Valor Lakefront, derrote-o e receba a Secret Potion de Cynthia.',
+          title: 'Perseguir e derrotar o Galactic Grunt até Valor Lakefront',
+          description: 'Fale com o recruta fora do Great Marsh e corra atrás dele até vencê-lo.',
+        },
+        {
+          id: 'bdsp-06-grunt-potion',
+          title: 'Receber a Secret Potion com Cynthia',
+          description: 'Entregue por Cynthia logo após a fuga do recruta.',
         },
         {
           id: 'bdsp-06-celestic',
-          title: 'Curar os Psyducks e liberar o HM Surf em Celestic Town',
-          description: 'Suba pela Rota 210 (use Defog na neblina!), derrote o capanga Galactic nas ruínas de Celestic, ajude a avó da Cynthia e garanta o HM Surf.',
+          title: 'Curar os Psyducks da Rota 210',
+          description: 'Use a Secret Potion e atravesse a neblina (use Defog!).',
+        },
+        {
+          id: 'bdsp-06-celestic-surf',
+          title: 'Vencer o Galactic nas ruínas e pegar o HM Surf em Celestic',
+          description: 'Ajude a avó de Cynthia após derrotar o capanga.',
         },
         {
           id: 'bdsp-05-fantina',
@@ -326,8 +381,13 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'bdsp-07-ironisland',
-          title: 'Atravessar Iron Island com Riley e ganhar o ovo de Riolu',
-          description: 'Pegue o barco no porto de Canalave, limpe as cavernas em batalha dupla com Riley (aproveite o Shiny Stone no fim!) e receba o ovo de Riolu.',
+          title: 'Explorar Iron Island com Riley',
+          description: 'Pegue o barco em Canalave e limpe a caverna em batalhas duplas (há uma Shiny Stone no fim!).',
+        },
+        {
+          id: 'bdsp-07-ironisland-riolu',
+          title: 'Receber o ovo de Riolu com Riley',
+          description: 'Deixe 1 espaço livre na equipe ao concluir a Iron Island.',
         },
         {
           id: 'bdsp-06-byron',
@@ -336,8 +396,13 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'bdsp-06-lakes',
-          title: 'Defender os Lagos Valor e Verity',
-          description: 'Após o tremor na biblioteca, vença Saturn no Lago Valor e Mars no Lago Verity, depois siga para o norte congelado pelo Mt. Coronet rumo a Snowpoint City.',
+          title: 'Defender o Lago Valor e derrotar Saturn',
+          description: 'Primeira defesa após o tremor na biblioteca de Canalave.',
+        },
+        {
+          id: 'bdsp-06-lakes-verity',
+          title: 'Defender o Lago Verity e derrotar Mars',
+          description: 'Depois siga para o norte congelado pelo Mt. Coronet rumo a Snowpoint City.',
         },
       ],
       keyEncounters: [
@@ -376,8 +441,13 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'bdsp-08-snowroutes',
-          title: 'Cruzar Rotas 216–217 e pegar o HM Rock Climb',
-          description: 'Capture Snover, Sneasel e Medicham na neve e pegue o app Rock Climb atrás da cabana na Rota 217.',
+          title: 'Cruzar a nevasca das Rotas 216–217 até Snowpoint City',
+          description: 'Capture Snover, Sneasel e Medicham se quiser reforçar o time.',
+        },
+        {
+          id: 'bdsp-08-snowroutes-rockclimb',
+          title: 'Pegar o app Rock Climb na Rota 217',
+          description: 'Encontrado na neve atrás da cabana da rota.',
         },
         {
           id: 'bdsp-07-candice',
@@ -386,13 +456,28 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'bdsp-08-hq',
-          title: 'Invadir o Galactic HQ em Veilstone e pegar a Master Ball',
-          description: 'Use a Storage Key fora do depósito, derrote Cyrus e Saturn, ganhe a Master Ball e liberte Uxie, Mesprit e Azelf.',
+          title: 'Invadir o Galactic HQ, vencer Cyrus e pegar a Master Ball',
+          description: 'Use a Storage Key fora do depósito para acessar a sala de Cyrus.',
+        },
+        {
+          id: 'bdsp-08-hq-trio',
+          title: 'Vencer Saturn e libertar Uxie, Mesprit e Azelf',
+          description: 'Encerra o resgate no subsolo do QG de Veilstone.',
         },
         {
           id: 'bdsp-07-spear',
-          title: `Escalar o Mt. Coronet e capturar ${coverName} no Spear Pillar`,
-          description: `Passe por Mars e Jupiter em batalha dupla com Barry, derrote Cyrus (time Nv. 45–48) e capture ${coverName} (Nv. 47) no altar!`,
+          title: 'Vencer Mars e Jupiter em dupla com Barry no Spear Pillar',
+          description: 'Escalada final pelo Mt. Coronet.',
+        },
+        {
+          id: 'bdsp-07-spear-cyrus',
+          title: 'Derrotar Cyrus no Spear Pillar',
+          description: 'Time Nv. 45–48 no topo de Sinnoh.',
+        },
+        {
+          id: 'bdsp-07-spear-cover',
+          title: `Capturar ${coverName} (Nv. 47) no Spear Pillar`,
+          description: `Lendário exclusivo da capa (pegue o ${isSp ? 'Lustrous Orb' : 'Adamant Orb'} atrás do altar!).`,
         },
       ],
       keyEncounters: [
@@ -433,13 +518,28 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'bdsp-08-trio',
-          title: 'Capturar Uxie, Azelf e liberar Mesprit',
-          description: 'Visite os lagos Acuity, Valor e Verity para capturar Uxie e Azelf (Nv. 50) e liberar Mesprit pelo mapa de Sinnoh (rastreie com o Pokétch!).',
+          title: 'Capturar Uxie no Lago Acuity (Nv. 50)',
+          description: 'Excelente tanque defensivo — salve antes da luta.',
+        },
+        {
+          id: 'bdsp-08-trio-azelf',
+          title: 'Capturar Azelf no Lago Valor (Nv. 50)',
+          description: 'Atacante rápido e muito forte.',
+        },
+        {
+          id: 'bdsp-08-trio-mesprit',
+          title: 'Liberar Mesprit no Lago Verity (errante)',
+          description: 'Rastreie o lendário pelo mapa de Sinnoh usando o Pokétch.',
         },
         {
           id: 'bdsp-08-volkner',
-          title: 'Derrotar Volkner (8º) e receber HM Waterfall',
-          description: 'Reúna Volkner no farol de Sunyshore, vença as engrenagens do ginásio pela Beacon Badge e pegue o HM Waterfall com Jasmine na praia norte.',
+          title: 'Derrotar Volkner no Sunyshore Gym (Beacon Badge)',
+          description: 'Vença as engrenagens do ginásio e supere Raichu, Ambipom, Octillery e Luxray.',
+        },
+        {
+          id: 'bdsp-08-volkner-waterfall',
+          title: 'Receber o HM Waterfall com Jasmine',
+          description: 'Encontre-a na praia norte de Sunyshore City.',
         },
         {
           id: 'bdsp-09-victoryroad',
@@ -486,8 +586,23 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'bdsp-09-e4',
-          title: 'Vencer Aaron, Bertha, Flint e Lucian',
-          description: 'Tenha X Items ou revives prontos: Drapion de Aaron tem Sniper, Quagsire/Whiscash de Bertha sabem proteger contra Planta, Lopunny/Drifblim de Flint são ágeis e Bronzong de Lucian aguenta muito dano.',
+          title: 'Elite Four: derrotar Aaron (Inseto)',
+          description: 'Cuidado com o Drapion (Sniper) como ace.',
+        },
+        {
+          id: 'bdsp-09-e4-bertha',
+          title: 'Elite Four: derrotar Bertha (Terra)',
+          description: 'Leve Planta para Quagsire e Whiscash.',
+        },
+        {
+          id: 'bdsp-09-e4-flint',
+          title: 'Elite Four: derrotar Flint (Fogo)',
+          description: 'Cuidado com a agilidade de Lopunny e Drifblim.',
+        },
+        {
+          id: 'bdsp-09-e4-lucian',
+          title: 'Elite Four: derrotar Lucian (Psíquico)',
+          description: 'Prepare golpes de Fogo ou Noturno para o Bronzong.',
         },
         {
           id: 'bdsp-09-cynthia',
@@ -540,13 +655,28 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'bdsp-11-rotom-eevee',
-          title: 'Capturar Rotom (Old Chateau) e receber Eevee em Hearthome',
-          description: 'Após as 20h, interaja com a TV do 2º andar da Old Chateau para capturar Rotom (Nv. 20) e visite a casa de Bebe em Hearthome para ganhar Eevee.',
+          title: 'Capturar Rotom na Old Chateau (20h–03h59)',
+          description: 'Interaja com a TV do 2º andar para encontrar Rotom (Nv. 20).',
+        },
+        {
+          id: 'bdsp-11-rotom-eevee-gift',
+          title: 'Receber Eevee grátis com Bebe em Hearthome',
+          description: 'Visite a casa ao lado do Centro Pokémon após obter a National Dex.',
         },
         {
           id: 'bdsp-10-legends',
-          title: 'Capturar Heatran, Cresselia e Giratina',
-          description: 'Complete o evento da Stark Mountain com Buck (depois volte à sala para Heatran!), visite a Fullmoon Island a partir de Canalave para liberar Cresselia e explore a Turnback Cave (Rota 214) para Giratina.',
+          title: 'Completar a Stark Mountain com Buck e capturar Heatran',
+          description: 'Volte à sala principal após encerrar o evento com Buck para enfrentar Heatran (Nv. 70).',
+        },
+        {
+          id: 'bdsp-10-legends-cresselia',
+          title: 'Visitar a Fullmoon Island e liberar Cresselia',
+          description: 'Pegue o barco em Canalave e obtenha a Lunar Feather.',
+        },
+        {
+          id: 'bdsp-10-legends-giratina',
+          title: 'Capturar Giratina na Turnback Cave (Rota 214)',
+          description: 'Encontre 3 pilares em menos de 30 salas para chegar à câmara de Giratina (Nv. 70).',
         },
       ],
       keyEncounters: [
@@ -577,13 +707,43 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'bdsp-11-ramanas',
-          title: 'Capturar todos os Slates do Ramanas Park + Regigigas',
-          description: 'Comece pelos 3 Regis (Discovery Slate), capture o trio lendário da versão, Latias/Latios, Groudon/Kyogre/Rayquaza e Mewtwo — depois acorde Regigigas em Snowpoint Temple.',
+          title: 'Ramanas Park: capturar os 3 Regis (Discovery Slate)',
+          description: 'Troque Mysterious Shards do Grand Underground por slates na Rota 221.',
+        },
+        {
+          id: 'bdsp-11-ramanas-trio',
+          title: `Ramanas Park: capturar o trio de ${isSp ? 'Kanto (Articuno/Zapdos/Moltres)' : 'Johto (Raikou/Entei/Suicune)'}`,
+          description: `Exclusivos de ${isSp ? 'Shining Pearl (inclui Lugia!)' : 'Brilliant Diamond (inclui Ho-Oh!)'}.`,
+        },
+        {
+          id: 'bdsp-11-ramanas-latis',
+          title: 'Ramanas Park: capturar Latias e Latios',
+          description: 'Desbloqueados por meio do Soul Slate.',
+        },
+        {
+          id: 'bdsp-11-ramanas-weather',
+          title: 'Ramanas Park: capturar Groudon, Kyogre e Rayquaza',
+          description: 'Inclui o último slate do parque (Stratospheric Slate).',
+        },
+        {
+          id: 'bdsp-11-ramanas-mewtwo',
+          title: 'Ramanas Park: capturar Mewtwo (Genome Slate)',
+          description: 'Salve antes da batalha e leve Timer/Dusk Balls.',
+        },
+        {
+          id: 'bdsp-11-ramanas-regigigas',
+          title: 'Acordar e capturar Regigigas no Snowpoint Temple',
+          description: 'Leve Regirock, Regice e Registeel na equipe até o B5F.',
         },
         {
           id: 'bdsp-11-national',
-          title: 'Completar a National Dex (493) e pegar o Shiny Charm',
-          description: 'Use Poké Radar, Trophy Garden, Great Marsh, Swarms diários (Rota 201–228) e trocas para concluir os 493 registros!',
+          title: 'Completar a National Dex (493)',
+          description: 'Use Poké Radar, Trophy Garden, Great Marsh, Swarms diários e trocas.',
+        },
+        {
+          id: 'bdsp-11-national-charm',
+          title: 'Receber o Shiny Charm em Valor Lakefront',
+          description: 'Fale com o diretor da Game Freak após registrar os 483 não-míticos.',
         },
       ],
       keyEncounters: [
@@ -622,8 +782,18 @@ export function getBdspChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'bdsp-12-tower-contests',
-          title: 'Dominar Battle Tower (Single/Double) e Super Contests Master',
-          description: 'Derrote Palmer em sua 21ª e 49ª lutas e vença todas as 5 categorias do Super Contest Show!',
+          title: 'Derrotar Palmer na Battle Tower (Single)',
+          description: 'Vença a 21ª e a 49ª lutas consecutivas no modo Single.',
+        },
+        {
+          id: 'bdsp-12-tower-double',
+          title: 'Derrotar Palmer na Battle Tower (Double)',
+          description: 'Vença a 21ª e a 49ª lutas consecutivas no modo Double.',
+        },
+        {
+          id: 'bdsp-12-tower-contests-master',
+          title: 'Vencer as 5 categorias do Super Contest Show (Master)',
+          description: 'Conclua Cool, Beauty, Cute, Smart e Tough em Hearthome City.',
         },
         {
           id: 'bdsp-13-underground-statues',

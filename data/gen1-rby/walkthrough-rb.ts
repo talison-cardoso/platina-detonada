@@ -72,15 +72,27 @@ export const RB_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rb1-s6',
-        title: 'Capture Pidgey e Rattata na Rota 1',
+        title: 'Capture Pidgey na Rota 1',
         description:
-          'Com as Poké Balls em mãos, garanta Pidgey e Rattata na grama alta da Rota 1 para iniciar sua Pokédex.',
+          'Com as Poké Balls em mãos, garanta Pidgey na grama alta da Rota 1 para iniciar sua Pokédex.',
+      },
+      {
+        id: 'rb1-s6-b',
+        title: 'Capture Rattata na Rota 1',
+        description:
+          'Aproveite a grama alta da Rota 1 para registrar Rattata na Pokédex.',
       },
       {
         id: 'rb1-s6b',
-        title: 'Capture Nidoran♂ e Nidoran♀ na Rota 22',
+        title: 'Capture Nidoran♂ na Rota 22',
         description:
-          'Na Gen 1 original, Nidoran♂ e Nidoran♀ ficam na Rota 22 (oeste de Viridian) e não na Rota 3.',
+          'Na Gen 1 original, Nidoran♂ fica na Rota 22 (oeste de Viridian) e não na Rota 3.',
+      },
+      {
+        id: 'rb1-s6b-b',
+        title: 'Capture Nidoran♀ na Rota 22',
+        description:
+          'Aproveite a grama alta da Rota 22 (oeste de Viridian) para capturar Nidoran♀.',
       },
       {
         id: 'rb1-s6c',
@@ -170,16 +182,35 @@ export const RB_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rb2-s1b',
-        title: 'Capture Caterpie, Weedle e Pikachu na Viridian Forest',
+        title: 'Capture Caterpie na Viridian Forest',
+        description:
+          'Caterpie evolui para Butterfree (Nv. 10) e aprende Confusion (Nv. 12), ótimo contra Brock.',
+      },
+      {
+        id: 'rb2-s1b-b',
+        title: 'Capture Weedle na Viridian Forest',
+        description:
+          'Garanta Weedle na floresta (mais comum em Red; em Blue rende conquista ao evoluir lá dentro).',
+      },
+      {
+        id: 'rb2-s1b-c',
+        title: 'Capture Pikachu na Viridian Forest',
         description:
           'Pikachu aparece com 5% de chance e ajuda muito contra Misty logo adiante.',
       },
       {
         id: 'rb2-s1c',
-        title: 'Complete os itens/treinadores (Red) ou evoluções (Blue) da floresta',
+        title: '(Red) Colete todos os itens e vença todos os treinadores da Viridian Forest',
         description:
-          'Em Red, volte para pegar todos os itens e derrotar os treinadores ("Setting the Forest Ablaze"). Em Blue, evolua Caterpie/Weedle até Butterfree/Beedrill sem sair da floresta ("Professor Oak Challenge; Junior Edition").',
-        achievementIds: ['red-ach-viridian-forest-all', 'blue-ach-oak-junior'],
+          'Em Red, volte na floresta após a travessia pacífica para pegar todos os itens e derrotar todos os treinadores ("Setting the Forest Ablaze").',
+        achievementIds: ['red-ach-viridian-forest-all'],
+      },
+      {
+        id: 'rb2-s1c-b',
+        title: '(Blue) Evolua Caterpie e Weedle até Butterfree/Beedrill na floresta',
+        description:
+          'Em Blue, evolua Caterpie/Weedle até Butterfree/Beedrill sem sair da Viridian Forest ("Professor Oak Challenge; Junior Edition").',
+        achievementIds: ['blue-ach-oak-junior'],
       },
       {
         id: 'rb2-s2',
@@ -326,16 +357,46 @@ export const RB_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rb3-s2',
-        title: 'Colete todos os itens e as 2 Moon Stones do Mt. Moon',
+        title: 'Colete todos os itens e derrote treinadores do Mt. Moon',
         description:
-          'Explore os andares da caverna enfrentando todos os treinadores e garantindo as duas Moon Stones.',
+          'Explore os andares da caverna enfrentando todos os treinadores e pegando os itens do chão.',
         achievementIds: ['red-ach-mtmoon-all'],
       },
       {
+        id: 'rb3-s2-m1',
+        title: 'Pegue a 1ª Moon Stone do Mt. Moon',
+        description:
+          'Encontrada visível em uma sala superior do Mt. Moon antes de descer para o subsolo.',
+      },
+      {
+        id: 'rb3-s2-m2',
+        title: 'Pegue a 2ª Moon Stone (oculta) no Mt. Moon',
+        description:
+          'No subsolo B2F, examine o pilar de pedra ao norte do caminho do fóssil para achar a segunda Moon Stone.',
+      },
+      {
         id: 'rb3-s2b',
-        title: 'Capture Paras, Clefairy, Geodude e Zubat no Mt. Moon',
+        title: 'Capture Paras no Mt. Moon',
         description:
           'Paras ajuda bastante no desafio Mono-Bug contra Misty em Blue.',
+      },
+      {
+        id: 'rb3-s2b-b',
+        title: 'Capture Clefairy no Mt. Moon',
+        description:
+          'Encontro mais raro (1–6%) dentro do Mt. Moon; com Moon Stone vira Clefable.',
+      },
+      {
+        id: 'rb3-s2b-c',
+        title: 'Capture Geodude no Mt. Moon',
+        description:
+          'Ótima opção Pedra/Terra nos andares da caverna para a Pokédex.',
+      },
+      {
+        id: 'rb3-s2b-d',
+        title: 'Capture Zubat no Mt. Moon',
+        description:
+          'Encontro comum no Mt. Moon para já registrar na Pokédex.',
       },
       {
         id: 'rb3-s2c',
@@ -748,9 +809,21 @@ export const RB_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rb5-s1c',
-        title: 'Atravesse o Rock Tunnel e capture Machop e Onix',
+        title: 'Atravesse o Rock Tunnel usando Flash',
         description:
           'Use HM05 Flash para iluminar a caverna e siga até Lavender Town.',
+      },
+      {
+        id: 'rb5-s1c-b',
+        title: 'Capture Machop no Rock Tunnel',
+        description:
+          'Aproveite os corredores do Rock Tunnel para garantir Machop para a Pokédex.',
+      },
+      {
+        id: 'rb5-s1c-c',
+        title: 'Capture Onix no Rock Tunnel',
+        description:
+          'Encontro mais raro dentro do Rock Tunnel para completar o registro da caverna.',
       },
       {
         id: 'rb5-s1d',
@@ -929,9 +1002,15 @@ export const RB_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rb6-s2',
-        title: 'Abra o Esconderijo Rocket pelo pôster e pegue a Lift Key (B4F)',
+        title: 'Abra o Esconderijo Rocket pelo pôster do Game Corner',
         description:
-          'Enfrente o guarda do cassino, acione o botão atrás do pôster e recupere a chave do elevador no B4F.',
+          'Enfrente o guarda do cassino e acione o botão atrás do pôster para revelar a escada secreta.',
+      },
+      {
+        id: 'rb6-s2-b',
+        title: 'Pegue a Lift Key no B4F do Esconderijo Rocket',
+        description:
+          'Derrote o capanga no subsolo B4F e recolha a chave do elevador derrubada ao lado.',
       },
       {
         id: 'rb6-s2b',
@@ -955,9 +1034,15 @@ export const RB_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rb6-s3b',
-        title: 'Capture Gastly e Cubone na Pokémon Tower',
+        title: 'Capture Gastly na Pokémon Tower',
         description:
-          'Use o Silph Scope para revelar e capturar as espécies da torre.',
+          'Use o Silph Scope para revelar e capturar Gastly na torre.',
+      },
+      {
+        id: 'rb6-s3b-b',
+        title: 'Capture Cubone na Pokémon Tower',
+        description:
+          'Garanta Cubone (5–10%) na Pokémon Tower para evoluir em Marowak.',
       },
       {
         id: 'rb6-s3c',
@@ -1098,10 +1183,45 @@ export const RB_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rb7-s2d',
-        title: 'Colete todos os itens e raros da Safari Zone',
+        title: '(Red) Colete todos os itens da Safari Zone em 1 entrada',
         description:
-          'Em Red, pegue todos os itens em 1 entrada ("No Item Left Behind") e capture Chansey, Kangaskhan, Tauros e Scyther.',
-        achievementIds: ['red-ach-safari-items', 'red-ach-safari-10', 'red-ach-chansey', 'red-ach-kangaskhan', 'red-ach-tauros', 'red-ach-scyther', 'blue-ach-safari-10'],
+          'Em Red, pegue todos os itens espalhados pelas áreas do Safari em uma única visita ("No Item Left Behind").',
+        achievementIds: ['red-ach-safari-items'],
+      },
+      {
+        id: 'rb7-s2d-b',
+        title: 'Capture 10 Pokémon na Safari Zone em 1 entrada',
+        description:
+          'Capture pelo menos 10 Pokémon na mesma sessão do Safari para liberar a conquista correspondente.',
+        achievementIds: ['red-ach-safari-10', 'blue-ach-safari-10'],
+      },
+      {
+        id: 'rb7-s2d-c',
+        title: '(Red) Capture Chansey na Safari Zone',
+        description:
+          'Encontro raro (1–4%) na Safari Zone; rende conquista exclusiva em Pokémon Red.',
+        achievementIds: ['red-ach-chansey'],
+      },
+      {
+        id: 'rb7-s2d-d',
+        title: '(Red) Capture Kangaskhan na Safari Zone',
+        description:
+          'Encontro raro na Safari Zone; rende conquista exclusiva em Pokémon Red.',
+        achievementIds: ['red-ach-kangaskhan'],
+      },
+      {
+        id: 'rb7-s2d-e',
+        title: '(Red) Capture Tauros na Safari Zone',
+        description:
+          'Encontro raro (1–4%) na Safari Zone; excelente atacante físico e conquista exclusiva em Red.',
+        achievementIds: ['red-ach-tauros'],
+      },
+      {
+        id: 'rb7-s2d-f',
+        title: '(Red) Capture Scyther na Safari Zone',
+        description:
+          'Encontro raro na Safari Zone; rende conquista exclusiva em Pokémon Red.',
+        achievementIds: ['red-ach-scyther'],
       },
       {
         id: 'rb7-s3',
@@ -1289,9 +1409,15 @@ export const RB_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rb8-s1b',
-        title: 'Vença o Rival e pegue o Lapras gratuito (Nv. 15) no 7F da Silph Co.',
+        title: 'Vença o Rival no 7F da Silph Co.',
         description:
-          'O funcionário parado na sala ao lado do Rival entrega o Lapras.',
+          'Use o teleporte no prédio para alcançar o 7º andar e derrotar o Rival.',
+      },
+      {
+        id: 'rb8-s1b-b',
+        title: 'Pegue o Lapras gratuito (Nv. 15) no 7F da Silph Co.',
+        description:
+          'Converse com o funcionário parado na sala ao lado do Rival após a batalha.',
       },
       {
         id: 'rb8-s1c',
@@ -1465,9 +1591,15 @@ export const RB_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rb9-s2',
-        title: 'Reviva seus Fósseis e o Old Amber no Cinnabar Lab',
+        title: 'Reviva o Helix ou Dome Fossil no Cinnabar Lab',
         description:
-          'Entregue Helix/Dome Fossil e Old Amber (de Pewter) na sala do fundo do laboratório.',
+          'Entregue o fóssil escolhido no Mt. Moon ao cientista na sala do fundo do laboratório.',
+      },
+      {
+        id: 'rb9-s2-b',
+        title: 'Reviva o Old Amber (Aerodactyl) no Cinnabar Lab',
+        description:
+          'Entregue o Old Amber (pego atrás do Museu de Pewter com Cut) na sala do fundo do laboratório.',
       },
       {
         id: 'rb9-s2b',
@@ -1670,9 +1802,21 @@ export const RB_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'rb10-s1',
-        title: 'Capture Electabuzz (Red) e os Voltorb/Electrode disfarçados na Power Plant',
+        title: '(Red) Capture Electabuzz na Power Plant',
         description:
-          'Cheque todas as Poké Balls no chão (algumas são Pokémon estáticos) e procure Electabuzz na grama interna (exclusivo de Red).',
+          'Procure Electabuzz (5%) na grama interna da usina (exclusivo de Pokémon Red).',
+      },
+      {
+        id: 'rb10-s1-b',
+        title: 'Capture Voltorb disfarçado na Power Plant',
+        description:
+          'Cheque as Poké Balls no chão da Power Plant para encontrar e capturar um Voltorb estático.',
+      },
+      {
+        id: 'rb10-s1-c',
+        title: 'Capture Electrode disfarçado na Power Plant',
+        description:
+          'Cheque as Poké Balls no chão da Power Plant para encontrar e capturar um Electrode estático.',
       },
       {
         id: 'rb10-s1b',
@@ -1875,17 +2019,87 @@ export const RB_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rb11-s4',
-        title: 'Conclua os desafios extras da Liga da sua versão',
+        title: '(Red) Desafio da Liga: Solo (sem Mew/Mewtwo)',
         description:
-          'Red tem: Solo (sem Mew/Mewtwo), Só Exclusivos Red, Sem Desmaios ≤60 e Smogon (SET, sem itens em batalha, ≤50). Blue tem: Só Exclusivos Blue, Só Safari, Só "Fada", Só Não-Evoluídos e Só Água!',
-        achievementIds: ['red-ach-elite-solo', 'red-ach-red-loyalty', 'red-ach-prof-perfect', 'red-ach-smogon', 'blue-ach-league-blue', 'blue-ach-league-safari', 'blue-ach-league-fairy', 'blue-ach-league-babies', 'blue-ach-league-water'],
+          'Em Red, vença a Elite Four e o Campeão usando apenas 1 Pokémon (sem Mew nem Mewtwo).',
+        achievementIds: ['red-ach-elite-solo'],
+      },
+      {
+        id: 'rb11-s4-r2',
+        title: '(Red) Desafio da Liga: Só Exclusivos de Red',
+        description:
+          'Em Red, vença a Liga Pokémon usando apenas espécies exclusivas da versão Red.',
+        achievementIds: ['red-ach-red-loyalty'],
+      },
+      {
+        id: 'rb11-s4-r3',
+        title: '(Red) Desafio da Liga: Sem Desmaios (Nv. ≤60)',
+        description:
+          'Em Red, vença a Liga Pokémon sem nenhum Pokémon desmaiar e com toda a equipe no Nv. ≤60.',
+        achievementIds: ['red-ach-prof-perfect'],
+      },
+      {
+        id: 'rb11-s4-r4',
+        title: '(Red) Desafio da Liga: Smogon (SET, sem itens, Nv. ≤50)',
+        description:
+          'Em Red, vença a Liga no modo SET, sem usar itens em batalha e com o time no Nv. ≤50.',
+        achievementIds: ['red-ach-smogon'],
+      },
+      {
+        id: 'rb11-s4-b1',
+        title: '(Blue) Desafio da Liga: Só Exclusivos de Blue',
+        description:
+          'Em Blue, vença a Liga Pokémon usando apenas espécies exclusivas da versão Blue.',
+        achievementIds: ['blue-ach-league-blue'],
+      },
+      {
+        id: 'rb11-s4-b2',
+        title: '(Blue) Desafio da Liga: Só Pokémon da Safari Zone',
+        description:
+          'Em Blue, vença a Liga Pokémon usando apenas espécies capturadas na Safari Zone.',
+        achievementIds: ['blue-ach-league-safari'],
+      },
+      {
+        id: 'rb11-s4-b3',
+        title: '(Blue) Desafio da Liga: Só Pokémon "Fada"',
+        description:
+          'Em Blue, vença a Liga Pokémon usando apenas espécies classificadas como Fada em gerações futuras.',
+        achievementIds: ['blue-ach-league-fairy'],
+      },
+      {
+        id: 'rb11-s4-b4',
+        title: '(Blue) Desafio da Liga: Só Pokémon não-evoluídos',
+        description:
+          'Em Blue, vença a Liga Pokémon usando apenas Pokémon em sua forma básica / não-evoluída.',
+        achievementIds: ['blue-ach-league-babies'],
+      },
+      {
+        id: 'rb11-s4-b5',
+        title: '(Blue) Desafio da Liga: Só tipo Água',
+        description:
+          'Em Blue, vença a Liga Pokémon usando apenas Pokémon do tipo Água.',
+        achievementIds: ['blue-ach-league-water'],
       },
       {
         id: 'rb11-s4b',
-        title: 'Finalize a coleta de TMs, itens invisíveis e treinadores restantes',
+        title: 'Colete todas as TMs do jogo',
         description:
-          'Use o Itemfinder e revise rotas/cavernas/cidades para fechar as conquistas de 100%.',
-        achievementIds: ['red-ach-all-tms', 'red-ach-living-itemfinder', 'red-ach-genocide-route', 'blue-ach-all-tms'],
+          'Revise rotas, cavernas, lojas e cidades para fechar a coleta de todas as TMs.',
+        achievementIds: ['red-ach-all-tms', 'blue-ach-all-tms'],
+      },
+      {
+        id: 'rb11-s4b-b',
+        title: '(Red) Colete todos os itens invisíveis (Itemfinder)',
+        description:
+          'Use o Itemfinder em Kanto para coletar todos os itens ocultos da conquista de 100% em Red.',
+        achievementIds: ['red-ach-living-itemfinder'],
+      },
+      {
+        id: 'rb11-s4b-c',
+        title: '(Red) Derrote todos os treinadores restantes',
+        description:
+          'Revise todas as rotas e dungeons em Red para derrotar os treinadores que faltaram.',
+        achievementIds: ['red-ach-genocide-route'],
       },
     ],
     keyEncounters: [

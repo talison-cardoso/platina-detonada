@@ -89,9 +89,15 @@ export const YELLOW_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'y1-s4',
-        title: 'Capture Mankey e Nidoran♂ na Rota 22',
+        title: 'Capture Mankey na Rota 22',
         description:
-          'Mankey aprende Low Kick (Nv. 9) e Nidoran♂ aprende Double Kick (Nv. 12) em Yellow — ambos dominam Brock.',
+          'Mankey aprende Low Kick (Nv. 9) em Yellow e resolve a batalha contra Brock com facilidade.',
+      },
+      {
+        id: 'y1-s4-b',
+        title: 'Capture Nidoran♂ na Rota 22',
+        description:
+          'Exclusivamente em Yellow, Nidoran♂ aprende Double Kick já no Nv. 12 — excelente contra Brock.',
       },
       {
         id: 'y1-s4b',
@@ -357,9 +363,17 @@ export const YELLOW_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'y3-s3e',
-        title: 'Restaure Bill no Sea Cottage e fale com Pikachu novamente',
+        title: 'Restaure Bill no Sea Cottage e pegue o S.S. Ticket',
         description:
-          'Use o computador para devolver a forma humana a Bill, ganhe o S.S. Ticket e fale com Pikachu outra vez.',
+          'Use o computador para devolver a forma humana a Bill e receber a passagem do S.S. Anne.',
+        isMissable: true,
+        missableNote: 'Necessário antes de falar com Pikachu novamente para "Surprised Pikachu Face"!',
+      },
+      {
+        id: 'y3-s3e-b',
+        title: 'Fale com Pikachu novamente após restaurar Bill',
+        description:
+          'Converse com Pikachu logo depois de devolver a forma humana a Bill para concluir a conquista.',
         isMissable: true,
         missableNote: 'Parte 2 da conquista perdível "Surprised Pikachu Face"!',
         achievementIds: ['yel-ach-pika-bill'],
@@ -479,9 +493,17 @@ export const YELLOW_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'y4-s1',
-        title: 'Interaja com a Clefairy do Fan Club e fale com Pikachu',
+        title: 'Interaja com a Clefairy do Pokémon Fan Club',
         description:
-          'Na sua primeira visita ao Pokémon Fan Club de Vermilion, fale com a Clefairy à esquerda e depois com Pikachu antes de sair.',
+          'Na sua primeira visita ao Pokémon Fan Club de Vermilion, fale com a Clefairy à esquerda.',
+        isMissable: true,
+        missableNote: 'Parte 1 da conquista perdível "Clefairy Used Attract"!',
+      },
+      {
+        id: 'y4-s1-b',
+        title: 'Fale com Pikachu antes de sair do Fan Club',
+        description:
+          'Converse com Pikachu logo após interagir com a Clefairy para liberar "Clefairy Used Attract".',
         isMissable: true,
         missableNote: 'Conquista perdível "Clefairy Used Attract"!',
         achievementIds: ['yel-ach-pika-fanclub'],
@@ -500,9 +522,15 @@ export const YELLOW_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'y4-s1d',
-        title: 'Pesque com a Old Rod e fale com Pikachu ("Buckethead")',
+        title: 'Pesque com a Old Rod em qualquer água',
         description:
-          'Use a vara de pesca em qualquer água e converse com Pikachu em seguida.',
+          'Use a vara de pesca recém-recebida pelo menos uma vez antes de conversar com Pikachu.',
+      },
+      {
+        id: 'y4-s1d-b',
+        title: 'Fale com Pikachu após pescar ("Buckethead")',
+        description:
+          'Converse com Pikachu logo depois de usar a vara de pesca para liberar a conquista "Buckethead".',
         achievementIds: ['yel-ach-pika-bucket'],
       },
       {
@@ -969,9 +997,39 @@ export const YELLOW_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'y7-s3c',
-        title: 'Capture os raros da Safari Zone',
+        title: 'Capture Scyther na Safari Zone',
         description:
-          'Em outra visita, busque Scyther, Pinsir, Kangaskhan, Chansey, Tauros e Tangela.',
+          'Em outra visita ao Safari, garanta Scyther (4–5%) para a Pokédex de Yellow.',
+      },
+      {
+        id: 'y7-s3c-b',
+        title: 'Capture Pinsir na Safari Zone',
+        description:
+          'Capture Pinsir (4–5%) na Safari Zone sem precisar gastar fichas no Game Corner.',
+      },
+      {
+        id: 'y7-s3c-c',
+        title: 'Capture Kangaskhan na Safari Zone',
+        description:
+          'Garanta Kangaskhan na Safari Zone (também necessário para troca por Muk em Cinnabar).',
+      },
+      {
+        id: 'y7-s3c-d',
+        title: 'Capture Chansey na Safari Zone',
+        description:
+          'Encontro raro dentro da Safari Zone — útil para completar a Pokédex.',
+      },
+      {
+        id: 'y7-s3c-e',
+        title: 'Capture Tauros na Safari Zone',
+        description:
+          'Excelente atacante físico e encontro raro na Safari Zone.',
+      },
+      {
+        id: 'y7-s3c-f',
+        title: 'Capture Tangela na Safari Zone',
+        description:
+          'Garanta Tangela na Safari Zone para a troca por Parasect na guarita da Rota 18.',
       },
       {
         id: 'y7-s3d',
@@ -1253,9 +1311,15 @@ export const YELLOW_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'y9-s2c',
-        title: 'Reviva seus Fósseis e o Old Amber no Cinnabar Lab',
+        title: 'Reviva o Helix ou Dome Fossil no Cinnabar Lab',
         description:
-          'Recupere Omanyte/Kabuto e Aerodactyl na sala dos fundos do laboratório.',
+          'Entregue o fóssil escolhido no Mt. Moon ao cientista na sala dos fundos do laboratório.',
+      },
+      {
+        id: 'y9-s2c-b',
+        title: 'Reviva o Old Amber (Aerodactyl) no Cinnabar Lab',
+        description:
+          'Entregue o Old Amber (pego atrás do Museu de Pewter) ao cientista no fundo do laboratório.',
       },
       {
         id: 'y9-s2d',
@@ -1376,9 +1440,15 @@ export const YELLOW_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'y10-s1',
-        title: 'Capture Grimer e Muk na Power Plant',
+        title: 'Capture Grimer na Power Plant',
         description:
-          'Use Surf ao lado do Centro Pokémon da Rota 10 para entrar na usina e capturar a linha de Veneno.',
+          'Use Surf ao lado do Centro Pokémon da Rota 10 para entrar na usina e capturar Grimer.',
+      },
+      {
+        id: 'y10-s1-b',
+        title: 'Capture Muk na Power Plant',
+        description:
+          'Garanta Muk nos corredores da Power Plant (ou evolua seu Grimer no Nv. 38).',
       },
       {
         id: 'y10-s1b',

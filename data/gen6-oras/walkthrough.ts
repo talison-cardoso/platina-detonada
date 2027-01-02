@@ -39,37 +39,67 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
           id: 'oras-01-starter',
           title: 'Escolher seu inicial com o Prof. Birch na Rota 101',
           description:
-            'Acerte o relógio do quarto, conheça Brendan/May, escolha Treecko, Torchic ou Mudkip e vença a primeira luta contra o rival na Rota 103.',
+            'Acerte o relógio do quarto e salve o Prof. Birch escolhendo Treecko, Torchic ou Mudkip.',
+        },
+        {
+          id: 'oras-01-rival103',
+          title: 'Vencer a 1ª batalha contra Brendan/May na Rota 103',
+          description:
+            'Suba ao norte de Oldale Town para enfrentar o rival e voltar ao laboratório.',
         },
         {
           id: 'oras-01-dexnav',
-          title: 'Receber o PokéNav Plus (DexNav) e ajudar Wally',
+          title: 'Receber o PokéNav Plus (DexNav) em Petalburg',
           description:
-            'Passe por Petalburg City para conhecer seu pai Norman e ajudar Wally a capturar Ralts na Rota 102.',
+            'Converse com seu pai Norman no ginásio e receba o DexNav com Brendan/May.',
+        },
+        {
+          id: 'oras-01-wally',
+          title: 'Ajudar Wally a capturar Ralts na Rota 102',
+          description:
+            'Acompanhe o tutorial de captura de Wally com o Pokémon emprestado por Norman.',
         },
         {
           id: 'oras-01-woods',
           title: `Atravessar Petalburg Woods e espantar a ${team}`,
           description:
-            'Salve o pesquisador da Devon Corp e ganhe o Exp. Share logo no início da campanha! Capture Shroomish ou Taillow.',
+            'Salve o pesquisador da Devon Corp e ganhe o Exp. Share logo no início da campanha!',
+        },
+        {
+          id: 'oras-01-woods-catch',
+          title: 'Capturar Shroomish ou Taillow em Petalburg Woods/Rota 104',
+          description:
+            'Excelentes opções iniciais contra Roxanne e Brawly.',
         },
         {
           id: 'oras-01-rustboro-setup',
-          title: 'Pegar HM01 (Cut) e Quick Claw em Rustboro City',
+          title: 'Pegar HM01 (Cut) em Rustboro City',
           description:
-            'Visite a casa ao lado do Centro Pokémon pelo HM01 (Cut) e a Trainer School para receber a Quick Claw.',
+            'Visite a casa do Cutter ao lado do Centro Pokémon para receber o HM01.',
+        },
+        {
+          id: 'oras-01-quickclaw',
+          title: 'Pegar a Quick Claw na Trainer School de Rustboro',
+          description:
+            'Converse com o professor dentro da escola para ganhar a Quick Claw.',
         },
         {
           id: 'oras-01-roxanne',
           title: 'Derrotar Roxanne no Rustboro Gym',
           description:
-            'Conquiste a Stone Badge e o TM39 (Rock Tomb) e depois recupere os Devon Goods no Rusturf Tunnel.',
+            'Conquiste a Stone Badge e o TM39 (Rock Tomb).',
         },
         {
           id: 'oras-01-briney',
-          title: 'Salvar Peeko no Rusturf Tunnel e zarpar com Mr. Briney',
+          title: 'Recuperar os Devon Goods e salvar Peeko no Rusturf Tunnel',
           description:
-            'Receba o PokéNav BuzzNav do presidente da Devon Corp, a Letter para Steven e navegue da Rota 104 até Dewford Town!',
+            'Expulse o recruta na entrada do túnel para devolver as peças à Devon Corp e ganhar a BuzzNav + Letter.',
+        },
+        {
+          id: 'oras-01-sail-dewford',
+          title: 'Zarpar com Mr. Briney da Rota 104 até Dewford Town',
+          description:
+            'Fale com Mr. Briney na cabana ao sul de Petalburg Woods para navegar até Dewford.',
         },
       ],
       keyEncounters: [
@@ -110,8 +140,13 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'oras-02-oldrod',
-          title: 'Pegar a Old Rod e Silk Scarf em Dewford Town',
-          description: 'Visite o pescador perto do ginásio pela Old Rod e uma casa a noroeste pelo Silk Scarf.',
+          title: 'Pegar a Old Rod em Dewford Town',
+          description: 'Converse com o pescador perto do ginásio de Dewford para receber a Old Rod.',
+        },
+        {
+          id: 'oras-02-silkscarf',
+          title: 'Pegar o Silk Scarf em Dewford Town',
+          description: 'Visite a casa a noroeste do Centro Pokémon para receber o Silk Scarf.',
         },
         {
           id: 'oras-02-brawly',
@@ -121,7 +156,12 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'oras-02-granite',
           title: 'Entregar a carta a Steven na Granite Cave',
-          description: 'Desça até o mural onde Steven examina o passado das Mega Evoluções e receba o TM51 (Steel Wing). Capture Aron e Zubat!',
+          description: 'Desça até o mural onde Steven examina as Mega Evoluções e receba o TM51 (Steel Wing).',
+        },
+        {
+          id: 'oras-02-granite-catch',
+          title: 'Capturar Aron ou Zubat na Granite Cave',
+          description: 'Ótimas adições para o resto da jornada em Hoenn.',
         },
         {
           id: 'oras-02-slateport',
@@ -130,8 +170,13 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'oras-02-contest',
-          title: 'Conhecer Lisia no Contest Hall e pegar Cosplay Pikachu',
-          description: 'Após assistir ao evento de Lisia, você recebe uma Cosplay Pikachu exclusiva com golpes especiais!',
+          title: 'Conhecer Lisia no Contest Hall de Slateport',
+          description: 'Assista ao evento de apresentação dos Pokémon Contest Spectacular.',
+        },
+        {
+          id: 'oras-02-cosplay',
+          title: 'Receber a Cosplay Pikachu no Contest Hall',
+          description: 'Após a conversa com Lisia, garanta sua Cosplay Pikachu exclusiva com golpes especiais.',
         },
       ],
       keyEncounters: [
@@ -171,18 +216,28 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'oras-03-rival110',
-          title: 'Vencer Brendan/May na Rota 110 e pegar o Dowsing Machine',
-          description: 'O rival entrega o Itemfinder após a batalha debaixo da Cycling Road.',
+          title: 'Vencer Brendan/May na Rota 110',
+          description: 'Enfrente o rival debaixo da Cycling Road e receba o Dowsing Machine logo após a luta.',
         },
         {
           id: 'oras-03-rocksmash',
-          title: 'Pegar HM06 (Rock Smash) e Coin Case em Mauville',
-          description: 'Explore os corredores de Mauville City e pegue o HM06 perto do ginásio.',
+          title: 'Pegar HM06 (Rock Smash) em Mauville City',
+          description: 'Converse com o NPC perto da entrada do ginásio para receber o HM06.',
+        },
+        {
+          id: 'oras-03-coincase',
+          title: 'Pegar a Coin Case nos corredores de Mauville City',
+          description: 'Explore os corredores de Mauville para recolher a Coin Case.',
+        },
+        {
+          id: 'oras-03-wally',
+          title: 'Derrotar Wally na porta do Mauville Gym',
+          description: 'Vença a primeira batalha contra Wally para liberar a entrada do ginásio.',
         },
         {
           id: 'oras-03-wattson',
-          title: 'Derrotar Wally e Wattson em Mauville City',
-          description: 'Vença Wally na porta do ginásio, resolva os portões elétricos e derrote Wattson para conquistar a Dynamo Badge e o TM72 (Volt Switch).',
+          title: 'Derrotar Wattson no Mauville Gym',
+          description: 'Resolva os portões elétricos e derrote Wattson para conquistar a Dynamo Badge e o TM72 (Volt Switch).',
         },
         {
           id: 'oras-03-bike',
@@ -232,23 +287,28 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'oras-04-route112-113',
-          title: 'Passar pelo Fiery Path e Rota 113 até Fallarbor Town',
-          description: 'Pegue o HM04 (Strength) mais tarde, capture Torkoal/Numel no Fiery Path e Skarmory/Spinda na cinza da Rota 113!',
+          title: 'Passar pelo Fiery Path até Fallarbor Town',
+          description: 'Atravesse o Fiery Path (capture Torkoal/Numel) e siga pela cinza da Rota 113 (Skarmory/Spinda) até Fallarbor Town.',
         },
         {
           id: 'oras-04-meteor',
           title: `Encontrar a ${team} em Meteor Falls`,
-          description: `Após o evento com o Prof. Cozmo, capture ${exclusiveSwablu.name}/Swablu na Rota 114 e pegue o teleférico na Rota 112 para o topo do Mt. Chimney.`,
+          description: 'Acompanhe o confronto com o Prof. Cozmo dentro de Meteor Falls.',
+        },
+        {
+          id: 'oras-04-r114-catch',
+          title: `Capturar ${exclusiveSwablu.name} ou Swablu na Rota 114`,
+          description: 'Aproveite o retorno para a Rota 114 antes de subir ao Mt. Chimney.',
         },
         {
           id: 'oras-04-chimney',
           title: `Derrotar ${leader} no topo do Mt. Chimney`,
-          description: 'Impeça a erupção do vulcão e recupere o Meteorite (devolva a Cozmo em Fallarbor depois para ganhar TM23 Smack Down e a Mega Stone do inicial em alguns eventos).',
+          description: 'Use o teleférico na Rota 112, impeça a erupção do vulcão e recupere o Meteorite.',
         },
         {
           id: 'oras-04-flannery',
           title: 'Descer Jagged Pass e derrotar Flannery no Lavaridge Gym',
-          description: 'Conquiste a Heat Badge e receba os Go-Goggles com o rival para explorar o deserto da Rota 111 (onde ficam os fósseis Root/Claw)!',
+          description: 'Conquiste a Heat Badge e receba os Go-Goggles com o rival para explorar o deserto da Rota 111.',
         },
       ],
       keyEncounters: [
@@ -343,12 +403,27 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'oras-06-weather',
           title: `Expulsar a ${team} do Weather Institute (Rota 119)`,
-          description: 'Receba Castform (Nv. 30), enfrente Brendan/May na ponte pela HM02 (Fly) e pegue o Devon Scope com Steven na Rota 120.',
+          description: 'Limpe o instituto e receba Castform (Nv. 30) do cientista.',
+        },
+        {
+          id: 'oras-06-rival119',
+          title: 'Vencer Brendan/May na ponte da Rota 119 (HM02 Fly)',
+          description: 'Derrote o rival após o Weather Institute para ganhar o HM02 Fly.',
+        },
+        {
+          id: 'oras-06-devonscope',
+          title: 'Pegar o Devon Scope com Steven na Rota 120',
+          description: 'Encontre Steven na ponte da Rota 120 para revelar os Kecleon invisíveis.',
         },
         {
           id: 'oras-06-kecleon',
-          title: 'Revelar os Kecleon invisíveis e pegar a Absol/Mawilite',
-          description: 'Use o Devon Scope perto de Fortree City para entrar na cidade nas copas das árvores.',
+          title: 'Revelar o Kecleon invisível na entrada de Fortree',
+          description: 'Use o Devon Scope para liberar a passagem e a entrada do ginásio.',
+        },
+        {
+          id: 'oras-06-absolite',
+          title: 'Pegar a Absol/Mawilite na região de Fortree',
+          description: 'Explore os arredores de Fortree City/Rota 120 para recolher a Mega Stone.',
         },
         {
           id: 'oras-06-winona',
@@ -415,7 +490,12 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'oras-07-tateliza',
           title: 'Derrotar Tate & Liza no Mossdeep Gym',
-          description: 'Vença a batalha dupla psíquica (Mind Badge + TM04 Calm Mind) e receba o HM07 (Dive) na casa de Steven!',
+          description: 'Vença a batalha dupla psíquica para conquistar a Mind Badge e o TM04 (Calm Mind).',
+        },
+        {
+          id: 'oras-07-dive-hm',
+          title: 'Receber o HM07 (Dive) na casa de Steven em Mossdeep',
+          description: 'Após vencer o ginásio, visite a casa de Steven Stone em Mossdeep City para ganhar o HM07.',
         },
       ],
       keyEncounters: [
@@ -545,13 +625,33 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'oras-10-vr',
-          title: 'Atravessar a Victory Road e vencer Wally',
-          description: 'Leve Surf, Waterfall, Strength e Rock Smash. No final, Wally desafia você com Mega Gallade (Nv. 47) e entrega Dawn Stone.',
+          title: 'Atravessar a Victory Road em Ever Grande City',
+          description: 'Leve Surf, Waterfall, Strength e Rock Smash para concluir a caverna.',
+        },
+        {
+          id: 'oras-10-wally',
+          title: 'Derrotar Wally na saída da Victory Road',
+          description: 'Vença o time dele com Mega Gallade (Nv. 47) e receba uma Dawn Stone.',
         },
         {
           id: 'oras-10-e4',
-          title: 'Derrotar Sidney, Phoebe, Glacia e Drake',
-          description: 'Tipos Noturno (use Lutador/Fada), Fantasma (Noturno/Fantasma), Gelo (Fogo/Lutador/Elétrico) e Dragão (Gelo/Fada).',
+          title: 'Derrotar Sidney (Noturno)',
+          description: 'Use golpes Lutador ou Fada contra o 1º membro da Elite Four.',
+        },
+        {
+          id: 'oras-10-phoebe',
+          title: 'Derrotar Phoebe (Fantasma)',
+          description: 'Use golpes Noturno ou Fantasma contra a 2ª integrante da Elite Four.',
+        },
+        {
+          id: 'oras-10-glacia',
+          title: 'Derrotar Glacia (Gelo)',
+          description: 'Use golpes Fogo, Lutador ou Elétrico contra a 3ª integrante da Elite Four.',
+        },
+        {
+          id: 'oras-10-drake',
+          title: 'Derrotar Drake (Dragão)',
+          description: 'Use golpes Gelo ou Fada contra o 4º membro da Elite Four.',
         },
         {
           id: 'oras-10-steven',
@@ -652,18 +752,43 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'oras-13-regis',
-          title: 'Capturar Regirock, Regice, Registeel e Regigigas',
-          description: 'Leve Wailord e Relicanth até a Sealed Chamber (Rota 134) para destravar as três câmaras. Para Regigigas, leve os 3 Regis (com Regice apelidado e segurando item de Gelo!) na Island Cave.',
+          title: 'Capturar Regirock (Desert Ruins — Rota 111)',
+          description: 'Após destravar a Sealed Chamber com Wailord e Relicanth, capture Regirock (Nv. 40).',
+        },
+        {
+          id: 'oras-13-regice',
+          title: 'Capturar Regice (Island Cave — Rota 105)',
+          description: 'Capture Regice (Nv. 40) e dê um apelido a ele se quiser acordar Regigigas depois.',
+        },
+        {
+          id: 'oras-13-registeel',
+          title: 'Capturar Registeel (Ancient Tomb — Rota 120)',
+          description: 'Capture Registeel (Nv. 40) na tumba a oeste de Fortree City.',
+        },
+        {
+          id: 'oras-13-regigigas',
+          title: 'Capturar Regigigas (Nv. 50) na Island Cave',
+          description: 'Leve os 3 Regis (com Regice apelidado e segurando item de Gelo) na Island Cave durante o dia.',
         },
         {
           id: 'oras-13-seamauville',
-          title: 'Concluir Sea Mauville e capturar Spiritomb + Ho-Oh/Lugia',
-          description: 'Encontre o Scanner submerso, troque com Capt. Stern pela Clear Bell / Tidal Bell e capture Ho-Oh ou Lugia em Sea Mauville!',
+          title: 'Encontrar o Scanner em Sea Mauville e pegar Spiritomb',
+          description: 'Explore o navio abandonado (Rota 108) para pegar o Scanner submerso e capturar Spiritomb.',
+        },
+        {
+          id: 'oras-13-tower-bird',
+          title: `Trocar Scanner por ${isAs ? 'Tidal Bell' : 'Clear Bell'} e capturar ${isAs ? 'Lugia' : 'Ho-Oh'}`,
+          description: 'Troque o Scanner com Capt. Stern em Slateport e retorne a Sea Mauville para capturar o lendário.',
         },
         {
           id: 'oras-13-mirage',
-          title: 'Caçar os lendários dos portais Mirage e Cresselia',
-          description: `Capture ${isAs ? 'Lugia, Dialga, Thundurus e Zekrom' : 'Ho-Oh, Palkia, Tornadus e Reshiram'}, além de Raikou/Entei/Suicune, Uxie/Mesprit/Azelf, Heatran (Scorched Slab) e Cresselia na Crescent Isle.`,
+          title: `Capturar ${isAs ? 'Dialga, Thundurus e Zekrom' : 'Palkia, Tornadus e Reshiram'} (Mirage Spots)`,
+          description: 'Use Soaring com a Eon Flute para acessar os portais lendários exclusivos da sua versão.',
+        },
+        {
+          id: 'oras-13-mirage-others',
+          title: 'Capturar Cães Lendários, Trio do Lago, Heatran e Cresselia',
+          description: 'Explore os demais portais Mirage, Scorched Slab (Heatran) e Crescent Isle (Cresselia).',
         },
       ],
       keyEncounters: [
@@ -688,13 +813,53 @@ export function getOrasChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'oras-14-maison',
-          title: 'Vencer as Chatelaines nos 5 modos do Battle Maison',
-          description: 'Single, Double, Triple, Rotation e Multi no Battle Resort.',
+          title: 'Vencer Battle Maison — Modo Single',
+          description: 'Derrote a Chatelaine no modo Single do Battle Resort.',
+        },
+        {
+          id: 'oras-14-maison-double',
+          title: 'Vencer Battle Maison — Modo Double',
+          description: 'Derrote a Chatelaine no modo Double do Battle Resort.',
+        },
+        {
+          id: 'oras-14-maison-triple',
+          title: 'Vencer Battle Maison — Modo Triple',
+          description: 'Derrote a Chatelaine no modo Triple do Battle Resort.',
+        },
+        {
+          id: 'oras-14-maison-rotation',
+          title: 'Vencer Battle Maison — Modo Rotation',
+          description: 'Derrote a Chatelaine no modo Rotation do Battle Resort.',
+        },
+        {
+          id: 'oras-14-maison-multi',
+          title: 'Vencer Battle Maison — Modo Multi',
+          description: 'Derrote as Chatelaines no modo Multi do Battle Resort.',
         },
         {
           id: 'oras-14-contests',
-          title: 'Vencer os 5 Master Rank Contests em Lilycove',
-          description: 'Derrote Lisia e receba a Lucarionite!',
+          title: 'Vencer Master Rank Cool Contest (Lilycove)',
+          description: 'Vença a categoria Cool Master Rank em Lilycove City.',
+        },
+        {
+          id: 'oras-14-contest-beauty',
+          title: 'Vencer Master Rank Beauty Contest (Lilycove)',
+          description: 'Vença a categoria Beauty Master Rank em Lilycove City.',
+        },
+        {
+          id: 'oras-14-contest-cute',
+          title: 'Vencer Master Rank Cute Contest (Lilycove)',
+          description: 'Vença a categoria Cute Master Rank em Lilycove City.',
+        },
+        {
+          id: 'oras-14-contest-clever',
+          title: 'Vencer Master Rank Clever Contest (Lilycove)',
+          description: 'Vença a categoria Clever Master Rank em Lilycove City.',
+        },
+        {
+          id: 'oras-14-contest-tough',
+          title: 'Vencer Master Rank Tough Contest e derrotar Lisia',
+          description: 'Conclua o último Master Rank para desafiar Lisia e receber a Lucarionite!',
         },
         {
           id: 'oras-14-extras',

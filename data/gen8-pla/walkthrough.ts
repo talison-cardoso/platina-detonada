@@ -17,13 +17,23 @@ export function getPlaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'pla-01-intro',
-          title: 'Escolher inicial e ingressar na Survey Corps',
-          description: 'Escolha Rowlet, Cyndaquil ou Oshawott na praia, conheça a Capitã Cyllene e capture Bidoof, Starly e Shinx para o exame inicial da vila.',
+          title: 'Escolher Rowlet, Cyndaquil ou Oshawott na praia',
+          description: 'Receba seu inicial com o Prof. Laventon ao chegar em Hisui.',
+        },
+        {
+          id: 'pla-01-intro-exam',
+          title: 'Capturar Bidoof, Starly e Shinx no exame da Survey Corps',
+          description: 'Conclua o teste inicial da Capitã Cyllene para entrar na equipe.',
         },
         {
           id: 'pla-01-rank1',
-          title: 'Alcançar o 1º Star Rank e conhecer o Training Grounds',
-          description: 'Aprenda criação de itens (Craft), reporte suas primeiras páginas ao Prof. Laventon em Fieldlands Camp para desbloquear Heavy Balls e o Star Rank 1.',
+          title: 'Aprender Craft e reportar pesquisas ao Prof. Laventon',
+          description: 'Fale com o professor em Fieldlands Camp para desbloquear Heavy Balls.',
+        },
+        {
+          id: 'pla-01-rank1-star',
+          title: 'Alcançar o 1º Star Rank no Galaxy Team',
+          description: 'Libera novas receitas e o avanço pela história principal.',
         },
         {
           id: 'pla-01-fieldlands-prep',
@@ -59,8 +69,13 @@ export function getPlaChapters(): WalkthroughChapter[] {
         },
         {
           id: 'pla-02-lian-scyther',
-          title: 'Vencer Lian e capturar Scyther em Grandtree Arena',
-          description: 'Derrote o Goomy de Lian (Nv. 15), aprenda a receita dos Forest Balms com o Prof. Laventon e aproveite para capturar Scyther ao redor da arena.',
+          title: 'Vencer Lian na Grandtree Arena',
+          description: 'Derrote o Goomy de Lian (Nv. 15) e receba a receita dos Forest Balms.',
+        },
+        {
+          id: 'pla-02-lian-scyther-catch',
+          title: 'Capturar Scyther ao redor da Grandtree Arena (opcional)',
+          description: 'Evolui para Kleavor (Black Augurite) ou Scizor (Metal Coat).',
         },
         {
           id: 'pla-02-kleavor',
@@ -103,8 +118,13 @@ export function getPlaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'pla-03-ursaluna',
-          title: 'Recuperar o fragmento nas Solaceon Ruins e obter Ursaluna',
-          description: 'Vença a Warden Calaba, enfrente os Bandits Miss Fortune na ruína e conquiste a montaria farejadora Ursaluna para encontrar Peat Blocks e tesouros enterrados.',
+          title: 'Vencer Calaba e os Bandits Miss Fortune nas Solaceon Ruins',
+          description: 'Recupere o fragmento roubado para avançar a história em Crimson Mirelands.',
+        },
+        {
+          id: 'pla-03-ursaluna-mount',
+          title: 'Desbloquear a montaria farejadora Ursaluna',
+          description: 'Permite localizar Peat Blocks e tesouros enterrados por toda Hisui.',
         },
         {
           id: 'pla-03-holm',
@@ -157,8 +177,13 @@ export function getPlaChapters(): WalkthroughChapter[] {
         },
         {
           id: 'pla-04-coast-captures',
-          title: 'Capturar Growlithe de Hisui, Qwilfish de Hisui e Piplup',
-          description: 'Capture Growlithe (Windbreak Stand), Qwilfish (águas próximas a Tranquility Cove — evolui para Overqwil!), Basculin White-Striped (Islespy Shore) e Piplup.',
+          title: 'Capturar Growlithe ou Qwilfish de Hisui (opcional)',
+          description: 'Growlithe fica em Windbreak Stand e Qwilfish perto de Tranquility Cove.',
+        },
+        {
+          id: 'pla-04-coast-piplup',
+          title: 'Capturar Piplup em Islespy Shore (opcional)',
+          description: 'Spawn raro na costa — aproxime-se agachado ou com Stealth Spray.',
         },
         {
           id: 'pla-04-arcanine',
@@ -206,8 +231,18 @@ export function getPlaChapters(): WalkthroughChapter[] {
         },
         {
           id: 'pla-05-highlands-rare',
-          title: 'Capturar Sneasel-Hisui, Gible e Rotom nas montanhas',
-          description: 'Escale o Celestica Trail atrás de Sneasel de Hisui (Razor Claw de dia = Sneasler!), pegue Gible em Clamberclaw Cliffs e Rotom nas caixas de Sacred Plaza!',
+          title: 'Capturar Sneasel de Hisui em Celestica Trail (opcional)',
+          description: 'Evolui para Sneasler usando Razor Claw durante o dia!',
+        },
+        {
+          id: 'pla-05-highlands-gible',
+          title: 'Capturar Gible em Clamberclaw Cliffs (opcional)',
+          description: 'Garchomp é excelente para o pós-jogo e a luta contra Volo.',
+        },
+        {
+          id: 'pla-05-highlands-rotom',
+          title: 'Capturar Rotom em Sacred Plaza (opcional)',
+          description: 'Procure-o escondido nas caixas de madeira da praça.',
         },
         {
           id: 'pla-05-electrode',
@@ -250,13 +285,28 @@ export function getPlaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'pla-06-braviary',
-          title: 'Vencer Sabi no Snowpoint Temple e liberar Braviary',
-          description: 'Resolva os enigmas de estátuas no Snowpoint Temple (olhares dos Regis!), vença Sabi e desbloqueie o voo livre que facilita pegar quase todas as 107 Wisps e 28 Unowns!',
+          title: 'Vencer Sabi no Snowpoint Temple',
+          description: 'Resolva os enigmas de estátuas dos Regis e derrote a guardiã.',
+        },
+        {
+          id: 'pla-06-braviary-mount',
+          title: 'Desbloquear a montaria voadora Braviary de Hisui',
+          description: 'Facilita muito coletar as 107 Wisps e os 28 Unowns restantes!',
         },
         {
           id: 'pla-06-zorua-riolu',
-          title: 'Capturar Zorua de Hisui, Riolu e Rufflet',
-          description: 'Desça nos túneis subterrâneos de Bonechill Wastes para capturar Zorua de Hisui (Normal/Fantasma!), ache Riolu perto de Icebound Falls e Rufflet no topo de Heart’s Crag.',
+          title: 'Capturar Zorua de Hisui em Bonechill Wastes (opcional)',
+          description: 'Encontrado nos túneis subterrâneos de gelo (Normal/Fantasma!).',
+        },
+        {
+          id: 'pla-06-zorua-riolu-catch',
+          title: 'Capturar Riolu em Icebound Falls (opcional)',
+          description: 'Evolui para Lucario com amizade durante o dia.',
+        },
+        {
+          id: 'pla-06-zorua-rufflet',
+          title: 'Capturar Rufflet em Heart’s Crag (opcional)',
+          description: 'Evolui para Braviary de Hisui no Nv. 54.',
         },
         {
           id: 'pla-06-avalugg',
@@ -299,18 +349,38 @@ export function getPlaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'pla-07-chain',
-          title: 'Superar as provas de Uxie, Mesprit e Azelf pelos 3 lagos',
-          description: 'Responda o enigma de Uxie (6, 0, 1, 3, 1 — número de olhos!), resista aos testes de Mesprit e Azelf (use Sticky Globs/Poke Balls) e forje a Red Chain.',
+          title: 'Superar a prova de Uxie (Lago Acuity)',
+          description: 'Responda o enigma dos olhos: 6, 0, 1, 3, 1.',
+        },
+        {
+          id: 'pla-07-chain-mesprit',
+          title: 'Superar a prova de Mesprit (Lago Verity)',
+          description: 'Responda às perguntas do guardião para obter sua parte da corrente.',
+        },
+        {
+          id: 'pla-07-chain-azelf',
+          title: 'Superar a prova de Azelf e forjar a Red Chain',
+          description: 'Acerte Azelf com Balms/Sticky Globs no Lago Valor para concluir a corrente.',
         },
         {
           id: 'pla-07-kamado',
-          title: 'Vencer Beni e Kamado em Mt. Coronet',
-          description: 'Enfrente Beni e logo depois o Comandante Kamado (Braviary, Golem, Clefable, Snorlax — Nv. 59–61) na base do templo.',
+          title: 'Vencer Beni no Mt. Coronet',
+          description: 'Primeira batalha antes de alcançar o Comandante.',
+        },
+        {
+          id: 'pla-07-kamado-battle',
+          title: 'Derrotar o Comandante Kamado',
+          description: 'Enfrente Braviary, Golem, Clefable e Snorlax (Nv. 59–61).',
         },
         {
           id: 'pla-07-temple',
-          title: 'Capturar Dialga e Palkia (Forma Origin)',
-          description: 'Capture o primeiro dragão em combate normal e enfrente o segundo na Forma Origin usando Balms e a Origin Ball para subir os créditos!',
+          title: 'Capturar o primeiro lendário (Dialga ou Palkia)',
+          description: 'Enfrente o dragão escolhido em combate normal no Temple of Sinnoh.',
+        },
+        {
+          id: 'pla-07-temple-origin',
+          title: 'Derrotar e capturar o segundo lendário (Forma Origin)',
+          description: 'Use Balms e a Origin Ball no topo do templo para subir os créditos!',
         },
       ],
       keyEncounters: [
@@ -339,13 +409,33 @@ export function getPlaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'pla-08-plates',
-          title: 'Capturar Azelf, Uxie, Mesprit, Heatran, Cresselia e Regigigas',
-          description: 'Conclua as Missões 21 a 25 (e pegue as Plates com Adaman/Irida + batalha contra Lian/Calaba) para reunir quase todas as Plates de Arceus.',
+          title: 'Capturar Uxie, Mesprit e Azelf nos lagos de Hisui',
+          description: 'Conclua a missão pós-jogo dos três guardiões dos lagos.',
+        },
+        {
+          id: 'pla-08-plates-heatran',
+          title: 'Capturar Heatran (Lava Dome Sanctuary)',
+          description: 'Use Sticky Globs ou bolas de lama para quebrar o escudo.',
+        },
+        {
+          id: 'pla-08-plates-cresselia',
+          title: 'Capturar Cresselia (Moonview Arena)',
+          description: 'Acalme o lendário — Lunar Blessing ajuda muito contra Volo!',
+        },
+        {
+          id: 'pla-08-plates-regigigas',
+          title: 'Capturar Regigigas (Snowpoint Temple B5F)',
+          description: 'Leve as 3 Plates dos Regis (Icicle, Stone, Iron).',
         },
         {
           id: 'pla-08-volo',
-          title: 'Vencer Volo + Giratina e capturar Giratina na Turnback Cave',
-          description: 'Supere os 8 adversários seguidos no Temple of Sinnoh e finalize capturando Giratina (Missão 26) na Turnback Cave em Cobalt Coastlands!',
+          title: 'Vencer Volo + Giratina (3 fases) no Temple of Sinnoh',
+          description: 'Supere os 6 Pokémon de Volo e as 2 formas de Giratina sem cura entre elas!',
+        },
+        {
+          id: 'pla-08-volo-turnback',
+          title: 'Capturar Giratina na Turnback Cave (Missão 26)',
+          description: 'Localizada em Cobalt Coastlands — vem com o Griseous Core.',
         },
       ],
       keyEncounters: [
@@ -394,18 +484,48 @@ export function getPlaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'pla-09-forces',
-          title: 'Capturar Tornadus, Thundurus, Landorus e Enamorus',
-          description: 'Aceite o Request #94 de Cogita: Tornadus (Alabaster Icelands — Nevasca), Thundurus (Cobalt Coastlands — Tempestade), Landorus (Obsidian Fieldlands — Ramanas Island) e Enamorus (Scarlet Bog).',
+          title: 'Request #94: capturar Tornadus (Alabaster Icelands)',
+          description: 'Aparece durante nevasca em Bonechill Wastes.',
+        },
+        {
+          id: 'pla-09-forces-thundurus',
+          title: 'Request #94: capturar Thundurus (Cobalt Coastlands)',
+          description: 'Aparece durante tempestade em Sand’s Reach.',
+        },
+        {
+          id: 'pla-09-forces-landorus',
+          title: 'Request #94: capturar Landorus (Obsidian Fieldlands)',
+          description: 'Localizado em Ramanas Island.',
+        },
+        {
+          id: 'pla-09-forces-enamorus',
+          title: 'Request #94: capturar Enamorus (Scarlet Bog)',
+          description: 'Liberado após atingir Research 10 nos 3 gênios anteriores.',
         },
         {
           id: 'pla-09-mythicals',
-          title: 'Capturar Spiritomb (107 Wisps) e míticos opcionais',
-          description: 'Entregue as 107 Wisps para Vessa em Jubilife para destravar Spiritomb; faça o enigma do mar para Manaphy/Phione e os bônus de save (Shaymin com SwSh; Darkrai com BDSP).',
+          title: 'Coletar as 107 Wisps e capturar Spiritomb',
+          description: 'Entregue todas para Vessa em Jubilife Village.',
+        },
+        {
+          id: 'pla-09-mythicals-manaphy',
+          title: 'Capturar Manaphy e Phione (Request #66)',
+          description: 'Leve Buizel, Mantyke e Overqwil sob o arco da praia ao entardecer!',
+        },
+        {
+          id: 'pla-09-mythicals-bonus',
+          title: 'Capturar Shaymin/Darkrai (opcional — bônus de save)',
+          description: 'Shaymin exige save de Sword/Shield; Darkrai exige save de BDSP.',
         },
         {
           id: 'pla-09-arceus',
-          title: 'Completar 237 capturas, vencer Arceus e pegar o Shiny Charm',
-          description: 'Suba a escada celeste com a Azure Flute, vença a batalha final de Arceus (recebe a Legend Plate!) e chegue ao Nv. 10 de Pesquisa em toda a Hisui Dex para ganhar o Shiny Charm!',
+          title: 'Alcançar 237 espécies e vencer Arceus (Hall of Origin)',
+          description: 'Suba a escada celeste com a Azure Flute para conquistar a Legend Plate!',
+        },
+        {
+          id: 'pla-09-arceus-charm',
+          title: 'Atingir Research 10 em toda a Hisui Dex e pegar Shiny Charm',
+          description: 'Entregue a pesquisa completa ao Prof. Laventon em Jubilife.',
         },
       ],
       keyEncounters: [
@@ -452,13 +572,28 @@ export function getPlaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'pla-10-requests',
-          title: 'Finalizar todos os Requests e evoluir a Pokédex para Perfeita',
-          description: 'Conclua todos os 122 pedidos secundários, os Massive Mass Outbreaks (com Aguav Berries) e preencha os selos de Pokébola brilhante das espécies favoritas.',
+          title: 'Finalizar todos os 122 Requests secundários',
+          description: 'Conclua cada pedido do quadro de Jubilife e dos NPCs de Hisui.',
+        },
+        {
+          id: 'pla-10-requests-mmo',
+          title: 'Concluir Massive Mass Outbreaks e aperfeiçoar a Pokédex',
+          description: 'Use Aguav Berries com Munchlax e preencha os selos brilhantes das espécies.',
         },
         {
           id: 'pla-10-battles',
-          title: 'Conquistar Path of Solitude, Revanches e Eternal Battle Reverie',
-          description: 'Desafie o dojo com cada espécie solicitada, vença as revanches de Ingo/Wardens e enfrente as hordas infinitas de Arceus ao dormir na cama do quarto.',
+          title: 'Completar os desafios do Path of Solitude',
+          description: 'Desafie o dojo com cada espécie solicitada (use Effort Levels 10!).',
+        },
+        {
+          id: 'pla-10-battles-rematches',
+          title: 'Vencer as revanches de Ingo e dos Wardens',
+          description: 'Enfrente os treinadores aprimorados no Training Grounds.',
+        },
+        {
+          id: 'pla-10-battles-reverie',
+          title: 'Alcançar 50+ lutas na Eternal Battle Reverie',
+          description: 'Durma na cama do seu quarto em Jubilife para iniciar as hordas de Arceus.',
         },
       ],
       keyEncounters: [

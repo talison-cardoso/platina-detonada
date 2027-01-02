@@ -36,8 +36,18 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'sv-01-intro',
-          title: 'Iniciar o Treasure Hunt em Mesagoza',
-          description: 'Resgate o lendário de capa na Inlet Grotto, vença Nemona na praia, atravesse Poco Path/Los Platos (aproveite o Centro Pokémon para pegar TMs!), chegue a Mesagoza para receber o Tera Orb e desbloqueie as 3 rotas do mapa aberto.',
+          title: `Escolher Sprigatito, Fuecoco ou Quaxly e resgatar ${coverName}`,
+          description: 'Receba seu inicial e ajude o lendário da capa na Inlet Grotto.',
+        },
+        {
+          id: 'sv-01-intro-nemona',
+          title: 'Vencer Nemona na praia de Cabo Poco',
+          description: 'Primeira batalha oficial contra sua rival em Paldea.',
+        },
+        {
+          id: 'sv-01-intro-mesagoza',
+          title: 'Chegar a Mesagoza, pegar o Tera Orb e iniciar o Treasure Hunt',
+          description: 'Desbloqueia as 3 rotas do mapa aberto (Victory Road, Path of Legends e Starfall Street).',
         },
         {
           id: 'sv-01-south-west',
@@ -46,8 +56,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-01-katy',
-          title: 'Empurrar a oliva gigante e vencer Katy em Cortondo (1º Ginásio)',
-          description: 'Complete o Olive Roll em Cortondo e derrote Nymble, Tarountula e Teddiursa Tera Inseto pela Bug Badge e TM021 (Pounce)!',
+          title: 'Completar o Olive Roll em Cortondo',
+          description: 'Empurre a oliva gigante pelo percurso do teste do ginásio.',
+        },
+        {
+          id: 'sv-01-katy-gym',
+          title: 'Derrotar Katy em Cortondo (Bug Badge)',
+          description: 'Vença Nymble, Tarountula e Teddiursa Tera Inseto pelo TM021 (Pounce)!',
         },
       ],
       keyEncounters: [
@@ -138,8 +153,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-01-katy-brassius',
-          title: 'Encontrar os 10 Sunflora e vencer Brassius (2º Ginásio)',
-          description: 'Reúna os Sunflora pela cidade e derrote Petilil, Smoliv e Sudowoodo Tera Planta pela Grass Badge e TM020 (Trailblaze)!',
+          title: 'Encontrar os 10 Sunflora em Artazon',
+          description: 'Reúna os Sunflora escondidos pela praça e pelas ruas da cidade.',
+        },
+        {
+          id: 'sv-01-katy-brassius-gym',
+          title: 'Derrotar Brassius em Artazon (Grass Badge)',
+          description: 'Vença Petilil, Smoliv e Sudowoodo Tera Planta pelo TM020 (Trailblaze)!',
         },
       ],
       keyEncounters: [
@@ -222,13 +242,23 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'sv-05-approach',
-          title: 'Falar com Cassiopeia e derrotar o guarda do portão',
-          description: 'Venha pelo oeste de Bombirdier, receba o briefing de Clive e use Let’s Go com seus 3 Pokémon líderes.',
+          title: 'Falar com Cassiopeia e Clive fora da Base Segin',
+          description: 'Siga para o norte de Bombirdier e receba o briefing inicial.',
+        },
+        {
+          id: 'sv-05-approach-gate',
+          title: 'Derrotar o guarda do portão da Base Segin',
+          description: 'Abre o acesso ao desafio automático com seus 3 Pokémon líderes.',
         },
         {
           id: 'sv-05-giacomo',
-          title: 'Limpar o Star Barrage e vencer Giacomo (Segin Squad)',
-          description: 'Derrote 30 Pokémon no modo automático e supere Pawniard + Segin Starmobile (Nv. 20) pela Dark Crew Badge.',
+          title: 'Limpar o Star Barrage da Base Segin (30 Pokémon)',
+          description: 'Use o recurso Let’s Go para vencer os 30 Pokémon em até 10 minutos.',
+        },
+        {
+          id: 'sv-05-giacomo-boss',
+          title: 'Derrotar Giacomo (Dark Crew Badge)',
+          description: 'Supere Pawniard e o Segin Starmobile (Nv. 20)!',
         },
       ],
       keyEncounters: [
@@ -269,8 +299,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-02-iono',
-          title: 'Vencer Iono em Levincia (3º Ginásio)',
-          description: 'Encontre Mr. Walksabout no esconde-esconde e vença Wattrel, Bellibolt, Luxio e Mismagius Tera Elétrico pela TM048 (Volt Switch)!',
+          title: 'Encontrar Mr. Walksabout na livestream de Levincia',
+          description: 'Conclua o esconde-esconde do teste de ginásio.',
+        },
+        {
+          id: 'sv-02-iono-gym',
+          title: 'Derrotar Iono em Levincia (Electric Badge)',
+          description: 'Vença Wattrel, Bellibolt, Luxio e Mismagius Tera Elétrico pelo TM048 (Volt Switch)!',
         },
       ],
       keyEncounters: [
@@ -315,8 +350,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-07-mela',
-          title: 'Derrotar Mela na Base Schedar (Fogo)',
-          description: 'Complete o Star Barrage da base e vença Torkoal + Schedar Starmobile (Nv. 26) pela Fire Crew Badge.',
+          title: 'Limpar o Star Barrage da Base Schedar (30 Pokémon)',
+          description: 'Derrote os Pokémon no modo Let’s Go para atrair a líder.',
+        },
+        {
+          id: 'sv-07-mela-boss',
+          title: 'Derrotar Mela na Base Schedar (Fire Crew Badge)',
+          description: 'Supere Torkoal e o Schedar Starmobile (Nv. 26)!',
         },
       ],
       keyEncounters: [
@@ -400,8 +440,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-03-kofu',
-          title: 'Vencer o leilão de Porto Marinada e Kofu (4º Ginásio)',
-          description: 'Use o dinheiro do ginásio no leilão (escolha os lances com sabedoria!), devolva a carteira e derrote Veluza, Wugtrio e Crabominable Tera Água pela Water Badge!',
+          title: 'Vencer o leilão de Porto Marinada',
+          description: 'Use o dinheiro do ginásio com sabedoria para arrematar o lote da carteira de Kofu.',
+        },
+        {
+          id: 'sv-03-kofu-gym',
+          title: 'Devolver a carteira e derrotar Kofu (Water Badge)',
+          description: 'Vença Veluza, Wugtrio e Crabominable Tera Água em Cascarrafa!',
         },
       ],
       keyEncounters: [
@@ -446,8 +491,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-10-atticus',
-          title: 'Vencer Atticus na Base Navi (Tagtree Thicket)',
-          description: 'Complete o Star Barrage e derrote Skuntank, Muk, Revavroom e Navi Starmobile Venenoso (Nv. 32).',
+          title: 'Limpar o Star Barrage da Base Navi (30 Pokémon)',
+          description: 'Use Let’s Go para avançar pela base venenosa.',
+        },
+        {
+          id: 'sv-10-atticus-boss',
+          title: 'Derrotar Atticus na Base Navi (Poison Crew Badge)',
+          description: 'Supere Skuntank, Muk, Revavroom e Navi Starmobile Veneno (Nv. 32).',
         },
       ],
       keyEncounters: [
@@ -491,8 +541,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-04-larry',
-          title: 'Resolver o pedido de Medali e derrotar Larry (5º Ginásio)',
-          description: 'Vença Komala, Dudunsparce e Staraptor Tera Normal usando golpes Lutadores pela Normal Badge e TM025 (Facade)!',
+          title: 'Resolver o pedido secreto no Treasure Eatery (Medali)',
+          description: 'Grilled Rice Balls, porção Média, assado com Fire Blast, com limão!',
+        },
+        {
+          id: 'sv-04-larry-gym',
+          title: 'Derrotar Larry em Medali (Normal Badge)',
+          description: 'Vença Komala, Dudunsparce e Staraptor Tera Normal pelo TM025 (Facade)!',
         },
       ],
       keyEncounters: [
@@ -535,8 +590,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-05-ryme-tulip',
-          title: 'Aquecer a plateia e vencer Ryme em Double Battle (6º Ginásio)',
-          description: 'Derrote Banette, Mimikyu, Houndstone e Toxtricity Tera Fantasma para conquistar a Ghost Badge.',
+          title: 'Aquecer a plateia no desafio musical de Montenevera',
+          description: 'Vença as batalhas preliminares do teste do 6º ginásio.',
+        },
+        {
+          id: 'sv-05-ryme-gym',
+          title: 'Derrotar Ryme em Double Battle (Ghost Badge)',
+          description: 'Supere Banette, Mimikyu, Houndstone e Toxtricity Tera Fantasma!',
         },
       ],
       keyEncounters: [
@@ -579,8 +639,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-13-exclusive-desert',
-          title: 'Capturar exclusivos e voltar depois para o Ex-Titã',
-          description: `Procure ${exclusiveRockIce.name} (${exclusiveRockIce.loc}) e volte após a cena para capturar ${quakingTitanName} com a marca "Former Titan"!`,
+          title: `Capturar ${exclusiveRockIce.name} (opcional — exclusivo)`,
+          description: `Localizado em ${exclusiveRockIce.loc}.`,
+        },
+        {
+          id: 'sv-13-exclusive-extitan',
+          title: `Capturar ${quakingTitanName} como Ex-Titã (opcional)`,
+          description: 'Retorne ao local do confronto após a cena para encontrá-lo com a marca "Former Titan"!',
         },
       ],
       keyEncounters: [
@@ -633,8 +698,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-07-tulip',
-          title: 'Completar o Emotional Practice e vencer Tulip (7º Ginásio)',
-          description: 'Derrote Farigiraf, Gardevoir, Espathra e Florges Tera Psíquico pela Psychic Badge e TM120 (Psychic)!',
+          title: 'Completar o Emotional Spectrum Practice em Alfornada',
+          description: 'Conclua o teste de expressões antes de enfrentar a líder.',
+        },
+        {
+          id: 'sv-07-tulip-gym',
+          title: 'Derrotar Tulip em Alfornada (Psychic Badge)',
+          description: 'Vença Farigiraf, Gardevoir, Espathra e Florges Tera Psíquico pelo TM120 (Psychic)!',
         },
       ],
       keyEncounters: [
@@ -679,8 +749,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-05-grusha',
-          title: 'Descer a pista de neve e vencer Grusha (8º Ginásio)',
-          description: 'Derrote Frosmoth, Beartic, Cetitan e Altaria Tera Gelo usando Fogo, Lutador ou Aço pela Ice Badge!',
+          title: 'Descer a pista de snowboard em Glaseado Mountain',
+          description: 'Complete o teste cronometrado passando pelos portões da montanha.',
+        },
+        {
+          id: 'sv-05-grusha-gym',
+          title: 'Derrotar Grusha (Ice Badge)',
+          description: 'Vença Frosmoth, Beartic, Cetitan e Altaria Tera Gelo!',
         },
       ],
       keyEncounters: [
@@ -724,8 +799,13 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-16-ortega',
-          title: 'Vencer Ortega na Base Ruchbah (North Province Area 3)',
-          description: 'Complete o Star Barrage e derrote Azumarill, Wigglytuff, Dachsbun e Ruchbah Starmobile Fada (Nv. 50).',
+          title: 'Limpar o Star Barrage da Base Ruchbah (30 Pokémon)',
+          description: 'Use Let’s Go na base nevada de North Province Area 3.',
+        },
+        {
+          id: 'sv-16-ortega-boss',
+          title: 'Derrotar Ortega na Base Ruchbah (Fairy Crew Badge)',
+          description: 'Supere Azumarill, Wigglytuff, Dachsbun e Ruchbah Starmobile Fada (Nv. 50).',
         },
       ],
       keyEncounters: [
@@ -763,13 +843,23 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'sv-06-titans',
-          title: 'Vencer Dondozo & Tatsugiri em Casseroya Lake (Climb)',
-          description: 'Derrote Dondozo (Água) na ilha e depois Tatsugiri (Dragão/Água Nv. 55) com o Greedent de Arven pela Dragon Titan Badge e habilidade Climb!',
+          title: 'Vencer o Titã Dondozo em Casseroya Lake',
+          description: 'Primeira etapa do desafio False Dragon na ilhota do lago.',
+        },
+        {
+          id: 'sv-06-titans-tatsugiri',
+          title: 'Vencer Tatsugiri (Dragon Titan Badge & Climb)',
+          description: 'Derrote a segunda fase com apoio do Greedent de Arven para liberar a Escalada!',
         },
         {
           id: 'sv-06-arven',
-          title: 'Curar Mabosstiff e derrotar Arven no Poco Path Lighthouse',
-          description: 'Vença os 6 Pokémon de Arven (Greedent, Cloyster, Scovillain, Toedscruel, Garganacl e Mabosstiff Tera Noturno Nv. 63)!',
+          title: 'Curar Mabosstiff no Poco Path Lighthouse',
+          description: 'Entregue as 5 Herba Mystica reunidas com Arven.',
+        },
+        {
+          id: 'sv-06-arven-battle',
+          title: 'Derrotar Arven no duelo final de Path of Legends',
+          description: 'Vença os 6 Pokémon de Arven (Mabosstiff Tera Noturno Nv. 63)!',
         },
       ],
       keyEncounters: [
@@ -808,13 +898,23 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'sv-07-ortega-eri',
+          title: 'Limpar o Star Barrage da Base Caph (30 Pokémon)',
+          description: 'Use Let’s Go na última base da Team Star em North Province Area 2.',
+        },
+        {
+          id: 'sv-07-ortega-eri-boss',
           title: 'Derrotar Eri na Base Caph (Fighting Crew Badge)',
           description: 'Vença Toxicroak, Passimian, Primeape, Lucario, Annihilape e o Caph Starmobile Lutador (Nv. 56).',
         },
         {
           id: 'sv-07-penny',
-          title: 'Enfrentar Clavell e derrotar Penny (Cassiopeia)',
-          description: 'Supere todas as Eeveelutions de Penny (Umbreon, Vaporeon, Jolteon, Flareon, Leafeon e Sylveon Tera Fada Nv. 63)!',
+          title: 'Enfrentar o Diretor Clavell em Mesagoza',
+          description: 'Descubra a verdadeira identidade de Clive antes da luta final.',
+        },
+        {
+          id: 'sv-07-penny-boss',
+          title: 'Derrotar Penny (Cassiopeia) no pátio da escola',
+          description: 'Supere todas as Eeveelutions de Penny (Sylveon Tera Fada Nv. 63)!',
         },
       ],
       keyEncounters: [
@@ -853,13 +953,33 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'sv-08-e4',
-          title: 'Passar na entrevista e vencer a Elite Four de Paldea',
-          description: 'Derrote Rika (Terra), Poppy (Aço), Larry (Voador) e Hassel (Dragão) levando variedade de cobertura e itens de cura.',
+          title: 'Entrevista e Elite Four: derrotar Rika (Terra)',
+          description: 'Passe na entrevista inicial e vença o primeiro membro da Elite Four.',
+        },
+        {
+          id: 'sv-08-e4-poppy',
+          title: 'Elite Four: derrotar Poppy (Aço)',
+          description: 'Segundo desafio consecutivo da Liga de Paldea.',
+        },
+        {
+          id: 'sv-08-e4-larry',
+          title: 'Elite Four: derrotar Larry (Voador)',
+          description: 'Revanche com nova especialidade de tipo!',
+        },
+        {
+          id: 'sv-08-e4-hassel',
+          title: 'Elite Four: derrotar Hassel (Dragão)',
+          description: 'Quarto e último membro da Elite Four de Paldea.',
         },
         {
           id: 'sv-08-geeta-nemona',
-          title: 'Derrotar Geeta e o duelo final de Nemona',
-          description: 'Conquiste o título de Campeão e enfrente o time completo da Nemona na praça de Mesagoza antes da descida à cratera!',
+          title: 'Derrotar a Campeã Geeta (La Primera)',
+          description: 'Conquiste o Champion Rank (Earth Power/Surf evitam Toxic Debris de Glimmora!).',
+        },
+        {
+          id: 'sv-08-geeta-nemona-rival',
+          title: 'Vencer o duelo final contra Nemona em Mesagoza',
+          description: 'Encerre Victory Road na praça da Academia antes de descer à Área Zero.',
         },
       ],
       keyEncounters: [
@@ -899,8 +1019,18 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'sv-09-professor',
-          title: `Vencer a IA de ${isViolet ? 'Turo' : 'Sada'} e o segundo ${coverName}`,
-          description: `Derrote a equipe completa de Paradox Nv. 66–67, supere a trava de Pokébolas com o seu próprio ${coverName} e capture o exemplar extra no pós-jogo!`,
+          title: `Derrotar a IA de ${isViolet ? 'Turo' : 'Sada'} no Zero Lab`,
+          description: 'Enfrente a equipe completa de Paradox Nv. 66–67.',
+        },
+        {
+          id: 'sv-09-professor-cover',
+          title: `Superar o segundo ${coverName} na trava de Pokébolas`,
+          description: `Batalha cinematográfica usando o seu próprio ${coverName} para subir os créditos!`,
+        },
+        {
+          id: 'sv-09-professor-catch',
+          title: `Capturar o 2º ${coverName} na rampa traseira (pós-créditos)`,
+          description: 'Exemplar Nv. 72 excelente para Tera Raids ou trocas.',
         },
       ],
       keyEncounters: [
@@ -936,13 +1066,38 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'sv-10-ruin',
-          title: 'Arrancar as 32 estacas e capturar os 4 Tesouros da Ruína',
-          description: 'Assista às aulas da prof. Raifort se quiser os pontos no mapa e capture Wo-Chien, Chien-Pao, Ting-Lu e Chi-Yu (Nv. 60).',
+          title: 'Arrancar as 8 estacas roxas e capturar Wo-Chien',
+          description: 'Grasswither Shrine no sudeste de Paldea (Nv. 60).',
+        },
+        {
+          id: 'sv-10-ruin-chienpao',
+          title: 'Arrancar as 8 estacas amarelas e capturar Chien-Pao',
+          description: 'Icerend Shrine no oeste de Paldea (Nv. 60).',
+        },
+        {
+          id: 'sv-10-ruin-tinglu',
+          title: 'Arrancar as 8 estacas verdes e capturar Ting-Lu',
+          description: 'Groundblight Shrine no noroeste de Paldea (Nv. 60).',
+        },
+        {
+          id: 'sv-10-ruin-chiyu',
+          title: 'Arrancar as 8 estacas azuis e capturar Chi-Yu',
+          description: 'Firescourge Shrine no nordeste de Paldea (Nv. 60).',
         },
         {
           id: 'sv-10-paldea-complete',
-          title: 'Vencer revanches, Ace Tournament e pegar o Shiny Charm',
-          description: 'Visite todos os ginásios pela Geeta, vença o torneio da Academia e mostre os 400 registros de Paldea para Jacq!',
+          title: 'Vencer as revanches dos 8 Líderes de Ginásio',
+          description: 'Inspecione todos os ginásios a pedido de Geeta.',
+        },
+        {
+          id: 'sv-10-paldea-ace',
+          title: 'Vencer o Academy Ace Tournament',
+          description: 'Destrava Tera Raids de 5★ e 6★ para farmar Herba Mystica e Ability Patches.',
+        },
+        {
+          id: 'sv-10-paldea-dex',
+          title: 'Completar a Paldea Dex (400) e pegar o Shiny Charm com Jacq',
+          description: 'Mostre os 400 registros na sala de Biologia da Academia.',
         },
       ],
       keyEncounters: [
@@ -967,13 +1122,33 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'sv-11-ogerpon',
-          title: 'Completar The Teal Mask e capturar Ogerpon (4 Máscaras)',
-          description: 'Supere os testes das 3 placas, enfrente o trio em Oni Mountain e capture Ogerpon garantido no topo.',
+          title: 'Concluir os testes das 3 placas em Kitakami',
+          description: 'Visite os três santuários com Carmine e Kieran.',
+        },
+        {
+          id: 'sv-11-ogerpon-loyal',
+          title: 'Derrotar os Loyal Three em Oni Mountain',
+          description: 'Recupere as máscaras roubadas de Ogerpon.',
+        },
+        {
+          id: 'sv-11-ogerpon-catch',
+          title: 'Capturar Ogerpon (4 Máscaras)',
+          description: 'Captura garantida no topo do enredo de The Teal Mask.',
         },
         {
           id: 'sv-11-loyal-urs',
-          title: 'Capturar Loyal Three, Ursaluna Bloodmoon e fechar 200 de Kitakami',
-          description: 'Tire as 10 fotos em Timeless Woods para Perrin (150 na Dex) e capture os 3 retentores lendários no Nv. 70.',
+          title: 'Capturar Okidogi, Munkidori e Fezandipiti (Nv. 70)',
+          description: 'Volte a Paradise Barrens, Wistful Fields e Oni Mountain após os créditos.',
+        },
+        {
+          id: 'sv-11-loyal-urs-bloodmoon',
+          title: 'Capturar Bloodmoon Ursaluna com Perrin (150 Kitakami Dex)',
+          description: 'Tire as 10 fotos em Timeless Woods para liberar o encontro único!',
+        },
+        {
+          id: 'sv-11-loyal-urs-dex',
+          title: 'Fechar os 200 registros da Kitakami Dex',
+          description: 'Conclui a coleção regional da primeira DLC.',
         },
       ],
       keyEncounters: [
@@ -1008,13 +1183,53 @@ export function getSvChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'sv-12-bbleague',
-          title: 'Vencer Crispin, Amarys, Lacey, Drayton e Campeão Kieran',
-          description: 'Monte um time de Double Battles Nv. 80–85 com boa sinergia para conquistar a Blueberry League.',
+          title: 'BB Elite Four: derrotar Crispin (Fogo)',
+          description: 'Batalha em dupla competitiva na Blueberry Academy.',
+        },
+        {
+          id: 'sv-12-bbleague-amarys',
+          title: 'BB Elite Four: derrotar Amarys (Aço)',
+          description: 'Batalha em dupla na área do Canyon Biome.',
+        },
+        {
+          id: 'sv-12-bbleague-lacey',
+          title: 'BB Elite Four: derrotar Lacey (Fada)',
+          description: 'Batalha em dupla na área do Polar Biome.',
+        },
+        {
+          id: 'sv-12-bbleague-drayton',
+          title: 'BB Elite Four: derrotar Drayton (Dragão)',
+          description: 'Rende também o TM226 (Dragon Cheer) para evoluir Dipplin em Hydrapple!',
+        },
+        {
+          id: 'sv-12-bbleague-kieran',
+          title: 'Derrotar o Campeão Kieran na Blueberry League',
+          description: 'Conclui a disputa no topo da Blueberry Academy.',
         },
         {
           id: 'sv-12-terapagos-mochi',
-          title: 'Capturar Terapagos, Paradox de Perrin e Pecharunt (Mochi Mayhem)',
-          description: 'Conclua a expedição final dos Underdepths, feche os 240 da Blueberry Dex (pegue Archaludon e Hydrapple!), faça BBQs para os biomas/Snacksworth (25 lendários antigos!) e finalize Mochi Mayhem em Kitakami!',
+          title: 'Capturar Terapagos nos Underdepths da Área Zero',
+          description: 'Tera Forma Stellar e captura 100% garantida (Nv. 85).',
+        },
+        {
+          id: 'sv-12-terapagos-paradox',
+          title: 'Capturar os Paradox lendários de Perrin (200 BB Dex)',
+          description: isViolet ? 'Iron Boulder e Iron Crown na Área Zero.' : 'Gouging Fire e Raging Bolt na Área Zero.',
+        },
+        {
+          id: 'sv-12-terapagos-dex',
+          title: 'Completar a Blueberry Dex (240 registros)',
+          description: 'Inclui Archaludon e Hydrapple no Terarium.',
+        },
+        {
+          id: 'sv-12-terapagos-bbq',
+          title: 'Fazer BBQs para biomas e lendários de Snacksworth',
+          description: 'Libera os 24 iniciais e até 25 lendários de gerações anteriores!',
+        },
+        {
+          id: 'sv-12-terapagos-mochi-epilogue',
+          title: 'Concluir Mochi Mayhem e capturar Pecharunt',
+          description: 'Resgate a Mythical Pecha Berry via Mystery Gift e interaja com Peachy’s em Mossui Town.',
         },
       ],
       keyEncounters: [

@@ -17,18 +17,33 @@ export function getZaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'za-01-starter',
-          title: 'Escolher Chikorita, Tepig ou Totodile e entrar na Team MZ',
-          description: 'Conheça AZ, Lida e Urbain/Taunie no Hotel Z e registre suas primeiras espécies na Pokédex de Lumiose (meta: 232 registros).',
+          title: 'Escolher Chikorita, Tepig ou Totodile em Lumiose',
+          description: 'Receba seu inicial ao lado de Urbain/Taunie logo na chegada.',
+        },
+        {
+          id: 'za-01-starter-mz',
+          title: 'Entrar na Team MZ no Hotel Z',
+          description: 'Conheça AZ, Lida e registre suas primeiras entradas na Pokédex de Lumiose (meta: 232).',
         },
         {
           id: 'za-01-royale-z',
-          title: 'Completar as primeiras capturas nas Wild Zones 1–2 e iniciar o Rank Z',
-          description: 'Capture Fletchling, Mareep, Budew, Binacle e Staryu nas Wild Zones iniciais e familiarize-se com o combate em tempo real nas zonas de batalha noturnas.',
+          title: 'Explorar e capturar espécies nas Wild Zones 1–2',
+          description: 'Capture Fletchling, Mareep, Budew, Binacle ou Staryu para formar sua base.',
+        },
+        {
+          id: 'za-01-royale-z-start',
+          title: 'Iniciar o Rank Z no Z-A Royale noturno',
+          description: 'Familiarize-se com o combate em tempo real nas zonas de batalha.',
         },
         {
           id: 'za-01-mable-intro',
-          title: 'Conhecer o laboratório de Mable e as primeiras Side Missions',
-          description: 'Ative os primeiros pedidos de pesquisa de Mable (que dão o Shiny Charm no fim!) e complete as primeiras Side Missions em Setor Vert.',
+          title: 'Conhecer o laboratório de Mable',
+          description: 'Ative os primeiros pedidos de pesquisa que levam ao Shiny Charm.',
+        },
+        {
+          id: 'za-01-mable-side',
+          title: 'Concluir as primeiras Side Missions em Setor Vert',
+          description: 'Rende boas recompensas e ajuda na progressão inicial.',
         },
       ],
       keyEncounters: [
@@ -60,13 +75,33 @@ export function getZaChapters(): WalkthroughChapter[] {
         },
         {
           id: 'za-02-wz3-5',
-          title: 'Explorar as Wild Zones 3, 4 e 5',
-          description: 'Capture Pancham, Flabébé, Skiddo e Espurr (WZ 3), Gastly e Honedge à noite (WZ 4), Abra, Electrike e Venipede (WZ 5).',
+          title: 'Explorar a Wild Zone 3',
+          description: 'Capture Pancham, Flabébé, Skiddo ou Espurr.',
+        },
+        {
+          id: 'za-02-wz4',
+          title: 'Explorar a Wild Zone 4 (Honedge à noite)',
+          description: 'Capture Gastly e Honedge — ótimos para a campanha inteira!',
+        },
+        {
+          id: 'za-02-wz5',
+          title: 'Explorar a Wild Zone 5',
+          description: 'Capture Abra, Electrike ou Venipede.',
         },
         {
           id: 'za-02-rogue-early',
-          title: 'Acalmar Slowbro, Victreebel e Camerupt Rogue Mega',
-          description: 'Vença os primeiros surtos de Mega Energia usando cobertura de Planta/Elétrico, Fogo/Psíquico e Água/Terra.',
+          title: 'Acalmar Rogue Mega Slowbro',
+          description: 'Use golpes Elétricos, Planta, Fantasma ou Noturno.',
+        },
+        {
+          id: 'za-02-rogue-victreebel',
+          title: 'Acalmar Rogue Mega Victreebel',
+          description: 'Use golpes de Fogo, Voador, Gelo ou Psíquico.',
+        },
+        {
+          id: 'za-02-rogue-camerupt',
+          title: 'Acalmar Rogue Mega Camerupt',
+          description: 'Fraqueza 4x a Água — esquive das erupções de magma.',
         },
       ],
       keyEncounters: [
@@ -109,18 +144,48 @@ export function getZaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'za-03-shards',
-          title: 'Coletar Mega Shards e ampliar o repertório na Quasartico Inc.',
-          description: 'Troque fragmentos por pedras de Mega Evolução para fortalecer seu time principal e enfrente os treinadores de promoção do Z-A Royale (Canari / Ivor).',
+          title: 'Coletar Mega Shards e trocar por Mega Stones na Quasartico Inc.',
+          description: 'Quebre cristais rosas pelas ruas e telhados para equipar seu time.',
+        },
+        {
+          id: 'za-03-shards-royale',
+          title: 'Vencer as promoções do Z-A Royale (Canari / Ivor)',
+          description: 'Avance no ranking noturno para liberar o próximo setor.',
         },
         {
           id: 'za-03-wz6-9',
-          title: 'Explorar as Wild Zones 6, 7, 8 e 9',
-          description: 'Capture Houndour/Swablu/Buneary (WZ 6), Hippopotas/Vanillite/Audino (WZ 7), Gible/Drilbur/Sandile (WZ 8) e Sableye/Mawile/Carbink (WZ 9).',
+          title: 'Explorar a Wild Zone 6',
+          description: 'Capture Houndour, Swablu ou Buneary.',
+        },
+        {
+          id: 'za-03-wz7',
+          title: 'Explorar a Wild Zone 7',
+          description: 'Capture Hippopotas, Vanillite ou Audino.',
+        },
+        {
+          id: 'za-03-wz8',
+          title: 'Explorar a Wild Zone 8 (Gible!)',
+          description: 'Capture Gible, Drilbur ou Sandile.',
+        },
+        {
+          id: 'za-03-wz9',
+          title: 'Explorar a Wild Zone 9 (Mawile e Sableye)',
+          description: 'Capture Sableye, Mawile ou Carbink.',
         },
         {
           id: 'za-03-rogue-mid1',
-          title: 'Derrotar Rogue Mega Beedrill, Hawlucha e Banette',
-          description: 'Use golpes de Fogo/Voador contra Beedrill, Fada/Voador contra Hawlucha e Sombrio/Fantasma contra Banette.',
+          title: 'Derrotar Rogue Mega Beedrill',
+          description: 'Use golpes de Fogo, Voador, Psíquico ou Pedra.',
+        },
+        {
+          id: 'za-03-rogue-hawlucha',
+          title: 'Derrotar Rogue Mega Hawlucha',
+          description: 'Use golpes de Fada, Voador, Elétrico, Psíquico ou Gelo.',
+        },
+        {
+          id: 'za-03-rogue-banette',
+          title: 'Derrotar Rogue Mega Banette',
+          description: 'Use golpes Noturnos ou Fantasmas rápidos.',
         },
       ],
       keyEncounters: [
@@ -163,18 +228,38 @@ export function getZaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'za-04-rotoglide',
-          title: 'Alcançar o Rank E e receber o Roto-Glide',
-          description: 'Vença a promoção para Rank E e use o impulso aéreo para alcançar telhados e passagens elevadas.',
+          title: 'Alcançar o Rank E no Z-A Royale',
+          description: 'Vença a batalha de promoção para liberar o novo equipamento.',
+        },
+        {
+          id: 'za-04-rotoglide-get',
+          title: 'Receber o Roto-Glide de Urbain/Taunie',
+          description: 'Permite alcançar telhados altos, Holo-vators e novos Colorful Screws.',
         },
         {
           id: 'za-04-wz10-12',
-          title: 'Explorar as Wild Zones 10, 11 e 12',
-          description: 'Capture Slowpoke/Carvanha/Tynamo (WZ 10), Furfrou/Inkay/Clauncher (WZ 11) e Snorunt/Snover/Bergmite (WZ 12).',
+          title: 'Explorar a Wild Zone 10',
+          description: 'Capture Slowpoke, Carvanha ou Tynamo.',
+        },
+        {
+          id: 'za-04-wz11',
+          title: 'Explorar a Wild Zone 11',
+          description: 'Capture Furfrou, Inkay ou Clauncher.',
+        },
+        {
+          id: 'za-04-wz12',
+          title: 'Explorar a Wild Zone 12',
+          description: 'Capture Snorunt, Snover ou Bergmite.',
         },
         {
           id: 'za-04-rogue-mid2',
-          title: 'Acalmar Rogue Mega Mawile e Barbaracle',
-          description: 'Leve Fogo/Terra contra Mega Mawile (Aço/Fada) e Planta/Lutador contra Mega Barbaracle.',
+          title: 'Acalmar Rogue Mega Mawile',
+          description: 'Use golpes de Fogo ou Terra (Aço/Fada).',
+        },
+        {
+          id: 'za-04-rogue-barbaracle',
+          title: 'Acalmar Rogue Mega Barbaracle',
+          description: 'Fraqueza 4x a Planta (Pedra/Água).',
         },
       ],
       keyEncounters: [
@@ -214,18 +299,48 @@ export function getZaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'za-05-ranks-dc',
-          title: 'Conquistar os Ranks D e C no Z-A Royale',
-          description: 'Derrote os treinadores de promoção e complete os bônus de zona noturna para acelerar sua escalada.',
+          title: 'Conquistar o Rank D no Z-A Royale',
+          description: 'Vença a batalha de promoção após pontuar nas zonas noturnas.',
+        },
+        {
+          id: 'za-05-ranks-c',
+          title: 'Conquistar o Rank C no Z-A Royale',
+          description: 'Continue subindo contra treinadores como Jacinthe e Vinnie.',
         },
         {
           id: 'za-05-wz13-16',
-          title: 'Explorar as Wild Zones 13 a 16 (Scyther, Aron, Larvitar e Froakie)',
-          description: 'Capture Scyther (noite)/Pinsir/Heracross (WZ 13), Onix/Aron/Helioptile (WZ 14), Larvitar/Noibat (WZ 15) e Froakie/Falinks (WZ 16)!',
+          title: 'Explorar a Wild Zone 13',
+          description: 'Capture Scyther (noite), Pinsir ou Heracross.',
+        },
+        {
+          id: 'za-05-wz14',
+          title: 'Explorar a Wild Zone 14',
+          description: 'Capture Onix, Aron ou Helioptile.',
+        },
+        {
+          id: 'za-05-wz15',
+          title: 'Explorar a Wild Zone 15 (Larvitar!)',
+          description: 'Capture Larvitar ou Noibat.',
+        },
+        {
+          id: 'za-05-wz16',
+          title: 'Explorar a Wild Zone 16 (Froakie!)',
+          description: 'Capture Froakie ou Falinks.',
         },
         {
           id: 'za-05-rogue-trio',
-          title: 'Vencer Rogue Mega Ampharos, Froslass e Altaria',
-          description: 'Use Terra contra Ampharos, Fogo/Pedra/Aço contra Froslass e Aço/Gelo contra Altaria.',
+          title: 'Vencer Rogue Mega Ampharos',
+          description: 'Use golpes de Terra, Gelo, Fada ou Dragão.',
+        },
+        {
+          id: 'za-05-rogue-froslass',
+          title: 'Vencer Rogue Mega Froslass',
+          description: 'Use golpes de Fogo, Pedra, Aço, Fantasma ou Noturno.',
+        },
+        {
+          id: 'za-05-rogue-altaria',
+          title: 'Vencer Rogue Mega Altaria',
+          description: 'Use golpes de Aço, Gelo, Veneno ou Fada (Dragão/Fada).',
         },
       ],
       keyEncounters: [
@@ -273,13 +388,38 @@ export function getZaChapters(): WalkthroughChapter[] {
         },
         {
           id: 'za-06-wz17-19',
-          title: 'Explorar Wild Zones 17, 18 e 19 (Chespin, Fennekin, Bagon, Drampa)',
-          description: 'Capture Chespin/Skarmory/Klefki (WZ 17), Fennekin/Bagon/Salamence (WZ 18) e Cleffa/Kangaskhan/Eevee/Drampa (WZ 19)!',
+          title: 'Explorar a Wild Zone 17 (Chespin)',
+          description: 'Capture Chespin, Skarmory ou Klefki.',
+        },
+        {
+          id: 'za-06-wz18',
+          title: 'Explorar a Wild Zone 18 (Fennekin e Bagon)',
+          description: 'Capture Fennekin, Bagon ou Salamence.',
+        },
+        {
+          id: 'za-06-wz19',
+          title: 'Explorar a Wild Zone 19 (Drampa e Kangaskhan)',
+          description: 'Capture Cleffa, Kangaskhan, Eevee ou Drampa.',
         },
         {
           id: 'za-06-rogue-late',
-          title: 'Derrotar Venusaur, Dragonite, Tyranitar e Starmie Rogue Mega',
-          description: 'Enfrente os quatro chefes finais de surto antes da convocação para a Prism Tower.',
+          title: 'Derrotar Rogue Mega Venusaur',
+          description: 'Thick Fat reduz Fogo/Gelo — prefira Psíquico ou Voador!',
+        },
+        {
+          id: 'za-06-rogue-dragonite',
+          title: 'Derrotar Rogue Mega Dragonite',
+          description: 'Fraqueza 4x a Gelo; Fada também causa alto dano.',
+        },
+        {
+          id: 'za-06-rogue-tyranitar',
+          title: 'Derrotar Rogue Mega Tyranitar',
+          description: 'Fraqueza 4x a Lutador!',
+        },
+        {
+          id: 'za-06-rogue-starmie',
+          title: 'Derrotar Rogue Mega Starmie',
+          description: 'Use golpes Elétricos, Planta, Fantasma ou Noturno.',
         },
       ],
       keyEncounters: [
@@ -322,8 +462,13 @@ export function getZaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'za-07-rival-plaza',
-          title: 'Alcançar Rank A e vencer Urbain/Taunie em Centrico Plaza',
-          description: 'Supere a última partida de classificação e o duelo contra o líder da Team MZ diante da Prism Tower.',
+          title: 'Alcançar o Rank A no Z-A Royale',
+          description: 'Vença a partida de promoção final do campeonato.',
+        },
+        {
+          id: 'za-07-rival-plaza-battle',
+          title: 'Vencer Urbain/Taunie em Centrico Plaza',
+          description: 'Duelo contra o líder da Team MZ pelo direito de subir a Prism Tower.',
         },
         {
           id: 'za-07-prism-climax',
@@ -361,13 +506,28 @@ export function getZaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'za-08-wz20',
-          title: 'Pegar Lucario no Hotel Z e abrir a Wild Zone 20',
-          description: 'Habilite a avaliação de IVs, visite Centrico Plaza (capture Bulbasaur, Charmander, Squirtle, Chikorita, Tepig, Totodile e Dragalge!) e complete sua primeira luta no Infinite Z-A Royale.',
+          title: 'Receber Lucario e a Judge Function no Hotel Z',
+          description: 'Habilita a avaliação de IVs logo após os créditos.',
+        },
+        {
+          id: 'za-08-wz20-open',
+          title: 'Liberar e explorar a Wild Zone 20 (iniciais e Dragalge)',
+          description: 'Em Centrico Plaza você pode capturar todos os iniciais de Kanto e de Z-A!',
+        },
+        {
+          id: 'za-08-wz20-infinite',
+          title: 'Completar a primeira luta no Infinite Z-A Royale',
+          description: 'Dá início ao desafio contínuo do pós-jogo.',
         },
         {
           id: 'za-08-xerneas-yveltal',
-          title: 'Concluir as Missões 40 (Xerneas) e 41 (Yveltal)',
-          description: 'Investigue os pedidos de Mable e do Nouveau Café/Quasartico Inc. para capturar ambos os lendários de Kalos.',
+          title: 'Concluir a Missão 40 e capturar Xerneas (Wild Zone 11)',
+          description: 'Vença os três Alphas (Steelix, Gallade e Pangoro) antes do encontro.',
+        },
+        {
+          id: 'za-08-yveltal',
+          title: 'Concluir a Missão 41 e capturar Yveltal',
+          description: 'Leve golpes Elétricos, Pedra ou Fada contra Oblivion Wing.',
         },
       ],
       keyEncounters: [
@@ -394,13 +554,33 @@ export function getZaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'za-09-zygarde',
-          title: 'Vencer L e capturar Zygarde (Formas e Mega)',
-          description: 'Derrote a equipe Nv. 80+ de L no Hotel Z e conclua a batalha final pelo guardião do equilíbrio.',
+          title: 'Derrotar L no Hotel Z',
+          description: 'Vença a equipe Nv. 80+ para destravar o encontro com Zygarde.',
+        },
+        {
+          id: 'za-09-zygarde-catch',
+          title: 'Enfrentar e capturar Zygarde (10% → 50% → 100% → Mega)',
+          description: 'Leve ataques especiais de Gelo (fraqueza 4x!) e Max Revives.',
         },
         {
           id: 'za-09-dex-legends',
-          title: 'Obter Eternal Flower Floette, Diancie, Mewtwo e Shiny Charm',
-          description: 'Complete as 15 vitórias no Infinite Royale, finalize as missões secundárias de Diancie/Mewtwo e pegue o Shiny Charm com a Mable.',
+          title: 'Alcançar 15 vitórias no Infinite Royale (Eternal Flower Floette)',
+          description: 'Desbloqueia a Floette especial após a sequência pós-jogo.',
+        },
+        {
+          id: 'za-09-dex-diancie',
+          title: 'Capturar Diancie (entrada #231)',
+          description: 'Conclua a missão secundária de Lumiose para obter Diancie e a Diancite.',
+        },
+        {
+          id: 'za-09-dex-mewtwo',
+          title: 'Capturar Mewtwo (entrada #232)',
+          description: 'Inclui acesso às Mega Stones X e Y na missão final.',
+        },
+        {
+          id: 'za-09-dex-charm',
+          title: 'Completar as 232 entradas e pegar o Shiny Charm com Mable',
+          description: 'Conclui a pesquisa principal de Lumiose City.',
         },
       ],
       keyEncounters: [
@@ -437,13 +617,28 @@ export function getZaChapters(): WalkthroughChapter[] {
       steps: [
         {
           id: 'za-10-donuts',
-          title: 'Preparar donuts com Ansha/Hoopa e limpar zonas 1★–3★',
-          description: 'Conclua as primeiras Hyperspace Missions para obter Absolite Z, Staraptite e descobrir espécies raras dimensionais.',
+          title: 'Preparar donuts especiais com Ansha e Hoopa',
+          description: 'Abra fendas para acessar Hyperspace Lumiose.',
+        },
+        {
+          id: 'za-10-donuts-13',
+          title: 'Limpar as zonas Hyperspace 1★ a 3★',
+          description: 'Conquiste Absolite Z, Staraptite e espécies dimensionais raras.',
         },
         {
           id: 'za-10-primal',
-          title: 'Dominar Hyperspace 4★–5★, Mega Stones Z e Primal Groudon/Kyogre',
-          description: 'Complete as missões de maior nível (Heatranite, Darkranite, Red/Blue Orbs, Raichunite X/Y e Lucarionite Z).',
+          title: 'Dominar zonas Hyperspace 4★–5★ e Mega Stones Z',
+          description: 'Obtenha Heatranite, Darkranite, Raichunite X/Y e Lucarionite Z.',
+        },
+        {
+          id: 'za-10-primal-groudon',
+          title: 'Enfrentar Primal Groudon (Hyperspace Mission 13 · Red Orb)',
+          description: 'Prepare Pokémon Nv. 100 com EVs/IVs ajustados.',
+        },
+        {
+          id: 'za-10-primal-kyogre',
+          title: 'Enfrentar Primal Kyogre (Hyperspace Mission 14 · Blue Orb)',
+          description: 'Encerra os encontros Primal da expansão Mega Dimension.',
         },
       ],
       keyEncounters: [

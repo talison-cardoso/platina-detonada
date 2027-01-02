@@ -544,7 +544,13 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
         id: 'em-c4-s2',
         title: 'Derrote seu Rival na Rota 110',
         description:
-          'Sob a Cycling Road, enfrente May/Brendan (com o inicial evoluído no Nv. 20) e receba o Itemfinder.', achievementIds: ['em-ach-rival-r110'],
+          'Sob a Cycling Road, enfrente May/Brendan (com o inicial evoluído no Nv. 20).', achievementIds: ['em-ach-rival-r110'],
+      },
+      {
+        id: 'em-c4-s2-itemfinder',
+        title: 'Receba o Itemfinder do Rival na Rota 110',
+        description:
+          'Logo após a batalha sob a Cycling Road, receba o Itemfinder de May/Brendan para achar itens ocultos.',
       },
       {
         id: 'em-c4-s3',
@@ -720,9 +726,15 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'em-c5-s2',
-        title: 'Atravesse o Fiery Path e pegue o Soot Sack na Rota 113',
+        title: 'Atravesse o Fiery Path na Rota 112',
         description:
-          'Suba pela Rota 112, passe pelo túnel vulcânico e retire o saco de cinzas na oficina de vidro.',
+          'Suba pela Rota 112 e atravesse o túnel vulcânico em direção à Rota 113.',
+      },
+      {
+        id: 'em-c5-s2-sack',
+        title: 'Pegue o Soot Sack na oficina de vidro (Rota 113)',
+        description:
+          'Entre na casa do artesão na Rota 113 para retirar o saco de cinzas vulcânicas.',
       },
       {
         id: 'em-c5-s2b',
@@ -744,9 +756,15 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'em-c5-s3b',
-        title: 'Derrote Maxie no topo do Mt. Chimney e recupere o Meteorito',
+        title: 'Derrote Maxie no topo do Mt. Chimney',
         description:
-          'Use o teleférico na Rota 112 até a cratera, vença Maxie e retire o Meteorito da máquina.', achievementIds: ['em-ach-chimney-maxie'],
+          'Use o teleférico na Rota 112 até a cratera e vença o líder Maxie da Equipe Magma.', achievementIds: ['em-ach-chimney-maxie'],
+      },
+      {
+        id: 'em-c5-s3b-m',
+        title: 'Recupere o Meteorito na máquina do Mt. Chimney',
+        description:
+          'Após derrotar Maxie, interaja com a máquina no cume para retirar o Meteorito.',
       },
       {
         id: 'em-c5-s3c',
@@ -980,9 +998,15 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'em-c6-s4c',
-        title: 'Pegue a Storage Key e o TM13 Ice Beam no Abandoned Ship (Rota 108)',
+        title: 'Pegue a Storage Key no Abandoned Ship (Rota 108)',
         description:
-          'Use Surf até o navio abandonado entre Dewford e Slateport para coletar o TM13 antes de Winona.',
+          'Use Surf até o navio abandonado entre Dewford e Slateport e encontre a Storage Key.',
+      },
+      {
+        id: 'em-c6-s4c-tm13',
+        title: 'Pegue o TM13 Ice Beam no Abandoned Ship',
+        description:
+          'Use a Storage Key para abrir a sala trancada do navio e coletar o TM13 Ice Beam antes de Winona.',
       },
     ],
     keyEncounters: [
@@ -1326,9 +1350,27 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'em-c8-s1b',
-        title: 'Explore a Safari Zone na Rota 121',
+        title: 'Capture Pikachu na Safari Zone (Rota 121)',
         description:
-          'Capture Pikachu (Light Ball), Heracross (Acro Bike), Pinsir (Mach Bike) e Rhyhorn.',
+          'Procure Pikachu na Safari Zone (ótimo se vier segurando Light Ball para gerar Pichu com Volt Tackle).',
+      },
+      {
+        id: 'em-c8-s1b-heracross',
+        title: 'Capture Heracross na Safari Zone (Rota 121)',
+        description:
+          'Use a Acro Bike para alcançar a área exclusiva de Heracross na Safari Zone.',
+      },
+      {
+        id: 'em-c8-s1b-pinsir',
+        title: 'Capture Pinsir na Safari Zone (Rota 121)',
+        description:
+          'Use a Mach Bike para subir até a área de Pinsir na Safari Zone.',
+      },
+      {
+        id: 'em-c8-s1b-rhyhorn',
+        title: 'Capture Rhyhorn na Safari Zone (Rota 121)',
+        description:
+          'Ainda na área acessível pela Mach Bike, capture Rhyhorn.',
       },
       {
         id: 'em-c8-s1c',
@@ -1481,9 +1523,15 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'em-c9-s2',
-        title: 'Colete 4 Shoal Salts e 4 Shoal Shells na Shoal Cave',
+        title: 'Colete 4 Shoal Salts na Shoal Cave (maré baixa)',
         description:
-          'Maré baixa (03h–09h / 15h–21h) tem Salts e Snorunt na sala de gelo; maré alta (09h–15h / 21h–03h) tem Shells.',
+          'Maré baixa (03h–09h / 15h–21h) libera os 4 Salts (e o Snorunt na sala de gelo).',
+      },
+      {
+        id: 'em-c9-s2-shells',
+        title: 'Colete 4 Shoal Shells na Shoal Cave (maré alta)',
+        description:
+          'Maré alta (09h–15h / 21h–03h) libera as 4 Shoal Shells.',
       },
       {
         id: 'em-c9-s2b',
@@ -1693,9 +1741,15 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'em-c10-s4c',
-        title: 'Mostre Barboach e Shroomish gigantes em Sootopolis',
+        title: 'Mostre um Barboach gigante na casa sudeste de Sootopolis',
         description:
-          'Visite as casas a sudeste de Sootopolis para bater os recordes de tamanho.',
+          'Visite a casa do recorde de tamanho de Barboach em Sootopolis.',
+      },
+      {
+        id: 'em-c10-s4c-shroomish',
+        title: 'Mostre um Shroomish gigante na casa sudeste de Sootopolis',
+        description:
+          'Visite a casa vizinha do recorde de tamanho de Shroomish em Sootopolis.',
       },
       {
         id: 'em-c10-s5',
@@ -1858,9 +1912,15 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'em-c11-s2',
-        title: 'Atravesse a Victory Road e pegue o TM29 Psychic',
+        title: 'Atravesse a Victory Road em Ever Grande City',
         description:
-          'Suba a cachoeira de Ever Grande City levando Surf, Strength, Rock Smash e Flash.',
+          'Suba a cachoeira levando Surf, Strength, Rock Smash e Flash até a saída da caverna.',
+      },
+      {
+        id: 'em-c11-s2-tm29',
+        title: 'Pegue o TM29 Psychic na Victory Road',
+        description:
+          'Explore o andar intermediário da Victory Road usando Strength/Rock Smash para recolher o TM29 Psychic.',
       },
       {
         id: 'em-c11-s2b',
@@ -1999,10 +2059,16 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
     ],
     steps: [
       {
-        id: 'em-c12-s1',
-        title: 'Receba o S.S. Ticket e escolha Latias ou Latios na TV',
+        id: 'em-c12-s1-ticket',
+        title: 'Receba o S.S. Ticket com Norman em Littleroot',
         description:
-          'Desça as escadas em Littleroot após os créditos e escolha RED (Latias) ou BLUE (Latios) na reportagem.', achievementIds: ['em-ach-eon'],
+          'Desça as escadas de casa após os créditos para receber o S.S. Ticket.',
+      },
+      {
+        id: 'em-c12-s1',
+        title: 'Escolha Latias ou Latios na TV em Littleroot',
+        description:
+          'Assista à reportagem e escolha RED (Latias) ou BLUE (Latios) para ativar o lendário errante.', achievementIds: ['em-ach-eon'],
       },
       {
         id: 'em-c12-s1b',
@@ -2060,15 +2126,63 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'em-c12-s5',
-        title: 'Capture os Pokémon de Johto na expansão da Safari Zone',
+        title: 'Capture Houndour na expansão da Safari Zone',
         description:
-          'Explore as duas novas áreas à direita (Houndour, Mareep, Teddiursa, Gligar, Pineco, Shuckle, Aipom, Miltank...).',
+          'Explore as duas novas áreas à direita (pós-Liga) na Safari Zone para capturar Houndour.',
+      },
+      {
+        id: 'em-c12-s5-mareep',
+        title: 'Capture Mareep na expansão da Safari Zone',
+        description:
+          'Procure Mareep nas áreas de Johto da Safari Zone.',
+      },
+      {
+        id: 'em-c12-s5-teddiursa',
+        title: 'Capture Teddiursa na expansão da Safari Zone',
+        description:
+          'Capture Teddiursa nas áreas pós-Liga da Safari Zone.',
+      },
+      {
+        id: 'em-c12-s5-gligar',
+        title: 'Capture Gligar na expansão da Safari Zone',
+        description:
+          'Capture Gligar nas áreas pós-Liga da Safari Zone.',
+      },
+      {
+        id: 'em-c12-s5-pineco',
+        title: 'Capture Pineco na expansão da Safari Zone',
+        description:
+          'Capture Pineco nas áreas pós-Liga da Safari Zone.',
+      },
+      {
+        id: 'em-c12-s5-shuckle',
+        title: 'Capture Shuckle na expansão da Safari Zone',
+        description:
+          'Quebre pedras com Rock Smash na área expandida para encontrar Shuckle.',
+      },
+      {
+        id: 'em-c12-s5-aipom',
+        title: 'Capture Aipom na expansão da Safari Zone',
+        description:
+          'Capture Aipom nas áreas pós-Liga da Safari Zone.',
+      },
+      {
+        id: 'em-c12-s5-miltank',
+        title: 'Capture Miltank na expansão da Safari Zone',
+        description:
+          'Capture Miltank nas áreas pós-Liga da Safari Zone.',
       },
       {
         id: 'em-c12-s5b',
-        title: 'Enfrente as revanches dos 8 Líderes e Wally no Match Call',
+        title: 'Enfrente as revanches dos 8 Líderes no Match Call',
         description:
-          'Use o PokéNav para desafiar novamente os líderes de ginásio em nível avançado.',
+          'Use o PokéNav para desafiar novamente cada um dos 8 líderes de ginásio em nível avançado.',
+      },
+      {
+        id: 'em-c12-s5b-wally',
+        title: 'Enfrente a revanche de Wally na Victory Road',
+        description:
+          'Use o Match Call do PokéNav para desafiar Wally novamente com seu time evoluído.',
       },
       {
         id: 'em-c12-s6',
@@ -2242,21 +2356,123 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'em-c13-s4',
-        title: 'Conquiste os 7 Símbolos de Prata na Battle Frontier',
+        title: 'Símbolo Prata — Battle Tower (Anabel)',
         description:
-          'Derrote Anabel, Tucker, Spenser, Greta, Noland, Lucy e Brandon pela primeira vez em suas arenas.', achievementIds: ['em-ach-silver-tower', 'em-ach-silver-dome', 'em-ach-silver-palace', 'em-ach-silver-arena', 'em-ach-silver-factory', 'em-ach-silver-pike', 'em-ach-silver-pyramid'],
+          'Vença 35 lutas seguidas na Battle Tower e derrote Anabel pelo Silver Ability Symbol.', achievementIds: ['em-ach-silver-tower'],
+      },
+      {
+        id: 'em-c13-s4-sdome',
+        title: 'Símbolo Prata — Battle Dome (Tucker)',
+        description:
+          'Vença 5 torneios do Battle Dome e derrote Tucker pelo Silver Tactics Symbol.', achievementIds: ['em-ach-silver-dome'],
+      },
+      {
+        id: 'em-c13-s4-spalace',
+        title: 'Símbolo Prata — Battle Palace (Spenser)',
+        description:
+          'Vença 21 lutas na Battle Palace e derrote Spenser pelo Silver Spirits Symbol.', achievementIds: ['em-ach-silver-palace'],
+      },
+      {
+        id: 'em-c13-s4-sarena',
+        title: 'Símbolo Prata — Battle Arena (Greta)',
+        description:
+          'Vença 28 lutas na Battle Arena e derrote Greta pelo Silver Guts Symbol.', achievementIds: ['em-ach-silver-arena'],
+      },
+      {
+        id: 'em-c13-s4-sfactory',
+        title: 'Símbolo Prata — Battle Factory (Noland)',
+        description:
+          'Vença 21 lutas na Battle Factory e derrote Noland pelo Silver Knowledge Symbol.', achievementIds: ['em-ach-silver-factory'],
+      },
+      {
+        id: 'em-c13-s4-spike',
+        title: 'Símbolo Prata — Battle Pike (Lucy)',
+        description:
+          'Conclua 2 passagens (28 salas) da Battle Pike e derrote Lucy pelo Silver Luck Symbol.', achievementIds: ['em-ach-silver-pike'],
+      },
+      {
+        id: 'em-c13-s4-spyramid',
+        title: 'Símbolo Prata — Battle Pyramid (Brandon)',
+        description:
+          'Conclua 3 subidas (21 andares) na Battle Pyramid e derrote Brandon pelo Silver Brave Symbol.', achievementIds: ['em-ach-silver-pyramid'],
       },
       {
         id: 'em-c13-s4b',
-        title: 'Conquiste os 7 Símbolos de Ouro (+ Lansat e Starf Berries)',
+        title: 'Símbolo Ouro — Battle Tower (Anabel)',
         description:
-          'Vença os 7 Frontier Brains na revanche de ouro e retire as Berries raras na casa do Scott.', achievementIds: ['em-ach-gold-tower', 'em-ach-gold-dome', 'em-ach-gold-palace', 'em-ach-gold-arena', 'em-ach-gold-factory', 'em-ach-gold-pike', 'em-ach-gold-pyramid', 'em-ach-scott-all'],
+          'Alcance 70 vitórias seguidas na Battle Tower e derrote Anabel pelo Gold Ability Symbol.', achievementIds: ['em-ach-gold-tower'],
+      },
+      {
+        id: 'em-c13-s4b-gdome',
+        title: 'Símbolo Ouro — Battle Dome (Tucker)',
+        description:
+          'Vença 10 torneios do Battle Dome e derrote Tucker pelo Gold Tactics Symbol.', achievementIds: ['em-ach-gold-dome'],
+      },
+      {
+        id: 'em-c13-s4b-gpalace',
+        title: 'Símbolo Ouro — Battle Palace (Spenser)',
+        description:
+          'Alcance 42 lutas na Battle Palace e derrote Spenser pelo Gold Spirits Symbol.', achievementIds: ['em-ach-gold-palace'],
+      },
+      {
+        id: 'em-c13-s4b-garena',
+        title: 'Símbolo Ouro — Battle Arena (Greta)',
+        description:
+          'Vença 56 lutas na Battle Arena e derrote Greta pelo Gold Guts Symbol.', achievementIds: ['em-ach-gold-arena'],
+      },
+      {
+        id: 'em-c13-s4b-gfactory',
+        title: 'Símbolo Ouro — Battle Factory (Noland)',
+        description:
+          'Vença 42 lutas seguidas na Battle Factory e derrote Noland pelo Gold Knowledge Symbol.', achievementIds: ['em-ach-gold-factory'],
+      },
+      {
+        id: 'em-c13-s4b-gpike',
+        title: 'Símbolo Ouro — Battle Pike (Lucy)',
+        description:
+          'Conclua 10 passagens (140 salas) da Battle Pike e derrote Lucy pelo Gold Luck Symbol.', achievementIds: ['em-ach-gold-pike'],
+      },
+      {
+        id: 'em-c13-s4b-gpyramid',
+        title: 'Símbolo Ouro — Battle Pyramid (Brandon)',
+        description:
+          'Conclua 10 subidas (70 andares) na Battle Pyramid e derrote Brandon pelo Gold Brave Symbol.', achievementIds: ['em-ach-gold-pyramid'],
+      },
+      {
+        id: 'em-c13-s4b-scott',
+        title: 'Retire os prêmios do Scott (BP, Lansat e Starf Berries)',
+        description:
+          'Fale com Scott na Battle Frontier após os Símbolos de Prata e de Ouro para coletar as recompensas raras.', achievementIds: ['em-ach-scott-all'],
       },
       {
         id: 'em-c13-s5',
-        title: 'Vença os 5 Contests Master Rank em Lilycove',
+        title: 'Vença o Master Rank Cool Contest em Lilycove',
         description:
-          'Preencha todos os retratos do Museu de Lilycove vencendo as 5 categorias.',
+          'Conquiste o retrato de Cool no Museu de Lilycove.',
+      },
+      {
+        id: 'em-c13-s5-cute',
+        title: 'Vença o Master Rank Cute Contest em Lilycove',
+        description:
+          'Conquiste o retrato de Cute no Museu de Lilycove.',
+      },
+      {
+        id: 'em-c13-s5-beauty',
+        title: 'Vença o Master Rank Beauty Contest em Lilycove',
+        description:
+          'Conquiste o retrato de Beauty no Museu de Lilycove.',
+      },
+      {
+        id: 'em-c13-s5-smart',
+        title: 'Vença o Master Rank Smart Contest em Lilycove',
+        description:
+          'Conquiste o retrato de Smart no Museu de Lilycove.',
+      },
+      {
+        id: 'em-c13-s5-tough',
+        title: 'Vença o Master Rank Tough Contest em Lilycove',
+        description:
+          'Conquiste o retrato de Tough no Museu de Lilycove.',
       },
       {
         id: 'em-c13-s5b',
@@ -2274,7 +2490,13 @@ export const EMERALD_CHAPTERS: WalkthroughChapter[] = [
         id: 'em-c13-s5d',
         title: 'Complete os 212 Pokémon capturáveis de Emerald',
         description:
-          'Revise evoluções, Move Tutors e escolha seu inicial de Johto com o Prof. Birch após fechar a Hoenn Dex.', achievementIds: ['em-ach-gotta-catch-em-all'],
+          'Revise evoluções e Move Tutors para fechar todos os Pokémon obteníveis em Emerald.', achievementIds: ['em-ach-gotta-catch-em-all'],
+      },
+      {
+        id: 'em-c13-s5d-johto',
+        title: 'Escolha seu inicial de Johto com o Prof. Birch',
+        description:
+          'Após fechar os 200 Pokémon nativos da Hoenn Dex, visite o laboratório em Littleroot para escolher Chikorita, Cyndaquil ou Totodile.',
       },
     ],
     keyEncounters: [

@@ -21,23 +21,53 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'swsh-01-starter',
-          title: 'Escolher inicial com Leon em Postwick',
-          description: 'Receba Grookey, Scorbunny ou Sobble, vença Hop na primeira batalha e siga para resgatar o Wooloo perdido em Slumbering Weald, onde encontra o lobo lendário na neblina.',
+          title: 'Escolher Grookey, Scorbunny ou Sobble em Postwick',
+          description: 'Receba seu inicial com Leon no jardim de Hop.',
+        },
+        {
+          id: 'swsh-01-starter-hop',
+          title: 'Vencer Hop na primeira batalha em Postwick',
+          description: 'Duelo introdutório logo após receber o inicial.',
+        },
+        {
+          id: 'swsh-01-starter-weald',
+          title: 'Resgatar o Wooloo e encontrar o lobo lendário em Slumbering Weald',
+          description: 'Entre na neblina para presenciar seu primeiro encontro com Zacian/Zamazenta.',
         },
         {
           id: 'swsh-01-wedgehurst',
-          title: 'Rotas 1–2 e Laboratório da Professora Magnolia',
-          description: 'Capture Rookidee, Wooloo e Yamper no caminho até Wedgehurst. Vença Hop no quintal da Professora Magnolia e receba o Dynamax Band!',
+          title: 'Vencer Hop no quintal da Professora Magnolia',
+          description: 'Passe pelas Rotas 1–2 até Wedgehurst (capture Rookidee, Wooloo e Yamper).',
+        },
+        {
+          id: 'swsh-01-wedgehurst-band',
+          title: 'Receber o Dynamax Band da Professora Magnolia',
+          description: 'Libera a mecânica principal de batalha dos estádios de Galar.',
         },
         {
           id: 'swsh-01-wildarea',
+          title: 'Pegar a Wild Area Guide e o Camping Gear',
+          description: 'Fale com os NPCs na entrada da Wild Area Sul.',
+        },
+        {
+          id: 'swsh-01-wildarea-motostoke',
           title: 'Atravessar a Wild Area Sul até Motostoke',
-          description: 'Pegue a Wild Area Guide e Camping Gear, teste Max Raid Battles em Rolling Fields (ótimo para Candies de XP!) e siga para a estação de Motostoke.',
+          description: 'Teste Max Raid Battles em Rolling Fields (ótimo para XP Candies!) e siga até a estação.',
         },
         {
           id: 'swsh-01-ceremony',
-          title: 'Inscrever-se na Gym Challenge em Motostoke',
-          description: 'Enfrente o Team Yell no Budew Drop Inn, vença Bede no corredor do estádio e participe da Cerimônia de Abertura da Liga de Galar.',
+          title: 'Enfrentar o Team Yell no Budew Drop Inn',
+          description: 'Conheça Marnie e expulse os recrutas do saguão em Motostoke.',
+        },
+        {
+          id: 'swsh-01-ceremony-bede',
+          title: 'Vencer Bede no corredor do estádio de Motostoke',
+          description: 'Primeira batalha contra o rival patrocinado por Rose.',
+        },
+        {
+          id: 'swsh-01-ceremony-open',
+          title: 'Inscrever-se e participar da Cerimônia de Abertura',
+          description: 'Oficialize sua participação na Gym Challenge de Galar.',
         },
       ],
       keyEncounters: [
@@ -71,13 +101,23 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'swsh-02-mine',
-          title: 'Atravessar Galar Mine e vencer Bede',
-          description: 'Explore a mina (capture Rolycoly, Drilbur, Diglett e Woobat), vença Bede e saia para a Rota 4 rumo a Turffield.',
+          title: 'Atravessar a Galar Mine',
+          description: 'Capture Rolycoly, Drilbur, Diglett ou Woobat no caminho subterrâneo.',
+        },
+        {
+          id: 'swsh-02-mine-bede',
+          title: 'Vencer Bede na Galar Mine',
+          description: 'Derrote o rival antes de sair para a Rota 4.',
         },
         {
           id: 'swsh-02-r4',
-          title: 'Rota 4 e visita aos monólitos de Turffield',
-          description: 'Capture Pikachu, Eevee, Galarian Meowth, Joltik ou Milcery na Rota 4 e examine o geoglifo em Turffield com Sonia.',
+          title: 'Cruzar a Rota 4 até Turffield',
+          description: 'Capture Pikachu, Eevee, Galarian Meowth, Joltik ou Milcery pelo caminho.',
+        },
+        {
+          id: 'swsh-02-r4-geoglyph',
+          title: 'Examinar o geoglifo de Turffield com Sonia',
+          description: 'Descubra mais sobre a lenda de Galar antes de entrar no estádio.',
         },
         {
           id: 'swsh-02-milo',
@@ -126,13 +166,28 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'swsh-03-toxel',
-          title: 'Receber Toxel e enfrentar Team Yell na Rota 5',
-          description: 'Explore a Rota 5 (capture Applin, Espurr e exclusivos), receba Toxel no Day Care, derrote os recrutas do Team Yell e ganhe a Rotom Bike na ponte.',
+          title: 'Receber Toxel grátis no Day Care da Rota 5',
+          description: 'Fale com a treinadora no Nursery para ganhar Toxel Nv. 1 (evolui para Toxtricity!).',
+        },
+        {
+          id: 'swsh-03-toxel-yell',
+          title: 'Derrotar o Team Yell na Rota 5',
+          description: 'Ajude o vendedor de bicicletas contra os recrutas.',
+        },
+        {
+          id: 'swsh-03-toxel-bike',
+          title: 'Receber a Rotom Bike na ponte da Rota 5',
+          description: 'Aumenta bastante sua velocidade de exploração em Galar.',
         },
         {
           id: 'swsh-03-hulbury',
-          title: 'Explorar o porto e mercado de Hulbury',
-          description: 'Encontre Rose e Oleana no restaurante, pegue a troca opcional de Meowth de Kanto no estádio (e o farol com itens) e fale com Nessa.',
+          title: 'Encontrar Rose e Oleana no restaurante de Hulbury',
+          description: 'Avance a história da cidade portuária antes de ir ao estádio.',
+        },
+        {
+          id: 'swsh-03-hulbury-meowth',
+          title: 'Trocar por Meowth de Kanto no estádio (opcional)',
+          description: 'Troca disponível com o NPC dentro da recepção de Hulbury Stadium.',
         },
         {
           id: 'swsh-03-nessa',
@@ -183,7 +238,12 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'swsh-04-mine2',
           title: 'Passar pela Galar Mine No. 2',
-          description: `Enfrente Bede e capture Shellos, Chewtle, Binacle, ${isShield ? 'Croagunk' : 'Scraggy'} e Noibat antes de chegar a Motostoke Outskirts.`,
+          description: `Capture Shellos, Chewtle, Binacle, ${isShield ? 'Croagunk' : 'Scraggy'} e Noibat na caverna.`,
+        },
+        {
+          id: 'swsh-04-mine2-bede',
+          title: 'Vencer Bede na Galar Mine No. 2',
+          description: 'Enfrente o rival no interior da mina antes de sair para Motostoke Outskirts.',
         },
         {
           id: 'swsh-04-marnie',
@@ -242,8 +302,13 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'swsh-05-hammerlocke',
-          title: 'Visitar o cofre em Hammerlocke e a Rota 6',
-          description: 'Entregue fósseis para Cara Liss na Rota 6 (Dracovish, Dracozolt, Arctozolt, Arctovish) e capture Galarian Yamask, Silicobra e Trapinch.',
+          title: 'Visitar o cofre em Hammerlocke',
+          description: 'Explore o Vault com Sonia e avance para a Rota 6.',
+        },
+        {
+          id: 'swsh-05-hammerlocke-fossils',
+          title: 'Reviver fósseis com Cara Liss na Rota 6 (opcional)',
+          description: 'Combine pares para obter Dracovish, Dracozolt, Arctozolt ou Arctovish.',
         },
         {
           id: 'swsh-05-gym4',
@@ -311,8 +376,13 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'swsh-06-glimwood',
-          title: 'Explorar Glimwood Tangle até Ballonlea',
-          description: 'Use os cogumelos luminosos para iluminar o caminho, capture Sinistea/Hattrem/Impidimp (e Ponyta de Galar no Shield!) e enfrente Bede antes do estádio.',
+          title: 'Atravessar Glimwood Tangle até Ballonlea',
+          description: `Use os cogumelos luminosos e capture Sinistea/Impidimp${isShield ? ' (e Ponyta de Galar!)' : ''}.`,
+        },
+        {
+          id: 'swsh-06-glimwood-bede',
+          title: 'Vencer Bede em frente ao estádio de Ballonlea',
+          description: 'Batalha obrigatória antes de desafiar Opal.',
         },
         {
           id: 'swsh-06-opal',
@@ -360,8 +430,13 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'swsh-07-routes',
-          title: 'Atravessar a Rota 7 e as Ruínas da Rota 8',
-          description: 'Enfrente Hop na saída de Hammerlocke, passe pela ponte da Rota 7 (Karrablast, Shelmet, Corviknight) e explore as ruínas da Rota 8 e o caminho nevado de Steamdrift Way até Circhester.',
+          title: 'Derrotar Hop na saída de Hammerlocke',
+          description: 'Batalha contra o rival antes de seguir pela Rota 7.',
+        },
+        {
+          id: 'swsh-07-routes-r78',
+          title: 'Cruzar a Rota 7, Ruínas da Rota 8 e Steamdrift Way',
+          description: 'Avance pela ponte e pelo caminho nevado até chegar a Circhester.',
         },
         {
           id: 'swsh-06-gym6',
@@ -431,8 +506,13 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'swsh-08-spikemuth',
-          title: 'Enfrentar Marnie e atravessar o beco de Spikemuth',
-          description: 'Junte-se a Marnie nos fundos do estádio para vencer os recrutas do Team Yell no corredor até o palco de Piers.',
+          title: 'Enfrentar Marnie em Spikemuth',
+          description: 'Encontro nos fundos do estádio antes de avançar pelos becos.',
+        },
+        {
+          id: 'swsh-08-spikemuth-yell',
+          title: 'Atravessar o beco vencendo o Team Yell',
+          description: 'Avance pelos corredores até o palco de Piers.',
         },
         {
           id: 'swsh-07-piers',
@@ -535,8 +615,18 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'swsh-08-rose',
-          title: 'Vencer Oleana e Chairman Rose',
-          description: 'Suba a Rose Tower contra a Macro Cosmos (encontre Oleana no topo), busque a espada e escudo em Slumbering Weald e derrote o time de Aço do Chairman Rose no Energy Plant.',
+          title: 'Subir a Rose Tower e vencer Oleana',
+          description: 'Derrote a Macro Cosmos no topo da torre para resgatar Leon.',
+        },
+        {
+          id: 'swsh-08-rose-weald',
+          title: 'Buscar a espada e o escudo em Slumbering Weald',
+          description: 'Retorne ao bosque sagrado ao lado de Hop e Sonia.',
+        },
+        {
+          id: 'swsh-08-rose-battle',
+          title: 'Derrotar o Chairman Rose no Energy Plant',
+          description: 'Supere a equipe de Aço do presidente em Hammerlocke.',
         },
         {
           id: 'swsh-08-eternatus',
@@ -563,8 +653,23 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'swsh-09-semis',
-          title: 'Vencer as chaves finais da Copa dos Campeões',
-          description: 'Derrote Bede (agora Líder de Fada!), Nessa, Allister/Bea e Raihan até chegar à final contra Leon.',
+          title: 'Copa dos Campeões: derrotar Bede (Fada)',
+          description: 'Bede invade a disputa como o novo Líder de Ballonlea!',
+        },
+        {
+          id: 'swsh-09-semis-nessa',
+          title: 'Copa dos Campeões: derrotar Nessa (Água)',
+          description: 'Revanche com equipe completa na fase final.',
+        },
+        {
+          id: 'swsh-09-semis-gym4',
+          title: `Copa dos Campeões: derrotar ${isShield ? 'Allister (Fantasma)' : 'Bea (Lutador)'}`,
+          description: 'Segunda batalha das finais do estádio de Wyndon.',
+        },
+        {
+          id: 'swsh-09-semis-raihan',
+          title: 'Copa dos Campeões: derrotar Raihan (Dragão)',
+          description: 'Última luta antes de enfrentar o Campeão Leon.',
         },
         {
           id: 'swsh-09-leon',
@@ -620,12 +725,32 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'swsh-10-cover',
           title: `Capturar ${coverName} (Nv. 70) e pegar Rusted ${isShield ? 'Shield' : 'Sword'}`,
-          description: `Vença no Tower Summit em Hammerlocke e capture ${coverName} para completar sua dupla real! Em seguida vença Hop em Slumbering Weald.`,
+          description: `Vença no Tower Summit em Hammerlocke e capture ${coverName} para completar sua dupla real!`,
+        },
+        {
+          id: 'swsh-10-cover-hop',
+          title: 'Vencer Hop em Slumbering Weald',
+          description: 'Duelo final da história pós-jogo contra seu rival.',
         },
         {
           id: 'swsh-10-tower',
-          title: 'Vencer Leon na Battle Tower (Single e Double) e pegar Shiny Charm',
-          description: 'Pegue Type: Null no lobby, suba ao Master Ball Tier em Wyndon (use times de aluguel se quiser!) e visite o Hotel Ionia em Circhester após atingir 400 na Galar Dex.',
+          title: 'Receber Type: Null no lobby da Battle Tower',
+          description: 'Fale com a NPC à esquerda na recepção (também entrega os Memories).',
+        },
+        {
+          id: 'swsh-10-tower-single',
+          title: 'Vencer Leon na Battle Tower (Single)',
+          description: 'Suba ao Master Ball Tier no modo Single (times de aluguel funcionam!).',
+        },
+        {
+          id: 'swsh-10-tower-double',
+          title: 'Vencer Leon na Battle Tower (Double)',
+          description: 'Suba ao Master Ball Tier no modo Double.',
+        },
+        {
+          id: 'swsh-10-tower-charm',
+          title: 'Fechar a Galar Dex (400) e pegar o Shiny Charm',
+          description: 'Visite o diretor da Game Freak no Hotel Ionia em Circhester.',
         },
       ],
       keyEncounters: [
@@ -659,18 +784,43 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'swsh-11-dojo',
-          title: 'Completar os 3 desafios de Mustard e pegar Kubfu',
-          description: 'Derrote Klara (Sword) / Avery (Shield), persiga Slowpoke de Galar, junte Max Mushrooms, escolha GMax Bulbasaur ou Squirtle e conquiste Kubfu.',
+          title: `Completar os 3 desafios de Mustard e vencer ${isShield ? 'Avery' : 'Klara'}`,
+          description: 'Persiga os Slowpoke de Galar, junte Max Mushrooms e enfrente o rival da ilha.',
+        },
+        {
+          id: 'swsh-11-dojo-kanto',
+          title: 'Escolher GMax Bulbasaur ou GMax Squirtle',
+          description: 'Presente oferecido por Honey no Master Dojo.',
+        },
+        {
+          id: 'swsh-11-dojo-kubfu',
+          title: 'Receber Kubfu de Mustard',
+          description: 'Aumente a amizade de Kubfu nos mirantes da ilha antes da torre.',
         },
         {
           id: 'swsh-11-tower',
-          title: 'Vencer Tower of Darkness ou Tower of Waters + Mustard final',
-          description: 'Aumente a amizade de Kubfu nos mirantes, vença a torre escolhida (único Pokémon permitido!), evolua para Urshifu, destrave a Max Soup e derrote Mustard.',
+          title: 'Vencer Tower of Darkness ou Waters e evoluir para Urshifu',
+          description: 'Use apenas Kubfu para superar a torre escolhida.',
+        },
+        {
+          id: 'swsh-11-tower-soup',
+          title: 'Destravar a Max Soup no Master Dojo',
+          description: 'Permite conceder o fator Gigantamax a Pokémon compatíveis.',
+        },
+        {
+          id: 'swsh-11-tower-mustard',
+          title: 'Derrotar Mustard na batalha final da Isle of Armor',
+          description: 'Conclusão do arco principal da primeira DLC.',
         },
         {
           id: 'swsh-11-digletts',
-          title: 'Encontrar todos os 151 Digletts de Alola e fechar a Armor Dex',
-          description: 'Fale com o Hiker na ponte de Fields of Honor para resgatar formas de Alola a cada marco e entregue os 211 registros para o Mark Charm!',
+          title: 'Encontrar todos os 151 Digletts de Alola',
+          description: 'Fale com o Hiker em Fields of Honor para resgatar formas de Alola a cada marco.',
+        },
+        {
+          id: 'swsh-11-digletts-dex',
+          title: 'Completar a Armor Dex (211) e pegar o Mark Charm',
+          description: 'Apresente a Pokédex completa da ilha no Armor Station.',
         },
       ],
       keyEncounters: [
@@ -710,18 +860,78 @@ export function getSwshChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'swsh-12-regis',
-          title: 'Capturar Regirock, Regice, Registeel, Regieleki/Regidrago e Regigigas',
-          description: 'Abra as ruínas pela Crown Tundra, escolha entre Regieleki ou Regidrago no Split-Decision Ruins e, com os 5 Regis na equipe, ative o Max Raid de Regigigas em Giant’s Bed!',
+          title: 'Capturar Regirock na Crown Tundra',
+          description: 'Resolva o enigma da ruína de Pedra.',
+        },
+        {
+          id: 'swsh-12-regis-ice',
+          title: 'Capturar Regice na Crown Tundra',
+          description: 'Resolva o enigma da ruína de Gelo.',
+        },
+        {
+          id: 'swsh-12-regis-steel',
+          title: 'Capturar Registeel na Crown Tundra',
+          description: 'Resolva o enigma da ruína de Aço.',
+        },
+        {
+          id: 'swsh-12-regis-split',
+          title: 'Capturar Regieleki ou Regidrago (Split-Decision Ruins)',
+          description: 'Desenhe o padrão no piso para escolher um dos novos Regis.',
+        },
+        {
+          id: 'swsh-12-regis-gigas',
+          title: 'Derrotar e capturar Regigigas (Giant’s Bed)',
+          description: 'Leve todos os 5 Regis na equipe para ativar o Max Raid Nv. 100!',
         },
         {
           id: 'swsh-12-birds-swords',
-          title: 'Aves de Galar, Swords of Justice e Keldeo',
-          description: 'Persiga Articuno de Galar (Snowslide Slope), Zapdos de Galar (Wild Area) e Moltres de Galar (Isle of Armor). Procure pegadas para Cobalion, Terrakion e Virizion — depois cozinhe Curry perto da panela de Ballimere Lake para Keldeo!',
+          title: 'Capturar Articuno de Galar (Snowslide Slope)',
+          description: 'Acerte o clone verdadeiro para iniciar a batalha.',
+        },
+        {
+          id: 'swsh-12-birds-zapdos',
+          title: 'Capturar Zapdos de Galar (Wild Area)',
+          description: 'Persiga-o pela Wild Area até alcançá-lo.',
+        },
+        {
+          id: 'swsh-12-birds-moltres',
+          title: 'Capturar Moltres de Galar (Isle of Armor)',
+          description: 'Intercepte seu voo perto de Armor Station.',
+        },
+        {
+          id: 'swsh-12-swords-cobalion',
+          title: 'Encontrar pegadas e capturar Cobalion',
+          description: 'Rastreie as pegadas azuis em Roaring-Sea Caves.',
+        },
+        {
+          id: 'swsh-12-swords-terrakion',
+          title: 'Encontrar pegadas e capturar Terrakion',
+          description: 'Rastreie as pegadas em Lakeside Cave.',
+        },
+        {
+          id: 'swsh-12-swords-virizion',
+          title: 'Encontrar pegadas e capturar Virizion',
+          description: 'Rastreie as pegadas em Giant’s Bed.',
+        },
+        {
+          id: 'swsh-12-swords-keldeo',
+          title: 'Cozinhar Curry em Ballimere Lake e capturar Keldeo',
+          description: 'Com os 3 anteriores no time, cozinhe próximo à panela da ilhota!',
         },
         {
           id: 'swsh-12-da-star',
-          title: 'Dynamax Adventures (Max Lair) e Galarian Star Tournament',
-          description: 'Capture todos os lendários anteriores em Max Lair (odds de Shiny incríveis!), mostre Necrozma a Peony, pegue Poipole grátis e vença o Galarian Star Tournament em Wyndon!',
+          title: 'Caçar lendários nas Dynamax Adventures (Max Lair)',
+          description: 'Excelentes odds de Shiny e acesso a dezenas de lendários anteriores.',
+        },
+        {
+          id: 'swsh-12-da-necrozma',
+          title: 'Mostrar Necrozma a Peony e pegar Poipole grátis',
+          description: 'Conclui a quarta expedição lendária da Crown Tundra.',
+        },
+        {
+          id: 'swsh-12-da-star-tourney',
+          title: 'Vencer o Galarian Star Tournament em Wyndon',
+          description: 'Desbloqueado após concluir as 4 expedições de Peony.',
         },
       ],
       keyEncounters: [

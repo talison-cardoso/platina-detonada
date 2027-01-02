@@ -51,26 +51,44 @@ export const PLATINUM_CHAPTERS: WalkthroughChapter[] = [
         id: 'pt-c1-s6',
         title: 'Receba a Pokédex no laboratório do Prof. Rowan em Sandgem',
         description:
-          'Atravesse a Rota 201 até Sandgem Town e fale com Rowan para liberar capturas e receber a TM27 Return.',
+          'Atravesse a Rota 201 até Sandgem Town e fale com Rowan para liberar capturas (e receber TM27 Return).',
         achievementIds: ['pt-ach-pokedex'],
       },
       {
         id: 'pt-c1-s7',
         title: 'Volte a Twinleaf Town para receber os Running Shoes e o Journal',
         description:
-          'Converse com sua mãe em casa para liberar a corrida (segure B) e entregue o Parcel de Barry ao sair.',
+          'Converse com sua mãe em casa para liberar a corrida (segure B).',
+      },
+      {
+        id: 'pt-c1-s7-parcel',
+        title: 'Receba o Parcel com a mãe de Barry em Twinleaf',
+        description:
+          'Ao sair de casa, fale com a mãe de Barry para pegar o pacote destinado ao rival.',
       },
       {
         id: 'pt-c1-s8',
-        title: 'Aprenda a capturar com Lucas/Dawn na Rota 202',
+        title: 'Assista à demonstração de captura com Lucas/Dawn (Rota 202)',
         description:
-          'Suba ao norte de Sandgem para receber 5 Poké Balls após a demonstração de captura.',
+          'Suba ao norte de Sandgem para receber 5 Poké Balls após o tutorial.',
       },
       {
         id: 'pt-c1-s9',
-        title: 'Capture Starly, Shinx e Bidoof na Rota 202',
+        title: 'Capture Starly na Rota 202',
         description:
-          'Esses três formam uma base excelente: Staraptor, Luxray e Bibarel (melhor carregador de HMs).',
+          'Ótimo atacante físico e voador (evolui para Staraptor).',
+      },
+      {
+        id: 'pt-c1-s9-shinx',
+        title: 'Capture Shinx na Rota 202',
+        description:
+          'Excelente elétrico para o início do jogo (evolui para Luxray).',
+      },
+      {
+        id: 'pt-c1-s9-bidoof',
+        title: 'Capture Bidoof na Rota 202',
+        description:
+          'Ao evoluir para Bibarel, torna-se o melhor carregador de HMs de Sinnoh.',
       },
       {
         id: 'pt-c1-s10',
@@ -283,22 +301,41 @@ export const PLATINUM_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'pt-c3-s2',
-        title: 'Suba pela Rota 204 e chegue a Floaroma Town',
+        title: 'Suba pela Rota 204 até Floaroma Town',
         description:
-          'Atravesse o Ravaged Path (use Rock Smash) e entre na floricultura para pegar o Sprayduck.',
+          'Atravesse o Ravaged Path (use Rock Smash) até chegar a Floaroma Town.',
+      },
+      {
+        id: 'pt-c3-s2-sprayduck',
+        title: 'Pegue o Sprayduck na floricultura de Floaroma Town',
+        description:
+          'Entre na floricultura da cidade para receber o regador de Berries.',
       },
       {
         id: 'pt-c3-s3',
-        title: 'Recupere a Works Key no Floaroma Meadow',
+        title: 'Derrote os recrutas Galactic no Floaroma Meadow',
         description:
-          'Entre no campo a noroeste de Floaroma Town, derrote os dois recrutas e pegue a chave da usina.',
+          'Entre no campo a noroeste de Floaroma Town e enfrente a dupla Galactic.',
+      },
+      {
+        id: 'pt-c3-s3-key',
+        title: 'Pegue a Works Key no Floaroma Meadow',
+        description:
+          'Após vencer os recrutas, pegue a chave da usina Valley Windworks.',
       },
       {
         id: 'pt-c3-s4',
         title: 'Derrote a Comandante Mars no Valley Windworks',
         description:
           'Abra a usina a leste da Rota 205 e vença Zubat (Nv. 15) e Purugly (Nv. 17) para salvar o funcionário.',
-        achievementIds: ['pt-ach-windworks', 'pt-ach-drifloon'],
+        achievementIds: ['pt-ach-windworks'],
+      },
+      {
+        id: 'pt-c3-s4-drifloon',
+        title: 'Capture Drifloon (Nv. 15) fora do Valley Windworks às sextas',
+        description:
+          'Após expulsar a Equipe Galactic, visite o lado de fora da usina em uma sexta-feira para capturar Drifloon.',
+        achievementIds: ['pt-ach-drifloon'],
       },
       {
         id: 'pt-c3-s5',
@@ -920,10 +957,16 @@ export const PLATINUM_CHAPTERS: WalkthroughChapter[] = [
           'Após o discurso de Cyrus, ela entrega a HM03 Surf dentro das ruínas.',
       },
       {
-        id: 'pt-c7-s5',
-        title: 'Pegue a Good Rod e chegue a Canalave City (Rota 218)',
+        id: 'pt-c7-s5-rod',
+        title: 'Pegue a Good Rod no início da Rota 218',
         description:
-          'Voe para Jubilife, use Surf a oeste na Rota 218 e ganhe a Good Rod com o pescador na costa.',
+          'Voe para Jubilife, siga a oeste para a Rota 218 e fale com o pescador na costa para ganhar a Good Rod.',
+      },
+      {
+        id: 'pt-c7-s5',
+        title: 'Use Surf na Rota 218 até Canalave City',
+        description:
+          'Atravesse o canal usando Surf para chegar em Canalave City.',
       },
       {
         id: 'pt-c7-s6',
@@ -945,10 +988,16 @@ export const PLATINUM_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'pt-c7-s9',
-        title: 'Receba o Ovo de Riolu e a Shiny Stone em Iron Island',
+        title: 'Receba o Ovo de Riolu com Riley em Iron Island',
         description:
-          'Vença os dois recrutas Galactic ao lado de Riley (tenha 1 espaço livre para o Ovo) e pegue a Shiny Stone à esquerda da saída.',
+          'Vença os dois recrutas Galactic ao lado de Riley (tenha 1 espaço livre na equipe para o Ovo).',
         achievementIds: ['pt-ach-riolu-egg'],
+      },
+      {
+        id: 'pt-c7-s9-stone',
+        title: 'Pegue a Shiny Stone à esquerda da saída de Iron Island',
+        description:
+          'Antes de deixar o subsolo de Iron Island, colete a Shiny Stone no canto esquerdo.',
       },
       {
         id: 'pt-c7-s10',
@@ -1212,16 +1261,28 @@ export const PLATINUM_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'pt-c9-s4',
-        title: 'Derrote Cyrus no escritório e receba a Master Ball',
+        title: 'Derrote Cyrus no escritório do Galactic HQ',
         description:
-          'Vença Sneasel (Nv. 44), Golbat (Nv. 44) e Honchkrow (Nv. 46); Cyrus reconhece sua força e entrega a Master Ball!',
+          'Vença Sneasel (Nv. 44), Golbat (Nv. 44) e Honchkrow (Nv. 46).',
         achievementIds: ['pt-ach-galactic-hq'],
       },
       {
-        id: 'pt-c9-s5',
-        title: 'Derrote Saturn no laboratório e liberte o Trio dos Lagos',
+        id: 'pt-c9-s4-mb',
+        title: 'Receba a Master Ball com Cyrus',
         description:
-          'Siga pelo teleportador verde, vença Saturn (Golbat, Bronzor e Toxicroak Nv. 44) e aperte o botão para soltar Uxie, Mesprit e Azelf.',
+          'Após vencer a batalha no escritório, Cyrus reconhece sua força e entrega a Master Ball.',
+      },
+      {
+        id: 'pt-c9-s5',
+        title: 'Derrote Saturn no laboratório do Galactic HQ',
+        description:
+          'Siga pelo teleportador verde e vença Saturn (Golbat, Bronzor e Toxicroak Nv. 44).',
+      },
+      {
+        id: 'pt-c9-s5-trio',
+        title: 'Aperte o botão para libertar o Trio dos Lagos',
+        description:
+          'Após vencer Saturn, pressione o painel para soltar Uxie, Mesprit e Azelf.',
       },
     ],
     keyEncounters: [],
@@ -1643,15 +1704,27 @@ export const PLATINUM_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'pt-c13-s9',
-        title: 'Pegue Adamant Orb e Lustrous Orb na caverna do Mt. Coronet',
+        title: 'Pegue a Adamant Orb na caverna secreta do Mt. Coronet',
         description:
-          'Use Waterfall dentro do Mt. Coronet para acessar a sala secreta dos dois orbes.',
+          'Use Waterfall dentro do Mt. Coronet para acessar a sala secreta e coletar a Adamant Orb.',
+      },
+      {
+        id: 'pt-c13-s9-lustrous',
+        title: 'Pegue a Lustrous Orb na caverna secreta do Mt. Coronet',
+        description:
+          'Na mesma sala secreta atrás da cachoeira do Mt. Coronet, colete a Lustrous Orb.',
+      },
+      {
+        id: 'pt-c13-s10-celestic',
+        title: 'Fale com a avó de Cynthia em Celestic Town',
+        description:
+          'Ouça a história sobre Dialga e Palkia para liberar os portais no topo do Spear Pillar.',
       },
       {
         id: 'pt-c13-s10',
-        title: 'Fale com a avó de Cynthia em Celestic e capture Dialga e Palkia (Nv. 70)',
+        title: 'Capture Dialga e Palkia no Spear Pillar (Nv. 70)',
         description:
-          'Suba em Spear Pillar e toque nos dois portais (um por vez) para capturar ambos no mesmo save!',
+          'Suba em Spear Pillar e toque nos dois portais (um por vez) para capturar ambos no mesmo save.',
         achievementIds: ['pt-ach-dialga-palkia'],
       },
       {
@@ -1662,10 +1735,16 @@ export const PLATINUM_CHAPTERS: WalkthroughChapter[] = [
         achievementIds: ['pt-ach-cresselia'],
       },
       {
-        id: 'pt-c13-s12',
-        title: 'Libere e capture Articuno, Zapdos e Moltres (Nv. 60)',
+        id: 'pt-c13-s12-oak',
+        title: 'Visite o Prof. Oak em Eterna City (Up-Grade + aves)',
         description:
-          'Visite o Prof. Oak em sua casa em Eterna City (receba o Up-Grade!) e rastreie as 3 aves errantes.',
+          'Fale com o Prof. Oak na casa dele em Eterna para receber o Up-Grade e liberar as 3 aves errantes.',
+      },
+      {
+        id: 'pt-c13-s12',
+        title: 'Capture Articuno, Zapdos e Moltres errantes (Nv. 60)',
+        description:
+          'Use o Marking Map do Pokétch para rastrear e capturar as 3 aves lendárias por Sinnoh.',
         achievementIds: ['pt-ach-kanto-birds'],
       },
       {

@@ -18,22 +18,34 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'hgss-c1-s1a',
-        title: 'Pegue sua bolsa com a mãe e vá ao laboratório do Prof. Elm',
+        title: 'Pegue sua bolsa com a mãe em New Bark Town',
         description:
-          'Desça as escadas em New Bark Town, fale com sua mãe para receber a bolsa/menus e siga para o laboratório ao lado.',
+          'Desça as escadas em casa e fale com sua mãe para receber a bolsa e liberar os menus.',
         achievementIds: ['hgss-ach-mom-package'],
       },
       {
         id: 'hgss-c1-s1',
-        title: 'Escolha seu inicial e pegue a Pokégear com sua mãe',
+        title: 'Escolha seu inicial no laboratório do Prof. Elm',
         description:
-          'Escolha entre Chikorita, Cyndaquil ou Totodile na máquina de Elm e volte em casa para receber a Pokégear antes de partir.',
+          'Vá ao laboratório ao lado e escolha entre Chikorita, Cyndaquil ou Totodile na máquina de Elm.',
+      },
+      {
+        id: 'hgss-c1-s1-pokegear',
+        title: 'Pegue a Pokégear com sua mãe em New Bark Town',
+        description:
+          'Antes de sair para a Rota 29, passe em casa para receber a Pokégear da sua mãe.',
       },
       {
         id: 'hgss-c1-s2',
-        title: 'Chegue a Cherrygrove City e receba o Map Card e os Running Shoes',
+        title: 'Chegue a Cherrygrove City e receba os Running Shoes',
         description:
-          'Atravesse a Rota 29, cure sua equipe no Centro Pokémon e fale com o Guia na saída da cidade para ganhar os Running Shoes e o mapa.',
+          'Atravesse a Rota 29, cure sua equipe e fale com o Guia em Cherrygrove para ganhar os Running Shoes.',
+      },
+      {
+        id: 'hgss-c1-s2-mapcard',
+        title: 'Receba o Map Card para a Pokégear em Cherrygrove',
+        description:
+          'Ao concluir o tour com o Guia na saída da cidade, receba o Map Card.',
       },
       {
         id: 'hgss-c1-s3a',
@@ -55,9 +67,15 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'hgss-c1-s4',
-        title: 'Registre o nome do Rival com Elm e pegue 5 Pokéballs',
+        title: 'Registre o nome do Rival com o Prof. Elm',
         description:
-          'Relate o roubo no laboratório de New Bark Town e fale com o assistente na porta para receber suas primeiras 5 Pokéballs.',
+          'Relate o roubo no laboratório de New Bark Town para registrar o nome do seu Rival.',
+      },
+      {
+        id: 'hgss-c1-s4-balls',
+        title: 'Pegue 5 Pokéballs com o assistente do Prof. Elm',
+        description:
+          'Na saída do laboratório, fale com o assistente para receber suas primeiras 5 Pokéballs.',
       },
     ],
     keyEncounters: [
@@ -143,9 +161,15 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'hgss-c2-s3',
-        title: 'Suba a Sprout Tower e obtenha o TM70 (Flash)',
+        title: 'Derrote o Ancião Li no topo da Sprout Tower',
         description:
-          'Enfrente os monges da torre (ótimo treino inicial), derrote o Ancião Li no topo e receba o TM70 Flash.',
+          'Suba a torre em Violet City enfrentando os monges até vencer o Ancião Li.',
+      },
+      {
+        id: 'hgss-c2-s3-flash',
+        title: 'Receba o TM70 Flash na Sprout Tower',
+        description:
+          'Após vencer o Ancião Li, receba o TM70 Flash como recompensa.',
       },
       {
         id: 'hgss-c2-s4',
@@ -264,16 +288,29 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'hgss-c3-s1a',
-        title: 'Pegue a Old Rod na Rota 32 e capture Mareep / Wooper',
+        title: 'Capture Mareep e Wooper na Rota 32',
         description:
-          'Desça a Rota 32 capturando Mareep e Wooper, e fale com o pescador dentro do Centro Pokémon antes da caverna para pegar a Old Rod.',
+          'Desça pela grama alta da Rota 32 para capturar Mareep (ótimo contra Falkner) e Wooper.',
+      },
+      {
+        id: 'hgss-c3-s1a-rod',
+        title: 'Pegue a Old Rod no Centro Pokémon da Rota 32',
+        description:
+          'Fale com o pescador dentro do Centro Pokémon antes da Union Cave para receber a Old Rod.',
       },
       {
         id: 'hgss-c3-s1',
-        title: 'Resolva o primeiro quebra-cabeça nas Ruins of Alph',
+        title: 'Resolva o 1º quebra-cabeça nas Ruins of Alph (Unown Report)',
         description:
-          'Entre nas ruínas a oeste de Violet/Rota 32 e monte o painel de Kabuto para liberar os Unown e o Unown Report.',
-        achievementIds: ['hgss-ach-unown-puzzles', 'hgss-ach-unown-report'],
+          'Monte o painel de Kabuto nas ruínas a oeste de Violet/Rota 32 para liberar os Unown e o Unown Report.',
+        achievementIds: ['hgss-ach-unown-report'],
+      },
+      {
+        id: 'hgss-c3-s1-puzzles',
+        title: 'Complete os quebra-cabeças restantes das Ruins of Alph',
+        description:
+          'Conforme liberar Surf e itens, resolva os demais painéis e câmaras secretas das Ruins of Alph.',
+        achievementIds: ['hgss-ach-unown-puzzles'],
       },
       {
         id: 'hgss-c3-s2',
@@ -412,9 +449,15 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'hgss-c4-s1a',
-        title: 'Recupere os Farfetch’d na Ilex Forest e pegue o HM01 Cut',
+        title: 'Recupere os dois Farfetch’d na Ilex Forest',
         description:
-          'Pise nos gravetos para virar os dois Farfetch’d na direção do aprendiz e receba o HM01 Cut do mestre carvoeiro.',
+          'Pise nos gravetos para virar os dois Farfetch’d na direção do aprendiz na Ilex Forest.',
+      },
+      {
+        id: 'hgss-c4-s1a-cut',
+        title: 'Receba o HM01 Cut com o mestre carvoeiro',
+        description:
+          'Após devolver os Farfetch’d, fale com o mestre carvoeiro em Ilex Forest para pegar HM01 Cut.',
       },
       {
         id: 'hgss-c4-s1',
@@ -564,9 +607,9 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'hgss-c5-s1',
-        title: 'Use a SquirtBottle na Rota 36 e capture Sudowoodo (Nv. 20)',
+        title: 'Capture Sudowoodo (Nv. 20) na Rota 36',
         description:
-          'Salve o jogo antes de regar a árvore suspeita que bloqueia a bifurcação entre Goldenrod, Violet e Ecruteak.',
+          'Salve antes de usar a SquirtBottle na árvore suspeita que bloqueia a bifurcação entre Goldenrod, Violet e Ecruteak.',
         isMissable: true,
         missableNote: 'Sudowoodo é encontro único — salve antes de usar a SquirtBottle.',
       },
@@ -578,9 +621,15 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'hgss-c5-s2b',
-        title: 'Fale com Bill em Ecruteak e pegue o Eevee Nv. 5 em Goldenrod',
+        title: 'Encontre Bill no Centro Pokémon de Ecruteak City',
         description:
-          'Após encontrar Bill no Centro Pokémon de Ecruteak, volte até a casa dele em Goldenrod com 1 vaga no time para ganhar um Eevee.',
+          'Converse com Bill para ativar o evento do Eevee na casa dele em Goldenrod City.',
+      },
+      {
+        id: 'hgss-c5-s2b-eevee',
+        title: 'Pegue o Eevee (Nv. 5) na casa de Bill em Goldenrod',
+        description:
+          'Volte até a casa de Bill em Goldenrod com 1 vaga livre na equipe para receber Eevee.',
       },
       {
         id: 'hgss-c5-s3',
@@ -600,9 +649,15 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'hgss-c5-s4',
-        title: 'Derrote o Rocket no Kimono Dance Theater e pegue HM03 Surf',
+        title: 'Derrote o recruta Rocket no Kimono Dance Theater',
         description:
-          'Entre no teatro no centro de Ecruteak, expulse o capanga que importuna a Kimono Girl e fale com o senhor na plateia pelo Surf.',
+          'Entre no teatro no centro de Ecruteak e expulse o capanga que importuna a Kimono Girl.',
+      },
+      {
+        id: 'hgss-c5-s4-surf',
+        title: 'Pegue o HM03 Surf no Kimono Dance Theater',
+        description:
+          'Após derrotar o Rocket, fale com o senhor na plateia do teatro para receber o HM03 Surf.',
       },
     ],
     keyEncounters: [
@@ -985,9 +1040,15 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'hgss-c8-s1',
-        title: 'Pegue o HM04 Strength no Mt. Mortar e chegue a Mahogany Town',
+        title: 'Pegue o HM04 Strength na entrada do Mt. Mortar',
         description:
           'Saindo a leste de Ecruteak pela Rota 42, fale com o montanhista logo na entrada do Mt. Mortar para ganhar Strength.',
+      },
+      {
+        id: 'hgss-c8-s1-mahogany',
+        title: 'Chegue a Mahogany Town pela Rota 42',
+        description:
+          'Siga a leste saindo do Mt. Mortar até alcançar Mahogany Town.',
       },
       {
         id: 'hgss-c8-s2',
@@ -1147,9 +1208,15 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'hgss-c9-s4',
-        title: 'Derrote Archer no topo da torre e pegue a Asa Lendária',
+        title: 'Derrote Ariana e Archer no topo da Radio Tower',
         description:
-          'Abra a porta eletrônica no 3º andar com a Card Key, vença Ariana e Archer (Houndoom Nv. 38) e receba a Rainbow Wing (HG) ou Silver Wing (SS).',
+          'Abra a porta eletrônica no 3º andar com a Card Key e vença Ariana e Archer (Houndoom Nv. 38).',
+      },
+      {
+        id: 'hgss-c9-s4-wing',
+        title: 'Receba a Rainbow Wing (HG) ou Silver Wing (SS) do Diretor',
+        description:
+          'Após expulsar a Equipe Rocket da torre, receba a asa lendária da sua versão.',
       },
     ],
     keyEncounters: [
@@ -1184,9 +1251,21 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'hgss-c10-s1',
-        title: 'Atravesse a Ice Path e pegue o HM07 Waterfall',
+        title: 'Pegue o HM07 Waterfall na Ice Path',
         description:
-          'Deslize pelos puzzles de gelo e empurre as pedras com Strength pelos buracos até Blackthorn City, garantindo Waterfall e TM72 Avalanche.',
+          'No início da Ice Path, deslize pelos painéis de gelo para recolher o HM07 Waterfall.',
+      },
+      {
+        id: 'hgss-c10-s1-avalanche',
+        title: 'Pegue o TM72 Avalanche na Ice Path',
+        description:
+          'Antes de sair para Blackthorn City, desvie pelos blocos de gelo para coletar o TM72 Avalanche.',
+      },
+      {
+        id: 'hgss-c10-s1-exit',
+        title: 'Empurre as pedras e atravesse a Ice Path até Blackthorn City',
+        description:
+          'Use Strength para derrubar as pedras nos buracos e conclua o caminho até Blackthorn City.',
       },
       {
         id: 'hgss-c10-s2',
@@ -1354,12 +1433,21 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'hgss-c11-s3',
-        title: 'Salve antes e capture Ho-Oh (HG) ou Lugia (SS) no Nv. 45',
+        title: '(HeartGold) Capture Ho-Oh (Nv. 45) sem Master Ball',
         description:
-          'Aplique Sleep/Paralyze, reduza o HP para o vermelho e use Dusk Balls (à noite), Ultra Balls ou Heavy Balls sem gastar a Master Ball.',
+          'Salve diante de Ho-Oh na Bell Tower, aplique Sleep/Paralyze e capture com Dusk/Ultra Balls sem gastar a Master Ball.',
         isMissable: true,
-        missableNote: 'Salve diante do Lendário antes de iniciar o confronto.',
-        achievementIds: ['hgss-ach-hooh', 'hgss-ach-lugia'],
+        missableNote: 'Salve diante de Ho-Oh antes de iniciar o confronto.',
+        achievementIds: ['hgss-ach-hooh'],
+      },
+      {
+        id: 'hgss-c11-s3-ss',
+        title: '(SoulSilver) Capture Lugia (Nv. 45) sem Master Ball',
+        description:
+          'Salve diante de Lugia nas Whirl Islands, aplique Sleep/Paralyze e capture com Dusk/Heavy/Ultra Balls sem gastar a Master Ball.',
+        isMissable: true,
+        missableNote: 'Salve diante de Lugia antes de iniciar o confronto.',
+        achievementIds: ['hgss-ach-lugia'],
       },
     ],
     keyEncounters: [
@@ -1577,9 +1665,15 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'hgss-c13-s3a',
-        title: 'Recupere a Machine Part em Cerulean e devolva na Power Plant',
+        title: 'Recupere a Machine Part no ginásio de Cerulean',
         description:
-          'Vença o Rocket fugitivo em Cerulean/Rota 24, ache a peça escondida na boia do ginásio de Cerulean e entregue na Power Plant (Rota 10).',
+          'Vença o Rocket fugitivo em Cerulean/Rota 24 e pegue a peça escondida na boia do ginásio de Cerulean.',
+      },
+      {
+        id: 'hgss-c13-s3a-plant',
+        title: 'Devolva a Machine Part na Power Plant (Rota 10)',
+        description:
+          'Entregue a peça recuperada ao diretor na Power Plant para restaurar a energia de Kanto.',
       },
       {
         id: 'hgss-c13-s3b',
@@ -1912,9 +2006,21 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'hgss-c15-s2a',
-        title: 'Capture as 3 Aves Lendárias (Zapdos, Articuno e Moltres)',
+        title: 'Capture Zapdos (Nv. 50) fora da Power Plant',
         description:
-          'Zapdos espera fora da Power Plant; Articuno no subsolo das Seafoam Islands; e Moltres dentro da Mt. Silver Cave (todos Nv. 50).',
+          'Zapdos aguarda na área externa ao lado da entrada da Power Plant (Rota 10).',
+      },
+      {
+        id: 'hgss-c15-s2a-articuno',
+        title: 'Capture Articuno (Nv. 50) nas Seafoam Islands',
+        description:
+          'Desça até o subsolo das Seafoam Islands para salvar e capturar Articuno.',
+      },
+      {
+        id: 'hgss-c15-s2a-moltres',
+        title: 'Capture Moltres (Nv. 50) dentro da Mt. Silver Cave',
+        description:
+          'Explore as cavernas internas do Mt. Silver levando Surf e Rock Climb para capturar Moltres.',
       },
       {
         id: 'hgss-c15-s2',
@@ -1926,15 +2032,27 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'hgss-c15-s3a',
-        title: 'Pegue a Red/Blue Orb e capture Groudon (HG) ou Kyogre (SS)',
+        title: 'Pegue a Red Orb (HG) ou Blue Orb (SS) com Mr. Pokémon',
         description:
-          'Visite o Mr. Pokémon na Rota 30 para ganhar a esfera da sua versão e vá até a Embedded Tower (Rota 47) enfrentar o lendário Nv. 50.',
+          'Visite a casa do Mr. Pokémon na Rota 30 para ganhar a esfera da sua versão.',
+      },
+      {
+        id: 'hgss-c15-s3a-tower',
+        title: 'Capture Groudon (HG) ou Kyogre (SS) na Embedded Tower',
+        description:
+          'Com a esfera na mochila, vá até a Embedded Tower (Rota 47) para enfrentar o lendário no Nv. 50.',
       },
       {
         id: 'hgss-c15-s3',
-        title: 'Devolva a boneca da Copycat e libere Latios (HG) / Latias (SS)',
+        title: 'Devolva a Poké Doll para a Copycat em Saffron City',
         description:
-          'Pegue a Poké Doll perdida no Pokémon Fan Club de Vermilion, entregue à Copycat em Saffron e fale com Steven Stone em Vermilion.',
+          'Pegue a boneca perdida no Pokémon Fan Club de Vermilion e entregue à Copycat em Saffron.',
+      },
+      {
+        id: 'hgss-c15-s3-lati',
+        title: 'Fale com Steven Stone em Vermilion para liberar Latios/Latias',
+        description:
+          'Após o evento da Copycat, encontre Steven fora do Fan Club em Vermilion para liberar Latios (HG) ou Latias (SS).',
       },
       {
         id: 'hgss-c15-s3b',
@@ -1951,9 +2069,15 @@ export const HGSS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'hgss-c15-s4b',
-        title: 'Receba os iniciais bônus de Kanto (Oak) e Hoenn (Steven)',
+        title: 'Receba seu inicial bônus de Kanto com o Prof. Oak',
         description:
-          'Após vencer Red, volte ao laboratório do Prof. Oak em Pallet para pegar um inicial de Kanto e encontre Steven na Silph Co. (Saffron) por um de Hoenn.',
+          'Após vencer Red, volte ao laboratório do Prof. Oak em Pallet Town para escolher Bulbasaur, Charmander ou Squirtle.',
+      },
+      {
+        id: 'hgss-c15-s4b-hoenn',
+        title: 'Receba seu inicial bônus de Hoenn com Steven Stone',
+        description:
+          'Após vencer Red, fale com Steven Stone na Silph Co. (Saffron City) para escolher Treecko, Torchic ou Mudkip.',
       },
     ],
     keyEncounters: [

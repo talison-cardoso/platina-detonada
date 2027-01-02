@@ -46,13 +46,23 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'lgpe-01-parcel',
-          title: 'Rota 1, Oak’s Parcel e Rota 22 (opcional)',
-          description: 'Suba até o Poké Mart de Viridian City para buscar o Parcel do Prof. Carvalho, entregue-o em Pallet para ganhar 50 Pokébolas e capture Nidoran♂/Nidoran♀ na Rota 22 antes da floresta.',
+          title: 'Buscar e entregar o Oak’s Parcel (50 Pokébolas)',
+          description: 'Suba até o Poké Mart de Viridian City para buscar o Parcel e entregue-o ao Prof. Carvalho em Pallet Town.',
+        },
+        {
+          id: 'lgpe-01-parcel-r22',
+          title: 'Capturar Nidoran♂/Nidoran♀ na Rota 22 (opcional)',
+          description: 'Ótima opção inicial que aprende Double Kick cedo contra Brock.',
         },
         {
           id: 'lgpe-01-forest',
           title: `Atravessar a Viridian Forest e capturar ${earlyExclusive.name}`,
-          description: `Faça um pequeno Catch Combo de Caterpie/Weedle para ganhar Candies e XP, capture ${earlyExclusive.name} (exclusivo da versão) e fique atento a Bulbasaur selvagem na floresta.`,
+          description: `Faça um pequeno Catch Combo de Caterpie/Weedle para ganhar Candies e XP e capture ${earlyExclusive.name} (exclusivo da versão).`,
+        },
+        {
+          id: 'lgpe-01-forest-bulbasaur',
+          title: 'Capturar Bulbasaur selvagem na Viridian Forest (opcional)',
+          description: 'Spawn raro na floresta (chance sobe bastante com Catch Combo 11+).',
         },
         {
           id: 'lgpe-01-brock',
@@ -98,23 +108,53 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'lgpe-02-route3',
-          title: `Explorar Rotas 3 e 4 e capturar ${route3Exclusive.name}`,
-          description: `Capture ${route3Exclusive.name} (exclusivo da versão), ${normalExclusive.name} e fique de olho em Charmander selvagem nas Rotas 3/4. No Centro Pokémon da Rota 4, o vendedor oferece Magikarp Nv. 5 por 500 Pokédólares.`,
+          title: `Capturar ${route3Exclusive.name} e ${normalExclusive.name} nas Rotas 3–4`,
+          description: `Capture os exclusivos da versão e fique atento a Charmander selvagem pelo caminho.`,
+        },
+        {
+          id: 'lgpe-02-route3-magikarp',
+          title: 'Comprar Magikarp no Centro Pokémon da Rota 4 (opcional)',
+          description: 'Custa 500 Pokédólares (Nv. 5) e evolui para Gyarados no Nv. 20!',
         },
         {
           id: 'lgpe-02-moon',
-          title: 'Atravessar o Mt. Moon e escolher seu fóssil',
-          description: 'Procure Moon Stones escondidas no subsolo, capture Clefairy/Zubat/Geodude, derrote Jessie e James e escolha entre Helix Fossil (Omanyte) ou Dome Fossil (Kabuto).',
+          title: 'Atravessar o Mt. Moon e derrotar Jessie e James',
+          description: 'Procure Moon Stones escondidas no subsolo, capture Clefairy/Zubat/Geodude e vença a dupla Rocket.',
+        },
+        {
+          id: 'lgpe-02-moon-fossil',
+          title: 'Escolher Helix Fossil (Omanyte) ou Dome Fossil (Kabuto)',
+          description: 'Derrote o cientista no fundo do Mt. Moon para ficar com um dos fósseis.',
         },
         {
           id: 'lgpe-02-cerulean',
-          title: 'Receber Bulbasaur, trocar Alolan Rattata e ajudar Bill',
-          description: 'Fale com a NPC na casa ao lado do Centro Pokémon de Cerulean (30 capturas) para receber Bulbasaur, faça a troca de Alolan Rattata dentro do Centro Pokémon, vença Trace na Nugget Bridge e ajude Bill no Sea Cottage (Rota 25) para obter o S.S. Ticket.',
+          title: 'Receber Bulbasaur grátis em Cerulean (30 capturas)',
+          description: 'Fale com a NPC na casa ao lado do Centro Pokémon de Cerulean.',
+        },
+        {
+          id: 'lgpe-02-cerulean-rattata',
+          title: 'Trocar por Alolan Rattata no Centro Pokémon de Cerulean',
+          description: 'Primeira troca de forma regional de Alola no jogo.',
+        },
+        {
+          id: 'lgpe-02-cerulean-bridge',
+          title: 'Vencer Trace e os treinadores da Nugget Bridge',
+          description: 'Suba pela Rota 24 para enfrentar seu rival e os 5 treinadores da ponte.',
+        },
+        {
+          id: 'lgpe-02-cerulean-bill',
+          title: 'Ajudar Bill no Sea Cottage e receber o S.S. Ticket',
+          description: 'Conclua o evento na Rota 25 para liberar a entrada do S.S. Anne em Vermilion.',
         },
         {
           id: 'lgpe-02-tamer',
-          title: `Ensinar golpe exclusivo ao ${partnerName} e pegar Dig`,
-          description: `Fale com o Move Tamer no Centro Pokémon de Cerulean para ensinar ${isEevee ? 'Bouncy Bubble / Buzzy Buzz / Sizzly Slide' : 'Zippy Zap'}. Na casa invadida pelo Team Rocket ao nordeste de Cerulean, vença o capanga para pegar o TM10 (Dig)!`,
+          title: `Ensinar golpe exclusivo ao ${partnerName} com o Move Tamer`,
+          description: `Fale com o Move Tamer no Centro Pokémon de Cerulean para ensinar ${isEevee ? 'Bouncy Bubble / Buzzy Buzz / Sizzly Slide' : 'Zippy Zap'}.`,
+        },
+        {
+          id: 'lgpe-02-tamer-dig',
+          title: 'Pegar o TM10 (Dig) na casa invadida em Cerulean',
+          description: 'Derrote o capanga do Team Rocket ao nordeste de Cerulean.',
         },
         {
           id: 'lgpe-02-misty',
@@ -160,8 +200,13 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'lgpe-03-route56',
-          title: `Rotas 5–6: capturar ${fireExclusive.name} e visitar o Underground Path`,
-          description: `Capture ${fireExclusive.name} (exclusivo da versão), Abra e Jigglypuff. Na Rota 24 lembre-se de buscar Charmander grátis se já tiver 50 capturas totais.`,
+          title: `Capturar ${fireExclusive.name} nas Rotas 5–6`,
+          description: `Capture ${fireExclusive.name} (exclusivo da versão), Abra e Jigglypuff pelo caminho até Vermilion.`,
+        },
+        {
+          id: 'lgpe-03-route56-charmander',
+          title: 'Pegar Charmander grátis na Rota 24 (50 capturas)',
+          description: 'Fale com o treinador no topo da Rota 24 quando atingir 50 capturas totais.',
         },
         {
           id: 'lgpe-03-ssanne',
@@ -170,8 +215,13 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'lgpe-03-squirtle',
-          title: 'Receber Squirtle em Vermilion e atravessar Diglett’s Cave',
-          description: 'Fale com Officer Jenny após 60 capturas para ganhar Squirtle (Nv. 16). Use Chop Down na saída leste para entrar na Diglett’s Cave e capturar Diglett ou Dugtrio contra Lt. Surge.',
+          title: 'Receber Squirtle com Officer Jenny em Vermilion (60 capturas)',
+          description: 'Fale com Officer Jenny após atingir 60 capturas totais para ganhar Squirtle (Nv. 16).',
+        },
+        {
+          id: 'lgpe-03-squirtle-diglett',
+          title: 'Atravessar a Diglett’s Cave e capturar Diglett/Dugtrio',
+          description: 'Use Chop Down na saída leste de Vermilion para conseguir um ótimo tipo Terra contra Lt. Surge.',
         },
         {
           id: 'lgpe-03-surge',
@@ -217,8 +267,13 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'lgpe-04-lightup',
-          title: 'Pegar Light Up na Rota 2 e cruzar o Rock Tunnel',
-          description: 'Volte por Diglett’s Cave para ganhar a técnica Light Up (antigo Flash) com o assistente do Prof. Carvalho, volte para Cerulean, passe pela Rota 9–10 e atravesse o Rock Tunnel (capture Charmander, Kangaskhan, Rhyhorn e Machop!).',
+          title: 'Pegar a técnica Light Up na Rota 2',
+          description: 'Volte por Diglett’s Cave e fale com o assistente do Prof. Carvalho (antigo Flash).',
+        },
+        {
+          id: 'lgpe-04-lightup-tunnel',
+          title: 'Cruzar o Rock Tunnel (Rotas 9–10)',
+          description: 'Atravesse o túnel escuro até Lavender Town (aproveite para capturar Charmander, Kangaskhan, Rhyhorn e Machop!).',
         },
         {
           id: 'lgpe-04-lavender-r8',
@@ -227,8 +282,13 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'lgpe-04-moves',
-          title: `Ensinar movimentos exclusivos do parceiro e pegar Sky Dash`,
-          description: 'Converse com o homem dos balões fora do Rocket Game Corner para liberar Sky Dash (viagem rápida). No Centro Pokémon fale com o Tamer e aproveite o Dept. Store para evoluir Eevee, Growlithe/Vulpix ou Oddish/Bellsprout.',
+          title: `Ensinar golpes exclusivos ao ${partnerName} em Celadon`,
+          description: 'Fale com o Move Tamer no Centro Pokémon de Celadon (e aproveite o Dept. Store para pedras evolutivas).',
+        },
+        {
+          id: 'lgpe-04-moves-skydash',
+          title: 'Liberar Sky Dash com o homem dos balões',
+          description: 'Fale com ele fora do Rocket Game Corner para desbloquear a viagem rápida.',
         },
         {
           id: 'lgpe-04-erika',
@@ -275,8 +335,18 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'lgpe-05-hideout',
-          title: 'Vencer Giovanni no Rocket Hideout e pegar o Silph Scope',
-          description: 'Aperte o botão secreto atrás do pôster no Celadon Game Corner, passe pelos painéis de seta, pegue o Lift Key (B4F), vença Jessie & James e derrote Archer e Giovanni (Persian, Rhyhorn) pelo Silph Scope.',
+          title: 'Pegar a Lift Key no Rocket Hideout (B4F)',
+          description: 'Aperte o botão secreto atrás do pôster no Celadon Game Corner e passe pelos painéis de seta.',
+        },
+        {
+          id: 'lgpe-05-hideout-jj',
+          title: 'Derrotar Jessie e James no Rocket Hideout',
+          description: 'Batalha dupla antes de enfrentar os líderes da base.',
+        },
+        {
+          id: 'lgpe-05-hideout-giovanni',
+          title: 'Vencer Archer e Giovanni pelo Silph Scope',
+          description: 'Derrote Persian e Rhyhorn de Giovanni para recuperar o Silph Scope.',
         },
         {
           id: 'lgpe-05-silph-gear',
@@ -321,8 +391,13 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'lgpe-06-techniques',
-          title: 'Aprender Sea Skim e Strong Push em Fuchsia City',
-          description: 'Aprenda Sea Skim (Surf) com o surfista na entrada do GO Park Complex e Strong Push (Strength) devolvendo os Gold Teeth (achados na praia de Fuchsia após Jessie & James) na casa do Warden.',
+          title: 'Aprender Sea Skim na entrada do GO Park Complex',
+          description: 'Fale com o surfista em Fuchsia City para desbloquear o antigo Surf.',
+        },
+        {
+          id: 'lgpe-06-techniques-push',
+          title: 'Devolver os Gold Teeth e aprender Strong Push',
+          description: 'Pegue os dentes na praia após vencer Jessie & James e entregue na casa do Warden.',
         },
         {
           id: 'lgpe-06-koga',
@@ -368,13 +443,23 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'lgpe-07-dojo-porygon',
-          title: 'Visitar o Fighting Dojo e pegar Porygon grátis',
-          description: 'Vença o mestre do Fighting Dojo para escolher Hitmonlee ou Hitmonchan (Nv. 30). Depois da Silph Co., fale com o cientista na entrada do Centro Pokémon de Saffron para receber Porygon Nv. 34!',
+          title: 'Vencer o Fighting Dojo e escolher Hitmonlee ou Hitmonchan',
+          description: 'Derrote o mestre do dojo em Saffron para receber seu lutador Nv. 30.',
+        },
+        {
+          id: 'lgpe-07-dojo-porygon-gift',
+          title: 'Pegar Porygon grátis em Saffron (após Silph Co.)',
+          description: 'Fale com o cientista na entrada do Centro Pokémon de Saffron para receber Porygon Nv. 34.',
         },
         {
           id: 'lgpe-07-silph',
-          title: 'Libertar a Silph Co. e ganhar Lapras + Master Ball',
-          description: 'Pegue o Card Key no 5F, derrote Trace, receba Lapras no 7F, vença Jessie & James, Archer e Giovanni (11F) para salvar o presidente e receber a Master Ball.',
+          title: 'Libertar a Silph Co. e receber Lapras (7F)',
+          description: 'Pegue o Card Key no 5F, derrote Trace e fale com o funcionário no 7F.',
+        },
+        {
+          id: 'lgpe-07-silph-giovanni',
+          title: 'Derrotar Giovanni na Silph Co. e receber a Master Ball',
+          description: 'Vença Jessie & James, Archer e Giovanni (11F) para salvar o presidente.',
         },
         {
           id: 'lgpe-07-sabrina',
@@ -418,13 +503,23 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'lgpe-08-seafoam',
-          title: 'Capturar Dratini (Rota 10) e Articuno nas Seafoam Islands (Nv. 50)',
-          description: 'Use Strong Push nos blocos sobre os buracos nas Seafoam Islands para bloquear a correnteza, vença Articuno em até 5 minutos e capture-o. Capture também Slowpoke, Seel e Dewgong.',
+          title: 'Capturar Dratini na Rota 10 (opcional)',
+          description: 'Use Sea Skim na água ao norte de Rock Tunnel (spawn raro).',
+        },
+        {
+          id: 'lgpe-08-seafoam-articuno',
+          title: 'Capturar Articuno nas Seafoam Islands (Nv. 50)',
+          description: 'Use Strong Push nos blocos sobre os buracos para bloquear a correnteza e vença Articuno em até 5 minutos.',
         },
         {
           id: 'lgpe-08-mansion',
-          title: 'Reviver fósseis e explorar a Pokémon Mansion',
-          description: `Pegue o Old Amber nos fundos do Museu de Pewter (usando Chop Down) e reviva todos os fósseis no Pokémon Lab de Cinnabar. Na Pokémon Mansion capture ${poisonExclusive.name}, aperte os interruptores das estátuas e pegue a Secret Key.`,
+          title: 'Pegar Old Amber e reviver fósseis em Cinnabar',
+          description: 'Use Chop Down nos fundos do Museu de Pewter e reviva seus fósseis no Pokémon Lab de Cinnabar.',
+        },
+        {
+          id: 'lgpe-08-mansion-key',
+          title: 'Explorar a Pokémon Mansion e pegar a Secret Key',
+          description: `Capture ${poisonExclusive.name}, aperte os interruptores das estátuas e pegue a chave do ginásio.`,
         },
         {
           id: 'lgpe-08-blaine',
@@ -529,13 +624,33 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'lgpe-10-moltres',
-          title: 'Capturar Moltres e o outro Hitmon na Victory Road',
-          description: 'Use Strong Push nos blocos sobre os botões para liberar a passagem, encontre Moltres (Nv. 50) no 2º andar e aproveite para pegar Hitmonlee/Hitmonchan e Onix/Graveler/Machoke.',
+          title: 'Capturar Moltres na Victory Road (Nv. 50)',
+          description: 'Use Strong Push nos blocos sobre os botões e enfrente Moltres no 2º andar em até 5 minutos.',
+        },
+        {
+          id: 'lgpe-10-moltres-hitmon',
+          title: 'Capturar o outro Hitmon na Victory Road (opcional)',
+          description: 'Spawn raro dentro da caverna para completar a Pokédex.',
         },
         {
           id: 'lgpe-10-e4',
-          title: 'Derrotar Lorelei, Bruno, Agatha e Lance',
-          description: 'Leve Full Restores e Revives. Use Elétrico/Lutador em Lorelei (Gelo), Psíquico/Voador em Bruno (Lutador), Terra/Psíquico em Agatha (Fantasma/Venenoso) e Gelo/Fada em Lance (Dragão).',
+          title: 'Elite Four: derrotar Lorelei (Gelo)',
+          description: 'Use golpes Elétricos e Lutadores.',
+        },
+        {
+          id: 'lgpe-10-e4-bruno',
+          title: 'Elite Four: derrotar Bruno (Lutador)',
+          description: 'Use golpes Psíquicos, Voadores e Fada.',
+        },
+        {
+          id: 'lgpe-10-e4-agatha',
+          title: 'Elite Four: derrotar Agatha (Fantasma)',
+          description: 'Use golpes de Terra e Psíquicos (sem Abilities em LGPE!).',
+        },
+        {
+          id: 'lgpe-10-e4-lance',
+          title: 'Elite Four: derrotar Lance (Dragão)',
+          description: 'Use golpes de Gelo e Fada.',
         },
         {
           id: 'lgpe-10-trace',
@@ -585,8 +700,13 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
       steps: [
         {
           id: 'lgpe-11-mewtwo',
-          title: 'Capturar Mewtwo (Nv. 70) e vencer Green na Cerulean Cave',
-          description: 'Entre na Cerulean Cave pela Rota 24, suba ao 2F para pegar itens diários (e fósseis!), vença/capture Mewtwo no B1F e depois enfrente Green (Clefable, Gengar, Kangaskhan, Ninetales, Victreebel e Mega Blastoise) pelas Mewtwonite X e Y.',
+          title: 'Capturar Mewtwo (Nv. 70) na Cerulean Cave',
+          description: 'Entre pela Rota 24 e encontre Mewtwo no subsolo B1F (aproveite os itens e fósseis diários no 2F!).',
+        },
+        {
+          id: 'lgpe-11-mewtwo-green',
+          title: 'Derrotar Green na Cerulean Cave (Mewtwonite X e Y)',
+          description: 'Vença Clefable, Gengar, Kangaskhan, Ninetales, Victreebel e Mega Blastoise.',
         },
         {
           id: 'lgpe-11-rematches',
@@ -600,8 +720,13 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'lgpe-11-red',
-          title: 'Vencer os Master Trainers e desafiar Red no Indigo Plateau',
-          description: 'Vença os duelos 1x1 dos Master Trainers (use Candies para maximizar os stats dos seus Pokémon) e depois derrote Red (Nv. 85: Pikachu, Machamp, Lapras, Snorlax, Venusaur e Mega Charizard X) no topo do Indigo Plateau.',
+          title: 'Vencer ao menos 6 Master Trainers',
+          description: 'Vença os duelos 1x1 (use Candies para maximizar os stats dos seus Pokémon) para desbloquear Red.',
+        },
+        {
+          id: 'lgpe-11-red-battle',
+          title: 'Derrotar Red no Indigo Plateau (Nv. 85)',
+          description: 'Enfrente Pikachu, Machamp, Lapras, Snorlax, Venusaur e Mega Charizard X na entrada da Liga.',
         },
       ],
       keyEncounters: [
@@ -645,8 +770,13 @@ export function getLgpeChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'lgpe-12-meltan-combo',
-          title: 'Transferir Meltan/Melmetal no GO Park e treinar Catch Combo 31+',
+          title: 'Transferir Meltan e Melmetal no GO Park Complex',
           description: 'Envie qualquer Pokémon do Pokémon GO para liberar a Mystery Box, evolua Meltan no GO (400 Candies) e transfira ambos para fechar 153/153!',
+        },
+        {
+          id: 'lgpe-12-meltan-combo-31',
+          title: 'Alcançar um Catch Combo de 31+',
+          description: 'Maximiza a chance de Shiny e garante 4 IVs perfeitos nos spawns da espécie.',
         },
       ],
       keyEncounters: [

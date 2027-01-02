@@ -138,11 +138,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-02-falkner-challenge',
           title: 'Desafio: Derrote Falkner no modo Set (Nv. ≤ 9)',
-          description: 'Ative Battle Style = SET e vença Falkner sem nenhum Pokémon acima do nível 9 (em Silver há também desafio só com tipo Voador).',
+          description: 'Ative Battle Style = SET e vença Falkner sem nenhum Pokémon acima do nível 9.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Falkner fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-falkner-cap', 'slv-ach-falkner-mono'] : ['gld-ach-falkner-cap'],
+          achievementIds: [`${pfx}-ach-falkner-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-02-falkner-mono',
+                title: '(Silver) Desafio: Derrote Falkner só com tipo Voador',
+                description: 'Em Pokémon Silver, vença Falkner utilizando apenas Pokémon do tipo Voador.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Falkner sem cumprir o mono-tipo Voador, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-falkner-mono'],
+              },
+            ]
+          : []),
         {
           id: 'gs-02-egg',
           title: 'Pegar o Mystery Egg no PokéCenter',
@@ -239,11 +251,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-03-bugsy-challenge',
           title: 'Desafio: Derrote Bugsy no modo Set (Nv. ≤ 16)',
-          description: 'Ative Battle Style = SET e vença Bugsy sem nenhum Pokémon acima do nível 16 (em Silver há também desafio só com tipo Inseto).',
+          description: 'Ative Battle Style = SET e vença Bugsy sem nenhum Pokémon acima do nível 16.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Bugsy fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-bugsy-cap', 'slv-ach-bugsy-mono'] : ['gld-ach-bugsy-cap'],
+          achievementIds: [`${pfx}-ach-bugsy-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-03-bugsy-mono',
+                title: '(Silver) Desafio: Derrote Bugsy só com tipo Inseto',
+                description: 'Em Pokémon Silver, vença Bugsy utilizando apenas Pokémon do tipo Inseto.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Bugsy sem cumprir o mono-tipo Inseto, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-bugsy-mono'],
+              },
+            ]
+          : []),
         {
           id: 'gs-03-rival',
           title: 'Vencer o rival na saída oeste de Azalea',
@@ -348,11 +372,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-04-whitney-challenge',
           title: 'Desafio: Derrote Whitney no modo Set (Nv. ≤ 20)',
-          description: 'Ative Battle Style = SET e vença Whitney sem nenhum Pokémon acima do nível 20 (em Silver há também desafio só com tipo Normal).',
+          description: 'Ative Battle Style = SET e vença Whitney sem nenhum Pokémon acima do nível 20.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Whitney fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-whitney-cap', 'slv-ach-whitney-mono'] : ['gld-ach-whitney-cap'],
+          achievementIds: [`${pfx}-ach-whitney-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-04-whitney-mono',
+                title: '(Silver) Desafio: Derrote Whitney só com tipo Normal',
+                description: 'Em Pokémon Silver, vença Whitney utilizando apenas Pokémon do tipo Normal.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Whitney sem cumprir o mono-tipo Normal, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-whitney-mono'],
+              },
+            ]
+          : []),
         {
           id: 'gs-04-squirtbottle',
           title: 'Pegar a Squirtbottle na floricultura',
@@ -451,11 +487,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-05-morty-challenge',
           title: 'Desafio: Derrote Morty no modo Set (Nv. ≤ 25)',
-          description: 'Ative Battle Style = SET e vença Morty sem nenhum Pokémon acima do nível 25 (em Silver há também desafio só com Fantasma/Noturno).',
+          description: 'Ative Battle Style = SET e vença Morty sem nenhum Pokémon acima do nível 25.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Morty fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-morty-cap', 'slv-ach-morty-mono'] : ['gld-ach-morty-cap'],
+          achievementIds: [`${pfx}-ach-morty-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-05-morty-mono',
+                title: '(Silver) Desafio: Derrote Morty só com Fantasma/Noturno',
+                description: 'Em Pokémon Silver, vença Morty utilizando apenas Pokémon dos tipos Fantasma ou Noturno.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Morty sem cumprir a restrição de tipos, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-morty-mono'],
+              },
+            ]
+          : []),
       ],
       keyEncounters: [
         {
@@ -563,11 +611,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-06-chuck-challenge',
           title: 'Desafio: Derrote Chuck no modo Set (Nv. ≤ 30)',
-          description: 'Ative Battle Style = SET e vença Chuck sem nenhum Pokémon acima do nível 30 (em Silver há também desafio só com tipo Lutador).',
+          description: 'Ative Battle Style = SET e vença Chuck sem nenhum Pokémon acima do nível 30.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Chuck fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-chuck-cap', 'slv-ach-chuck-mono'] : ['gld-ach-chuck-cap'],
+          achievementIds: [`${pfx}-ach-chuck-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-06-chuck-mono',
+                title: '(Silver) Desafio: Derrote Chuck só com tipo Lutador',
+                description: 'Em Pokémon Silver, vença Chuck utilizando apenas Pokémon do tipo Lutador.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Chuck sem cumprir o mono-tipo Lutador, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-chuck-mono'],
+              },
+            ]
+          : []),
         {
           id: 'gs-06-fly',
           title: 'Receber o HM02 Fly fora do ginásio',
@@ -644,11 +704,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-07-jasmine-challenge',
           title: 'Desafio: Derrote Jasmine no modo Set (Nv. ≤ 35)',
-          description: 'Ative Battle Style = SET e vença Jasmine sem nenhum Pokémon acima do nível 35 (em Silver há também desafio só com tipo Aço).',
+          description: 'Ative Battle Style = SET e vença Jasmine sem nenhum Pokémon acima do nível 35.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Jasmine fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-jasmine-cap', 'slv-ach-jasmine-mono'] : ['gld-ach-jasmine-cap'],
+          achievementIds: [`${pfx}-ach-jasmine-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-07-jasmine-mono',
+                title: '(Silver) Desafio: Derrote Jasmine só com tipo Aço',
+                description: 'Em Pokémon Silver, vença Jasmine utilizando apenas Pokémon do tipo Aço.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Jasmine sem cumprir o mono-tipo Aço, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-jasmine-mono'],
+              },
+            ]
+          : []),
       ],
       keyEncounters: [],
       gymStrategy: {
@@ -730,11 +802,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-08-pryce-challenge',
           title: 'Desafio: Derrote Pryce no modo Set (Nv. ≤ 31)',
-          description: 'Ative Battle Style = SET e vença Pryce sem nenhum Pokémon acima do nível 31 (em Silver há também desafio só com tipo Gelo).',
+          description: 'Ative Battle Style = SET e vença Pryce sem nenhum Pokémon acima do nível 31.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Pryce fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-pryce-cap', 'slv-ach-pryce-mono'] : ['gld-ach-pryce-cap'],
+          achievementIds: [`${pfx}-ach-pryce-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-08-pryce-mono',
+                title: '(Silver) Desafio: Derrote Pryce só com tipo Gelo',
+                description: 'Em Pokémon Silver, vença Pryce utilizando apenas Pokémon do tipo Gelo.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Pryce sem cumprir o mono-tipo Gelo, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-pryce-mono'],
+              },
+            ]
+          : []),
       ],
       keyEncounters: [
         {
@@ -815,8 +899,13 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'gs-09-director',
-          title: 'Vencer o rival e libertar o verdadeiro Diretor',
-          description: 'No Underground, derrote o rival (Nv. 28–32) e os capangas para ganhar o Card Key com o Diretor.',
+          title: 'Vencer o rival no Underground de Goldenrod',
+          description: 'Abra a porta com a Basement Key no subsolo e derrote o rival (Nv. 28–32).',
+        },
+        {
+          id: 'gs-09-director-b',
+          title: 'Libertar o verdadeiro Diretor e pegar a Card Key',
+          description: 'Derrote os capangas no depósito subterrâneo e fale com o Diretor para receber a Card Key.',
         },
         {
           id: 'gs-09-clear-tower',
@@ -882,11 +971,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-10-clair-challenge',
           title: 'Desafio: Derrote Clair no modo Set (Nv. ≤ 40)',
-          description: 'Ative Battle Style = SET e vença Clair sem nenhum Pokémon acima do nível 40 (em Silver há também desafio só com tipo Dragão).',
+          description: 'Ative Battle Style = SET e vença Clair sem nenhum Pokémon acima do nível 40.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Clair fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-clair-cap', 'slv-ach-clair-mono'] : ['gld-ach-clair-cap'],
+          achievementIds: [`${pfx}-ach-clair-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-10-clair-mono',
+                title: '(Silver) Desafio: Derrote Clair só com tipo Dragão',
+                description: 'Em Pokémon Silver, vença Clair utilizando apenas Pokémon do tipo Dragão.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Clair sem cumprir o mono-tipo Dragão, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-clair-mono'],
+              },
+            ]
+          : []),
         {
           id: 'gs-10-dragonsden',
           title: 'Passar no teste da Dragon’s Den',
@@ -968,7 +1069,12 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-11-victory',
           title: 'Atravessar a Victory Road',
-          description: 'Suba a caverna até o Indigo Plateau e enfrente o rival na saída (Nv. 34–38).',
+          description: 'Suba a caverna final até alcançar a saída rumo ao Indigo Plateau.',
+        },
+        {
+          id: 'gs-11-rival-vr',
+          title: 'Enfrentar o rival na saída da Victory Road',
+          description: 'Derrote o rival (Nv. 34–38) logo antes de entrar no Indigo Plateau.',
         },
         {
           id: 'gs-11-elite-will',
@@ -1080,11 +1186,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-12-surge-challenge',
           title: 'Desafio: Derrote Lt. Surge no modo Set (Nv. ≤ 46)',
-          description: 'Ative Battle Style = SET e vença Lt. Surge sem nenhum Pokémon acima do nível 46 (em Silver há também desafio só com tipo Elétrico).',
+          description: 'Ative Battle Style = SET e vença Lt. Surge sem nenhum Pokémon acima do nível 46.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Lt. Surge fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-surge-cap', 'slv-ach-surge-mono'] : ['gld-ach-surge-cap'],
+          achievementIds: [`${pfx}-ach-surge-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-12-surge-mono',
+                title: '(Silver) Desafio: Derrote Lt. Surge só com tipo Elétrico',
+                description: 'Em Pokémon Silver, vença Lt. Surge utilizando apenas Pokémon do tipo Elétrico.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Lt. Surge sem cumprir o mono-tipo Elétrico, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-surge-mono'],
+              },
+            ]
+          : []),
         {
           id: 'gs-12-sabrina',
           title: 'Derrotar Sabrina (Marsh Badge)',
@@ -1093,11 +1211,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-12-sabrina-challenge',
           title: 'Desafio: Derrote Sabrina no modo Set (Nv. ≤ 48)',
-          description: 'Ative Battle Style = SET e vença Sabrina sem nenhum Pokémon acima do nível 48 (em Silver há também desafio só com tipo Psíquico).',
+          description: 'Ative Battle Style = SET e vença Sabrina sem nenhum Pokémon acima do nível 48.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Sabrina fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-sabrina-cap', 'slv-ach-sabrina-mono'] : ['gld-ach-sabrina-cap'],
+          achievementIds: [`${pfx}-ach-sabrina-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-12-sabrina-mono',
+                title: '(Silver) Desafio: Derrote Sabrina só com tipo Psíquico',
+                description: 'Em Pokémon Silver, vença Sabrina utilizando apenas Pokémon do tipo Psíquico.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Sabrina sem cumprir o mono-tipo Psíquico, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-sabrina-mono'],
+              },
+            ]
+          : []),
         {
           id: 'gs-12-erika',
           title: 'Derrotar Erika (Rainbow Badge)',
@@ -1106,11 +1236,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-12-erika-challenge',
           title: 'Desafio: Derrote Erika no modo Set (Nv. ≤ 46)',
-          description: 'Ative Battle Style = SET e vença Erika sem nenhum Pokémon acima do nível 46 (em Silver há também desafio só com tipo Planta).',
+          description: 'Ative Battle Style = SET e vença Erika sem nenhum Pokémon acima do nível 46.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Erika fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-erika-cap', 'slv-ach-erika-mono'] : ['gld-ach-erika-cap'],
+          achievementIds: [`${pfx}-ach-erika-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-12-erika-mono',
+                title: '(Silver) Desafio: Derrote Erika só com tipo Planta',
+                description: 'Em Pokémon Silver, vença Erika utilizando apenas Pokémon do tipo Planta.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Erika sem cumprir o mono-tipo Planta, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-erika-mono'],
+              },
+            ]
+          : []),
       ],
       keyEncounters: [
         {
@@ -1184,11 +1326,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-13-janine-challenge',
           title: 'Desafio: Derrote Janine no modo Set (Nv. ≤ 39)',
-          description: 'Ative Battle Style = SET e vença Janine sem nenhum Pokémon acima do nível 39 (em Silver há também desafio só com tipo Veneno).',
+          description: 'Ative Battle Style = SET e vença Janine sem nenhum Pokémon acima do nível 39.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Janine fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-janine-cap', 'slv-ach-janine-mono'] : ['gld-ach-janine-cap'],
+          achievementIds: [`${pfx}-ach-janine-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-13-janine-mono',
+                title: '(Silver) Desafio: Derrote Janine só com tipo Veneno',
+                description: 'Em Pokémon Silver, vença Janine utilizando apenas Pokémon do tipo Veneno.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Janine sem cumprir o mono-tipo Veneno, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-janine-mono'],
+              },
+            ]
+          : []),
         {
           id: 'gs-13-powerplant',
           title: 'Visitar a Power Plant (Rota 10)',
@@ -1223,11 +1377,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-13-misty-challenge',
           title: 'Desafio: Derrote Misty no modo Set (Nv. ≤ 47)',
-          description: 'Ative Battle Style = SET e vença Misty sem nenhum Pokémon acima do nível 47 (em Silver há também desafio só com tipo Água).',
+          description: 'Ative Battle Style = SET e vença Misty sem nenhum Pokémon acima do nível 47.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Misty fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-misty-cap', 'slv-ach-misty-mono'] : ['gld-ach-misty-cap'],
+          achievementIds: [`${pfx}-ach-misty-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-13-misty-mono',
+                title: '(Silver) Desafio: Derrote Misty só com tipo Água',
+                description: 'Em Pokémon Silver, vença Misty utilizando apenas Pokémon do tipo Água.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Misty sem cumprir o mono-tipo Água, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-misty-mono'],
+              },
+            ]
+          : []),
       ],
       keyEncounters: [],
       gymStrategy: {
@@ -1298,11 +1464,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-14-brock-challenge',
           title: 'Desafio: Derrote Brock no modo Set (Nv. ≤ 44)',
-          description: 'Ative Battle Style = SET e vença Brock sem nenhum Pokémon acima do nível 44 (em Silver há também desafio só com tipo Pedra).',
+          description: 'Ative Battle Style = SET e vença Brock sem nenhum Pokémon acima do nível 44.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Brock fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-brock-cap', 'slv-ach-brock-mono'] : ['gld-ach-brock-cap'],
+          achievementIds: [`${pfx}-ach-brock-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-14-brock-mono',
+                title: '(Silver) Desafio: Derrote Brock só com tipo Pedra',
+                description: 'Em Pokémon Silver, vença Brock utilizando apenas Pokémon do tipo Pedra.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Brock sem cumprir o mono-tipo Pedra, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-brock-mono'],
+              },
+            ]
+          : []),
         {
           id: 'gs-14-wing',
           title: `Receber a ${lateWing} em Pewter City`,
@@ -1381,11 +1559,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-15-blaine-challenge',
           title: 'Desafio: Derrote Blaine no modo Set (Nv. ≤ 50)',
-          description: 'Ative Battle Style = SET e vença Blaine sem nenhum Pokémon acima do nível 50 (em Silver há também desafio só com tipo Fogo).',
+          description: 'Ative Battle Style = SET e vença Blaine sem nenhum Pokémon acima do nível 50.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Blaine fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-blaine-cap', 'slv-ach-blaine-mono'] : ['gld-ach-blaine-cap'],
+          achievementIds: [`${pfx}-ach-blaine-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-15-blaine-mono',
+                title: '(Silver) Desafio: Derrote Blaine só com tipo Fogo',
+                description: 'Em Pokémon Silver, vença Blaine utilizando apenas Pokémon do tipo Fogo.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Blaine sem cumprir o mono-tipo Fogo, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-blaine-mono'],
+              },
+            ]
+          : []),
         {
           id: 'gs-15-blue',
           title: 'Derrotar Blue (Earth Badge)',
@@ -1394,11 +1584,23 @@ export function getGsChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'gs-15-blue-challenge',
           title: 'Desafio: Derrote Blue no modo Set (Nv. ≤ 58)',
-          description: 'Ative Battle Style = SET e vença Blue sem nenhum Pokémon acima do nível 58 (em Silver há também desafio de equipe especial).',
+          description: 'Ative Battle Style = SET e vença Blue sem nenhum Pokémon acima do nível 58.',
           isMissable: true,
           missableNote: 'PERDÍVEL: se vencer Blue fora das regras de nível ou modo Set, a conquista de desafio é perdida neste save.',
-          achievementIds: isSilver ? ['slv-ach-blue-cap', 'slv-ach-blue-special'] : ['gld-ach-blue-cap'],
+          achievementIds: [`${pfx}-ach-blue-cap`],
         },
+        ...(isSilver
+          ? [
+              {
+                id: 'gs-15-blue-special',
+                title: '(Silver) Desafio: Derrote Blue com equipe especial',
+                description: 'Em Pokémon Silver, conclua o desafio especial de equipe contra Blue no ginásio de Viridian.',
+                isMissable: true,
+                missableNote: 'PERDÍVEL: se vencer Blue fora dos requisitos especiais, a conquista é perdida neste save.',
+                achievementIds: ['slv-ach-blue-special'],
+              },
+            ]
+          : []),
         {
           id: 'gs-15-oak',
           title: 'Liberar o Mt. Silver com o Prof. Oak',

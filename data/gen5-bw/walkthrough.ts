@@ -461,7 +461,12 @@ export function getBwChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'bw-04-museum-theft',
           title: 'Impedir a saída da Team Plasma no museu',
-          description: 'Logo após derrotar Lenora, acompanhe o roubo do Dragon Skull e receba o Dowsing MCHN de Bianca.',
+          description: 'Logo após derrotar Lenora, acompanhe a cena do roubo do Dragon Skull em Nacrene City.',
+        },
+        {
+          id: 'bw-04-museum-dowsing',
+          title: 'Receber o Dowsing MCHN de Bianca em Nacrene City',
+          description: 'Na saída do museu, converse com Bianca para receber o detector de itens ocultos.',
         },
         {
           id: 'bw-04-pinwheel-outer',
@@ -471,7 +476,12 @@ export function getBwChapters(gameId: string): WalkthroughChapter[] {
         {
           id: 'bw-04-pinwheel-skull',
           title: 'Recuperar o Dragon Skull em Pinwheel Forest',
-          description: 'Atravesse a floresta derrotando a Team Plasma e devolva o crânio a Lenora (você ganha uma Moon Stone).',
+          description: 'Atravesse a floresta derrotando a Team Plasma para recuperar o crânio roubado.',
+        },
+        {
+          id: 'bw-04-pinwheel-return',
+          title: 'Devolver o Dragon Skull a Lenora (Moon Stone)',
+          description: 'Retorne ao museu de Nacrene City para devolver o crânio a Lenora e ganhar uma Moon Stone.',
         },
         {
           id: 'bw-04-skyarrow',
@@ -485,8 +495,13 @@ export function getBwChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'bw-04-prime-pier',
-          title: 'Derrotar a Team Plasma no píer e prédio de Castelia',
-          description: 'Encontre Burgh, Bianca e Iris para resgatar o Munna roubado no prédio da Team Plasma.',
+          title: 'Encontrar Burgh, Bianca e Iris no píer de Castelia',
+          description: 'Vá até o Prime Pier para iniciar a perseguição à Team Plasma.',
+        },
+        {
+          id: 'bw-04-prime-hq',
+          title: 'Resgatar o Munna roubado no prédio da Team Plasma',
+          description: 'Invada o esconderijo em frente ao ginásio de Castelia e derrote os recrutas.',
         },
         {
           id: 'bw-04-casteliacone',
@@ -635,8 +650,13 @@ export function getBwChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'bw-05-desert-resort',
-          title: 'Explorar o Desert Resort e pegar TM39 (Rock Tomb)',
-          description: 'Pegue Rock Tomb para enfrentar os Emolgas de Elesa e capture Darumaka ou Sandile.',
+          title: 'Pegar TM39 (Rock Tomb) no Desert Resort',
+          description: 'Recolha o TM39 na areia — excelente para enfrentar os Emolgas de Elesa.',
+        },
+        {
+          id: 'bw-05-desert-catch',
+          title: 'Capturar Darumaka ou Sandile no Desert Resort',
+          description: 'Garanta um dos melhores atacantes de Fogo/Terra de Unova antes de Nimbasa.',
         },
         {
           id: 'bw-05-fossil',
@@ -913,8 +933,13 @@ export function getBwChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'bw-07-chargestone-enter',
-          title: 'Entrar na Chargestone Cave',
-          description: 'Observe a Tríade das Sombras e receba o Lucky Egg da Profª Juniper!',
+          title: 'Entrar na Chargestone Cave (Tríade das Sombras)',
+          description: 'Suba pela Rota 6 e acompanhe a emboscada da Tríade das Sombras na entrada da caverna.',
+        },
+        {
+          id: 'bw-07-chargestone-egg',
+          title: 'Receber o Lucky Egg da Profª Juniper',
+          description: 'Dentro da Chargestone Cave, fale com a Profª Juniper para ganhar o Lucky Egg (+50% EXP).',
         },
         {
           id: 'bw-07-chargestone-n',
@@ -1698,8 +1723,18 @@ export function getBwChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'bw-14-sage-3',
-          title: 'Localizar os sábios em Cold Storage, Chargestone e Twist Mt.',
-          description: 'Encontre Zinzolin (Cold Storage), Bronius (Chargestone Cave) e Rood (Rota 18).',
+          title: 'Localizar o sábio Zinzolin em Cold Storage',
+          description: 'Vá ao depósito ao sul de Driftveil City para prender Zinzolin.',
+        },
+        {
+          id: 'bw-14-sage-bronius',
+          title: 'Localizar o sábio Bronius na Chargestone Cave',
+          description: 'Desça ao subsolo da Chargestone Cave para encontrar Bronius.',
+        },
+        {
+          id: 'bw-14-sage-rood',
+          title: 'Localizar o sábio Rood na Rota 18',
+          description: 'Explore a Rota 18 (oeste da Rota 1) para prender o sábio Rood.',
         },
         {
           id: 'bw-14-sage-4',
@@ -1709,9 +1744,14 @@ export function getBwChapters(gameId: string): WalkthroughChapter[] {
         },
         {
           id: 'bw-14-marvelous-bridge',
-          title: 'Atravessar a Marvelous Bridge e pegar os Orbs de Sinnoh',
-          description: 'Receba Adamant, Lustrous e Griseous Orbs da Tríade das Sombras e compre Magikarp se desejar.',
+          title: 'Receber Adamant, Lustrous e Griseous Orbs na Marvelous Bridge',
+          description: 'Atravesse a Marvelous Bridge para receber os 3 Orbs de Sinnoh da Tríade das Sombras.',
         achievementIds: ['bw-ach-033'],
+        },
+        {
+          id: 'bw-14-magikarp',
+          title: '(Opcional) Comprar Magikarp na Marvelous Bridge',
+          description: 'Converse com o vendedor na ponte se desejar adquirir um Magikarp por 500 Pokédólares.',
         },
       ],
       keyEncounters: [

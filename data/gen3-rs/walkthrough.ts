@@ -20,7 +20,13 @@ export const RS_CHAPTERS: WalkthroughChapter[] = [
         id: 'rs-01-clock',
         title: 'Ajuste o relógio no seu quarto em Littleroot',
         description:
-          'Interaja com o relógio na parede do quarto para definir a hora (e lembre-se de pegar a Potion no PC ao lado).',
+          'Interaja com o relógio na parede do quarto para definir a hora do jogo.',
+      },
+      {
+        id: 'rs-01-potion',
+        title: 'Pegue a Potion no PC do seu quarto',
+        description:
+          'Abra o PC ao lado do relógio e retire a Potion gratuita antes de sair para a Rota 101.',
       },
       {
         id: 'rs-01-clock-b',
@@ -48,9 +54,33 @@ export const RS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rs-01-wally',
-        title: 'Capture os iniciais da Rota 102 (Ralts e Seedot/Lotad)',
+        title: 'Capture Ralts (4%) na Rota 102',
         description:
-          'Aproveite a grama alta para garantir Zigzagoon, Poochyena, Wurmple, Ralts (4%) e o exclusivo da sua versão.',
+          'Procure na grama alta da Rota 102 pelo raro Ralts (4% de chance).',
+      },
+      {
+        id: 'rs-01-wally-ex',
+        title: 'Capture Seedot (Ruby) ou Lotad (Sapphire) na Rota 102',
+        description:
+          'Garanta o exclusivo da sua versão na grama alta da Rota 102.',
+      },
+      {
+        id: 'rs-01-wally-zigzagoon',
+        title: 'Capture Zigzagoon na Rota 102',
+        description:
+          'Excelente para usar Pickup e HMs ao longo da jornada.',
+      },
+      {
+        id: 'rs-01-wally-poochyena',
+        title: 'Capture Poochyena na Rota 102',
+        description:
+          'Aproveite a grama alta para registrar Poochyena cedo na Pokédex.',
+      },
+      {
+        id: 'rs-01-wally-wurmple',
+        title: 'Capture Wurmple na Rota 102',
+        description:
+          'Ajuda a evoluir para Beautifly ou Dustox nas primeiras rotas.',
       },
       {
         id: 'rs-01-wally-b',
@@ -583,7 +613,13 @@ export const RS_CHAPTERS: WalkthroughChapter[] = [
         id: 'rs-04-meteor-b',
         title: 'Capture Solrock (Ruby) ou Lunatone (Sapphire) em Meteor Falls',
         description:
-          'Aproveite a passagem pela caverna para garantir o exclusivo da sua versão (e Zangoose/Seviper na Rota 114).',
+          'Aproveite a passagem pela caverna para garantir o exclusivo de pedra/psíquico da sua versão.',
+      },
+      {
+        id: 'rs-04-meteor-c',
+        title: 'Capture Zangoose (Ruby) ou Seviper (Sapphire) na Rota 114',
+        description:
+          'Na grama alta próxima a Meteor Falls, garanta o exclusivo da Rota 114.',
       },
       {
         id: 'rs-04-chimney',
@@ -740,9 +776,21 @@ export const RS_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'rs-05-desert',
-        title: 'Explore o deserto da Rota 111 (Trapinch, Cacnea e TM37)',
+        title: 'Capture Trapinch no deserto da Rota 111',
         description:
-          'Entre usando o Go-Goggles para capturar as espécies do deserto e recolher o TM37 Sandstorm.',
+          'Com o Go-Goggles, entre na tempestade de areia da Rota 111 e capture Trapinch.',
+      },
+      {
+        id: 'rs-05-desert-cacnea',
+        title: 'Capture Cacnea no deserto da Rota 111',
+        description:
+          'Ainda na área desértica da Rota 111, capture Cacnea para a Pokédex.',
+      },
+      {
+        id: 'rs-05-desert-tm37',
+        title: 'Pegue o TM37 Sandstorm no deserto da Rota 111',
+        description:
+          'Explore o extremo sul da tempestade de areia para recolher o TM37 Sandstorm.',
       },
       {
         id: 'rs-05-desert-b',
@@ -1089,9 +1137,39 @@ export const RS_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'rs-07-safari',
-        title: 'Explore a Safari Zone na Rota 121',
+        title: 'Capture Pikachu na Safari Zone (Rota 121)',
         description:
-          'Com o Pokéblock Case na mochila, capture Pikachu (troca por Skitty), Girafarig, Phanpy, Rhyhorn, Pinsir e Heracross.',
+          'Com o Pokéblock Case na mochila, capture Pikachu (necessário para a troca por Skitty em Fortree).',
+      },
+      {
+        id: 'rs-07-safari-girafarig',
+        title: 'Capture Girafarig na Safari Zone (Rota 121)',
+        description:
+          'Procure Girafarig na área inicial da Safari Zone.',
+      },
+      {
+        id: 'rs-07-safari-phanpy',
+        title: 'Capture Phanpy na Safari Zone (Rota 121)',
+        description:
+          'Use a Mach Bike para acessar a área de Phanpy na Safari Zone.',
+      },
+      {
+        id: 'rs-07-safari-rhyhorn',
+        title: 'Capture Rhyhorn na Safari Zone (Rota 121)',
+        description:
+          'Na área acessível pela Mach Bike, capture Rhyhorn.',
+      },
+      {
+        id: 'rs-07-safari-pinsir',
+        title: 'Capture Pinsir na Safari Zone (Rota 121)',
+        description:
+          'Na área da Mach Bike na Safari Zone, garanta Pinsir.',
+      },
+      {
+        id: 'rs-07-safari-heracross',
+        title: 'Capture Heracross na Safari Zone (Rota 121)',
+        description:
+          'Use a Acro Bike para alcançar o setor de Heracross na Safari Zone.',
       },
       {
         id: 'rs-07-rival4',
@@ -1101,9 +1179,21 @@ export const RS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rs-07-mtpyre',
-        title: 'Capture Meditite, Duskull e Chimecho no Mt. Pyre',
+        title: 'Capture Meditite no Mt. Pyre',
         description:
-          'Use Surf ao sul das Rotas 121/122; em Ruby/Sapphire há Meditite na área externa e Chimecho raro (2%) no topo.',
+          'Use Surf ao sul das Rotas 121/122 e capture Meditite na área externa do Mt. Pyre.',
+      },
+      {
+        id: 'rs-07-mtpyre-duskull',
+        title: 'Capture Duskull no Mt. Pyre',
+        description:
+          'Explore os andares internos ou externos do Mt. Pyre para registrar Duskull.',
+      },
+      {
+        id: 'rs-07-mtpyre-chimecho',
+        title: 'Capture Chimecho (2%) no topo do Mt. Pyre',
+        description:
+          'Procure na grama do cume externo pelo raro Chimecho (apenas 2% de chance).',
       },
       {
         id: 'rs-07-mtpyre-b',
@@ -1234,9 +1324,15 @@ export const RS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rs-08-shoal',
-        title: 'Colete 4 Shoal Shells e 4 Shoal Salts na Shoal Cave',
+        title: 'Colete 4 Shoal Shells na Shoal Cave (maré alta)',
         description:
-          'Maré alta (09h–15h / 21h–03h) tem Shells; maré baixa (03h–09h / 15h–21h) tem Salts, Spheal e Snorunt.',
+          'Visite a Shoal Cave na maré alta (09h–15h / 21h–03h) para recolher 4 Shoal Shells.',
+      },
+      {
+        id: 'rs-08-shoal-salt',
+        title: 'Colete 4 Shoal Salts na Shoal Cave (maré baixa)',
+        description:
+          'Visite a Shoal Cave na maré baixa (03h–09h / 15h–21h) para recolher 4 Shoal Salts (e encontrar Spheal/Snorunt).',
       },
       {
         id: 'rs-08-shoal-b',
@@ -1665,10 +1761,16 @@ export const RS_CHAPTERS: WalkthroughChapter[] = [
     ],
     steps: [
       {
-        id: 'rs-11-beldum-lati',
-        title: 'Pegue o S.S. Ticket com Norman e libere Latios/Latias na TV',
+        id: 'rs-11-ssticket',
+        title: 'Pegue o S.S. Ticket com Norman em Littleroot',
         description:
-          'Desça as escadas de casa após os créditos para receber a passagem e ativar o errante (Nv. 40).', achievementIds: ['rb-ach-latios', 'sp-ach-latias'],
+          'Desça as escadas de casa após os créditos para receber o S.S. Ticket do seu pai.',
+      },
+      {
+        id: 'rs-11-beldum-lati',
+        title: 'Libere e capture Latios (Ruby) ou Latias (Sapphire)',
+        description:
+          'Assista à reportagem na TV em Littleroot para ativar o lendário errante (Nv. 40) por Hoenn e capturá-lo.', achievementIds: ['rb-ach-latios', 'sp-ach-latias'],
       },
       {
         id: 'rs-11-beldum-lati-b',
@@ -1832,33 +1934,123 @@ export const RS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rs-12-battletower-b',
-        title: 'Domine a Battle Tower (50× e 100× vitórias)',
+        title: 'Vença 50 batalhas seguidas na Battle Tower (Nv. 50)',
         description:
-          'Monte trios fortes (Latios/Latias, Metagross, Swampert/Milotic) para buscar 50 vitórias (Nv. 50/100) e 100 consecutivas.', achievementIds: ['rb-ach-bt-50-lv50', 'rb-ach-bt-50-lv100', 'rb-ach-bt-100'],
+          'Monte um trio forte (Latios/Latias, Metagross, Swampert/Milotic) e alcance 50 vitórias consecutivas no modo Level 50.', achievementIds: ['rb-ach-bt-50-lv50'],
+      },
+      {
+        id: 'rs-12-bt-lv100',
+        title: 'Vença 50 batalhas seguidas na Battle Tower (Nv. 100)',
+        description:
+          'Alcance uma sequência de 50 vitórias seguidas na Battle Tower no modo Level 100.', achievementIds: ['rb-ach-bt-50-lv100'],
+      },
+      {
+        id: 'rs-12-bt-100',
+        title: 'Alcance 100 vitórias seguidas na Battle Tower',
+        description:
+          'Chegue a 100 vitórias consecutivas na Battle Tower em qualquer modo.', achievementIds: ['rb-ach-bt-100'],
       },
       {
         id: 'rs-12-contests-base',
-        title: 'Vença os 5 Contests Master Rank em Lilycove',
+        title: 'Vença seu 1º Contest Master Rank em Lilycove',
         description:
-          'Use Pokéblocks de alto nível e Scarfs para registrar os 5 retratos no Museu de Lilycove.', achievementIds: ['sp-ach-contest-win', 'sp-ach-contest-cool', 'sp-ach-contest-cute', 'sp-ach-contest-beauty', 'sp-ach-contest-smart', 'sp-ach-contest-tough'],
+          'Use Pokéblocks de alto nível e Scarfs para vencer sua primeira categoria Master Rank.', achievementIds: ['sp-ach-contest-win'],
+      },
+      {
+        id: 'rs-12-contest-cool',
+        title: 'Vença o Master Rank Cool Contest (retrato no Museu)',
+        description:
+          'Vença o Cool Contest Master Rank com pontuação alta para garantir o retrato no Museu de Lilycove.', achievementIds: ['sp-ach-contest-cool'],
+      },
+      {
+        id: 'rs-12-contest-cute',
+        title: 'Vença o Master Rank Cute Contest (retrato no Museu)',
+        description:
+          'Vença o Cute Contest Master Rank com pontuação alta para garantir o retrato no Museu de Lilycove.', achievementIds: ['sp-ach-contest-cute'],
+      },
+      {
+        id: 'rs-12-contest-beauty',
+        title: 'Vença o Master Rank Beauty Contest (retrato no Museu)',
+        description:
+          'Vença o Beauty Contest Master Rank com pontuação alta para garantir o retrato no Museu de Lilycove.', achievementIds: ['sp-ach-contest-beauty'],
+      },
+      {
+        id: 'rs-12-contest-smart',
+        title: 'Vença o Master Rank Smart Contest (retrato no Museu)',
+        description:
+          'Vença o Smart Contest Master Rank com pontuação alta para garantir o retrato no Museu de Lilycove.', achievementIds: ['sp-ach-contest-smart'],
+      },
+      {
+        id: 'rs-12-contest-tough',
+        title: 'Vença o Master Rank Tough Contest (retrato no Museu)',
+        description:
+          'Vença o Tough Contest Master Rank com pontuação alta para garantir o retrato no Museu de Lilycove.', achievementIds: ['sp-ach-contest-tough'],
       },
       {
         id: 'rs-12-contests-base-b',
-        title: '(Sapphire) Colete as Berries de Hoenn e 25 Ribbons',
+        title: '(Sapphire) Colete as Berries de Hoenn',
         description:
-          'Garanta a coleta de Berries e conquiste 25 faixas em um mesmo Pokémon para Ribbon Master.', achievementIds: ['sp-ach-berries', 'sp-ach-ribbon-master'],
+          'Colete todas as variedades de Berries de Hoenn (exceto Wiki, Mago, Aguav, Durin e Liechi).', achievementIds: ['sp-ach-berries'],
+      },
+      {
+        id: 'rs-12-ribbons',
+        title: '(Sapphire) Conquiste 25 Ribbons em um único Pokémon',
+        description:
+          'Reúna 25 faixas no mesmo Pokémon e abra a tela de Ribbons no PokéNav.', achievementIds: ['sp-ach-ribbon-master'],
       },
       {
         id: 'rs-12-contests-base-c',
-        title: 'Decore sua Secret Base com móveis e Note Mats',
+        title: 'Preencha os 16 espaços de decoração da Secret Base',
         description:
-          'Reúna cadeiras, bonecas, ornamentos e tapetes musicais para completar as conquistas da base.', achievementIds: ['sp-ach-base-comfy', 'sp-ach-base-orchestra', 'sp-ach-base-chairs', 'sp-ach-base-mats', 'sp-ach-base-dolls', 'sp-ach-base-ornaments'],
+          'Decore todos os 16 slots disponíveis na sua Secret Base.', achievementIds: ['sp-ach-base-comfy'],
+      },
+      {
+        id: 'rs-12-base-orchestra',
+        title: 'Toque o tema de Pallet nos Note Mats da Secret Base',
+        description:
+          'Posicione e toque as primeiras 15 notas do tema de Pallet Town nos Note Mats.', achievementIds: ['sp-ach-base-orchestra'],
+      },
+      {
+        id: 'rs-12-base-chairs',
+        title: 'Obtenha todas as cadeiras, mesas e almofadas da Secret Base',
+        description:
+          'Compre ou colete toda a mobília de mesas, cadeiras e almofadas para a Secret Base.', achievementIds: ['sp-ach-base-chairs'],
+      },
+      {
+        id: 'rs-12-base-mats',
+        title: 'Obtenha todos os tapetes, plantas e pôsteres da Secret Base',
+        description:
+          'Reúna todos os tapetes, plantas decorativas e pôsteres disponíveis.', achievementIds: ['sp-ach-base-mats'],
+      },
+      {
+        id: 'rs-12-base-dolls',
+        title: 'Obtenha 16 bonecos pequenos e a Wailmer Doll',
+        description:
+          'Complete a coleção de 16 bonecos pequenos mais a grande Wailmer Doll.', achievementIds: ['sp-ach-base-dolls'],
+      },
+      {
+        id: 'rs-12-base-ornaments',
+        title: 'Obtenha os ornamentos da Secret Base',
+        description:
+          'Colete Solid Board, Glass Ornament, Tent, Escudos e demais ornamentos da Secret Base.', achievementIds: ['sp-ach-base-ornaments'],
       },
       {
         id: 'rs-12-dex100',
-        title: 'Faça as 3 trocas internas (Rustboro, Fortree e Pacifidlog)',
+        title: 'Faça a troca interna em Rustboro (Makuhita → Slakoth)',
         description:
-          'Makuhita → Slakoth, Pikachu → Skitty e Bellossom → Corsola.', achievementIds: ['rb-ach-gifts-trades'],
+          'Troque um Makuhita por Slakoth com o NPC em Rustboro City.',
+      },
+      {
+        id: 'rs-12-trade-fortree',
+        title: 'Faça a troca interna em Fortree (Pikachu → Skitty)',
+        description:
+          'Troque um Pikachu por Skitty com a NPC em Fortree City.',
+      },
+      {
+        id: 'rs-12-trade-pacifidlog',
+        title: 'Faça a troca interna em Pacifidlog (Bellossom → Corsola)',
+        description:
+          'Troque um Bellossom por Corsola com o NPC em Pacifidlog Town.', achievementIds: ['rb-ach-gifts-trades'],
       },
       {
         id: 'rs-12-dex100-b',
@@ -1868,9 +2060,15 @@ export const RS_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'rs-12-dex100-c',
-        title: 'Preencha o Trainer’s Eyes e feche os 177 Pokémon nativos',
+        title: 'Registre todos os treinadores no Trainer’s Eyes',
         description:
-          'Revise evoluções, exclusivos e estáticos (ou 202 da Hoenn Dex via troca entre Ruby e Sapphire).', achievementIds: ['rb-ach-trainers-eyes', 'rb-ach-dex-177'],
+          'Complete a lista de treinadores possíveis no Trainer’s Eyes do PokéNav.', achievementIds: ['rb-ach-trainers-eyes'],
+      },
+      {
+        id: 'rs-12-dex-177',
+        title: 'Capture todos os 177 Pokémon nativos da versão',
+        description:
+          'Revise evoluções, exclusivos e estáticos (ou 202 da Hoenn Dex via troca entre Ruby e Sapphire).', achievementIds: ['rb-ach-dex-177'],
       },
     ],
     keyEncounters: [
