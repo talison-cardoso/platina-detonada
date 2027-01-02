@@ -39,9 +39,15 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c1-s3',
-        title: 'Atravesse a Rota 1, pegue a Potion grátis e treine até o Nv. 7',
+        title: 'Pegue a Potion grátis com o atendente na Rota 1',
         description:
-          'Converse com o atendente do Poké Mart parado na Rota 1 para ganhar uma Potion e suba alguns níveis na grama alta.',
+          'Converse com o atendente do Poké Mart parado no meio da Rota 1 para ganhar 1 Potion gratuita.',
+      },
+      {
+        id: 'c1-s3-b',
+        title: 'Treine seu inicial até o Nv. 7 na grama alta da Rota 1',
+        description:
+          'Enfrente Pidgey e Rattata pelo caminho até Viridian para ganhar margem confortável antes do Rival na Rota 22.',
       },
       {
         id: 'c1-s3b',
@@ -64,9 +70,15 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c1-s5b',
-        title: 'Capture Pidgey e Rattata na grama alta da Rota 1',
+        title: 'Capture Pidgey na grama alta da Rota 1',
         description:
-          'Agora com as Pokéballs liberadas, capture um Pidgey e um Rattata na Rota 1 para iniciar sua Pokédex.',
+          'Agora com as Pokéballs liberadas, capture um Pidgey na Rota 1 para iniciar sua Pokédex.',
+      },
+      {
+        id: 'c1-s5b-b',
+        title: 'Capture Rattata na grama alta da Rota 1',
+        description:
+          'Capture um Rattata na grama alta da Rota 1 para somar mais uma entrada rápida na Pokédex.',
       },
     ],
     keyEncounters: [
@@ -112,9 +124,15 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'c2-s1a',
-        title: 'Capture Mankey e Spearow na Rota 22',
+        title: 'Capture Mankey na Rota 22',
         description:
-          'Siga para o oeste de Viridian City. Garanta Mankey (ótimo contra Brock) e Spearow (usado depois na troca por Farfetch’d).',
+          'Siga para o oeste de Viridian City e garanta Mankey — excelente contra Brock, especialmente se escolheu Charmander.',
+      },
+      {
+        id: 'c2-s1a-b',
+        title: 'Capture Spearow na Rota 22',
+        description:
+          'Capture um Spearow na Rota 22 (reserve para a troca por Farfetch’d em Vermilion City no Cap. 04).',
       },
       {
         id: 'c2-s1',
@@ -139,9 +157,15 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c2-s3',
-        title: 'Capture Caterpie e Weedle na Viridian Forest',
+        title: 'Capture Caterpie na Viridian Forest',
         description:
-          'Capture ambos (ou Metapod/Kakuna direto) na floresta para adiantar 6 entradas fáceis na Pokédex.',
+          'Capture Caterpie (ou Metapod direto) na floresta para adiantar a linha evolutiva até Butterfree.',
+      },
+      {
+        id: 'c2-s3-b',
+        title: 'Capture Weedle na Viridian Forest',
+        description:
+          'Capture Weedle (ou Kakuna direto) na floresta para adiantar a linha evolutiva até Beedrill.',
       },
       {
         id: 'c2-s3b',
@@ -300,9 +324,15 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'c3-s1a',
-        title: 'Capture Jigglypuff e Nidoran♂ (ou Nidoran♀) na Rota 3',
+        title: 'Capture Jigglypuff na Rota 3',
         description:
-          'Na grama alta da Rota 3 (logo após Pewter), capture Jigglypuff (Sing) e Nidoran♂ (14% em FireRed). Nidoran♀ tem apenas 1% aqui — se não vier rápido, pegue via troca na Rota 5 ou na Safari Zone.',
+          'Na grama alta da Rota 3 (logo após Pewter), capture Jigglypuff — Sing facilita capturas durante todo o jogo.',
+      },
+      {
+        id: 'c3-s1a-b',
+        title: 'Capture Nidoran♂ (ou Nidoran♀) na Rota 3',
+        description:
+          'Nidoran♂ tem 14% em FireRed. Nidoran♀ tem apenas 1% aqui — se não vier rápido, pegue via troca na Rota 5 ou na Safari Zone.',
       },
       {
         id: 'c3-s1',
@@ -313,15 +343,39 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c3-s2',
-        title: 'Capture Zubat, Geodude, Paras e Clefairy no Mt. Moon',
+        title: 'Capture Zubat no Mt. Moon',
         description:
-          'Explore os andares B1F e B2F da caverna para não sair sem Paras (ótimo usuário de Spore/Cut) e Clefairy.',
+          'Bem comum na caverna; capture para a Pokédex (e futura evolução para Crobat no pós-game).',
+      },
+      {
+        id: 'c3-s2-b',
+        title: 'Capture Geodude no Mt. Moon',
+        description:
+          'Excelente opção de defesa contra Lt. Surge no 3º ginásio e para registrar a linha evolutiva.',
+      },
+      {
+        id: 'c3-s2-c',
+        title: 'Capture Paras no Mt. Moon',
+        description:
+          'Procure nos andares B1F e B2F — excelente Pokémon utilitário com Cut, Flash, Dig e Spore.',
+      },
+      {
+        id: 'c3-s2-d',
+        title: 'Capture Clefairy no Mt. Moon',
+        description:
+          'Mais comum nos andares inferiores (B1F/B2F). Pode vir segurando Moon Stone (5%).',
       },
       {
         id: 'c3-s2b',
-        title: 'Colete as duas Moon Stones escondidas no Mt. Moon',
+        title: 'Colete a 1ª Moon Stone (visível) no Mt. Moon',
         description:
-          'Pegue a Moon Stone visível em um dos túneis e a segunda Moon Stone oculta na parede perto da saída final (use o Itemfinder depois se precisar).',
+          'Pegue a Moon Stone visível em um dos túneis do andar B1F/1F do Mt. Moon.',
+      },
+      {
+        id: 'c3-s2b-b',
+        title: 'Colete a 2ª Moon Stone (oculta) no Mt. Moon',
+        description:
+          'Vasculhe a parede próxima à saída final no B2F para encontrar a Moon Stone escondida (use o Itemfinder depois se precisar).',
       },
       {
         id: 'c3-s3',
@@ -523,9 +577,15 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c4-s1b',
-        title: 'Capture Oddish e 2 Abra nas Rotas 24–25',
+        title: 'Capture Oddish nas Rotas 24–25',
         description:
-          'Garanta Oddish para sua equipe/Dex e dois Abra (um para usar como Alakazam/Kadabra e outro para trocar por Mr. Mime).',
+          'Exclusivo de FireRed; ótimo reforço para sua Pokédex e contra Misty se não escolheu Bulbasaur.',
+      },
+      {
+        id: 'c4-s1b-b',
+        title: 'Capture 2 Abra nas Rotas 24–25',
+        description:
+          'Use Sleep Powder/Sing ou Pokéball direto no 1º turno — um para evoluir como Kadabra/Alakazam e outro para trocar por Mr. Mime.',
       },
       {
         id: 'c4-s1',
@@ -548,9 +608,15 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c4-s3a',
-        title: 'Pegue a Old Rod e o Bike Voucher em Vermilion City',
+        title: 'Pegue a Old Rod em Vermilion City',
         description:
-          'Retire a Old Rod na casa ao lado do Centro Pokémon e o Bike Voucher ouvindo o presidente do Pokémon Fan Club.',
+          'Fale com o pescador na casa imediatamente à esquerda do Centro Pokémon de Vermilion City.',
+      },
+      {
+        id: 'c4-s3a-b',
+        title: 'Pegue o Bike Voucher no Pokémon Fan Club de Vermilion',
+        description:
+          'Ouça toda a história do presidente do Pokémon Fan Club para receber o vale da Bicicleta grátis.',
       },
       {
         id: 'c4-s3',
@@ -758,9 +824,15 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c5-s1b',
-        title: 'Atravesse a Diglett’s Cave e pegue o HM05 Flash na Rota 2',
+        title: 'Atravesse a Diglett’s Cave de volta à Rota 2',
         description:
-          'Use Cut no arbusto ao sair da caverna e fale com o assistente na guarita da Rota 2 (exige 10 espécies na Pokédex).',
+          'Leve um Pokémon com Cut e um Abra sobressalente na equipe antes de atravessar a caverna rumo à Rota 2.',
+      },
+      {
+        id: 'c5-s1b-b',
+        title: 'Pegue o HM05 Flash na guarita da Rota 2',
+        description:
+          'Use Cut no arbusto ao sair da caverna e fale com o assistente do Prof. Oak na guarita (exige 10 espécies na Pokédex).',
       },
       {
         id: 'c5-s1',
@@ -777,9 +849,21 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c5-s2',
-        title: 'Atravesse o Rock Tunnel e capture Machop e Onix',
+        title: 'Atravesse o Rock Tunnel usando Flash',
         description:
-          'Use Flash dentro do túnel para iluminar o caminho até Lavender e aproveite para capturar Machop e Onix.',
+          'Ilumine o interior do túnel com HM05 Flash para avançar da Rota 10 até Lavender Town.',
+      },
+      {
+        id: 'c5-s2-b',
+        title: 'Capture Machop no Rock Tunnel',
+        description:
+          'Aproveite os corredores do Rock Tunnel para garantir Machop para a Pokédex.',
+      },
+      {
+        id: 'c5-s2-c',
+        title: 'Capture Onix no Rock Tunnel',
+        description:
+          'Encontro raro (4%) dentro do Rock Tunnel; se preferir, ele também aparece mais forte depois na Victory Road.',
       },
       {
         id: 'c5-s3a',
@@ -790,21 +874,39 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c5-s3b',
-        title: 'Pegue o Tea (Celadon Mansion) e o Coin Case (Restaurante)',
+        title: 'Pegue o Tea no térreo da Celadon Mansion',
         description:
-          'Fale com a senhora no térreo da mansão pelo Tea (abre Saffron) e pegue o Coin Case com o cliente no restaurante de Celadon.',
+          'Fale com a senhora no térreo da mansão em Celadon para receber o Tea (necessário para liberar Saffron City).',
+      },
+      {
+        id: 'c5-s3b-b',
+        title: 'Pegue o Coin Case no restaurante de Celadon City',
+        description:
+          'Entre no restaurante ao sul de Celadon e converse com o cliente ao fundo para receber o Coin Case.',
       },
       {
         id: 'c5-s3',
-        title: 'Pegue o HM02 Fly na Rota 16 e capture Doduo',
+        title: 'Pegue o HM02 Fly na casa escondida da Rota 16',
         description:
-          'Corte o arbusto ao norte da saída oeste de Celadon (Rota 16) até a casa escondida para ganhar Fly, e capture Doduo na grama.',
+          'Corte o arbusto ao norte da saída oeste de Celadon (Rota 16) e siga até a casa isolada para ganhar HM02 Fly.',
+      },
+      {
+        id: 'c5-s3-b',
+        title: 'Capture Doduo na grama da Rota 16',
+        description:
+          'Antes de sair da Rota 16, capture um Doduo na grama alta (Dodrio é um dos melhores Voadores de Kanto).',
       },
       {
         id: 'c5-s4a',
         title: 'Capture Growlithe nas Rotas 7 ou 8',
         description:
-          'Garanta o exclusivo de FireRed nos gramados ao redor de Celadon/Saffron (cuidado com Roar) e compre Pedras no Dept. Store.',
+          'Garanta o exclusivo de FireRed nos gramados ao redor de Celadon e Saffron (cuidado com Roar).',
+      },
+      {
+        id: 'c5-s4a-b',
+        title: 'Compre Pedras evolutivas no Celadon Dept. Store',
+        description:
+          'Passe no 4º andar da loja de departamentos para comprar Fire, Water, Thunder ou Leaf Stone conforme seu time e Pokédex.',
       },
       {
         id: 'c5-s4',
@@ -984,10 +1086,16 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
     ],
     steps: [
       {
-        id: 'c6-s1',
-        title: 'Derrote Giovanni no Rocket Hideout e pegue o Silph Scope',
+        id: 'c6-s1-a',
+        title: 'Pegue a Lift Key no B4F do Rocket Hideout',
         description:
-          'Aperte o botão atrás do pôster do Game Corner de Celadon, pegue a Lift Key no B4F e vença Giovanni para revelar fantasmas.',
+          'Aperte o botão atrás do pôster do Game Corner de Celadon, desça até o B4F e vença o Rocket para recolher a Lift Key.',
+      },
+      {
+        id: 'c6-s1',
+        title: 'Derrote Giovanni no Rocket Hideout pelo Silph Scope',
+        description:
+          'Use o elevador até o B4F, derrote Giovanni e recolha o Silph Scope para revelar os fantasmas da Pokémon Tower.',
         achievementIds: ['ach-silph-scope'],
       },
       {
@@ -998,10 +1106,28 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
         achievementIds: ['ach-tower-rival'],
       },
       {
-        id: 'c6-s2',
-        title: 'Capture Gastly/Cubone, vença o Marowak e pegue a Poké Flute',
+        id: 'c6-s2-a',
+        title: 'Capture Gastly na Pokémon Tower',
         description:
-          'Capture os fantasmas e Cubone nos andares intermediários, derrote o espírito de Marowak no 6F e salve Mr. Fuji no topo.',
+          'Muito comum nos andares intermediários da torre (85%) — excelente tipo Fantasma/Veneno para a equipe.',
+      },
+      {
+        id: 'c6-s2-b',
+        title: 'Capture Cubone na Pokémon Tower',
+        description:
+          'Encontro menos comum (9%) nos andares da torre; pode vir segurando Thick Club.',
+      },
+      {
+        id: 'c6-s2',
+        title: 'Derrote o espírito de Marowak no 6F da Pokémon Tower',
+        description:
+          'Com o Silph Scope na mochila, revele e derrote o fantasma no 6º andar para abrir a escada final.',
+      },
+      {
+        id: 'c6-s2-c',
+        title: 'Salve Mr. Fuji no topo e receba a Poké Flute',
+        description:
+          'Derrote os Rockets no 7º andar, fale com Mr. Fuji e visite a casa dele em Lavender para ganhar a Poké Flute.',
         achievementIds: ['ach-pokeflute'],
       },
       {
@@ -1027,15 +1153,39 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c6-s4',
-        title: 'Capture Venonat e Ditto nas Rotas 13–15',
+        title: 'Capture 2 Venonat nas Rotas 13–15',
         description:
-          'Capture 2 Venonat (um para evoluir e outro para trocar por Tangela) e 1 Ditto para futuros cruzamentos na Ilha 4.',
+          'Garanta um para evoluir até Venomoth e outro reserva para trocar por Tangela no Cinnabar Lab.',
+      },
+      {
+        id: 'c6-s4-b',
+        title: 'Capture Ditto nas Rotas 13–15',
+        description:
+          'Indispensável para gerar ovos na Ilha 4 (iniciais, fósseis e Hitmons) no pós-game.',
       },
       {
         id: 'c6-s4c',
-        title: 'Pesque Poliwag, Goldeen, Krabby e Horsea com a Super/Good Rod',
+        title: 'Pesque Poliwag com a Super Rod',
         description:
-          'Garanta Poliwag (evolui para Poliwhirl no Nv. 25 para a troca por Jynx) e os peixes básicos nas docas/lagos.',
+          'Pesque nos lagos de Viridian, Rota 6 ou 22 — evolua para Poliwhirl (Nv. 25) para a troca por Jynx em Cerulean.',
+      },
+      {
+        id: 'c6-s4c-b',
+        title: 'Pesque Goldeen com a Good/Super Rod',
+        description:
+          'Comum nos lagos da Rota 6, Rota 24 ou Fuchsia para completar a linha evolutiva até Seaking.',
+      },
+      {
+        id: 'c6-s4c-c',
+        title: 'Pesque Krabby com a Good/Super Rod',
+        description:
+          'Fácil de encontrar em Vermilion Harbor ou Rota 12; evolui para Kingler no Nv. 28.',
+      },
+      {
+        id: 'c6-s4c-d',
+        title: 'Pesque Horsea com a Super Rod',
+        description:
+          'Pesque nas docas de Vermilion City ou nas águas costeiras da Rota 12 para registrar Seadra depois.',
       },
     ],
     keyEncounters: [
@@ -1169,9 +1319,15 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c7-s1',
-        title: 'Pegue os Gold Teeth e o HM03 Surf na Safari Zone',
+        title: 'Pegue os Gold Teeth no chão da Área 3 (Safari Zone)',
         description:
-          'Siga Norte → Leste → Noroeste → Sul até a Área 3 para coletar os Gold Teeth no chão e o HM03 Surf na Secret House.',
+          'Siga Norte → Leste → Noroeste → Sul até a Área 3 para recolher os Gold Teeth próximos à Secret House.',
+      },
+      {
+        id: 'c7-s1-b',
+        title: 'Pegue o HM03 Surf na Secret House (Safari Zone)',
+        description:
+          'Entre na cabana no fundo da Área 3 para receber automaticamente o HM03 Surf.',
       },
       {
         id: 'c7-s1b',
@@ -1181,9 +1337,45 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c7-s2',
-        title: 'Capture as espécies exclusivas na grama/água da Safari Zone',
+        title: 'Capture Exeggcute na Safari Zone',
         description:
-          'Garanta Exeggcute, Rhyhorn, Chansey, Kangaskhan, Tauros e Scyther na grama alta, além de Psyduck usando Surf.',
+          'Encontrado na grama alta de todas as áreas da Safari Zone (20%). Evolui para Exeggutor com Leaf Stone.',
+      },
+      {
+        id: 'c7-s2-b',
+        title: 'Capture Rhyhorn na Safari Zone',
+        description:
+          'Encontrado na grama alta do centro e das Áreas 1–3 (20%). Evolui para Rhydon no Nv. 42.',
+      },
+      {
+        id: 'c7-s2-c',
+        title: 'Capture Chansey na Safari Zone',
+        description:
+          'Encontro raro (4%) na Área 2 e no Centro — jogue Safari Balls direto para tentar garantir.',
+      },
+      {
+        id: 'c7-s2-d',
+        title: 'Capture Kangaskhan na Safari Zone',
+        description:
+          'Encontro raro (4%) nas Áreas 1 e 3, especialmente no caminho da Secret House.',
+      },
+      {
+        id: 'c7-s2-e',
+        title: 'Capture Tauros na Safari Zone',
+        description:
+          'Encontro raro (4%) nas Áreas 2 e 3 — excelente atacante físico para a Liga.',
+      },
+      {
+        id: 'c7-s2-f',
+        title: 'Capture Scyther na Safari Zone',
+        description:
+          'Exclusivo de FireRed (pode ser capturado na Safari Zone ou comprado no Game Corner de Celadon).',
+      },
+      {
+        id: 'c7-s2-g',
+        title: 'Capture Psyduck usando Surf na Safari Zone',
+        description:
+          'Exclusivo de FireRed — evolua para Golduck (Nv. 33) para usar na troca por Lickitung na Rota 18.',
       },
       {
         id: 'c7-s2b',
@@ -1427,12 +1619,18 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c8-s3',
-        title: 'Derrote Giovanni no 11F e guarde a Master Ball',
+        title: 'Derrote Giovanni no 11F da Silph Co.',
         description:
-          'Pegue o teleporte na sala do Lapras para ir ao 11F, vença Giovanni ("Master of Silph Co.") e guarde a Master Ball.',
+          'Pegue o teleporte na sala do Lapras para chegar ao 11F e expulse Giovanni ("Master of Silph Co.").',
+        achievementIds: ['ach-silph-co'],
+      },
+      {
+        id: 'c8-s3-b',
+        title: 'Receba a Master Ball com o presidente da Silph Co.',
+        description:
+          'Logo após vencer Giovanni no 11F, fale com o presidente na mesma sala para ganhar a única Master Ball do jogo.',
         isMissable: true,
         missableNote: 'Guarde a Master Ball para o Cão Lendário errante no pós-game!',
-        achievementIds: ['ach-silph-co'],
       },
       {
         id: 'c8-s4',
@@ -1564,9 +1762,21 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c9-s2a',
-        title: 'Capture Tentacool, Seel e Shellder nas Rotas 19–21 / Seafoam',
+        title: 'Capture Tentacool usando Surf nas Rotas 19–21',
         description:
-          'Use Surf nas águas ao sul de Fuchsia/Pallet e a Super Rod para pescar Shellder pelo caminho.',
+          'Muito comum (95%) ao surfar ao sul de Fuchsia ou de Pallet Town; evolui para Tentacruel no Nv. 30.',
+      },
+      {
+        id: 'c9-s2a-b',
+        title: 'Capture Seel nas Seafoam Islands',
+        description:
+          'Encontrado facilmente nos túneis gelados das Seafoam Islands a caminho de Articuno.',
+      },
+      {
+        id: 'c9-s2a-c',
+        title: 'Pesque Shellder com a Super Rod',
+        description:
+          'Exclusivo de FireRed — pesque em Seafoam, Cinnabar ou Vermilion e evolua com Water Stone.',
       },
       {
         id: 'c9-s2',
@@ -1579,22 +1789,48 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c9-s3a',
-        title: 'Reviva seus fósseis na 3ª sala do Cinnabar Lab',
+        title: 'Reviva o Old Amber (Aerodactyl) no Cinnabar Lab',
         description:
-          'Entregue o Old Amber (Aerodactyl) e o Helix/Dome Fossil (Omanyte/Kabuto) ao cientista em Cinnabar Island.',
+          'Entregue o Old Amber ao cientista na 3ª sala do laboratório de Cinnabar e saia/entre para receber Aerodactyl.',
+      },
+      {
+        id: 'c9-s3a-b',
+        title: 'Reviva o Helix ou Dome Fossil no Cinnabar Lab',
+        description:
+          'Entregue o fóssil escolhido no Mt. Moon ao mesmo cientista na 3ª sala para reviver Omanyte ou Kabuto.',
       },
       {
         id: 'c9-s3',
-        title: 'Faça as 3 trocas na 1ª sala do Cinnabar Lab',
+        title: 'Troque Ponyta por Seel no Cinnabar Lab',
         description:
-          'Troque Ponyta→Seel, Venonat→Tangela e Raichu→Electrode com os treinadores do laboratório para liberar 3 conquistas.',
-        achievementIds: ['ach-trade-seel', 'ach-trade-tangela', 'ach-trade-electrode'],
+          'Na 1ª sala do laboratório, troque uma Ponyta (capturada no Mt. Ember/Ilha 1) pelo Seel.',
+        achievementIds: ['ach-trade-seel'],
+      },
+      {
+        id: 'c9-s3-b',
+        title: 'Troque Venonat por Tangela no Cinnabar Lab',
+        description:
+          'Na 1ª sala do laboratório, troque seu Venonat sobressalente pela Tangela ("Tangled Mess").',
+        achievementIds: ['ach-trade-tangela'],
+      },
+      {
+        id: 'c9-s3-c',
+        title: 'Troque Raichu por Electrode no Cinnabar Lab',
+        description:
+          'Na 1ª sala do laboratório, troque um Raichu pelo Electrode para liberar a conquista correspondente.',
+        achievementIds: ['ach-trade-electrode'],
       },
       {
         id: 'c9-s4a',
-        title: 'Capture Koffing e Grimer na Pokémon Mansion',
+        title: 'Capture Koffing na Pokémon Mansion',
         description:
-          'Explore os salões em ruínas de Cinnabar para garantir Koffing e Grimer para a Pokédex.',
+          'Explore os salões em ruínas de Cinnabar Island — único local selvagem de Koffing e Weezing em Kanto.',
+      },
+      {
+        id: 'c9-s4a-b',
+        title: 'Capture Grimer na Pokémon Mansion',
+        description:
+          'Capture Grimer nos salões da mansão em Cinnabar (ou surfando na lagoa de Celadon City).',
       },
       {
         id: 'c9-s4b',
@@ -1803,28 +2039,52 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'c10-s1',
-        title: 'Viaje com Bill para a Ilha 1 e pegue o Meteorite',
+        title: 'Viaje com Bill para a Ilha 1 (Tri-Pass)',
         description:
-          'Saindo do ginásio de Blaine, aceite o convite de Bill, receba o Tri-Pass e pegue o Meteorite com Celio para levar à Ilha 2.',
+          'Saindo do ginásio de Blaine, aceite o convite de Bill e receba o Tri-Pass para navegar entre as Ilhas 1, 2 e 3.',
+      },
+      {
+        id: 'c10-s1-b',
+        title: 'Pegue o Meteorite com Celio na Ilha 1',
+        description:
+          'No Centro Pokémon da Ilha 1, converse com Celio ao lado da máquina grande para receber o Meteorite.',
       },
       {
         id: 'c10-s2a',
-        title: 'Vença os motoqueiros da Three Island e capture Hypno',
+        title: 'Vença os motoqueiros na praça da Ilha 3',
         description:
-          'Expulse a gangue na praça da Ilha 3 e capture Hypno na grama da Berry Forest antes da clareira final.',
+          'Expulse a gangue de motoqueiros na entrada da Three Island para liberar o caminho até a Berry Forest.',
+      },
+      {
+        id: 'c10-s2a-b',
+        title: 'Capture Hypno na Berry Forest (Ilha 3)',
+        description:
+          'Procure na grama da Berry Forest (10%) antes da clareira final para registrar Hypno diretamente.',
       },
       {
         id: 'c10-s2',
-        title: 'Resgate Lostelle na Berry Forest e entregue o Meteorite na Ilha 2',
+        title: 'Resgate Lostelle na Berry Forest (Ilha 3)',
         description:
-          'Enfrente o Hypno da história ("No Tears, Only Dreams.") e volte ao Game Corner da Ilha 2 para entregar o Meteorite e ganhar uma Moon Stone.',
+          'Enfrente o Hypno da história no fundo da floresta ("No Tears, Only Dreams.") para resgatar Lostelle.',
         achievementIds: ['ach-lostelle'],
       },
       {
-        id: 'c10-s3a',
-        title: 'Pegue o HM06 Rock Smash no Ember Spa e capture Ponyta',
+        id: 'c10-s2-b',
+        title: 'Entregue o Meteorite no Game Corner da Ilha 2',
         description:
-          'Na Ilha 1, suba a Kindle Road até as fontes termais (Ember Spa) para ganhar Rock Smash e capture 2 Ponyta pelo caminho.',
+          'Volte à Ilha 2, entregue o Meteorite ao pai de Lostelle no Game Corner e receba uma Moon Stone.',
+      },
+      {
+        id: 'c10-s3a',
+        title: 'Pegue o HM06 Rock Smash no Ember Spa (Ilha 1)',
+        description:
+          'Suba a Kindle Road na Ilha 1, entre nas fontes termais e converse com o idoso próximo à parede norte.',
+      },
+      {
+        id: 'c10-s3a-b',
+        title: 'Capture 2 Ponyta na Kindle Road / Mt. Ember',
+        description:
+          'Reserve uma Ponyta para evoluir em Rapidash (Nv. 40) e outra extra para trocar por Seel no Cinnabar Lab.',
       },
       {
         id: 'c10-s3',
@@ -1964,9 +2224,21 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
     steps: [
       {
         id: 'c11-s1a',
-        title: 'Explore a Power Plant e capture Magnemite, Magneton e Electabuzz',
+        title: 'Capture Magnemite na Power Plant',
         description:
-          'Use Surf ao lado do Centro Pokémon da Rota 10 e capture Magnemite/Magneton (e Electabuzz em FireRed; em LeafGreen o exclusivo equivalente é Magmar no Mt. Ember).',
+          'Use Surf ao lado do Centro Pokémon da Rota 10 para entrar na usina e capturar Magnemite (35%).',
+      },
+      {
+        id: 'c11-s1a-b',
+        title: 'Capture Magneton na Power Plant',
+        description:
+          'Capture Magneton (10%) dentro da Power Plant para poupar evolução na Pokédex.',
+      },
+      {
+        id: 'c11-s1a-c',
+        title: 'Capture Electabuzz na Power Plant',
+        description:
+          'Exclusivo de FireRed (5%) dentro da Power Plant — em LeafGreen o exclusivo equivalente é Magmar no Mt. Ember.',
       },
       {
         id: 'c11-s1',
@@ -2136,16 +2408,40 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c12-s1',
-        title: 'Pegue a Ruby no Mt. Ember e libere o Rainbow Pass com Celio',
+        title: 'Pegue a Ruby no túnel lateral do Mt. Ember (Ilha 1)',
         description:
-          'Explore o novo túnel lateral do Mt. Ember (Ilha 1), colete a Ruby no subsolo e entregue a Celio para liberar as Ilhas 4 a 7.',
+          'Explore o novo túnel aberto pelos Rockets na base do Mt. Ember e colete a Ruby no subsolo.',
+      },
+      {
+        id: 'c12-s1-b',
+        title: 'Entregue a Ruby a Celio e receba o Rainbow Pass',
+        description:
+          'Leve a Ruby ao Centro Pokémon da Ilha 1 para liberar a navegação às Ilhas 4, 5, 6 e 7.',
       },
       {
         id: 'c12-s2a',
-        title: 'Ilha 4: Ajude Lorelei na Icefall Cave e capture exclusivos',
+        title: 'Ilha 4: Ajude Lorelei na Icefall Cave',
         description:
-          'Derrote os Rockets com Lorelei ("Helping Hand.") e aproveite a caverna para capturar Swinub, Delibird e Wooper.',
+          'Entre na caverna congelada da Ilha 4 e derrote os Rockets ao lado de Lorelei ("Helping Hand.").',
         achievementIds: ['ach-lorelei'],
+      },
+      {
+        id: 'c12-s2a-b',
+        title: 'Ilha 4: Capture Swinub na Icefall Cave',
+        description:
+          'Aproveite a visita à Icefall Cave para capturar Swinub (30%).',
+      },
+      {
+        id: 'c12-s2a-c',
+        title: 'Ilha 4: Capture Delibird na Icefall Cave',
+        description:
+          'Exclusivo de FireRed (10%) dentro da Icefall Cave — em LeafGreen o equivalente é Sneasel.',
+      },
+      {
+        id: 'c12-s2a-d',
+        title: 'Ilha 4: Capture Wooper (Surf) na Icefall Cave',
+        description:
+          'Exclusivo de FireRed (40%) surfando na Icefall Cave — em LeafGreen aparece Marill.',
       },
       {
         id: 'c12-s2b',
@@ -2154,31 +2450,88 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
           'Navegue a oeste da Ilha 5 levando 1 vaga no time e um Pokémon com alta amizade na liderança para ganhar o Ovo de Togepi.',
       },
       {
+        id: 'c12-s2-a',
+        title: 'Ilha 5: Capture Murkrow na Lost Cave',
+        description:
+          'Exclusivo de FireRed (10%) dentro da Lost Cave — em LeafGreen o equivalente é Misdreavus.',
+      },
+      {
         id: 'c12-s2',
         title: 'Ilha 5: Resgate Selphy no Resort Gorgeous',
         description:
-          'Atravesse a Lost Cave ao norte do Water Labyrinth (capture Murkrow lá) e resgate Selphy ("Resort Gorgeous.").',
+          'Atravesse a Lost Cave ao norte do Water Labyrinth até o fundo para resgatar Selphy ("Resort Gorgeous.").',
         achievementIds: ['ach-selphy'],
       },
       {
         id: 'c12-s2c',
-        title: 'Ilhas 6 e 5: Pegue a Sapphire na Dotted Hole e feche o Rocket Warehouse',
+        title: 'Ilha 6: Pegue a Sapphire na Dotted Hole',
         description:
-          'Use Cut na porta da Dotted Hole (Ilha 6), recupere a Sapphire roubada no Rocket Warehouse (Ilha 5) e entregue a Celio.',
+          'Use Cut na porta selada da Dotted Hole (Ruin Valley) e desça o puzzle para encontrar a Sapphire.',
+      },
+      {
+        id: 'c12-s2c-b',
+        title: 'Ilha 5: Feche o Rocket Warehouse e recupere a Sapphire',
+        description:
+          'Use a senha do cientista para invadir o depósito da Equipe Rocket na Ilha 5 e recuperar a pedra roubada.',
         achievementIds: ['ach-warehouse'],
       },
       {
-        id: 'c12-s3a',
-        title: 'Ilhas 6 e 7: Capture Heracross, Larvitar, Skarmory e Unown',
+        id: 'c12-s2c-c',
+        title: 'Entregue a Sapphire a Celio na Ilha 1',
         description:
-          'Explore Pattern Bush (Ilha 6), Sevault Canyon e Tanoby Chambers (Ilha 7) para completar os encontros selvagens de Johto.',
+          'Finalize a restauração da máquina de trocas de Celio (atenção: isso muda a Liga para o Round 2 para sempre!).',
+      },
+      {
+        id: 'c12-s3a',
+        title: 'Ilha 6: Capture Heracross no Pattern Bush',
+        description:
+          'Procure nos gramados do Pattern Bush (10%) na Ilha 6 — um dos melhores Inseto/Lutador de Johto.',
+      },
+      {
+        id: 'c12-s3a-b',
+        title: 'Ilha 7: Capture Larvitar no Sevault Canyon',
+        description:
+          'Encontro raro (5%) no Sevault Canyon — evolui para Tyranitar no Nv. 55.',
+      },
+      {
+        id: 'c12-s3a-c',
+        title: 'Ilha 7: Capture Skarmory no Sevault Canyon',
+        description:
+          'Exclusivo de FireRed (5%) no Sevault Canyon — em LeafGreen o equivalente é Mantine.',
+      },
+      {
+        id: 'c12-s3a-d',
+        title: 'Ilha 7: Resolva a Tanoby Key e capture Unown',
+        description:
+          'Empurre as pedras na Tanoby Key (Sevault Canyon) e capture um Unown nas Tanoby Chambers ao sul.',
       },
       {
         id: 'c12-s3',
-        title: 'Ilha 7: Conclua os 4 modos da Trainer Tower',
+        title: 'Trainer Tower (Ilha 7): Vença o modo Single',
         description:
-          'Vença os desafios Single, Double, Knockout e Mixed subindo os 8 andares da Trainer Tower ao norte da Ilha 7.',
-        achievementIds: ['ach-tower-single', 'ach-tower-double', 'ach-tower-knockout', 'ach-tower-mixed'],
+          'Complete os 8 andares da Trainer Tower no desafio Single.',
+        achievementIds: ['ach-tower-single'],
+      },
+      {
+        id: 'c12-s3-b',
+        title: 'Trainer Tower (Ilha 7): Vença o modo Double',
+        description:
+          'Complete os 8 andares da Trainer Tower no desafio Double.',
+        achievementIds: ['ach-tower-double'],
+      },
+      {
+        id: 'c12-s3-c',
+        title: 'Trainer Tower (Ilha 7): Vença o modo Knockout',
+        description:
+          'Complete os 8 andares da Trainer Tower no desafio Knockout.',
+        achievementIds: ['ach-tower-knockout'],
+      },
+      {
+        id: 'c12-s3-d',
+        title: 'Trainer Tower (Ilha 7): Vença o modo Mixed',
+        description:
+          'Complete os 8 andares da Trainer Tower no desafio Mixed.',
+        achievementIds: ['ach-tower-mixed'],
       },
       {
         id: 'c12-s4a',
@@ -2200,10 +2553,17 @@ export const FIRERED_CHAPTERS: WalkthroughChapter[] = [
       },
       {
         id: 'c12-s5a',
-        title: 'Vença a Revanche da Liga (Round 2 Normal e Solo)',
+        title: 'Vença a Revanche da Liga (Round 2 Normal)',
         description:
-          'Derrote a Elite Four aprimorada ("The Real Champ II") e repita apenas com 1 Pokémon na equipe ("The True Solo Master").',
-        achievementIds: ['ach-champion-2', 'ach-solo-e4-2'],
+          'Derrote a Elite Four e o Campeão aprimorados após entregar Ruby e Sapphire ("The Real Champ II").',
+        achievementIds: ['ach-champion-2'],
+      },
+      {
+        id: 'c12-s5a-b',
+        title: 'Vença a Revanche da Liga com 1 Pokémon (Solo Round 2)',
+        description:
+          'Repita a revanche da Elite Four usando apenas 1 Pokémon na equipe ("The True Solo Master").',
+        achievementIds: ['ach-solo-e4-2'],
       },
       {
         id: 'c12-s5',
